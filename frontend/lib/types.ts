@@ -1,0 +1,55 @@
+export type RecordType = "faculty" | "academic_event" | "career_event" | "career_resource";
+
+export type OpportunityRecord = {
+  id: string;
+  record_type: RecordType;
+  title: string;
+  organization: string;
+  department: string | null;
+  summary: string;
+  tags: string[];
+  audience: string[];
+  event_start: string | null;
+  event_end: string | null;
+  location: string | null;
+  source_name: string;
+  source_url: string;
+  source_excerpt: string;
+  contact_url: string | null;
+  registration_url: string | null;
+  last_verified_at: string;
+};
+
+export type RankedRecord = {
+  record: OpportunityRecord;
+  score: number;
+  matched_terms: string[];
+};
+
+export type SearchResponse = {
+  session_id: string;
+  plan: { intent: string; action: string; reason: string };
+  answer: string;
+  results: RankedRecord[];
+  evidence: Array<{
+    record_id: string;
+    source_name: string;
+    source_url: string;
+    source_excerpt: string;
+    last_verified_at: string;
+  }>;
+  verification: { status: string; reason: string };
+  warnings: string[];
+};
+
+export type SavedItem = {
+  id: string;
+  itemId: string;
+  itemType: RecordType | "external_internship";
+  title: string;
+  sourceUrl: string;
+  status: "interested" | "preparing" | "contacted" | "applied" | "attended" | "completed";
+  personalDeadline?: string;
+  notes?: string;
+};
+

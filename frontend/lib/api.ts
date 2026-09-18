@@ -1,0 +1,20 @@
+import type { OpportunityRecord, SearchResponse } from "@/lib/types";
+
+const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
+
+export async function getCatalog(): Promise<OpportunityRecord[]> {
+  const response = await fetch(`${API_BASE}/api/catalog`, { cache: "no-store" });
+  if (!response.ok) throw new Error("Compass catalog is unavailable.");
+  return response.json();
+}
+
+export async function searchCompass(query: string, sessionId: string): Promise<SearchResponse> {
+  const response = await fetch(`${API_BASE}/api/search`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ query, session_id: sessionId, top_k: 5 }),
+  });
+  if (!response.ok) throw new Error("Compass could not complete this search.");
+  return response.json();
+}
+
