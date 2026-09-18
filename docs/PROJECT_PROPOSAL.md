@@ -24,7 +24,7 @@ Opportunity information already exists, but it is distributed across websites an
 
 The primary users are Emory undergraduate students exploring faculty research, department events, career events, and internship preparation. Academic advisors and career coaches are potential secondary users.
 
-## MVP Scope
+## Project Scope
 
 - Two or three departments, beginning with Computer Science and expanding only after the ingestion workflow is stable
 - Curated faculty research profiles without recruiting-status claims
@@ -70,4 +70,3 @@ The primary users are Emory undergraduate students exploring faculty research, d
 ## Tradeoff
 
 The project prioritizes verified, inspectable coverage of a small number of sources over broad but unreliable aggregation. New departments are added only after the core discovery and planning workflow works end to end.
-

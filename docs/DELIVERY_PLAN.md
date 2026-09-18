@@ -1,4 +1,4 @@
-# MVP Delivery Plan
+# Delivery Plan
 
 ## Sprint 1: Foundation
 

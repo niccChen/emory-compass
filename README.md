@@ -2,7 +2,7 @@
 
 Emory Compass is a source-grounded discovery and planning application for Emory students. It brings selected faculty research profiles, academic events, career events, and internship resources into one searchable catalog, then lets students save useful results and manage their next steps.
 
-## Current MVP
+## Current Features
 
 - Source-backed faculty, event, and career-resource catalog
 - Heuristic and structured LLM turn planning with multi-turn working-set reuse
@@ -88,5 +88,5 @@ cd frontend && npm run typecheck && npm run build
 
 - [Project proposal](docs/PROJECT_PROPOSAL.md)
 - [Agent architecture and operating guide](docs/AGENT_ARCHITECTURE.md)
-- [MVP delivery plan](docs/DELIVERY_PLAN.md)
+- [Delivery plan](docs/DELIVERY_PLAN.md)
 - [Supabase schema](supabase/schema.sql)
