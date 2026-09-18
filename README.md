@@ -2,8 +2,6 @@
 
 Emory Compass is a source-grounded discovery and planning application for Emory students. It brings selected faculty research profiles, academic events, career events, and internship resources into one searchable catalog, then lets students save useful results and manage their next steps.
 
-This repository is an independent project. Its evidence-first agent architecture is adapted from the MIT-licensed PatentAgent project; the Compass domain model, database, search rules, product interface, and planning workflow are new. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
 ## Current MVP
 
 - Source-backed faculty, event, and career-resource catalog
@@ -76,7 +74,5 @@ cd frontend && npm run typecheck && npm run build
 ## Documentation
 
 - [Project proposal](docs/PROJECT_PROPOSAL.md)
-- [PatentAgent adaptation map](docs/ADAPTATION_MAP.md)
 - [MVP delivery plan](docs/DELIVERY_PLAN.md)
 - [Supabase schema](supabase/schema.sql)
-
