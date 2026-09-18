@@ -5,15 +5,17 @@ Emory Compass is a source-grounded discovery and planning application for Emory 
 ## Current MVP
 
 - Source-backed faculty, event, and career-resource catalog
-- Deterministic intent planner with multi-turn working-set reuse
-- Explainable lexical and profile-aware ranking
-- Evidence-first answers with source and freshness verification
+- Heuristic and structured LLM turn planning with multi-turn working-set reuse
+- Shared persistent FAISS IndexFlatIP index over normalized sentence embeddings
+- Coarse recall of max(4k, 12) candidates, followed by a trained three-feature linear reranker
+- Requirement-to-passage alignment using segment BM25 and heuristic or LLM evidence checks
+- Evidence-bounded answer generation and a separate answer verification stage
 - Explore, Ask Compass, and My Plan interfaces
 - Browser-local My Plan fallback for demos
 - Supabase schema for authenticated profiles, saved items, external internships, and tasks
 - FastAPI backend and Next.js frontend
 
-The seed catalog is deliberately small. It proves the workflow without claiming complete coverage of Emory opportunities.
+The seed catalog is deliberately small. It proves the workflow without claiming complete coverage of Emory opportunities. The included relevance labels are developer-authored examples for bootstrapping training, not an evaluation set. The learned model needs larger reviewed Emory training data and held-out evaluation before quality claims can be made.
 
 ## Architecture
 
@@ -21,10 +23,11 @@ The seed catalog is deliberately small. It proves the workflow without claiming 
 Official Emory sources
         |
         v
-Curated catalog / Supabase
+Curated catalog -> shared persistent FAISS index
         |
         v
-Intent + constraints -> retrieve -> rank -> evidence -> answer -> verify
+Plan + requirements -> coarse recall -> learned rerank
+        -> passage alignment -> grounded answer -> verification
         |
         v
 Explore / Ask Compass / My Plan
@@ -40,6 +43,16 @@ python3 -m venv .venv
 .venv/bin/pip install -r backend/requirements.txt
 cd frontend && npm install && cd ..
 ```
+
+Build the index and train the reranker once before starting the API (the first run downloads the configured embedding model):
+
+```bash
+PYTHONPATH=backend .venv/bin/python -m app.agent.prepare_assets
+```
+
+The default encoder is `sentence-transformers/all-mpnet-base-v2` (768 dimensions). The shared files are `index.faiss`, `metadata.parquet`, and `manifest.json`; the reranker is a `StandardScaler` + `LogisticRegression` pipeline (`liblinear`, `C=4.0`). Rebuild assets and restart the API when the catalog, embedding model or labels change. Assets are generated locally and excluded from Git. No keyword-only search is substituted if an index or model is missing.
+
+Set `OPENAI_API_KEY` in `.env` to enable structured LLM planning, requirement decomposition, evidence review, generation and semantic answer review. `COMPASS_LLM_MODE=auto` uses visible heuristic fallbacks when the key is missing or a call fails. `required` fails explicitly instead of substituting a heuristic; `off` explicitly selects heuristics. All three modes retain FAISS recall and learned reranking. An AI review is not a correctness guarantee.
 
 Run the API:
 
@@ -74,5 +87,6 @@ cd frontend && npm run typecheck && npm run build
 ## Documentation
 
 - [Project proposal](docs/PROJECT_PROPOSAL.md)
+- [Agent architecture and operating guide](docs/AGENT_ARCHITECTURE.md)
 - [MVP delivery plan](docs/DELIVERY_PLAN.md)
 - [Supabase schema](supabase/schema.sql)

@@ -18,12 +18,14 @@ export type OpportunityRecord = {
   contact_url: string | null;
   registration_url: string | null;
   last_verified_at: string;
+  source_passages?: string[];
 };
 
 export type RankedRecord = {
   record: OpportunityRecord;
   score: number;
   matched_terms: string[];
+  features: Record<string, number>;
 };
 
 export type SearchResponse = {
@@ -37,9 +39,26 @@ export type SearchResponse = {
     source_url: string;
     source_excerpt: string;
     last_verified_at: string;
+    source: string;
+    segment_score: number;
   }>;
-  verification: { status: string; reason: string };
+  verification: { status: string; reason: string; mode: "heuristic" | "llm" };
   warnings: string[];
+  requirements: Array<{ label: string; text: string }>;
+  alignment: Array<{
+    requirement_label: string;
+    requirement_text: string;
+    record_id: string;
+    source: string;
+    source_url: string;
+    evidence: string;
+    score: number;
+    verification: string;
+    verification_reason: string;
+    verification_mode: string;
+  }>;
+  trace: Array<{ stage: string; mode: string; detail: string }>;
+  effective_query: string;
 };
 
 export type SavedItem = {
@@ -52,4 +71,3 @@ export type SavedItem = {
   personalDeadline?: string;
   notes?: string;
 };
-

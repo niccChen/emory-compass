@@ -28,8 +28,9 @@
 
 ## Sprint 5: Agent
 
-- Add structured LLM planning as an optional layer
-- Add profile-aware ranking
+- Expand reviewed relevance labels and evaluate the learned reranker
+- Validate FAISS recall and requirement-to-passage alignment on held-out queries
+- Test structured LLM planning, generation and semantic verification with live credentials
 - Validate multi-turn comparison and filtering
 - Add strict evidence-bounded response generation
 
@@ -39,4 +40,3 @@
 - Deploy frontend and backend
 - Publish evaluation results and data limitations
 - Prepare demo and sustainability handoff
-

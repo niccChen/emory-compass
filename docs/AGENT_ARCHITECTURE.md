@@ -1,0 +1,45 @@
+# Compass Agent
+
+The application exposes one Agent search pipeline. Explore is a catalog browser, not a separate experimental retrieval mode.
+
+| Stage | Implementation | Behavior |
+| --- | --- | --- |
+| Plan | `planner.py`, `llm_tools.py` | Classifies new search, follow-up, comparison, aspect filter, similar search and combination exploration; decomposes requests into independent requirements. Supports heuristic and structured LLM modes. |
+| Recall | `persistent_index.py`, `embeddings.py` | A shared persistent FAISS `IndexFlatIP` index stores normalized 768-dimensional general text embeddings. New requests recall `max(4k, 12)` records. |
+| Rerank | `reranker.py` | Min-max normalized `dense_score`, `bm25_score` and `field_lexical_score` feed a fitted `StandardScaler` + `LogisticRegression`, with `liblinear`, `C=4.0`, `max_iter=2000`, `random_state=0`. Candidates sort by positive-class probability. |
+| Align | `evidence.py` | BM25 ranks title, summary, source excerpt and individual source passages for each requirement. The strongest passage becomes one row per requirement per result. Each row receives a heuristic or LLM support judgment. |
+| Synthesise | `answering.py`, `llm_tools.py` | Selects two passages per result and sends up to eight 800-character snippets to a structured LLM. A heuristic answer uses excerpts and citations when selected or when a call fails in auto mode. |
+| Verify | `verification.py`, `llm_tools.py` | Independently checks the generated answer against exactly the supplied snippets, with semantic LLM review or explicit lexical fallback. Citation and URL validation can override a positive review. |
+
+## Domain Mapping
+
+Record title, summary and source passages use field weights 0.15, 0.30 and 0.55. Faculty descriptions, event details and career resource text replace the previous domain's fields. Requirements preserve the user's requested topic, dates and qualification constraints. Unknown recruiting or eligibility information must remain unknown. Generic text embeddings and newly trained Emory relevance weights are required because old domain weights do not transfer automatically.
+
+Segment BM25 uses positive IDF, `log(1 + (N - df + 0.5) / (df + 0.5))`, because a short faculty profile may contain only three segments. Without this boundary adjustment, matching prose can receive negative scores and lose to an unrelated title with score zero. Ties prefer original source passages. The candidate-level BM25 feature retains its original normalization and scoring configuration.
+
+## State and Shared Data
+
+All sessions search the same persistent index and trained reranker. A session's working set remains separate, using an opaque random ID and a one-hour TTL. Comparisons and aspect filters rerank only that working set. Similar and combination requests use prior titles/descriptions to enrich a new corpus search. The `reuse_context` action preserves the previous ranking. Session state is currently in process memory; use one API worker for this deployment until shared session storage is introduced.
+
+The JSON catalog remains the active catalog source. Supabase schema is prepared for shared published records and personal plans, but is not yet the running catalog repository. `source_passages` can hold original paragraph-level evidence. Changes to catalog content invalidate the index/reranker fingerprint; rebuild assets and restart the server together.
+
+## Preparation and Modes
+
+```bash
+PYTHONPATH=backend .venv/bin/python -m app.agent.prepare_assets
+PYTHONPATH=backend .venv/bin/python -m app.agent.prepare_assets --training-path path/to/reviewed_labels.json
+```
+
+Training JSON contains `label_provenance` and `cases`. Each case has `query`, `candidate_ids` and `relevant_ids`, with at least one positive and one negative. The bundled 12 cases are illustrative labels over six seed records, not human-study results or benchmark gold labels. No held-out performance is reported. Maintain query-disjoint train/evaluation sets when collecting real labels.
+
+`COMPASS_LLM_MODE=auto` enables all LLM stages when `OPENAI_API_KEY` is configured; a failed stage adds a visible warning and uses its corresponding heuristic. `required` returns an error on a missing key or any failed LLM stage. `off` runs the same six-stage pipeline with heuristic planning, decomposition, synthesis and verification. These switches do not disable FAISS or the learned reranker. API responses include stage traces and verification modes so callers can distinguish semantic review from lexical checks.
+
+Model and index files are trusted local artifacts. Do not load joblib model files from user uploads or untrusted sources. Artifact generation runs as an explicit preparation command rather than downloading models or training in a request handler.
+
+The agent defaults `OMP_NUM_THREADS` to 1 before loading FAISS and PyTorch. This avoids an observed native-thread crash on macOS and bounds CPU usage. Override this process environment variable only after testing the deployment's native libraries.
+
+## Tests and Limits
+
+Automated tests exercise real FAISS persistence and sklearn training with a deterministic encoder test double; LLM wiring tests use a mock to avoid spending API credits. Run an actual embedding-model smoke test with the preparation command. Live LLM testing requires an API key. Token overlap is not semantic entailment, and an LLM verifier can still make mistakes.
+
+Structured type/department/upcoming filters apply to the recalled pool. Precise calendar windows and experience requirements currently appear in the alignment checks rather than a full temporal/eligibility rules engine. Small coarse-recall pools can omit relevant records. The catalog has limited source coverage; sources and dates still need human inspection.

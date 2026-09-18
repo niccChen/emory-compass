@@ -1,6 +1,9 @@
 .env
 .env.local
 .venv/
+.venv312/
+backend/data/index/
+backend/data/models/
 __pycache__/
 *.py[cod]
 .pytest_cache/

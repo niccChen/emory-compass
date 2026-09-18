@@ -2,59 +2,122 @@ from __future__ import annotations
 
 import time
 import uuid
+from threading import RLock
 
 from app.agent.answering import grounded_answer
-from app.agent.evidence import gather_evidence
-from app.agent.planner import classify_turn
-from app.agent.retrieval import rank_records
-from app.agent.verification import verify_answer
-from app.models import OpportunityRecord, SearchRequest, SearchResponse
+from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence
+from app.agent.llm_tools import LLMTools
+from app.agent.planner import classify_turn, enrich_query_with_context
+from app.agent.retrieval import filter_records
+from app.agent.runtime import AgentRuntime, AssetError, load_runtime
+from app.agent.verification import enforce_source_checks, verify_answer_heuristic, verify_evidence_heuristic
+from app.models import SearchRequest, SearchResponse, StageTrace
 from app.services.catalog import CatalogRepository
+from app.settings import Settings, get_settings
 
 
 SESSION_TTL_SECONDS = 3600
 _sessions: dict[str, dict] = {}
+_session_lock = RLock()
 
 
 def _session(session_id: str) -> tuple[str, dict]:
-    now = time.time()
-    for key in [key for key, value in _sessions.items() if now - value["updated_at"] > SESSION_TTL_SECONDS]:
-        _sessions.pop(key, None)
-    sid = session_id or str(uuid.uuid4())
-    state = _sessions.setdefault(sid, {"working_ids": [], "updated_at": now})
-    state["updated_at"] = now
-    return sid, state
+    with _session_lock:
+        now = time.time()
+        for key in [k for k, value in _sessions.items() if now - value["updated_at"] > SESSION_TTL_SECONDS]:
+            _sessions.pop(key, None)
+        sid = session_id if session_id in _sessions else str(uuid.uuid4())
+        state = _sessions.setdefault(sid, {"ranked": [], "last_query": "", "updated_at": now})
+        return sid, {**state, "ranked": list(state["ranked"])}
 
 
-def run_search(request: SearchRequest, catalog: CatalogRepository) -> SearchResponse:
+def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: AgentRuntime | None = None,
+               settings: Settings | None = None, llm=None) -> SearchResponse:
+    settings = settings or get_settings()
+    runtime = runtime or load_runtime(str(settings.catalog_path()), str(settings.resolve_path(settings.compass_index_dir)),
+                                      str(settings.resolve_path(settings.compass_reranker_path)), settings.compass_embedding_model)
+    warnings, trace = [], []
+    if settings.compass_llm_mode == "required" and not settings.openai_api_key and llm is None:
+        raise AssetError("OPENAI_API_KEY is required in COMPASS_LLM_MODE=required.")
+    if settings.compass_llm_mode != "off" and llm is None and settings.openai_api_key:
+        llm = LLMTools(settings)
+    if settings.compass_llm_mode == "off":
+        llm = None
+    if llm is None:
+        warnings.append("LLM is unavailable or disabled; planning, decomposition, generation and verification use heuristic fallbacks.")
+    if runtime.reranker.metadata.get("label_provenance") == "illustrative_seed_labels":
+        warnings.append("The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset.")
+
+    def invoke(stage, remote, fallback):
+        if llm is None:
+            return fallback(), "heuristic"
+        try:
+            return remote(), "llm"
+        except Exception as exc:
+            if settings.compass_llm_mode == "required":
+                raise AssetError(f"LLM {stage} failed; no heuristic substitution in required mode.") from exc
+            warnings.append(f"LLM {stage} failed ({type(exc).__name__}); used heuristic fallback.")
+            return fallback(), "heuristic"
+
     sid, state = _session(request.session_id)
-    working_records = catalog.get_many(state["working_ids"])
-    plan = classify_turn(request.query, has_context=bool(working_records))
-
-    pool: list[OpportunityRecord]
-    if plan.action in {"filter_working_set", "reuse_context"} and working_records:
-        pool = working_records
+    previous = state["ranked"]
+    plan, plan_mode = invoke("planning", lambda: llm.plan(request.query, [r.record.title for r in previous[:5]]),
+                             lambda: classify_turn(request.query, bool(previous)))
+    if not previous and plan.action != "retrieve_new":
+        plan = plan.model_copy(update={"action": "retrieve_new", "intent": "new_search"})
+    effective_query = enrich_query_with_context(request.query, plan, previous)
+    if request.profile_interests and plan.action == "retrieve_new":
+        effective_query += "\nProfile interests: " + "; ".join(request.profile_interests)
+    requirements, decomposition_mode = invoke("decomposition", lambda: llm.decompose(request.query),
+                                               lambda: decompose_query_heuristic(request.query))
+    trace.append(StageTrace(stage="plan", mode=plan_mode, detail=f"{plan.intent}; {plan.action}; decomposition={decomposition_mode}"))
+    top_k = request.top_k
+    if plan.action == "retrieve_new":
+        recall_k = max(top_k * 4, 12)
+        recalled = runtime.index.search(effective_query, recall_k)
+        candidates = filter_records([record for record, _ in recalled], plan.filters)
+        trace.append(StageTrace(stage="recall", mode="faiss", detail=f"IndexFlatIP; requested={recall_k}; recalled={len(recalled)}; eligible={len(candidates)}"))
     else:
-        pool = catalog.list_all()
+        candidates = filter_records([r.record for r in previous], plan.filters)
+        trace.append(StageTrace(stage="recall", mode="working_set", detail=f"Reused {len(candidates)} previous records; no fresh corpus retrieval."))
 
-    effective_top_k = 2 if plan.intent == "compare_previous_results" else request.top_k
-    results = rank_records(
-        query=request.query,
-        records=pool,
-        filters=plan.filters,
-        profile_interests=request.profile_interests,
-        top_k=effective_top_k,
-    )
-    evidence = gather_evidence(results)
-    answer = grounded_answer(request.query, plan, results, evidence)
-    verification = verify_answer(answer, [item.record for item in results], evidence)
-    state["working_ids"] = [item.record.id for item in results]
-
-    return SearchResponse(
-        session_id=sid,
-        plan=plan,
-        answer=answer,
-        results=results,
-        evidence=evidence,
-        verification=verification,
-    )
+    if plan.action == "reuse_context":
+        ids = {r.id for r in candidates}
+        results = [r for r in previous if r.record.id in ids][:top_k]
+        rank_mode = "reuse_context"
+    else:
+        results = runtime.reranker.rank(effective_query, candidates, top_k)
+        rank_mode = "learned_linear"
+    trace.append(StageTrace(stage="rerank", mode=rank_mode, detail=f"dense_score + bm25_score + field_lexical_score; results={len(results)}"))
+    chart = build_requirement_chart(requirements, results)
+    alignment_modes = set()
+    verified_chart = []
+    for row in chart:
+        decision, mode = invoke("evidence verification", lambda row=row: llm.verify_evidence(row),
+                                lambda row=row: verify_evidence_heuristic(row))
+        alignment_modes.add(mode)
+        verified_chart.append(row.model_copy(update={"verification": decision.status,
+                              "verification_reason": decision.reason, "verification_mode": mode}))
+    trace.append(StageTrace(stage="align", mode="bm25+" + "/".join(sorted(alignment_modes or {"heuristic"})),
+                            detail=f"{len(requirements)} requirements; {len(verified_chart)} passage matches."))
+    evidence = answer_evidence(gather_evidence(request.query, results))
+    # Alignment rows sent to the generator must refer to the same evidence used by the final verifier.
+    evidence_keys = {(s.record_id, s.source) for s in evidence}
+    answer_chart = [r for r in verified_chart if (r.record_id, r.source) in evidence_keys]
+    if evidence:
+        answer, answer_mode = invoke("generation", lambda: llm.answer(request.query, plan, evidence, answer_chart),
+                                     lambda: grounded_answer(request.query, plan, results, evidence))
+        decision, verify_mode = invoke("answer verification", lambda: llm.verify_answer(request.query, answer, evidence),
+                                        lambda: verify_answer_heuristic(answer, evidence))
+        verification = enforce_source_checks(answer, evidence, decision.model_copy(update={"mode": verify_mode}))
+    else:
+        answer = grounded_answer(request.query, plan, [], [])
+        verification = verify_answer_heuristic(answer, [])
+        answer_mode = verify_mode = "heuristic"
+    trace.append(StageTrace(stage="synthesise", mode=answer_mode, detail=f"Answer from {len(evidence)} bounded evidence snippets."))
+    trace.append(StageTrace(stage="verify", mode=verify_mode, detail=verification.reason))
+    with _session_lock:
+        _sessions[sid] = {"ranked": results, "last_query": request.query, "updated_at": time.time()}
+    return SearchResponse(session_id=sid, plan=plan, answer=answer, results=results, evidence=evidence,
+                          verification=verification, warnings=warnings, requirements=requirements,
+                          alignment=verified_chart, trace=trace, effective_query=effective_query)

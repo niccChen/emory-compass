@@ -8,15 +8,14 @@ from pydantic import BaseModel, Field, HttpUrl
 
 RecordType = Literal["faculty", "academic_event", "career_event", "career_resource"]
 SearchIntent = Literal[
-    "faculty_search",
-    "academic_event_search",
-    "career_event_search",
-    "career_resource_search",
-    "filter_previous_results",
+    "new_search",
+    "follow_up_on_previous_results",
+    "aspect_filter",
+    "similar_opportunity_search",
+    "combination_exploration",
     "compare_previous_results",
-    "general_navigation",
 ]
-SearchAction = Literal["retrieve_new", "filter_working_set", "reuse_context"]
+SearchAction = Literal["retrieve_new", "rerank_existing", "reuse_context"]
 
 
 class OpportunityRecord(BaseModel):
@@ -37,6 +36,7 @@ class OpportunityRecord(BaseModel):
     contact_url: HttpUrl | None = None
     registration_url: HttpUrl | None = None
     last_verified_at: date
+    source_passages: list[str] = Field(default_factory=list)
 
     @property
     def searchable_text(self) -> str:
@@ -50,6 +50,7 @@ class OpportunityRecord(BaseModel):
                 " ".join(self.tags),
                 " ".join(self.audience),
                 self.source_excerpt,
+                " ".join(self.source_passages),
             )
             if part
         )
@@ -66,7 +67,26 @@ class TurnPlan(BaseModel):
     intent: SearchIntent
     action: SearchAction
     reason: str
+    query_text: str = ""
     filters: SearchFilters = Field(default_factory=SearchFilters)
+
+
+class QueryRequirement(BaseModel):
+    label: str
+    text: str
+
+
+class EvidenceMatch(BaseModel):
+    requirement_label: str
+    requirement_text: str
+    record_id: str
+    source: str
+    source_url: HttpUrl
+    evidence: str
+    score: float
+    verification: Literal["supported", "partially_supported", "unsupported"] = "unsupported"
+    verification_reason: str = ""
+    verification_mode: Literal["heuristic", "llm"] = "heuristic"
 
 
 class EvidenceSnippet(BaseModel):
@@ -78,17 +98,31 @@ class EvidenceSnippet(BaseModel):
     matched_fields: list[str]
     relevance_score: float
     last_verified_at: date
+    source: str = "source_excerpt"
+    segment_score: float = 0.0
+
+    @property
+    def citation(self) -> str:
+        return f"{self.record_id} {self.source}"
 
 
 class RankedRecord(BaseModel):
     record: OpportunityRecord
     score: float
     matched_terms: list[str] = Field(default_factory=list)
+    features: dict[str, float] = Field(default_factory=dict)
 
 
 class VerificationResult(BaseModel):
     status: Literal["supported", "partially_supported", "unsupported"]
     reason: str
+    mode: Literal["heuristic", "llm"] = "heuristic"
+
+
+class StageTrace(BaseModel):
+    stage: Literal["plan", "recall", "rerank", "align", "synthesise", "verify"]
+    mode: str
+    detail: str
 
 
 class SearchRequest(BaseModel):
@@ -106,4 +140,7 @@ class SearchResponse(BaseModel):
     evidence: list[EvidenceSnippet]
     verification: VerificationResult
     warnings: list[str] = Field(default_factory=list)
-
+    requirements: list[QueryRequirement] = Field(default_factory=list)
+    alignment: list[EvidenceMatch] = Field(default_factory=list)
+    trace: list[StageTrace] = Field(default_factory=list)
+    effective_query: str = ""

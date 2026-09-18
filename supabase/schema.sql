@@ -29,6 +29,7 @@ create table public.catalog_records (
   source_name text not null,
   source_url text not null,
   source_excerpt text not null,
+  source_passages text[] not null default '{}',
   contact_url text,
   registration_url text,
   last_verified_at date not null,
@@ -87,4 +88,3 @@ create policy "Users update own profile" on public.profiles for all using (auth.
 create policy "Users manage own saved items" on public.saved_items for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 create policy "Users manage own external opportunities" on public.external_opportunities for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 create policy "Users manage own tasks" on public.tasks for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
-

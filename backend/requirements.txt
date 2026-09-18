@@ -6,4 +6,12 @@ pydantic-settings==2.7.1
 python-dotenv==1.0.1
 pytest==8.3.4
 uvicorn[standard]==0.34.0
-
+faiss-cpu==1.10.0
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==19.0.1
+rank-bm25==0.2.2
+scikit-learn==1.6.1
+sentence-transformers==3.4.1
+langchain-openai==0.2.14
+joblib==1.4.2

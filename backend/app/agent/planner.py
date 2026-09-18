@@ -1,84 +1,63 @@
-from __future__ import annotations
-
 import re
 
-from app.models import SearchFilters, TurnPlan
+from app.models import RankedRecord, SearchFilters, TurnPlan
 
 
-FACULTY_MARKERS = ("faculty", "professor", "researcher", "lab", "research", "教授", "实验室", "科研")
-ACADEMIC_EVENT_MARKERS = ("seminar", "colloquium", "academic event", "talk", "讲座", "学术活动")
-CAREER_EVENT_MARKERS = ("career fair", "networking", "info session", "career event", "招聘会", "职业活动")
-CAREER_RESOURCE_MARKERS = ("internship", "resume", "handshake", "interview", "实习", "简历", "面试")
-FOLLOW_UP_MARKERS = ("those", "them", "these", "其中", "这些", "上面")
-COMPARE_MARKERS = ("compare", "difference", "which is better", "比较", "区别", "哪个更")
-UPCOMING_MARKERS = ("upcoming", "this week", "next week", "future", "最近", "本周", "下周")
-
-DEPARTMENT_ALIASES = {
-    "computer science": ("computer science", "cs", "计算机"),
-    "biology": ("biology", "bio", "生物"),
-    "psychology": ("psychology", "psych", "心理"),
-}
+FOLLOW_UP_MARKERS = ("which of those", "which of them", "among those", "among them", "which one",
+                     "what about", "does it", "do they", "that one", "those", "these", "其中", "这些")
+COMPARE_MARKERS = ("compare", "top two", "difference", "stronger match", "strongest match",
+                   "which is better", "比较", "区别")
+ASPECT_MARKERS = ("also includes", "also include", "also has", "mentions", "handles", "focuses on",
+                  "covers", "only", "只看", "只要")
+SIMILAR_MARKERS = ("similar opportunities", "similar to this", "similar to that", "related to this",
+                   "similar professor", "similar faculty", "类似")
+COMBINATION_MARKERS = ("combine", "combination", "plus", "together with", "if i add", "结合")
+DEPARTMENTS = {"computer science": ("computer science", "cs", "计算机"),
+               "biology": ("biology", "bio", "生物"), "psychology": ("psychology", "psych", "心理")}
 
 
-def _contains(text: str, markers: tuple[str, ...]) -> bool:
-    return any(marker in text for marker in markers)
-
-
-def _departments(text: str) -> list[str]:
-    found = []
-    for canonical, aliases in DEPARTMENT_ALIASES.items():
-        if any(re.search(rf"\b{re.escape(alias)}\b", text) for alias in aliases if alias.isascii()) or any(
-            alias in text for alias in aliases if not alias.isascii()
-        ):
-            found.append(canonical)
-    return found
+def extract_filters(query: str) -> SearchFilters:
+    text = query.lower()
+    departments = [name for name, aliases in DEPARTMENTS.items() if any(
+        bool(re.search(rf"\b{re.escape(alias)}\b", text)) if alias.isascii() else alias in text
+        for alias in aliases)]
+    types = []
+    if any(m in text for m in ("career event", "career fair", "networking", "info session", "职业活动")):
+        types = ["career_event"]
+    elif any(m in text for m in ("seminar", "colloquium", "academic event", "讲座")):
+        types = ["academic_event"]
+    elif any(m in text for m in ("internship", "handshake", "resume", "实习")):
+        types = ["career_resource", "career_event"]
+    elif any(m in text for m in ("faculty", "professor", "research", "lab", "教授")):
+        types = ["faculty"]
+    return SearchFilters(record_types=types, departments=departments, upcoming_only=any(
+        m in text for m in ("upcoming", "this week", "next week", "future", "本周", "下周", "最近")))
 
 
 def classify_turn(query: str, has_context: bool) -> TurnPlan:
     text = " ".join(query.lower().split())
-    departments = _departments(text)
-    upcoming_only = _contains(text, UPCOMING_MARKERS)
+    choices = [
+        (COMPARE_MARKERS, "compare_previous_results", "rerank_existing", "Compare the current working set."),
+        (SIMILAR_MARKERS, "similar_opportunity_search", "retrieve_new", "Search beyond the working set using its lead result."),
+        (COMBINATION_MARKERS, "combination_exploration", "retrieve_new", "Search a combined request with previous results as context."),
+        (ASPECT_MARKERS, "aspect_filter", "rerank_existing", "Filter the working set by the requested aspect."),
+        (FOLLOW_UP_MARKERS, "follow_up_on_previous_results", "rerank_existing", "The question refers to earlier results."),
+    ]
+    if has_context:
+        for markers, intent, action, reason in choices:
+            if any(marker in text for marker in markers):
+                return TurnPlan(intent=intent, action=action, reason=reason,
+                                query_text=query, filters=extract_filters(query))
+    return TurnPlan(intent="new_search", action="retrieve_new", reason="Start a new catalog search.",
+                    query_text=query, filters=extract_filters(query))
 
-    if has_context and _contains(text, COMPARE_MARKERS):
-        return TurnPlan(
-            intent="compare_previous_results",
-            action="filter_working_set",
-            reason="The user is comparing records already in the current working set.",
-            filters=SearchFilters(departments=departments, upcoming_only=upcoming_only),
-        )
 
-    if has_context and _contains(text, FOLLOW_UP_MARKERS):
-        return TurnPlan(
-            intent="filter_previous_results",
-            action="filter_working_set",
-            reason="The query refers to previously retrieved Compass results.",
-            filters=SearchFilters(departments=departments, upcoming_only=upcoming_only),
-        )
-
-    if _contains(text, CAREER_EVENT_MARKERS):
-        intent = "career_event_search"
-        record_types = ["career_event"]
-    elif _contains(text, ACADEMIC_EVENT_MARKERS):
-        intent = "academic_event_search"
-        record_types = ["academic_event"]
-    elif _contains(text, CAREER_RESOURCE_MARKERS):
-        intent = "career_resource_search"
-        record_types = ["career_resource", "career_event"]
-    elif _contains(text, FACULTY_MARKERS):
-        intent = "faculty_search"
-        record_types = ["faculty"]
-    else:
-        intent = "general_navigation"
-        record_types = []
-
-    return TurnPlan(
-        intent=intent,
-        action="retrieve_new",
-        reason="The request starts a new source-grounded Compass search.",
-        filters=SearchFilters(
-            record_types=record_types,
-            departments=departments,
-            upcoming_only=upcoming_only,
-        ),
-    )
-
+def enrich_query_with_context(query: str, plan: TurnPlan, ranked: list[RankedRecord]) -> str:
+    if not ranked:
+        return query
+    if plan.intent == "combination_exploration":
+        return query + "\n\nPrior results for context: " + "; ".join(r.record.title for r in ranked[:2])
+    if plan.intent == "similar_opportunity_search":
+        lead = ranked[0].record
+        return f"{query}\n\nReference: {lead.id} {lead.title}. {lead.summary}"
+    return query

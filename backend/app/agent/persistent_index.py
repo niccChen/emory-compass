@@ -1,0 +1,63 @@
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+
+import faiss
+import pandas as pd
+
+from app.agent.embeddings import Encoder, normalized_matrix
+from app.models import OpportunityRecord
+
+
+def catalog_fingerprint(records: list[OpportunityRecord]) -> str:
+    payload = [record.model_dump(mode="json") for record in records]
+    return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
+
+
+def build_persistent_index(records: list[OpportunityRecord], root: Path, encoder: Encoder) -> dict:
+    if not records or len({record.id for record in records}) != len(records):
+        raise ValueError("Index needs nonempty records with unique IDs.")
+    matrix = normalized_matrix(encoder, [record.searchable_text for record in records])
+    index = faiss.IndexFlatIP(matrix.shape[1])
+    index.add(matrix)
+    root.mkdir(parents=True, exist_ok=True)
+    faiss.write_index(index, str(root / "index.faiss"))
+    pd.DataFrame({"record_json": [r.model_dump_json() for r in records]}).to_parquet(
+        root / "metadata.parquet", index=False,
+    )
+    manifest = {
+        "embedding_model": encoder.model_name, "record_count": len(records),
+        "dimension": matrix.shape[1], "catalog_fingerprint": catalog_fingerprint(records),
+    }
+    (root / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    return manifest
+
+
+class PersistentIndex:
+    def __init__(self, root: Path, encoder: Encoder, records: list[OpportunityRecord]):
+        self.manifest = json.loads((root / "manifest.json").read_text())
+        if self.manifest["embedding_model"] != encoder.model_name:
+            raise ValueError("Embedding model does not match the persisted index; rebuild assets.")
+        if self.manifest["catalog_fingerprint"] != catalog_fingerprint(records):
+            raise ValueError("Catalog changed; rebuild the index and reranker before searching.")
+        self.encoder = encoder
+        self.index = faiss.read_index(str(root / "index.faiss"))
+        self.records = [OpportunityRecord.model_validate_json(row) for row in
+                        pd.read_parquet(root / "metadata.parquet")["record_json"]]
+        if (self.index.d != self.manifest["dimension"] or
+                self.index.ntotal != len(self.records) or
+                self.index.ntotal != self.manifest["record_count"] or
+                catalog_fingerprint(self.records) != self.manifest["catalog_fingerprint"]):
+            raise ValueError("Index, metadata and manifest are inconsistent; rebuild assets.")
+
+    def search(self, query: str, top_k: int) -> list[tuple[OpportunityRecord, float]]:
+        if top_k <= 0:
+            return []
+        vector = normalized_matrix(self.encoder, [query])
+        if vector.shape[1] != self.index.d:
+            raise ValueError("Query embedding dimension does not match the index.")
+        scores, ids = self.index.search(vector, min(top_k, len(self.records)))
+        return [(self.records[int(i)], float(score)) for score, i in
+                zip(scores[0], ids[0], strict=True) if i >= 0]

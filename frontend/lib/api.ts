@@ -14,7 +14,9 @@ export async function searchCompass(query: string, sessionId: string): Promise<S
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ query, session_id: sessionId, top_k: 5 }),
   });
-  if (!response.ok) throw new Error("Compass could not complete this search.");
+  if (!response.ok) {
+    const error = await response.json().catch(() => null);
+    throw new Error(typeof error?.detail === "string" ? error.detail : "Compass could not complete this search.");
+  }
   return response.json();
 }
-

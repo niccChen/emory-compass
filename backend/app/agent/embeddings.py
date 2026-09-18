@@ -1,0 +1,38 @@
+from functools import lru_cache
+from typing import Protocol
+
+import numpy as np
+
+
+class Encoder(Protocol):
+    model_name: str
+
+    def encode(self, texts: list[str]) -> np.ndarray: ...
+
+
+class SentenceEncoder:
+    def __init__(self, model_name: str):
+        from sentence_transformers import SentenceTransformer
+
+        self.model_name = model_name
+        self.model = SentenceTransformer(model_name)
+
+    def encode(self, texts: list[str]) -> np.ndarray:
+        return np.asarray(self.model.encode(
+            texts, normalize_embeddings=True, batch_size=128, show_progress_bar=False,
+        ), dtype=np.float32)
+
+
+@lru_cache(maxsize=4)
+def get_encoder(model_name: str) -> SentenceEncoder:
+    return SentenceEncoder(model_name)
+
+
+def normalized_matrix(encoder: Encoder, texts: list[str]) -> np.ndarray:
+    matrix = np.asarray(encoder.encode(texts), dtype=np.float32)
+    if matrix.ndim != 2 or matrix.shape[0] != len(texts) or not np.isfinite(matrix).all():
+        raise ValueError("Embedding output has an invalid shape or non-finite values.")
+    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+    if np.any(norms <= 1e-12):
+        raise ValueError("Embedding output contains zero-length vectors.")
+    return np.ascontiguousarray(matrix / norms)

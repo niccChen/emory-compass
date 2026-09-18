@@ -1,9 +1,10 @@
 from __future__ import annotations
 
-from fastapi import Depends, FastAPI
+from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.agent.pipeline import run_search
+from app.agent.runtime import AssetError
 from app.models import OpportunityRecord, SearchRequest, SearchResponse
 from app.services.catalog import CatalogRepository, load_catalog
 from app.settings import Settings, get_settings
@@ -42,5 +43,9 @@ def catalog_records(catalog: CatalogRepository = Depends(get_catalog)) -> list[O
 
 
 @app.post("/api/search", response_model=SearchResponse)
-def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_catalog)) -> SearchResponse:
-    return run_search(request, catalog)
+def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_catalog),
+           config: Settings = Depends(get_settings)) -> SearchResponse:
+    try:
+        return run_search(request, catalog, settings=config)
+    except AssetError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc

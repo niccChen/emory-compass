@@ -1,0 +1,66 @@
+{
+  "label_provenance": "illustrative_seed_labels",
+  "description": "Developer-authored relevance examples based only on the six seed records. For bootstrapping the training pipeline, not held-out evaluation or evidence of retrieval quality. Replace with reviewed query/candidate labels as the catalog grows.",
+  "cases": [
+    {
+      "query": "Find CS faculty studying recommender systems and web search",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"],
+      "relevant_ids": ["faculty-eugene-agichtein"]
+    },
+    {
+      "query": "Find professors working on information retrieval and conversational AI",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"],
+      "relevant_ids": ["faculty-eugene-agichtein"]
+    },
+    {
+      "query": "Who researches medical informatics and text mining?",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"],
+      "relevant_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi"]
+    },
+    {
+      "query": "Computer science education and educational technology research",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"],
+      "relevant_ids": ["faculty-davide-fossati"]
+    },
+    {
+      "query": "I want to study intelligent tutoring systems and educational data mining",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"],
+      "relevant_ids": ["faculty-davide-fossati"]
+    },
+    {
+      "query": "Find Jinho Choi's research information",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"],
+      "relevant_ids": ["faculty-jinho-choi"]
+    },
+    {
+      "query": "An undergraduate introduction to consulting with Bain",
+      "candidate_ids": ["career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"],
+      "relevant_ids": ["career-bain-emory-2026"]
+    },
+    {
+      "query": "The Link Group virtual employer information session",
+      "candidate_ids": ["career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"],
+      "relevant_ids": ["career-link-group-2026"]
+    },
+    {
+      "query": "How do I find and RSVP for employer events in Handshake?",
+      "candidate_ids": ["career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"],
+      "relevant_ids": ["resource-handshake-events"]
+    },
+    {
+      "query": "Faculty research on natural language processing",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati", "career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"],
+      "relevant_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati"]
+    },
+    {
+      "query": "Employer information sessions and recruiting events",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati", "career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"],
+      "relevant_ids": ["career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"]
+    },
+    {
+      "query": "Technology enhanced learning and teaching computer science",
+      "candidate_ids": ["faculty-eugene-agichtein", "faculty-jinho-choi", "faculty-davide-fossati", "career-link-group-2026", "career-bain-emory-2026", "resource-handshake-events"],
+      "relevant_ids": ["faculty-davide-fossati"]
+    }
+  ]
+}
