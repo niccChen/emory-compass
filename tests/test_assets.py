@@ -43,7 +43,7 @@ def test_trained_model_roundtrip_and_probability_order(assets, catalog):
     matrix = feature_matrix("medical informatics", catalog.list_all(), encoder)
     expected = ranker.model.predict_proba(matrix)[:, 1]
     ranked = ranker.rank("medical informatics", catalog.list_all(), 6)
-    assert np.allclose([r.score for r in ranked], sorted(expected, reverse=True))
+    assert np.allclose([r.score for r in ranked], sorted(expected, reverse=True)[:6])
     assert ranker.model.named_steps["clf"].solver == "liblinear"
     assert ranker.model.named_steps["clf"].C == 4.0
     assert ranker.rank("hello", [], 5) == []

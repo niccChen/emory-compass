@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import time
 import uuid
+from datetime import datetime
 from threading import RLock
 
 from app.agent.answering import grounded_answer
@@ -13,6 +14,7 @@ from app.agent.runtime import AgentRuntime, AssetError, load_runtime
 from app.agent.verification import enforce_source_checks, verify_answer_heuristic, verify_evidence_heuristic
 from app.models import SearchRequest, SearchResponse, StageTrace
 from app.services.catalog import CatalogRepository
+from app.services.lifecycle import get_current_time
 from app.settings import Settings, get_settings
 
 
@@ -32,7 +34,8 @@ def _session(session_id: str) -> tuple[str, dict]:
 
 
 def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: AgentRuntime | None = None,
-               settings: Settings | None = None, llm=None) -> SearchResponse:
+               settings: Settings | None = None, llm=None, now: datetime | None = None) -> SearchResponse:
+    now = now if now is not None else get_current_time()
     settings = settings or get_settings()
     runtime = runtime or load_runtime(str(settings.catalog_path()), str(settings.resolve_path(settings.compass_index_dir)),
                                       str(settings.resolve_path(settings.compass_reranker_path)), settings.compass_embedding_model)
@@ -75,10 +78,10 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     if plan.action == "retrieve_new":
         recall_k = max(top_k * 4, 12)
         recalled = runtime.index.search(effective_query, recall_k)
-        candidates = filter_records([record for record, _ in recalled], plan.filters)
+        candidates = filter_records([record for record, _ in recalled], plan.filters, now)
         trace.append(StageTrace(stage="recall", mode="faiss", detail=f"IndexFlatIP; requested={recall_k}; recalled={len(recalled)}; eligible={len(candidates)}"))
     else:
-        candidates = filter_records([r.record for r in previous], plan.filters)
+        candidates = filter_records([r.record for r in previous], plan.filters, now)
         trace.append(StageTrace(stage="recall", mode="working_set", detail=f"Reused {len(candidates)} previous records; no fresh corpus retrieval."))
 
     if plan.action == "reuse_context":

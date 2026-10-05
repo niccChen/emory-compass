@@ -19,10 +19,11 @@ export default function ExplorePage() {
   const [error, setError] = useState("");
   const [query, setQuery] = useState("");
   const [tab, setTab] = useState<RecordType | "all">("all");
+  const [loading, setLoading] = useState(true);
   const deferredQuery = useDeferredValue(query.toLowerCase());
 
   useEffect(() => {
-    getCatalog().then(setRecords).catch((err: Error) => setError(err.message));
+    getCatalog().then(setRecords).catch((err: Error) => setError(err.message)).finally(() => setLoading(false));
   }, []);
 
   const filtered = records.filter((record) => {
@@ -41,9 +42,10 @@ export default function ExplorePage() {
       <div className="search-box"><Search size={20} /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search NLP, consulting, research, Handshake..." /></div>
       <div className="tab-row">{tabs.map((item) => <button className={tab === item.value ? "active" : ""} onClick={() => setTab(item.value)} key={item.value}>{item.label}</button>)}</div>
       {error && <p className="error-box">{error} Start the FastAPI backend on port 8000.</p>}
-      <div className="result-count">{filtered.length} verified record{filtered.length === 1 ? "" : "s"}</div>
+      <p className="catalog-note">Past events are hidden. Records needing re-verification remain visible.</p>
+      <div className="result-count" aria-live="polite">{loading ? "Loading records…" : `${filtered.length} record${filtered.length === 1 ? "" : "s"}`}</div>
+      {!loading && !error && filtered.length === 0 && <div className="empty-state"><h2>No matching opportunities.</h2><p>Try another category or search term. Past events are hidden.</p></div>}
       <section className="card-grid">{filtered.map((record) => <OpportunityCard record={record} key={record.id} />)}</section>
     </div>
   );
 }
-
