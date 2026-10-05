@@ -5,18 +5,24 @@
     "title": "Eugene Agichtein",
     "organization": "Emory University",
     "department": "Computer Science",
-    "summary": "Research in information retrieval, recommender systems, conversational AI, and data mining.",
-    "tags": ["information retrieval", "recommender systems", "conversational AI", "machine learning", "natural language processing"],
-    "audience": ["undergraduate students", "graduate students"],
+    "summary": "Research in information retrieval, recommender systems, conversational AI, and data mining. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "information retrieval",
+      "recommender systems",
+      "conversational AI",
+      "machine learning",
+      "natural language processing"
+    ],
+    "audience": [],
     "event_start": null,
     "event_end": null,
-    "location": "White Hall",
+    "location": "White Hall 218",
     "source_name": "Emory Computer Science Research Faculty",
     "source_url": "https://computerscience.emory.edu/research/research-faculty.html",
-    "source_excerpt": "Research areas include information retrieval and web search, recommender systems, conversational AI, data and text mining, and medical informatics.",
+    "source_excerpt": "Conversational AI, Data and Text Mining",
     "contact_url": "https://computerscience.emory.edu/research/research-faculty.html",
     "registration_url": null,
-    "last_verified_at": "2026-09-17"
+    "last_verified_at": "2026-10-05"
   },
   {
     "id": "faculty-jinho-choi",
@@ -24,18 +30,23 @@
     "title": "Jinho Choi",
     "organization": "Emory University",
     "department": "Computer Science",
-    "summary": "Research in natural language processing, machine learning, text mining, and medical informatics.",
-    "tags": ["natural language processing", "machine learning", "text mining", "medical informatics"],
-    "audience": ["undergraduate students", "graduate students"],
+    "summary": "Research in natural language processing, machine learning, text mining, and medical informatics. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "natural language processing",
+      "machine learning",
+      "text mining",
+      "medical informatics"
+    ],
+    "audience": [],
     "event_start": null,
     "event_end": null,
-    "location": "Emerson Hall",
+    "location": "Emerson E500A",
     "source_name": "Emory Computer Science Research Faculty",
     "source_url": "https://computerscience.emory.edu/research/research-faculty.html",
-    "source_excerpt": "Research areas include natural language processing, machine learning, text mining, and medical informatics.",
+    "source_excerpt": "Natural language processing, machine learning",
     "contact_url": "https://computerscience.emory.edu/research/research-faculty.html",
     "registration_url": null,
-    "last_verified_at": "2026-09-17"
+    "last_verified_at": "2026-10-05"
   },
   {
     "id": "faculty-davide-fossati",
@@ -43,18 +54,164 @@
     "title": "Davide Fossati",
     "organization": "Emory University",
     "department": "Computer Science",
-    "summary": "Research in technology-enhanced learning, computer science education, intelligent tutoring systems, and educational data mining.",
-    "tags": ["computer science education", "educational technology", "intelligent tutoring systems", "natural language processing"],
-    "audience": ["undergraduate students"],
+    "summary": "Research in technology-enhanced learning, computer science education, intelligent tutoring systems, and educational data mining. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "computer science education",
+      "educational technology",
+      "intelligent tutoring systems",
+      "natural language processing"
+    ],
+    "audience": [],
     "event_start": null,
     "event_end": null,
-    "location": "Mathematics and Science Center",
+    "location": "MSC W410",
     "source_name": "Emory Computer Science Research Faculty",
     "source_url": "https://computerscience.emory.edu/research/research-faculty.html",
-    "source_excerpt": "Research areas include technology enhanced learning, computer science education, educational technology, intelligent tutoring systems, educational data mining, and natural language processing.",
+    "source_excerpt": "Intelligent Tutoring Systems, Educational Data Mining",
     "contact_url": "https://computerscience.emory.edu/research/research-faculty.html",
     "registration_url": null,
-    "last_verified_at": "2026-09-17"
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "faculty-david-hirshberg",
+    "record_type": "faculty",
+    "title": "David Hirshberg",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Causal inference and statistical methods for evaluating policies and health interventions. Research profile; student openings are not confirmed.",
+    "tags": [
+      "causal inference",
+      "statistics",
+      "policy evaluation"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 583",
+    "source_name": "Emory DDS: David Hirshberg",
+    "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+    "source_excerpt": "His research focuses on methods for estimating causal effects from observational studies and experiments.",
+    "contact_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "faculty-sandeep-soni",
+    "record_type": "faculty",
+    "title": "Sandeep Soni",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Uses text analysis, NLP and machine learning to study social and cultural patterns. Research profile; student openings are not confirmed.",
+    "tags": [
+      "natural language processing",
+      "computational social science",
+      "machine learning"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 588",
+    "source_name": "Emory DDS: Sandeep Soni",
+    "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+    "source_excerpt": "This work often involves the use of methods in unsupervised machine learning, natural language processing, and network science.",
+    "contact_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "faculty-ruoxuan-xiong",
+    "record_type": "faculty",
+    "title": "Ruoxuan Xiong",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Studies causal estimation, experiment design and factor models, including applications to finance and healthcare. Research profile; student openings are not confirmed.",
+    "tags": [
+      "causal inference",
+      "experimental design",
+      "factor modeling"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 581",
+    "source_name": "Emory DDS: Ruoxuan Xiong",
+    "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+    "source_excerpt": "focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.",
+    "contact_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "faculty-gordon-berman",
+    "record_type": "faculty",
+    "title": "Gordon Berman",
+    "organization": "Emory University",
+    "department": "Biology",
+    "summary": "Uses computational and theoretical methods to study animal behavior. Biology faculty affiliated with NBB and DDS; current student openings require confirmation.",
+    "tags": [
+      "animal behavior",
+      "computational neuroscience",
+      "NBB",
+      "DDS affiliation"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "2107 Rollins Research Center",
+    "source_name": "Berman Lab at Emory",
+    "source_url": "https://faculty.college.emory.edu/sites/berman/",
+    "source_excerpt": "Modelling and Measuring Animal Behavior",
+    "contact_url": "https://faculty.college.emory.edu/sites/berman/",
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "faculty-anita-devineni",
+    "record_type": "faculty",
+    "title": "Anita Devineni",
+    "organization": "Emory University",
+    "department": "Biology",
+    "summary": "Studies how fly neural circuits combine sensory input and internal states to guide behavior. NBB-affiliated Biology faculty. The lab reports no new undergraduate intake for fall 2026.",
+    "tags": [
+      "neuroscience",
+      "neural circuits",
+      "fruit flies",
+      "NBB"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": null,
+    "source_name": "Devineni Lab at Emory",
+    "source_url": "https://devinenilab.org/",
+    "source_excerpt": "We study how the brain integrates information from our internal and external worlds.",
+    "contact_url": "https://devinenilab.org/join-us",
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "career-teach-for-america-2026-10-06",
+    "record_type": "career_event",
+    "title": "Coffee Chats: Teach For America",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Drop-in conversation with recruiters about teaching, tutoring and staff roles.",
+    "tags": [
+      "education careers",
+      "networking"
+    ],
+    "audience": [
+      "all students"
+    ],
+    "event_start": "2026-10-06T09:00:00-04:00",
+    "event_end": "2026-10-06T11:00:00-04:00",
+    "location": "B. Jones Center, CPD Recruiting Suite (1st Floor) - B",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/10/06/coffee-chats-teach-for-america/",
+    "source_excerpt": "This informal drop-in event is open to all students",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
   },
   {
     "id": "career-link-group-2026",
@@ -62,9 +219,15 @@
     "title": "The Link Group - Fall 2026 Info Session - Emory",
     "organization": "Emory Career and Professional Development",
     "department": null,
-    "summary": "A virtual employer information session listed on Emory's public CPD event calendar.",
-    "tags": ["employer information session", "internship preparation", "career"],
-    "audience": ["Emory students"],
+    "summary": "Historical event: ended 2026-09-21. A virtual employer information session listed on Emory's public CPD event calendar.",
+    "tags": [
+      "employer information session",
+      "internship preparation",
+      "career"
+    ],
+    "audience": [
+      "Emory students"
+    ],
     "event_start": "2026-09-21T18:00:00-04:00",
     "event_end": "2026-09-21T19:00:00-04:00",
     "location": "Virtual",
@@ -81,9 +244,16 @@
     "title": "Bain x Emory Undergraduate Intro to Consulting",
     "organization": "Emory Career and Professional Development",
     "department": null,
-    "summary": "An in-person consulting information session for Emory undergraduates.",
-    "tags": ["consulting", "networking", "career", "undergraduate"],
-    "audience": ["undergraduate students"],
+    "summary": "Historical event: ended 2026-09-29. An in-person consulting information session for Emory undergraduates.",
+    "tags": [
+      "consulting",
+      "networking",
+      "career",
+      "undergraduate"
+    ],
+    "audience": [
+      "undergraduate students"
+    ],
     "event_start": "2026-09-29T18:00:00-04:00",
     "event_end": "2026-09-29T19:00:00-04:00",
     "location": "White Hall 112",
@@ -101,17 +271,94 @@
     "organization": "Emory Career and Professional Development",
     "department": null,
     "summary": "Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
-    "tags": ["Handshake", "internships", "employer events", "career fair", "networking"],
-    "audience": ["Emory students"],
+    "tags": [
+      "Handshake",
+      "internships",
+      "employer events",
+      "career fair",
+      "networking"
+    ],
+    "audience": [
+      "Emory students"
+    ],
     "event_start": null,
     "event_end": null,
     "location": "Online",
     "source_name": "Emory CPD Handshake Guide",
     "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
-    "source_excerpt": "Students can access their Emory Handshake account, select Events, and use Career Center Employer Events to find upcoming programs.",
+    "source_excerpt": "Click on an event to view details, then select Register to reserve your spot.",
     "contact_url": null,
     "registration_url": null,
-    "last_verified_at": "2026-09-17"
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "resource-resume-guide",
+    "record_type": "career_resource",
+    "title": "What to Include in Your Resume",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Emory guidance on resume sections and presenting education, experience and skills.",
+    "tags": [
+      "resume",
+      "career preparation"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "Online",
+    "source_name": "Emory CPD Resume Guide",
+    "source_url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
+    "source_excerpt": "By the time you reach your junior and senior year at Emory, your resume should reflect your collegiate experience.",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "academic-pbee-paul-ode-2026-10-09",
+    "record_type": "academic_event",
+    "title": "PBEE Seminar: Paul Ode",
+    "organization": "Emory Population Biology, Ecology and Evolution Program",
+    "department": null,
+    "summary": "Scheduled speaker: Paul Ode (Colorado State University). Talk title and undergraduate attendance eligibility are not specified.",
+    "tags": [
+      "biology",
+      "ecology",
+      "seminar"
+    ],
+    "audience": [],
+    "event_start": "2026-10-09T12:00:00-04:00",
+    "event_end": "2026-10-09T13:00:00-04:00",
+    "location": "1462 Clifton Road Building, Room 230; Zoom available via source page",
+    "source_name": "Emory PBEE Fall 2026 Seminar Schedule",
+    "source_url": "https://biomed.emory.edu/PROGRAM_SITES/PBEE/news-events/seminars/",
+    "source_excerpt": "Paul Ode",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "academic-pbee-andrew-storfer-2026-10-16",
+    "record_type": "academic_event",
+    "title": "PBEE Seminar: Andrew Storfer",
+    "organization": "Emory Population Biology, Ecology and Evolution Program",
+    "department": null,
+    "summary": "Scheduled speaker: Andrew Storfer (Washington State University). Talk title and undergraduate attendance eligibility are not specified.",
+    "tags": [
+      "biology",
+      "ecology",
+      "seminar"
+    ],
+    "audience": [],
+    "event_start": "2026-10-16T12:00:00-04:00",
+    "event_end": "2026-10-16T13:00:00-04:00",
+    "location": "1462 Clifton Road Building, Room 230; Zoom available via source page",
+    "source_name": "Emory PBEE Fall 2026 Seminar Schedule",
+    "source_url": "https://biomed.emory.edu/PROGRAM_SITES/PBEE/news-events/seminars/",
+    "source_excerpt": "Andrew Storfer",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-10-05"
   }
 ]
-
