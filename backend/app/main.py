@@ -1,12 +1,15 @@
 from __future__ import annotations
 
+from datetime import datetime
+
 from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.agent.pipeline import run_search
 from app.agent.runtime import AssetError
-from app.models import OpportunityRecord, SearchRequest, SearchResponse
+from app.models import CatalogRecordResponse, RankedRecordResponse, SearchRequest, SearchResponseWithLifecycle
 from app.services.catalog import CatalogRepository, load_catalog
+from app.services.lifecycle import get_current_time, to_catalog_response
 from app.settings import Settings, get_settings
 
 
@@ -33,19 +36,28 @@ def get_catalog(config: Settings = Depends(get_settings)) -> CatalogRepository:
 
 
 @app.get("/api/health")
-def health(catalog: CatalogRepository = Depends(get_catalog)) -> dict:
-    return {"status": "ok", "catalog_records": len(catalog.list_all()), "mode": "source-grounded"}
+def health(catalog: CatalogRepository = Depends(get_catalog), now: datetime = Depends(get_current_time)) -> dict:
+    records = [to_catalog_response(record, now) for record in catalog.list_all()]
+    stale = sum(record.lifecycle_status == "stale" for record in records)
+    expired = sum(record.lifecycle_status == "expired" for record in records)
+    return {"status": "ok", "catalog_records": len(records), "visible_records": len(records) - expired,
+            "stale_records": stale, "expired_records": expired, "mode": "source-grounded"}
 
 
-@app.get("/api/catalog", response_model=list[OpportunityRecord])
-def catalog_records(catalog: CatalogRepository = Depends(get_catalog)) -> list[OpportunityRecord]:
-    return catalog.list_all()
+@app.get("/api/catalog", response_model=list[CatalogRecordResponse])
+def catalog_records(include_expired: bool = False, catalog: CatalogRepository = Depends(get_catalog),
+                    now: datetime = Depends(get_current_time)) -> list[CatalogRecordResponse]:
+    records = [to_catalog_response(record, now) for record in catalog.list_all()]
+    return [record for record in records if include_expired or record.lifecycle_status != "expired"]
 
 
-@app.post("/api/search", response_model=SearchResponse)
+@app.post("/api/search", response_model=SearchResponseWithLifecycle)
 def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_catalog),
-           config: Settings = Depends(get_settings)) -> SearchResponse:
+           config: Settings = Depends(get_settings), now: datetime = Depends(get_current_time)) -> SearchResponseWithLifecycle:
     try:
-        return run_search(request, catalog, settings=config)
+        response = run_search(request, catalog, settings=config, now=now)
+        results = [RankedRecordResponse(**result.model_dump(exclude={"record"}),
+                                       record=to_catalog_response(result.record, now)) for result in response.results]
+        return SearchResponseWithLifecycle(**response.model_dump(exclude={"results"}), results=results)
     except AssetError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc

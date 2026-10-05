@@ -1,4 +1,5 @@
 export type RecordType = "faculty" | "academic_event" | "career_event" | "career_resource";
+export type LifecycleStatus = "active" | "stale" | "expired";
 
 export type OpportunityRecord = {
   id: string;
@@ -18,6 +19,7 @@ export type OpportunityRecord = {
   contact_url: string | null;
   registration_url: string | null;
   last_verified_at: string;
+  lifecycle_status: LifecycleStatus;
   source_passages?: string[];
 };
 

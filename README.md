@@ -11,6 +11,7 @@ Emory Compass is a source-grounded discovery and planning application for Emory 
 - Requirement-to-passage alignment using segment BM25 and heuristic or LLM evidence checks
 - Evidence-bounded answer generation and a separate answer verification stage
 - Explore, Ask Compass, and My Plan interfaces
+- Read-time catalog lifecycle: past events are hidden; faculty and career resources remain visible with a re-verification notice after 45 days
 - Browser-local My Plan fallback for demos
 - Supabase schema for authenticated profiles, saved items, external internships, and tasks
 - FastAPI backend and Next.js frontend
@@ -83,6 +84,10 @@ cd frontend && npm run typecheck && npm run build
 - It does not scrape authenticated Handshake listings.
 - Students can save external Handshake or internship links to their own plan.
 - A missing or stale source is surfaced instead of being presented as verified fact.
+
+Catalog lifecycle uses `America/New_York`. Events are active until their timezone-aware `event_end`, then expired. Faculty and `career_resource` records (including long-term programs) are active through 45 calendar days after `last_verified_at`, then stale. Only a human source review should update that date. Status is computed on each request, never stored in seed data or the search index.
+
+`GET /api/catalog` returns `lifecycle_status` and hides expired events by default; `?include_expired=true` includes them for inspection. `GET /api/health` reports total, visible, stale and expired counts. Search and follow-ups also filter expired records, and search result cards receive the same lifecycle field. Explore keeps stale records visible with “Needs re-verification” and the original verification date. My Plan's personal progress statuses are separate from catalog lifecycle.
 
 ## Documentation
 

@@ -71,8 +71,10 @@ def test_short_profile_matching_prose_outranks_unrelated_title(catalog):
     assert ranked[0][2] > 0
 
 
-def test_empty_results_are_not_claimed_verified(catalog, runtime, config):
-    response = run_search(SearchRequest(query="Find Biology professors"), catalog, runtime, config)
+def test_empty_results_are_not_claimed_verified(catalog, runtime, config, monkeypatch):
+    # Force an empty recall pool so adding departments cannot change this scenario.
+    monkeypatch.setattr(runtime.index, "search", lambda *args: [])
+    response = run_search(SearchRequest(query="Find research faculty"), catalog, runtime, config)
     assert not response.results
     assert response.verification.status == "unsupported"
 

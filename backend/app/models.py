@@ -1,12 +1,13 @@
 from __future__ import annotations
 
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from typing import Literal
 
-from pydantic import BaseModel, Field, HttpUrl
+from pydantic import BaseModel, Field, HttpUrl, model_validator
 
 
 RecordType = Literal["faculty", "academic_event", "career_event", "career_resource"]
+LifecycleStatus = Literal["active", "stale", "expired"]
 SearchIntent = Literal[
     "new_search",
     "follow_up_on_previous_results",
@@ -38,6 +39,19 @@ class OpportunityRecord(BaseModel):
     last_verified_at: date
     source_passages: list[str] = Field(default_factory=list)
 
+    @model_validator(mode="after")
+    def validate_event_times(self) -> "OpportunityRecord":
+        if self.record_type in {"academic_event", "career_event"}:
+            if self.event_end is None:
+                raise ValueError("Events require event_end.")
+            for when in (self.event_start, self.event_end):
+                if when is not None and when.utcoffset() is None:
+                    raise ValueError("Event times must include a timezone offset.")
+            if (self.event_start is not None
+                    and self.event_end.astimezone(timezone.utc) < self.event_start.astimezone(timezone.utc)):
+                raise ValueError("event_end cannot be earlier than event_start.")
+        return self
+
     @property
     def searchable_text(self) -> str:
         return " ".join(
@@ -54,6 +68,10 @@ class OpportunityRecord(BaseModel):
             )
             if part
         )
+
+
+class CatalogRecordResponse(OpportunityRecord):
+    lifecycle_status: LifecycleStatus
 
 
 class SearchFilters(BaseModel):
@@ -144,3 +162,11 @@ class SearchResponse(BaseModel):
     alignment: list[EvidenceMatch] = Field(default_factory=list)
     trace: list[StageTrace] = Field(default_factory=list)
     effective_query: str = ""
+
+
+class RankedRecordResponse(RankedRecord):
+    record: CatalogRecordResponse
+
+
+class SearchResponseWithLifecycle(SearchResponse):
+    results: list[RankedRecordResponse]

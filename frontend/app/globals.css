@@ -41,10 +41,16 @@ button, input, textarea, select { font: inherit; }
 .result-count { margin:.6rem 0 1rem; color:var(--muted); font-size:.9rem; }
 .card-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 .opportunity-card { display:flex; flex-direction:column; gap:.8rem; padding:1.35rem; background:var(--white); border:1px solid var(--line); border-radius:8px; box-shadow:0 5px 18px rgba(7,28,51,.04); }
-.card-topline { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.card-topline { display:flex; align-items:center; justify-content:space-between; gap:.6rem; flex-wrap:wrap; }
 .type-chip { display:inline-flex; width:max-content; padding:.3rem .55rem; border-radius:4px; background:#e8e2d5; color:#564b3e; text-transform:capitalize; font-size:.75rem; font-weight:700; }
 .type-faculty { background:#e1ebf6; color:#174c79; }.type-career_event { background:#f7e9bd; color:#6d5000; }.type-career_resource { background:#ddefe8; color:#1f614d; }
-.verified, .meta-line { display:flex; align-items:center; gap:.4rem; color:var(--green); font-size:.78rem; }
+.meta-line { display:flex; align-items:center; gap:.4rem; color:var(--green); font-size:.78rem; }
+.lifecycle-badge { display:inline-flex; align-items:center; gap:.35rem; padding:.3rem .55rem; border-radius:4px; font-size:.75rem; font-weight:600; }
+.lifecycle-active { background:#e9f2ee; color:var(--green); }
+.lifecycle-stale { background:#faf0d4; color:#6b510c; }
+.lifecycle-expired { background:#eee9de; color:#59544b; }
+.opportunity-card .last-verified { color:var(--muted); font-size:.78rem; }
+.catalog-note { margin:.3rem 0 1rem; color:var(--muted); font-size:.87rem; line-height:1.5; }
 .opportunity-card h3 { margin:0; color:var(--navy); font-family:"Fraunces",serif; font-size:1.45rem; }
 .opportunity-card p { margin:0; line-height:1.55; }.opportunity-card .organization { color:var(--muted); font-size:.9rem; }
 .tags { display:flex; gap:.4rem; flex-wrap:wrap; }.tags span { padding:.25rem .45rem; background:#f0ede6; font-size:.75rem; border-radius:3px; }
