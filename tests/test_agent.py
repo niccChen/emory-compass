@@ -65,7 +65,7 @@ def test_unknown_eligibility_does_not_pass_alignment(catalog):
 
 
 def test_short_profile_matching_prose_outranks_unrelated_title(catalog):
-    ranked = rank_candidate_segments("information retrieval", catalog.list_all()[0])
+    ranked = rank_candidate_segments("information retrieval", catalog.get_many(["faculty-eugene-agichtein"])[0])
     assert ranked[0][0] != "title"
     assert "information retrieval" in ranked[0][1].lower()
     assert ranked[0][2] > 0

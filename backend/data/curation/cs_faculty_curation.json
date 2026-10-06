@@ -1,0 +1,509 @@
+{
+  "_about": "Hand-curated research data for Emory CS core faculty. Every keyword, statement and note carries a verbatim evidence quote from its source page; scripts/build_cs_faculty.py checks each quote against the live page. Source keys: 'dir' = CS faculty directory, 'college' = Emory College new-faculty page, other keys are defined per person in 'sources'. Pages marked in 'rendered_sources' need JavaScript and are verified manually.",
+  "verified_on": "2026-10-06",
+  "research_area_vocabulary": [
+    "Data Mining & Machine Learning",
+    "Natural Language Processing",
+    "Bio/Health Informatics",
+    "Human-Computer Interaction",
+    "Computer Vision & Graphics",
+    "Security & Privacy",
+    "Theory & Systems",
+    "Scientific Computing & HPC"
+  ],
+  "shared_sources": {
+    "dir": "https://computerscience.emory.edu/people/index.html",
+    "college": "https://college.emory.edu/stories/new-faculty-2025/"
+  },
+  "rendered_sources": ["https://ali-emami.com/"],
+  "faculty": {
+    "Eugene Agichtein": {
+      "sources": {"home": "http://www.cs.emory.edu/~eugene/", "lab": "https://ir.cs.emory.edu/", "projects": "https://ir.cs.emory.edu/projects.html"},
+      "lab_name": "Emory Intelligent Information Access Lab (IRLab)",
+      "lab_url": "https://ir.cs.emory.edu/",
+      "personal_url": "http://www.cs.emory.edu/~eugene/",
+      "research_areas": ["Data Mining & Machine Learning", "Natural Language Processing", "Human-Computer Interaction"],
+      "statement": ["Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.", "lab"],
+      "keywords": [
+        ["information retrieval", "works on information retrieval and text and data mining", "lab"],
+        ["text mining", "information retrieval and text and data mining", "lab"],
+        ["web search", "interactions in web search and online social networks", "lab"],
+        ["online user behavior", "mining online user behavior and interactions", "lab"],
+        ["information extraction", "large-scale content analysis and information extraction", "lab"],
+        ["question answering", "question answering", "home"],
+        ["computational social science", "computational social science", "home"],
+        ["medical informatics", "applications of these techniques to medical informatics", "lab"],
+        ["conversational AI", "Emerson - A Conversational AI", "projects"],
+        ["health search", "User Intent Understating and Modeling for Health Oriented Search", "projects"]
+      ]
+    },
+    "Dorian Arnold": {
+      "sources": {"home": "https://dorianarnold.github.io/"},
+      "personal_url": "https://dorianarnold.github.io/",
+      "research_areas": ["Theory & Systems", "Scientific Computing & HPC"],
+      "statement": ["working in Distributed, Runtime, and Operating Systems, especially in extreme scale High-Performance Computing contexts", "home"],
+      "keywords": [
+        ["distributed systems", "working in Distributed, Runtime, and Operating Systems", "home"],
+        ["operating systems", "Runtime, and Operating Systems", "home"],
+        ["high-performance computing", "extreme scale High-Performance Computing contexts", "home"],
+        ["fault tolerance", "challenges like Fault-tolerance", "home"],
+        ["debugging and performance analysis", "Debugging and Performance Analysis", "home"],
+        ["middleware", "and Middleware", "home"],
+        ["computing education", "Computing/STEM Education and Workforce Development", "home"]
+      ],
+      "status_notes": [["I am on leave from Emory, working with AMD Research and Advanced Development (RAD) - Austin, TX from July 2026 to August 2027", "home"]]
+    },
+    "Martha Barker": {
+      "research_areas": ["Theory & Systems"],
+      "statement": ["research focuses on using dataflow representation to facilitate accelerator design", "college"],
+      "keywords": [
+        ["computer architecture", "Computer Architecture", "dir"],
+        ["dataflow representation", "using dataflow representation", "college"],
+        ["hardware accelerator design", "to facilitate accelerator design", "college"]
+      ]
+    },
+    "Yana Bromberg": {
+      "sources": {"lab": "https://www.bromberglab.org/", "profile": "https://www.bromberglab.org/project/rns/"},
+      "lab_name": "Bromberg Lab",
+      "lab_url": "https://www.bromberglab.org/",
+      "research_areas": ["Bio/Health Informatics", "Data Mining & Machine Learning"],
+      "statement": ["the Bromberg Lab develops computational, machine learning, and network-based methods for annotation and analysis of molecular functions.", "dir"],
+      "keywords": [
+        ["bioinformatics", "Professor of Bioinformatics", "profile"],
+        ["computational biology", "computational biologists", "lab"],
+        ["molecular function", "annotation and analysis of molecular functions", "dir"],
+        ["genome variation and phenotype", "Correlate genome variation to phenotype", "dir"],
+        ["protein function annotation", "annotate protein function", "lab"],
+        ["metagenomics", "a genome, a metagenome", "dir"],
+        ["host-microbiome interactions", "interactions between the host and the microbiome", "lab"],
+        ["machine learning", "computational, machine learning, and network-based methods", "dir"],
+        ["network analysis", "network analysis", "lab"]
+      ],
+      "student_notes": [["Two post-doctoral positions are immediately available in the lab of Dr. Yana Bromberg", "lab"]]
+    },
+    "Jinho Choi": {
+      "sources": {"profile": "https://emorynlp.org/people/jinho-choi/", "lab": "https://emorynlp.org/"},
+      "lab_name": "Emory NLP Research Lab",
+      "lab_url": "https://emorynlp.org/",
+      "personal_url": "http://cs.emory.edu/~choi/",
+      "research_areas": ["Natural Language Processing", "Data Mining & Machine Learning"],
+      "statement": ["research has transitioned from core NLP to Conversational AI, spanning both foundational advances and applied systems for real-world challenges in education, healthcare, and other high-stakes domains.", "profile"],
+      "keywords": [
+        ["natural language processing", "from core NLP to Conversational AI", "profile"],
+        ["conversational AI", "core NLP to Conversational AI", "profile"],
+        ["AI in education", "real-world challenges in education, healthcare", "profile"],
+        ["AI in healthcare", "education, healthcare, and other high-stakes domains", "profile"],
+        ["mental health crisis detection", "Mental Health Crisis and Safety Risk Detection", "lab"],
+        ["AI literacy", "teaches AI literacy to young learners", "lab"]
+      ],
+      "secondary_appointments": [["Associate Professor of Computer Science, Data & Decision Sciences, and Linguistics", "profile"]]
+    },
+    "Subhasish Das": {
+      "research_areas": ["Data Mining & Machine Learning"],
+      "statement": ["research focuses on machine learning and statistical signal processing and their application to the field of time series and predictive analytics.", "college"],
+      "keywords": [
+        ["machine learning", "research focuses on machine learning", "college"],
+        ["statistical signal processing", "statistical signal processing", "college"],
+        ["time series", "the field of time series and predictive analytics", "college"],
+        ["predictive analytics", "time series and predictive analytics", "college"],
+        ["time-series forecasting", "Time-Series Forecasting", "dir"]
+      ]
+    },
+    "Nosayba El-Sayed": {
+      "sources": {"home": "http://www.cs.emory.edu/~nelsay2/", "research": "http://www.cs.emory.edu/~nelsay2/research.html"},
+      "personal_url": "http://www.cs.emory.edu/~nelsay2/",
+      "research_areas": ["Theory & Systems", "Data Mining & Machine Learning"],
+      "statement": ["Designing datacenters that are reliable, energy-efficient, and deliver high performance and high utilization is a nontrivial problem.", "research"],
+      "keywords": [
+        ["data-driven datacenters", "Data-Driven Datacenters", "research"],
+        ["machine learning for systems", "applying machine-learning methods to extract insights from data collected", "research"],
+        ["predictive modeling", "I design predictive models", "research"],
+        ["fault tolerance", "optimize fault-tolerance policies", "research"],
+        ["energy efficiency", "reliable, energy-efficient", "research"],
+        ["HPC system reliability", "Understanding how HPC systems fail", "home"]
+      ]
+    },
+    "Ali Emami": {
+      "sources": {"home": "https://ali-emami.com/"},
+      "personal_url": "https://ali-emami.com/",
+      "research_areas": ["Natural Language Processing"],
+      "statement": ["I work in natural language processing, with a focus on the evaluation and interpretability of large language models.", "home"],
+      "keywords": [
+        ["natural language processing", "I work in natural language processing", "home"],
+        ["large language models", "interpretability of large language models", "home"],
+        ["LLM evaluation and benchmarks", "We design benchmarks and evaluation methods", "home"],
+        ["interpretability", "the evaluation and interpretability of large language models", "home"],
+        ["commonsense reasoning", "commonsense reasoning", "home"],
+        ["AI safety and fairness", "AI safety and fairness", "home"],
+        ["cultural analytics", "cultural analytics", "home"],
+        ["computational social science", "computational social science", "home"],
+        ["human-AI interaction", "human-AI interaction", "home"]
+      ],
+      "student_notes": [["I am recruiting PhD students with research experience in machine learning and natural language processing.", "home"]]
+    },
+    "Davide Fossati": {
+      "lab_name": "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
+      "research_areas": ["Human-Computer Interaction", "Data Mining & Machine Learning", "Theory & Systems"],
+      "statement": ["Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing.", "dir"],
+      "keywords": [
+        ["technology enhanced learning", "Technology Enhanced Learning", "dir"],
+        ["computer science education", "Computer Science Education", "dir"],
+        ["educational technology", "Educational Technology", "dir"],
+        ["intelligent tutoring systems", "Intelligent Tutoring Systems", "dir"],
+        ["educational data mining", "Educational Data Mining", "dir"],
+        ["educational assessment", "Educational Assessment", "dir"],
+        ["natural language processing", "Educational Assessment, Natural Language Processing", "dir"]
+      ]
+    },
+    "Michelangelo Grigni": {
+      "sources": {"home": "http://www.cs.emory.edu/~mic/"},
+      "personal_url": "http://www.cs.emory.edu/~mic/",
+      "research_areas": ["Theory & Systems"],
+      "statement": ["Theory of computation: approximate subgraph optimization problems (such as metric traveling salesman), graph decomposition algorithms (spanners and separators), metric approximation, bioinformatic algorithms.", "dir"],
+      "keywords": [
+        ["theory of computation", "Theory of Computation, Circuit Complexity", "dir"],
+        ["circuit complexity", "Circuit Complexity", "dir"],
+        ["geometric algorithms", "Geometric Algorithms", "dir"],
+        ["approximation algorithms", "Approximation Algorithms", "dir"],
+        ["graph decomposition algorithms", "graph decomposition algorithms (spanners and separators)", "dir"],
+        ["metric approximation", "metric approximation", "dir"],
+        ["bioinformatic algorithms", "bioinformatic algorithms", "dir"]
+      ]
+    },
+    "Joyce Ho": {
+      "sources": {"home": "https://joyceho.github.io/", "projects": "https://joyceho.github.io/projects/"},
+      "lab_name": "Practical Data Mining and Exploration Lab",
+      "personal_url": "https://joyceho.github.io/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics", "Human-Computer Interaction"],
+      "statement": ["My research focuses on the development of novel data mining and machine learning algorithms to address problems in healthcare.", "home"],
+      "keywords": [
+        ["data mining", "novel data mining and machine learning algorithms", "home"],
+        ["machine learning", "data mining and machine learning algorithms", "home"],
+        ["healthcare AI", "to address problems in healthcare", "home"],
+        ["computational phenotyping", "Computational phenotyping via tensor factorization", "projects"],
+        ["tensor factorization", "Computational phenotyping via tensor factorization", "projects"],
+        ["electronic health records", "Identifying subtypes of type 2 diabetes using EHRs", "projects"],
+        ["multimodal data fusion", "fusing different modalities of data", "home"],
+        ["LLM safety in medicine", "safety of large language models for patient-facing medical question answering", "projects"]
+      ],
+      "student_notes": [["My group is currently quite large, so I’m not actively recruiting new students this year.", "home"]]
+    },
+    "Wei Jin": {
+      "sources": {"home": "http://www.cs.emory.edu/~wjin30/"},
+      "personal_url": "http://www.cs.emory.edu/~wjin30/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics"],
+      "statement": null,
+      "keywords": [
+        ["graph machine learning", "Graph Machine Learning", "home"],
+        ["graph neural networks", "Graph Neural Networks", "dir"],
+        ["time-series analysis", "Time-Series Analysis (e.g., Forecasting and Classification)", "home"],
+        ["AI for epidemiology", "AI for Epidemiology, Science and Healthcare", "home"],
+        ["epidemic modeling", "Machine Learning in Epidemic Modeling", "home"],
+        ["large language models", "Large Language Models (LLMs)", "home"],
+        ["ML robustness and interpretability", "Machine Learning Robustness and Interpretability", "home"],
+        ["data-centric AI", "Data-Centric AI", "dir"],
+        ["single-cell analysis", "Benchmark for Single-Cell Analysis", "home"]
+      ],
+      "secondary_appointments": [["with a secondary appointment in the Department of Biostatistics and Bioinformatics", "home"]],
+      "student_notes": [["I am actively seeking highly-motivated students for Ph.D.", "home"]]
+    },
+    "Abbey Julian": {
+      "sources": {"home": "https://cs.emory.edu/~akrobe4/"},
+      "personal_url": "https://cs.emory.edu/~akrobe4/",
+      "research_areas": [],
+      "statement": ["These days I am focused on teaching and pedagogy, especially concerning AI and introductory programming.", "home"],
+      "keywords": [
+        ["CS pedagogy", "focused on teaching and pedagogy", "home"],
+        ["AI education", "especially concerning AI and introductory programming", "home"],
+        ["introductory programming", "AI and introductory programming", "home"],
+        ["optimization and hyperparameter tuning", "efficient optimization and hyperparameter tuning", "home"],
+        ["competitive programming", "faculty advisor for M||E Competitive Programming", "home"]
+      ]
+    },
+    "Joon-Seok Kim": {
+      "sources": {"home": "https://www.joonseok.org/", "lab": "https://cs.emory.edu/~ais/"},
+      "lab_name": "AI and Simulation (AIS) Lab",
+      "lab_url": "https://cs.emory.edu/~ais/",
+      "personal_url": "https://www.joonseok.org/",
+      "research_areas": ["Data Mining & Machine Learning", "Theory & Systems"],
+      "statement": ["leveraging cutting-edge computational techniques to address complex challenges across domains such as healthcare, public health, urban systems, transportation, human behavior, environmental science, and national security.", "home"],
+      "keywords": [
+        ["foundation models and multimodal learning", "Foundation Models & Multimodal Learning", "home"],
+        ["agentic AI and generative agents", "Agentic AI & Generative Agents", "home"],
+        ["AI for science and health", "AI for Science & Health", "home"],
+        ["digital twins and synthetic data", "Digital Twins & Synthetic Data", "home"],
+        ["edge AI", "Scalable Data Science & Edge AI", "home"],
+        ["human-AI collaboration", "Human-AI Collaboration", "home"],
+        ["modeling and simulation", "Modeling & Simulation", "home"],
+        ["databases", "Databases, Data Mining, Modeling & Simulation, Distributed Computing", "dir"],
+        ["distributed computing", "Distributed Computing", "dir"]
+      ]
+    },
+    "Youngjoong Kwon": {
+      "sources": {"home": "https://youngjoongunc.github.io/", "lab": "https://emory-evgl.github.io/"},
+      "lab_name": "Emory Vision and Graphics Lab (EVGL)",
+      "lab_url": "https://emory-evgl.github.io/",
+      "personal_url": "https://youngjoongunc.github.io/",
+      "research_areas": ["Computer Vision & Graphics", "Human-Computer Interaction"],
+      "statement": ["My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence.", "home"],
+      "keywords": [
+        ["computer vision", "intersection of computer vision and computer graphics", "home"],
+        ["computer graphics", "computer vision and computer graphics", "home"],
+        ["human digitization", "with a focus on human digitization", "home"],
+        ["3D reconstruction", "3D reconstruction", "home"],
+        ["AR/VR", "AR/VR and telepresence", "home"],
+        ["telepresence", "AR/VR and telepresence", "home"],
+        ["generative AI", "3D/4D reconstruction, generative AI", "college"],
+        ["human performance capture", "Human Performance Capture", "home"]
+      ]
+    },
+    "Steven La Fleur": {
+      "research_areas": ["Theory & Systems"],
+      "statement": null,
+      "keywords": [
+        ["theory/systems", "Theory/Systems", "dir"]
+      ]
+    },
+    "Ken Mandelberg": {
+      "research_areas": ["Theory & Systems"],
+      "statement": null,
+      "keywords": [
+        ["operating systems", "Operating Systems, Networking, Graphics", "dir"],
+        ["networking", "Operating Systems, Networking, Graphics", "dir"],
+        ["graphics", "Operating Systems, Networking, Graphics", "dir"]
+      ]
+    },
+    "Temiloluwa Prioleau": {
+      "sources": {"home": "https://www.t-prioleau.com/", "research": "https://www.t-prioleau.com/research", "lab": "https://ah-lab.t-prioleau.com/"},
+      "lab_name": "Augmented Health Lab",
+      "lab_url": "https://ah-lab.t-prioleau.com/",
+      "personal_url": "https://www.t-prioleau.com/",
+      "research_areas": ["Bio/Health Informatics", "Data Mining & Machine Learning", "Human-Computer Interaction"],
+      "statement": ["The Augmented Health Lab is a consortium of interdisciplinary researchers in computer science, health data science, and medicine working together to tackle grand challenges in healthcare.", "lab"],
+      "keywords": [
+        ["AI for healthcare", "Research Areas: AI for Healthcare", "research"],
+        ["digital health", "Digital and Computational Health", "research"],
+        ["wearable technology", "Wearable Technology", "research"],
+        ["human behavior sensing", "Human Behavior Sensing", "research"],
+        ["human-AI interaction", "Human-AI Interaction", "research"],
+        ["diabetes", "Topics include diabetes and related cardiometabolic conditions", "lab"],
+        ["continuous glucose monitoring", "Open continuous glucose datasets", "lab"],
+        ["mobile health", "Integrating mobile health data", "lab"],
+        ["personal health data question answering", "question-answering about personal health data with agentic models", "lab"]
+      ]
+    },
+    "Yolanda Rankin": {
+      "sources": {"lab": "https://yolandarankin.org/", "about": "https://yolandarankin.org/about", "research": "https://yolandarankin.org/research"},
+      "lab_name": "DETOUR Lab (Designing Technology with and for Underserved Populations)",
+      "lab_url": "https://yolandarankin.org/",
+      "research_areas": ["Human-Computer Interaction"],
+      "statement": ["work spans human-computer interaction, participatory design, qualitative inquiry, and computing education.", "about"],
+      "keywords": [
+        ["human-computer interaction", "spans human-computer interaction", "about"],
+        ["participatory design", "participatory design, qualitative inquiry", "about"],
+        ["qualitative methods", "Qualitative Methods & Sister Circles", "lab"],
+        ["computing education", "qualitative inquiry, and computing education", "about"],
+        ["Black feminist epistemologies", "Black Feminist Epistemologies in Computing", "lab"],
+        ["broadening participation in computing", "Broadening Participation in Computing", "lab"],
+        ["Afrofuturism", "rooted in Afrofuturism", "research"],
+        ["equity in CS education", "CS education & equity", "research"]
+      ]
+    },
+    "Eugenia Rho": {
+      "sources": {"home": "https://eugeniarho.com/"},
+      "lab_name": "Society + AI & Language (SAIL) research lab",
+      "personal_url": "https://eugeniarho.com/",
+      "research_areas": ["Human-Computer Interaction", "Natural Language Processing"],
+      "statement": ["My research examines how interaction changes intelligent behavior as AI systems become participants in larger social and computational worlds.", "home"],
+      "keywords": [
+        ["human-AI interaction", "In human–AI systems", "home"],
+        ["multi-agent systems", "In multi-agent systems", "home"],
+        ["human-computer interaction", "I combine methods from HCI, NLP, and statistics", "home"],
+        ["natural language processing", "methods from HCI, NLP, and statistics", "home"],
+        ["AI and human communication", "how these interactions shape how people communicate and make decisions", "home"]
+      ],
+      "student_notes": [["I am recruiting PhD students for Fall 2027.", "home"]]
+    },
+    "Kai Shu": {
+      "sources": {"home": "https://www.cs.emory.edu/~kshu5/", "projects": "https://www.cs.emory.edu/~kshu5/projects.html"},
+      "personal_url": "https://www.cs.emory.edu/~kshu5/",
+      "research_areas": ["Data Mining & Machine Learning", "Natural Language Processing", "Security & Privacy"],
+      "statement": ["His research lies in machine learning, data mining, social computing with applications such as healthcare, security and education.", "home"],
+      "keywords": [
+        ["AI for social good", "AI for Social Good", "home"],
+        ["misinformation detection", "dis-/misinformation", "home"],
+        ["trustworthy AI", "Trustworthy AI", "home"],
+        ["interpretability, robustness and fairness", "interpretability, robustness, fairness", "home"],
+        ["learning with imperfect data", "Learning with Imperfect Data", "home"],
+        ["weakly-supervised learning", "self-/weakly-supervised learning", "home"],
+        ["text and graph mining", "text/graph mining", "home"],
+        ["multimodal learning", "multimodal learning", "home"],
+        ["large foundation models", "Large Foundation Models", "home"],
+        ["knowledge editing", "Knowledge Editing", "projects"],
+        ["LLM privacy", "Mitigating Privacy Leakage of Large Language Models", "home"],
+        ["anomaly detection", "Ecosystem for Anomaly Detection", "projects"]
+      ],
+      "student_notes": [["Interested students please feel free to drop me an email with your CV and transcript", "home"]]
+    },
+    "Vaidy Sunderam": {
+      "sources": {"home": "http://www.cs.emory.edu/~vss/"},
+      "personal_url": "http://www.cs.emory.edu/~vss/",
+      "research_areas": ["Theory & Systems", "Scientific Computing & HPC"],
+      "statement": ["His research interests are in parallel and distributed processing systems and infrastructures for collaborative computing.", "home"],
+      "keywords": [
+        ["parallel and distributed systems", "parallel and distributed processing systems", "home"],
+        ["collaborative computing", "infrastructures for collaborative computing", "home"],
+        ["heterogeneous metacomputing", "heterogeneous metacomputing", "home"],
+        ["Parallel Virtual Machine (PVM)", "Parallel Virtual Machine (PVM)", "home"],
+        ["computer systems", "in the area of computer systems", "home"]
+      ]
+    },
+    "Shengpu Tang": {
+      "sources": {"home": "https://shengpu-tang.me/"},
+      "lab_name": "Tang's AI Lab",
+      "personal_url": "https://shengpu-tang.me/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics"],
+      "statement": ["developing and applying artificial intelligence methods to enhance decision making in healthcare", "home"],
+      "keywords": [
+        ["AI for healthcare decision making", "artificial intelligence methods to enhance decision making in healthcare", "home"],
+        ["reinforcement learning", "with a particular emphasis on reinforcement learning", "home"],
+        ["time series", "time-series", "home"],
+        ["dataset bias", "dataset bias", "home"],
+        ["precision medicine", "translating AI solutions to advance precision medicine", "home"]
+      ],
+      "student_notes": [["Students who are interested in working on a research project with me, please read this first", "home"]]
+    },
+    "Paul Townend": {
+      "sources": {"home": "https://paultownend.com/"},
+      "lab_name": "Distributed Systems and Services group",
+      "personal_url": "https://paultownend.com/",
+      "research_areas": ["Theory & Systems"],
+      "statement": ["develop intelligent resource management mechanisms for massive-scale distributed systems", "home"],
+      "keywords": [
+        ["distributed systems", "massive-scale distributed systems", "home"],
+        ["resource management", "intelligent resource management mechanisms", "home"],
+        ["energy and carbon footprint", "energy and carbon footprint", "home"],
+        ["data centers", "efficient data centers", "home"],
+        ["cloud computing", "Cloud Computing", "dir"]
+      ]
+    },
+    "Dishita Turakhia": {
+      "sources": {"home": "https://dishitaturakhia.com/"},
+      "lab_name": "IMMERSEd HCI group",
+      "personal_url": "https://dishitaturakhia.com/",
+      "research_areas": ["Human-Computer Interaction"],
+      "statement": ["I work at the intersection of Human-Computer Interaction and Learning Sciences, specifically focused on designing systems for learning physical skills", "home"],
+      "keywords": [
+        ["human-computer interaction", "intersection of Human-Computer Interaction and Learning Sciences", "home"],
+        ["learning sciences", "Human-Computer Interaction and Learning Sciences", "home"],
+        ["physical skill learning", "designing systems for learning physical skills", "home"],
+        ["medical training", "manufacturing skills, and medical training", "home"],
+        ["physiological sensing", "using physiological sensing", "home"],
+        ["AR/VR/XR", "AR/VR/MR/XR tools", "home"],
+        ["generative AI", "AR/VR/MR/XR tools, and generative AI", "home"]
+      ]
+    },
+    "Emily Wall": {
+      "sources": {"home": "https://emilywall.github.io/", "lab": "https://cav-lab.github.io/"},
+      "lab_name": "Cognition and Visualization (CAV) Lab",
+      "lab_url": "https://cav-lab.github.io/",
+      "personal_url": "https://emilywall.github.io/",
+      "research_areas": ["Human-Computer Interaction"],
+      "statement": ["My research involves decision making using data visualization and visual analytics.", "home"],
+      "keywords": [
+        ["data visualization", "decision making using data visualization", "home"],
+        ["visual analytics", "data visualization and visual analytics", "home"],
+        ["decision making", "decision making using data visualization", "home"],
+        ["cognitive bias", "human limitations in decision making (e.g., cognitive bias)", "home"],
+        ["bias mitigation", "Bias Mitigation Interventions in Visual Analytics", "lab"],
+        ["reflective data analysis", "promote reflective data analysis", "home"]
+      ],
+      "student_notes": [["Prospective students interested in working with me should first check out the CAV Lab manual and complete this interest form", "home"]]
+    },
+    "Kristin Williams": {
+      "sources": {"home": "https://www.cs.emory.edu/~kwil271/"},
+      "personal_url": "https://www.cs.emory.edu/~kwil271/",
+      "research_areas": ["Human-Computer Interaction"],
+      "statement": ["I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.", "home"],
+      "keywords": [
+        ["Internet of Things", "the Internet of Things (IoT)", "home"],
+        ["IoT customization", "How can IoT customization enable creative expression?", "home"],
+        ["accessibility", "customizable, accessible, and sustainable", "home"],
+        ["sustainable computing", "How can IoT be sustainable", "home"],
+        ["paper-based computing", "using paper-based computing, wireless networking, and fabrication", "home"],
+        ["fabrication", "wireless networking, and fabrication", "home"],
+        ["community-based design", "I work alongside communities to design, prototype, and develop", "home"]
+      ]
+    },
+    "Li Xiong": {
+      "sources": {"home": "http://www.cs.emory.edu/~lxiong/", "lab": "https://www.cs.emory.edu/site/aims/"},
+      "lab_name": "Assured Information Management and Sharing (AIMS) Lab",
+      "lab_url": "https://www.cs.emory.edu/site/aims/",
+      "personal_url": "http://www.cs.emory.edu/~lxiong/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics", "Security & Privacy"],
+      "statement": ["The AIMS lab conducts research in the intersection of data management, machine learning, and information security, with a recent focus on privacy-enhancing and trustworthy machine learning and data sharing algorithms to advance data driven-AI systems for healthcare and public health.", "lab"],
+      "keywords": [
+        ["data management", "intersection of data management, machine learning, and information security", "lab"],
+        ["information security", "machine learning, and information security", "lab"],
+        ["privacy-preserving machine learning", "privacy-enhancing and trustworthy machine learning", "lab"],
+        ["trustworthy machine learning", "trustworthy machine learning and data sharing algorithms", "lab"],
+        ["differential privacy", "Differential Privacy for Health and Genomics", "home"],
+        ["AI for healthcare and public health", "AI systems for healthcare and public health", "lab"],
+        ["EHR security", "Adversarially Robust and Privacy-Preserving EHR Systems", "lab"]
+      ],
+      "status_notes": [["Excited to spend part of my sabbatical at the Paris Institute for Advanced Study (IAS)", "home"]]
+    },
+    "Carl Yang": {
+      "sources": {"home": "http://www.cs.emory.edu/~jyang71/"},
+      "personal_url": "http://www.cs.emory.edu/~jyang71/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics"],
+      "statement": ["His research areas span data mining, deep learning, multimodality foundation models and trustworthy AI, with applications in graph analytics, neuroscience, biomedicine and healthcare.", "home"],
+      "keywords": [
+        ["data mining", "research areas span data mining", "home"],
+        ["deep learning", "data mining, deep learning", "home"],
+        ["multimodal foundation models", "multimodality foundation models", "home"],
+        ["trustworthy AI", "foundation models and trustworthy AI", "home"],
+        ["graph analytics", "applications in graph analytics", "home"],
+        ["neuroscience", "graph analytics, neuroscience", "home"],
+        ["biomedicine and healthcare", "biomedicine and healthcare", "home"]
+      ],
+      "secondary_appointments": [["jointly appointed in the Rollins School of Public Health, Nell Hodgson Woodruff School of Nursing, and Georgia Tech School of Computational Science and Engineering", "home"]],
+      "student_notes": [["I am open to discuss research opportunities with motivated students who have strong backgrounds in machine learning and/or health informatics.", "home"]]
+    },
+    "Liang Zhao": {
+      "sources": {"home": "https://cs.emory.edu/~lzhao41/"},
+      "lab_name": "Machine Intelligence for Complex Systems (MICS) Lab",
+      "personal_url": "https://cs.emory.edu/~lzhao41/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics"],
+      "statement": ["A unifying goal of my work is to build AI that can represent, infer, simulate, and steer complex systems through graph learning, spatial AI, RAG beyond text, LLM agents, world models, optimization, and trustworthy AI.", "home"],
+      "keywords": [
+        ["machine intelligence for complex systems", "machine intelligence for complex systems", "home"],
+        ["graph learning", "complex systems through graph learning", "home"],
+        ["spatial AI", "graph learning, spatial AI", "home"],
+        ["retrieval-augmented generation", "RAG beyond text", "home"],
+        ["LLM agents", "LLM agents, world models", "home"],
+        ["world models", "world models, optimization", "home"],
+        ["trustworthy AI", "optimization, and trustworthy AI", "home"],
+        ["molecule design", "molecule design", "home"],
+        ["text-attributed graphs", "machine learning for text-attributed graphs", "home"]
+      ]
+    },
+    "Andreas Züfle": {
+      "sources": {"home": "https://www.zuefle.org/"},
+      "personal_url": "https://www.zuefle.org/",
+      "research_areas": ["Data Mining & Machine Learning", "Bio/Health Informatics"],
+      "statement": ["Databases, Data Mining, Simulation, Efficient Algorithms, Spatial Computing", "dir"],
+      "keywords": [
+        ["spatial computing", "Spatial Computing", "dir"],
+        ["spatial data mining", "Uncertain Spatial Data Mining", "home"],
+        ["geosimulation", "special interest in Geosimulation", "home"],
+        ["trajectory simulation", "Trajectory Simulation and Generation", "home"],
+        ["spatial clustering", "Spatial Clustering", "home"],
+        ["urban computing", "urban computing", "home"],
+        ["databases", "Databases, Data Mining, Simulation", "dir"],
+        ["epidemiology", "epidemiology", "home"]
+      ],
+      "student_notes": [["I'm looking for highly motivated students and postdocs in data management, data mining, and machine learning.", "home"]]
+    }
+  }
+}

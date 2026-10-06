@@ -1,0 +1,2508 @@
+[
+  {
+    "id": "faculty-abbey-julian",
+    "name": "Abbey Julian",
+    "department": "Computer Science",
+    "title": "Assistant Teaching Professor",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "MSC E422",
+    "email": "abigail.julian@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://cs.emory.edu/~akrobe4/",
+    "scholar_url": null,
+    "research_areas": [],
+    "directory_research_areas": "",
+    "research_statement": {
+      "text": "These days I am focused on teaching and pedagogy, especially concerning AI and introductory programming.",
+      "source_url": "https://cs.emory.edu/~akrobe4/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "CS pedagogy",
+        "text": "focused on teaching and pedagogy",
+        "source_url": "https://cs.emory.edu/~akrobe4/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI education",
+        "text": "especially concerning AI and introductory programming",
+        "source_url": "https://cs.emory.edu/~akrobe4/",
+        "check": "verified"
+      },
+      {
+        "keyword": "introductory programming",
+        "text": "AI and introductory programming",
+        "source_url": "https://cs.emory.edu/~akrobe4/",
+        "check": "verified"
+      },
+      {
+        "keyword": "optimization and hyperparameter tuning",
+        "text": "efficient optimization and hyperparameter tuning",
+        "source_url": "https://cs.emory.edu/~akrobe4/",
+        "check": "verified"
+      },
+      {
+        "keyword": "competitive programming",
+        "text": "faculty advisor for M||E Competitive Programming",
+        "source_url": "https://cs.emory.edu/~akrobe4/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Outstanding Graduate Teaching Associate, Natural Sciences (2023)",
+      "Graduate Research Fellow, National Science Foundation (2021-2024)",
+      "Women in Natural Sciences Fellow, Emory University (2019-2024)"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-ali-emami",
+    "name": "Ali Emami",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "WH 215A",
+    "email": "ali.emami@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://ali-emami.com/",
+    "scholar_url": "https://scholar.google.com/citations?user=Pjdq8cUAAAAJ&hl=en",
+    "research_areas": [
+      "Natural Language Processing"
+    ],
+    "directory_research_areas": "Natural Language Processing",
+    "research_statement": {
+      "text": "I work in natural language processing, with a focus on the evaluation and interpretability of large language models.",
+      "source_url": "https://ali-emami.com/",
+      "check": "manual"
+    },
+    "keywords": [
+      {
+        "keyword": "natural language processing",
+        "text": "I work in natural language processing",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "large language models",
+        "text": "interpretability of large language models",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "LLM evaluation and benchmarks",
+        "text": "We design benchmarks and evaluation methods",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "interpretability",
+        "text": "the evaluation and interpretability of large language models",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "commonsense reasoning",
+        "text": "commonsense reasoning",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "AI safety and fairness",
+        "text": "AI safety and fairness",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "cultural analytics",
+        "text": "cultural analytics",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "computational social science",
+        "text": "computational social science",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      },
+      {
+        "keyword": "human-AI interaction",
+        "text": "human-AI interaction",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "I am recruiting PhD students with research experience in machine learning and natural language processing.",
+        "source_url": "https://ali-emami.com/",
+        "check": "manual"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "Ali Emami completed his Ph.D. in Computer Science at McGill University (2021). Prior to joining the faculty at Emory in 2025, Dr. Emami held a position at Brock University in Canada. Dr. Emami's research focuses on natural language processing, specifically exploring advanced reasoning capabilities in large language models and innovative benchmarking methods. His work has been published in leading journals and conferences, including ACL, EMNLP, and NAACL. His recent honors include the 2024 Faculty of Mathematics and Sciences Excellence in Teaching Award at Brock University, the EMNLP 2024 Social Impact Paper Award, and the COLING 2025 Best Dataset Paper Award. His research has been supported by grants from the Natural Sciences and Engineering Research Council and the New Frontiers in Research Fund."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-andreas-zufle",
+    "name": "Andreas Züfle",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "WH 212",
+    "email": "azufle@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.zuefle.org/",
+    "scholar_url": null,
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics"
+    ],
+    "directory_research_areas": "Biomedical Informatics, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "Databases, Data Mining, Simulation, Efficient Algorithms, Spatial Computing",
+      "source_url": "https://computerscience.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "spatial computing",
+        "text": "Spatial Computing",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "spatial data mining",
+        "text": "Uncertain Spatial Data Mining",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "geosimulation",
+        "text": "special interest in Geosimulation",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "trajectory simulation",
+        "text": "Trajectory Simulation and Generation",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "spatial clustering",
+        "text": "Spatial Clustering",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "urban computing",
+        "text": "urban computing",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "databases",
+        "text": "Databases, Data Mining, Simulation",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "epidemiology",
+        "text": "epidemiology",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "I'm looking for highly motivated students and postdocs in data management, data mining, and machine learning.",
+        "source_url": "https://www.zuefle.org/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "Databases, Data Mining, Simulation, Efficient Algorithms, Spatial Computing",
+      "PhD in Computer Science, Ludwig Maximilian University of Munich, 2013"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-carl-yang",
+    "name": "Carl Yang",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC N422",
+    "email": "j.carlyang@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "http://www.cs.emory.edu/~jyang71/",
+    "scholar_url": null,
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics"
+    ],
+    "directory_research_areas": "Biomedical Informatics, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "His research areas span data mining, deep learning, multimodality foundation models and trustworthy AI, with applications in graph analytics, neuroscience, biomedicine and healthcare.",
+      "source_url": "http://www.cs.emory.edu/~jyang71/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "data mining",
+        "text": "research areas span data mining",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      },
+      {
+        "keyword": "deep learning",
+        "text": "data mining, deep learning",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      },
+      {
+        "keyword": "multimodal foundation models",
+        "text": "multimodality foundation models",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      },
+      {
+        "keyword": "trustworthy AI",
+        "text": "foundation models and trustworthy AI",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      },
+      {
+        "keyword": "graph analytics",
+        "text": "applications in graph analytics",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      },
+      {
+        "keyword": "neuroscience",
+        "text": "graph analytics, neuroscience",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      },
+      {
+        "keyword": "biomedicine and healthcare",
+        "text": "biomedicine and healthcare",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "jointly appointed in the Rollins School of Public Health, Nell Hodgson Woodruff School of Nursing, and Georgia Tech School of Computational Science and Engineering",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [
+      {
+        "text": "I am open to discuss research opportunities with motivated students who have strong backgrounds in machine learning and/or health informatics.",
+        "source_url": "http://www.cs.emory.edu/~jyang71/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "Graph Data Mining, Applied Machine Learning, Structured Information Systems",
+      "Biomedical Informatics, Knowledge Bases, Social Networks, Recommender Systems"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-davide-fossati",
+    "name": "Davide Fossati",
+    "department": "Computer Science",
+    "title": "Associate Teaching Professor; Director of Undergraduate Research (DUR)",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Undergraduate Research (DUR)"
+    ],
+    "office": "MSC W410",
+    "email": "davide.fossati@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Human-Computer Interaction",
+      "Data Mining & Machine Learning",
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Theory/Systems, Human Computer Interaction, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing.",
+      "source_url": "https://computerscience.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "technology enhanced learning",
+        "text": "Technology Enhanced Learning",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "computer science education",
+        "text": "Computer Science Education",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "educational technology",
+        "text": "Educational Technology",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "intelligent tutoring systems",
+        "text": "Intelligent Tutoring Systems",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "educational data mining",
+        "text": "Educational Data Mining",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "educational assessment",
+        "text": "Educational Assessment",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "natural language processing",
+        "text": "Educational Assessment, Natural Language Processing",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
+      "Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-dishita-turakhia",
+    "name": "Dishita Turakhia",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": null,
+    "email": "dishita.turakhia@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "IMMERSEd HCI group",
+    "lab_url": null,
+    "personal_url": "https://dishitaturakhia.com/",
+    "scholar_url": "https://scholar.google.com/citations?user=43okw2AAAAAJ",
+    "research_areas": [
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Human-Computer Interaction, Learning Sciences, Sensing, AR/VR/XR tools, Generative AI",
+    "research_statement": {
+      "text": "I work at the intersection of Human-Computer Interaction and Learning Sciences, specifically focused on designing systems for learning physical skills",
+      "source_url": "https://dishitaturakhia.com/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "human-computer interaction",
+        "text": "intersection of Human-Computer Interaction and Learning Sciences",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "learning sciences",
+        "text": "Human-Computer Interaction and Learning Sciences",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "physical skill learning",
+        "text": "designing systems for learning physical skills",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "medical training",
+        "text": "manufacturing skills, and medical training",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "physiological sensing",
+        "text": "using physiological sensing",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AR/VR/XR",
+        "text": "AR/VR/MR/XR tools",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "generative AI",
+        "text": "AR/VR/MR/XR tools, and generative AI",
+        "source_url": "https://dishitaturakhia.com/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "My research is at the intersection of Human-Computer Interaction and Learning Sciences, specifically focused on designing systems for learning physical skills, such as motor skills, fabrication skills, and maker skills. using enabling technologies like ubiquitous sensing, AR/VR/XR tools, and generative AI. My research has raised over $2.2 million in funding through grants, including two National Science Foundation ( NSF Career , NSF Small ) grants, three MIT Integrated Learning Initiative ( 1 , 2 , 3 ) grants, a J-WEL Education Innovation grant, and recently, the MIT Generative AI seed grant.",
+      "EECS Rising Stars , 2023",
+      "Meta Ph.D. Research Fellowship , 2022-24",
+      "MIT SERC scholar , 2021",
+      "MIT Edwin S. Webster Graduate Fellowship, 2018",
+      "Grace Hopper scholar , 2018"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-dorian-arnold",
+    "name": "Dorian Arnold",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC W302-C",
+    "email": "dorian.arnold@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://dorianarnold.github.io/",
+    "scholar_url": null,
+    "research_areas": [
+      "Theory & Systems",
+      "Scientific Computing & HPC"
+    ],
+    "directory_research_areas": "Theory/Systems, Scientific Computing/HPC",
+    "research_statement": {
+      "text": "working in Distributed, Runtime, and Operating Systems, especially in extreme scale High-Performance Computing contexts",
+      "source_url": "https://dorianarnold.github.io/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "distributed systems",
+        "text": "working in Distributed, Runtime, and Operating Systems",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "operating systems",
+        "text": "Runtime, and Operating Systems",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "high-performance computing",
+        "text": "extreme scale High-Performance Computing contexts",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "fault tolerance",
+        "text": "challenges like Fault-tolerance",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "debugging and performance analysis",
+        "text": "Debugging and Performance Analysis",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "middleware",
+        "text": "and Middleware",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computing education",
+        "text": "Computing/STEM Education and Workforce Development",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [
+      {
+        "text": "I am on leave from Emory, working with AMD Research and Advanced Development (RAD) - Austin, TX from July 2026 to August 2027",
+        "source_url": "https://dorianarnold.github.io/",
+        "check": "verified"
+      }
+    ],
+    "directory_passages": [
+      "Operating and Distributed Systems, High-Performance computing, Systems Software, Resilience/Fault-tolerance, HPC Tools"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-emily-wall",
+    "name": "Emily Wall",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC W302-K",
+    "email": "emily.wall@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Cognition and Visualization (CAV) Lab",
+    "lab_url": "https://cav-lab.github.io/",
+    "personal_url": "https://emilywall.github.io/",
+    "scholar_url": "https://scholar.google.com/citations?user=YfcphqMAAAAJ&hl=en",
+    "research_areas": [
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Human Computer Interaction",
+    "research_statement": {
+      "text": "My research involves decision making using data visualization and visual analytics.",
+      "source_url": "https://emilywall.github.io/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "data visualization",
+        "text": "decision making using data visualization",
+        "source_url": "https://emilywall.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "visual analytics",
+        "text": "data visualization and visual analytics",
+        "source_url": "https://emilywall.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "decision making",
+        "text": "decision making using data visualization",
+        "source_url": "https://emilywall.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "cognitive bias",
+        "text": "human limitations in decision making (e.g., cognitive bias)",
+        "source_url": "https://emilywall.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "bias mitigation",
+        "text": "Bias Mitigation Interventions in Visual Analytics",
+        "source_url": "https://cav-lab.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "reflective data analysis",
+        "text": "promote reflective data analysis",
+        "source_url": "https://emilywall.github.io/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "Prospective students interested in working with me should first check out the CAV Lab manual and complete this interest form",
+        "source_url": "https://emilywall.github.io/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "Information visualization, visual analytics, decision making, human-computer interaction."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-eugene-agichtein",
+    "name": "Eugene Agichtein",
+    "department": "Computer Science",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "White Hall 218",
+    "email": "yagicht@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Emory Intelligent Information Access Lab (IRLab)",
+    "lab_url": "https://ir.cs.emory.edu/",
+    "personal_url": "http://www.cs.emory.edu/~eugene/",
+    "scholar_url": "http://scholar.google.com/citations?user=3BX3vWcAAAAJ",
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Natural Language Processing",
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Data Mining and Machine Learning, Natural Language Processing, Human Computer Interaction, IRLab",
+    "research_statement": {
+      "text": "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+      "source_url": "https://ir.cs.emory.edu/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "information retrieval",
+        "text": "works on information retrieval and text and data mining",
+        "source_url": "https://ir.cs.emory.edu/",
+        "check": "verified"
+      },
+      {
+        "keyword": "text mining",
+        "text": "information retrieval and text and data mining",
+        "source_url": "https://ir.cs.emory.edu/",
+        "check": "verified"
+      },
+      {
+        "keyword": "web search",
+        "text": "interactions in web search and online social networks",
+        "source_url": "https://ir.cs.emory.edu/",
+        "check": "verified"
+      },
+      {
+        "keyword": "online user behavior",
+        "text": "mining online user behavior and interactions",
+        "source_url": "https://ir.cs.emory.edu/",
+        "check": "verified"
+      },
+      {
+        "keyword": "information extraction",
+        "text": "large-scale content analysis and information extraction",
+        "source_url": "https://ir.cs.emory.edu/",
+        "check": "verified"
+      },
+      {
+        "keyword": "question answering",
+        "text": "question answering",
+        "source_url": "http://www.cs.emory.edu/~eugene/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computational social science",
+        "text": "computational social science",
+        "source_url": "http://www.cs.emory.edu/~eugene/",
+        "check": "verified"
+      },
+      {
+        "keyword": "medical informatics",
+        "text": "applications of these techniques to medical informatics",
+        "source_url": "https://ir.cs.emory.edu/",
+        "check": "verified"
+      },
+      {
+        "keyword": "conversational AI",
+        "text": "Emerson - A Conversational AI",
+        "source_url": "https://ir.cs.emory.edu/projects.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "health search",
+        "text": "User Intent Understating and Modeling for Health Oriented Search",
+        "source_url": "https://ir.cs.emory.edu/projects.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "I lead the Emory Intelligent Information Access Lab (IRLab) . We investigate Search and Recommendation systems, Conversational AI, and online behavior models, and develop data mining and machine learning techniques to enable intelligent access to information. We are particularly interested in applications of these techniques to health, social and behavioral sciences, and e-commerce domains.",
+      "Information retrieval and web search, Recommender systems, Conversational AI, Data and Text Mining, Medical Informatics.",
+      "2018 SIGIR Test of Time Award 2018 WSDM Test of Time Award",
+      "2018 SIGIR Test of Time Award",
+      "2018 WSDM Test of Time Award",
+      "2014 Best Student Paper Award, WSDM 2014 Conference",
+      "Karen Spark Jones Award in Information Retrieval, 2014",
+      "2012 A.P. Sloan Research Fellow",
+      "Member, DARPA Computer Science Study Group (2011)",
+      "Best Paper Award at SIGIR 2011 Conference",
+      "Best Paper Award at SIGMOD 2016 Conference",
+      "Program Co-Chair: CIKM 2022, WSDM 2021, WWW 2017, WSDM 2017",
+      "Amazon Scholar (2019-present)"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-eugenia-rho",
+    "name": "Eugenia Rho",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": null,
+    "email": "eugenia.h.rho@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Society + AI & Language (SAIL) research lab",
+    "lab_url": null,
+    "personal_url": "https://eugeniarho.com/",
+    "scholar_url": "https://scholar.google.com/citations?hl=en&user=jFXHPvoAAAAJ",
+    "research_areas": [
+      "Human-Computer Interaction",
+      "Natural Language Processing"
+    ],
+    "directory_research_areas": "Human-Centered AI, Multi-Agent Systems and Simulation, Human-Computer Interaction, and Natural Language Processing",
+    "research_statement": {
+      "text": "My research examines how interaction changes intelligent behavior as AI systems become participants in larger social and computational worlds.",
+      "source_url": "https://eugeniarho.com/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "human-AI interaction",
+        "text": "In human–AI systems",
+        "source_url": "https://eugeniarho.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "multi-agent systems",
+        "text": "In multi-agent systems",
+        "source_url": "https://eugeniarho.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "human-computer interaction",
+        "text": "I combine methods from HCI, NLP, and statistics",
+        "source_url": "https://eugeniarho.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "natural language processing",
+        "text": "methods from HCI, NLP, and statistics",
+        "source_url": "https://eugeniarho.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI and human communication",
+        "text": "how these interactions shape how people communicate and make decisions",
+        "source_url": "https://eugeniarho.com/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "I am recruiting PhD students for Fall 2027.",
+        "source_url": "https://eugeniarho.com/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-jinho-choi",
+    "name": "Jinho Choi",
+    "department": "Computer Science",
+    "title": "Associate Professor, Director of Graduate Studies, PhD Program",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Director of Graduate Studies, PhD Program"
+    ],
+    "office": "Emerson E500A",
+    "email": "jinho.choi@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Emory NLP Research Lab",
+    "lab_url": "https://emorynlp.org/",
+    "personal_url": "http://cs.emory.edu/~choi/",
+    "scholar_url": null,
+    "research_areas": [
+      "Natural Language Processing",
+      "Data Mining & Machine Learning"
+    ],
+    "directory_research_areas": "Data Mining and Machine Learning, Natural Language Processing",
+    "research_statement": {
+      "text": "research has transitioned from core NLP to Conversational AI, spanning both foundational advances and applied systems for real-world challenges in education, healthcare, and other high-stakes domains.",
+      "source_url": "https://emorynlp.org/people/jinho-choi/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "natural language processing",
+        "text": "from core NLP to Conversational AI",
+        "source_url": "https://emorynlp.org/people/jinho-choi/",
+        "check": "verified"
+      },
+      {
+        "keyword": "conversational AI",
+        "text": "core NLP to Conversational AI",
+        "source_url": "https://emorynlp.org/people/jinho-choi/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI in education",
+        "text": "real-world challenges in education, healthcare",
+        "source_url": "https://emorynlp.org/people/jinho-choi/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI in healthcare",
+        "text": "education, healthcare, and other high-stakes domains",
+        "source_url": "https://emorynlp.org/people/jinho-choi/",
+        "check": "verified"
+      },
+      {
+        "keyword": "mental health crisis detection",
+        "text": "Mental Health Crisis and Safety Risk Detection",
+        "source_url": "https://emorynlp.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI literacy",
+        "text": "teaches AI literacy to young learners",
+        "source_url": "https://emorynlp.org/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Associate Professor of Computer Science, Data & Decision Sciences, and Linguistics",
+        "source_url": "https://emorynlp.org/people/jinho-choi/",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Natural language processing",
+      "Machine learning",
+      "Natural language processing, machine learning, text mining, medical informatics"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-joon-seok-kim",
+    "name": "Joon-Seok Kim",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "WH 214",
+    "email": "joonseok.kim@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "AI and Simulation (AIS) Lab",
+    "lab_url": "https://cs.emory.edu/~ais/",
+    "personal_url": "https://www.joonseok.org/",
+    "scholar_url": null,
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Databases, Data Mining, Modeling & Simulation, Distributed Computing",
+    "research_statement": {
+      "text": "leveraging cutting-edge computational techniques to address complex challenges across domains such as healthcare, public health, urban systems, transportation, human behavior, environmental science, and national security.",
+      "source_url": "https://www.joonseok.org/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "foundation models and multimodal learning",
+        "text": "Foundation Models & Multimodal Learning",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "agentic AI and generative agents",
+        "text": "Agentic AI & Generative Agents",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI for science and health",
+        "text": "AI for Science & Health",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "digital twins and synthetic data",
+        "text": "Digital Twins & Synthetic Data",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "edge AI",
+        "text": "Scalable Data Science & Edge AI",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "human-AI collaboration",
+        "text": "Human-AI Collaboration",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "modeling and simulation",
+        "text": "Modeling & Simulation",
+        "source_url": "https://www.joonseok.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "databases",
+        "text": "Databases, Data Mining, Modeling & Simulation, Distributed Computing",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "distributed computing",
+        "text": "Distributed Computing",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "My research focuses on Data Science, with an emphasis on AI and Simulation to study and solve complex problems related to urban environments, human mobility & dynamics, social networks, and public health."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-joyce-ho",
+    "name": "Joyce Ho",
+    "department": "Computer Science",
+    "title": "Associate Professor, Director of Graduate Studies CS MS, Winship Research Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Director of Graduate Studies, CS MS",
+      "Winship Research Professor"
+    ],
+    "office": "MSC W302-M",
+    "email": "joyce.c.ho@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Practical Data Mining and Exploration Lab",
+    "lab_url": null,
+    "personal_url": "https://joyceho.github.io/",
+    "scholar_url": null,
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics",
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Human Computer Interaction, Biomedical Informatics, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "My research focuses on the development of novel data mining and machine learning algorithms to address problems in healthcare.",
+      "source_url": "https://joyceho.github.io/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "data mining",
+        "text": "novel data mining and machine learning algorithms",
+        "source_url": "https://joyceho.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning",
+        "text": "data mining and machine learning algorithms",
+        "source_url": "https://joyceho.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "healthcare AI",
+        "text": "to address problems in healthcare",
+        "source_url": "https://joyceho.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computational phenotyping",
+        "text": "Computational phenotyping via tensor factorization",
+        "source_url": "https://joyceho.github.io/projects/",
+        "check": "verified"
+      },
+      {
+        "keyword": "tensor factorization",
+        "text": "Computational phenotyping via tensor factorization",
+        "source_url": "https://joyceho.github.io/projects/",
+        "check": "verified"
+      },
+      {
+        "keyword": "electronic health records",
+        "text": "Identifying subtypes of type 2 diabetes using EHRs",
+        "source_url": "https://joyceho.github.io/projects/",
+        "check": "verified"
+      },
+      {
+        "keyword": "multimodal data fusion",
+        "text": "fusing different modalities of data",
+        "source_url": "https://joyceho.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "LLM safety in medicine",
+        "text": "safety of large language models for patient-facing medical question answering",
+        "source_url": "https://joyceho.github.io/projects/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "My group is currently quite large, so I’m not actively recruiting new students this year.",
+        "source_url": "https://joyceho.github.io/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "Machine Learning",
+      "Healthcare Informatics",
+      "Data mining, machine learning, healthcare informatics, dimensionality reduction, interpretable models, electronic health records, computational phenotyping, tensor factorization."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-kai-shu",
+    "name": "Kai Shu",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC N424",
+    "email": "kai.shu@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.cs.emory.edu/~kshu5/",
+    "scholar_url": "https://scholar.google.com/citations?user=-6bAV2cAAAAJ&hl=en",
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Natural Language Processing",
+      "Security & Privacy"
+    ],
+    "directory_research_areas": "Data Mining, Machine Learning, Natural Language Processing, Social Computing",
+    "research_statement": {
+      "text": "His research lies in machine learning, data mining, social computing with applications such as healthcare, security and education.",
+      "source_url": "https://www.cs.emory.edu/~kshu5/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "AI for social good",
+        "text": "AI for Social Good",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "misinformation detection",
+        "text": "dis-/misinformation",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "trustworthy AI",
+        "text": "Trustworthy AI",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "interpretability, robustness and fairness",
+        "text": "interpretability, robustness, fairness",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "learning with imperfect data",
+        "text": "Learning with Imperfect Data",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "weakly-supervised learning",
+        "text": "self-/weakly-supervised learning",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "text and graph mining",
+        "text": "text/graph mining",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "multimodal learning",
+        "text": "multimodal learning",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "large foundation models",
+        "text": "Large Foundation Models",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "knowledge editing",
+        "text": "Knowledge Editing",
+        "source_url": "https://www.cs.emory.edu/~kshu5/projects.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "LLM privacy",
+        "text": "Mitigating Privacy Leakage of Large Language Models",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      },
+      {
+        "keyword": "anomaly detection",
+        "text": "Ecosystem for Anomaly Detection",
+        "source_url": "https://www.cs.emory.edu/~kshu5/projects.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "Interested students please feel free to drop me an email with your CV and transcript",
+        "source_url": "https://www.cs.emory.edu/~kshu5/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "AI for Social Good: dis-/misinformation, privacy, security, healthcare.",
+      "Trustworthy AI: interpretability, robustness, fairness.",
+      "Learning with Imperfect Data: self-/weakly-supervised learning, meta learning, data augmentation.",
+      "Applied Machine Learning: text/graph mining, multimodal learning, adversarial learning.",
+      "Large Foundation Models: factuality, reliability, safety.",
+      "NSF CAREER Award, 2024",
+      "DARPA AI Forward Scholarship Award, 2023",
+      "Cisco Faculty Research Awards, 2022, 2023",
+      "ASU Dean's Dissertation Award, 2020"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-ken-mandelberg",
+    "name": "Ken Mandelberg",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC E424",
+    "email": "km@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Theory/Systems",
+    "research_statement": null,
+    "keywords": [
+      {
+        "keyword": "operating systems",
+        "text": "Operating Systems, Networking, Graphics",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "networking",
+        "text": "Operating Systems, Networking, Graphics",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "graphics",
+        "text": "Operating Systems, Networking, Graphics",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Operating Systems, Networking, Graphics",
+      "Director Math & Comp Sci Computing Facility"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-kristin-williams",
+    "name": "Kristin Williams",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "WH 311",
+    "email": "kristin.williams@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.cs.emory.edu/~kwil271/",
+    "scholar_url": null,
+    "research_areas": [
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Human Computer Interaction",
+    "research_statement": {
+      "text": "I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.",
+      "source_url": "https://www.cs.emory.edu/~kwil271/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "Internet of Things",
+        "text": "the Internet of Things (IoT)",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      },
+      {
+        "keyword": "IoT customization",
+        "text": "How can IoT customization enable creative expression?",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      },
+      {
+        "keyword": "accessibility",
+        "text": "customizable, accessible, and sustainable",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      },
+      {
+        "keyword": "sustainable computing",
+        "text": "How can IoT be sustainable",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      },
+      {
+        "keyword": "paper-based computing",
+        "text": "using paper-based computing, wireless networking, and fabrication",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      },
+      {
+        "keyword": "fabrication",
+        "text": "wireless networking, and fabrication",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      },
+      {
+        "keyword": "community-based design",
+        "text": "I work alongside communities to design, prototype, and develop",
+        "source_url": "https://www.cs.emory.edu/~kwil271/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Kristin's research studies, designs, and creates approachable ways to program cutting-edge technologies so that anyone could imbue them with their own meanings and ways of life. She is currently focusing on creating a lightweight Internet of Things appropriate for the home. Today’s families use household objects to organize and manage daily life in idiosyncratic ways that resist generalization and differ from family to family. If the Internet of Things (IoT) is to fit with these idiosyncratic arrangements, it will need to be customizable, lightweight, and substantially cheaper (perhaps even <$0.10). To enable this kind of IoT, Kristin uses emerging techniques in backscatter communication to create a battery-free and wireless user interface that incorporates existing possessions into an IoT ecosystem through interactive stickers. Instead of replacing everyday objects in favor of internet-enabled equivalents (e.g., a smart bulb for a lightbulb), Kristin's work allows existing possessions to be upcycled with IoT : like giving an old, favorite teddy bear a friendly, voice interface. As a human computer interaction (HCI) researcher, she enables an Upcycled IoT by both studying how households use everyday objects and building lightweight, customizable technology to integrate with these possessions."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-li-xiong",
+    "name": "Li Xiong",
+    "department": "Computer Science",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC E412",
+    "email": "lxiong@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Assured Information Management and Sharing (AIMS) Lab",
+    "lab_url": "https://www.cs.emory.edu/site/aims/",
+    "personal_url": "http://www.cs.emory.edu/~lxiong/",
+    "scholar_url": "https://scholar.google.com/citations?user=jJ8BLgsAAAAJ&hl=en",
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics",
+      "Security & Privacy"
+    ],
+    "directory_research_areas": "Biomedical Informatics, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "The AIMS lab conducts research in the intersection of data management, machine learning, and information security, with a recent focus on privacy-enhancing and trustworthy machine learning and data sharing algorithms to advance data driven-AI systems for healthcare and public health.",
+      "source_url": "https://www.cs.emory.edu/site/aims/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "data management",
+        "text": "intersection of data management, machine learning, and information security",
+        "source_url": "https://www.cs.emory.edu/site/aims/",
+        "check": "verified"
+      },
+      {
+        "keyword": "information security",
+        "text": "machine learning, and information security",
+        "source_url": "https://www.cs.emory.edu/site/aims/",
+        "check": "verified"
+      },
+      {
+        "keyword": "privacy-preserving machine learning",
+        "text": "privacy-enhancing and trustworthy machine learning",
+        "source_url": "https://www.cs.emory.edu/site/aims/",
+        "check": "verified"
+      },
+      {
+        "keyword": "trustworthy machine learning",
+        "text": "trustworthy machine learning and data sharing algorithms",
+        "source_url": "https://www.cs.emory.edu/site/aims/",
+        "check": "verified"
+      },
+      {
+        "keyword": "differential privacy",
+        "text": "Differential Privacy for Health and Genomics",
+        "source_url": "http://www.cs.emory.edu/~lxiong/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI for healthcare and public health",
+        "text": "AI systems for healthcare and public health",
+        "source_url": "https://www.cs.emory.edu/site/aims/",
+        "check": "verified"
+      },
+      {
+        "keyword": "EHR security",
+        "text": "Adversarially Robust and Privacy-Preserving EHR Systems",
+        "source_url": "https://www.cs.emory.edu/site/aims/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [
+      {
+        "text": "Excited to spend part of my sabbatical at the Paris Institute for Advanced Study (IAS)",
+        "source_url": "http://www.cs.emory.edu/~lxiong/",
+        "check": "verified"
+      }
+    ],
+    "directory_passages": [
+      "Research Groups: Data and information management, biomedical informatics",
+      "Research: Data privacy and security, data and information management",
+      "Ph.D. (2005) Georgia Institute of Technology (Computer Science)",
+      "M.S. (1999) Johns Hopkins University (Computer Science)",
+      "B.S. (1997) University of Science and Technology of China (Computer Science)"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-liang-zhao",
+    "name": "Liang Zhao",
+    "department": "Computer Science",
+    "title": "Associate Professor, Winship Research Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Winship Research Professor"
+    ],
+    "office": "MSC N424",
+    "email": "liang.zhao@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Machine Intelligence for Complex Systems (MICS) Lab",
+    "lab_url": null,
+    "personal_url": "https://cs.emory.edu/~lzhao41/",
+    "scholar_url": "https://scholar.google.com/citations?hl=en&user=qnvyqtwAAAAJ&view_op=list_works&sortby=pubdate",
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics"
+    ],
+    "directory_research_areas": "Data Mining and Machine Learning, Biomedical Informatics",
+    "research_statement": {
+      "text": "A unifying goal of my work is to build AI that can represent, infer, simulate, and steer complex systems through graph learning, spatial AI, RAG beyond text, LLM agents, world models, optimization, and trustworthy AI.",
+      "source_url": "https://cs.emory.edu/~lzhao41/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "machine intelligence for complex systems",
+        "text": "machine intelligence for complex systems",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "graph learning",
+        "text": "complex systems through graph learning",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "spatial AI",
+        "text": "graph learning, spatial AI",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "retrieval-augmented generation",
+        "text": "RAG beyond text",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "LLM agents",
+        "text": "LLM agents, world models",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "world models",
+        "text": "world models, optimization",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "trustworthy AI",
+        "text": "optimization, and trustworthy AI",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "molecule design",
+        "text": "molecule design",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      },
+      {
+        "keyword": "text-attributed graphs",
+        "text": "machine learning for text-attributed graphs",
+        "source_url": "https://cs.emory.edu/~lzhao41/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "My research focuses on Data Mining, Machine Learning, and Nonconvex Optimization, with special interests in deep learning on graphs, societal event prediction, interpretable machine learning, spatio-temporal data mining, sparse feature learning, social media mining, and distributed optimization of deep and nonconvex models.",
+      "NSF CAREER Award, 2020",
+      "Best Paper Award, ICDM 2019",
+      "Jeffress Trust Award, 2019",
+      "Outstanding Doctoral Student, Virginia Tech, 2017"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-martha-barker",
+    "name": "Martha Barker",
+    "department": "Computer Science",
+    "title": "Assistant Teaching Professor",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "W302-F",
+    "email": "martha.barker@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Computer Architecture",
+    "research_statement": {
+      "text": "research focuses on using dataflow representation to facilitate accelerator design",
+      "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "computer architecture",
+        "text": "Computer Architecture",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "dataflow representation",
+        "text": "using dataflow representation",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      },
+      {
+        "keyword": "hardware accelerator design",
+        "text": "to facilitate accelerator design",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-michelangelo-grigni",
+    "name": "Michelangelo Grigni",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC W426",
+    "email": "mgrigni@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "http://www.cs.emory.edu/~mic/",
+    "scholar_url": "https://scholar.google.com/citations?user=61uuS7YAAAAJ&hl=en",
+    "research_areas": [
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Theory/Systems",
+    "research_statement": {
+      "text": "Theory of computation: approximate subgraph optimization problems (such as metric traveling salesman), graph decomposition algorithms (spanners and separators), metric approximation, bioinformatic algorithms.",
+      "source_url": "https://computerscience.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "theory of computation",
+        "text": "Theory of Computation, Circuit Complexity",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "circuit complexity",
+        "text": "Circuit Complexity",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "geometric algorithms",
+        "text": "Geometric Algorithms",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "approximation algorithms",
+        "text": "Approximation Algorithms",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "graph decomposition algorithms",
+        "text": "graph decomposition algorithms (spanners and separators)",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "metric approximation",
+        "text": "metric approximation",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "bioinformatic algorithms",
+        "text": "bioinformatic algorithms",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Theory of Computation, Circuit Complexity, Geometric Algorithms, Approximation Algorithms",
+      "Theory of computation: approximate subgraph optimization problems (such as metric traveling salesman), graph decomposition algorithms (spanners and separators), metric approximation, bioinformatic algorithms.",
+      "Local Putnam/VTRMC organizer, ACM member"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-nosayba-el-sayed",
+    "name": "Nosayba El-Sayed",
+    "department": "Computer Science",
+    "title": "Associate Teaching Professor",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "MSC W302-D",
+    "email": "nosayba.ae@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "http://www.cs.emory.edu/~nelsay2/",
+    "scholar_url": null,
+    "research_areas": [
+      "Theory & Systems",
+      "Data Mining & Machine Learning"
+    ],
+    "directory_research_areas": "Theory/Systems, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "Designing datacenters that are reliable, energy-efficient, and deliver high performance and high utilization is a nontrivial problem.",
+      "source_url": "http://www.cs.emory.edu/~nelsay2/research.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "data-driven datacenters",
+        "text": "Data-Driven Datacenters",
+        "source_url": "http://www.cs.emory.edu/~nelsay2/research.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning for systems",
+        "text": "applying machine-learning methods to extract insights from data collected",
+        "source_url": "http://www.cs.emory.edu/~nelsay2/research.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "predictive modeling",
+        "text": "I design predictive models",
+        "source_url": "http://www.cs.emory.edu/~nelsay2/research.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "fault tolerance",
+        "text": "optimize fault-tolerance policies",
+        "source_url": "http://www.cs.emory.edu/~nelsay2/research.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "energy efficiency",
+        "text": "reliable, energy-efficient",
+        "source_url": "http://www.cs.emory.edu/~nelsay2/research.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "HPC system reliability",
+        "text": "Understanding how HPC systems fail",
+        "source_url": "http://www.cs.emory.edu/~nelsay2/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-paul-townend",
+    "name": "Paul Townend",
+    "department": "Computer Science",
+    "title": "Acting Associate Professor",
+    "rank": "Acting Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "WH 216",
+    "email": "paul.townend@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Distributed Systems and Services group",
+    "lab_url": null,
+    "personal_url": "https://paultownend.com/",
+    "scholar_url": "https://scholar.google.com/citations?user=TEg3cvgAAAAJ",
+    "research_areas": [
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Cloud Computing, Distributed Systems, Data Centers, Energy- and Carbon- Efficient Resource Management.",
+    "research_statement": {
+      "text": "develop intelligent resource management mechanisms for massive-scale distributed systems",
+      "source_url": "https://paultownend.com/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "distributed systems",
+        "text": "massive-scale distributed systems",
+        "source_url": "https://paultownend.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "resource management",
+        "text": "intelligent resource management mechanisms",
+        "source_url": "https://paultownend.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "energy and carbon footprint",
+        "text": "energy and carbon footprint",
+        "source_url": "https://paultownend.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "data centers",
+        "text": "efficient data centers",
+        "source_url": "https://paultownend.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "cloud computing",
+        "text": "Cloud Computing",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Paul Townend completed his PhD in Computer Science at the University of Leeds, UK (2006). Prior to joining Emory in 2026, Dr. Townend held positions as CTO of a start-up in the data center sector in the UK and as an Associate Professor at Umeå University in Sweden. Paul's research aims to develop intelligent resource management mechanisms and simulations for massive-scale distributed systems, especially through the lens of energy, carbon, and water footprint and its impact on society. His work has been published in journals including Future Generation Computer Systems and IEEE Computer and he has received over $8 million in research grants including from the UK EPSRC, Horizon Europe, and WASP Sweden."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-shengpu-tang",
+    "name": "Shengpu Tang",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC W302-I",
+    "email": "shengpu.tang@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Tang's AI Lab",
+    "lab_url": null,
+    "personal_url": "https://shengpu-tang.me/",
+    "scholar_url": "https://scholar.google.com/citations?hl=en&user=a_z5a5wAAAAJ",
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics"
+    ],
+    "directory_research_areas": "Data Mining and Machine Learning, Biomedical Informatics",
+    "research_statement": {
+      "text": "developing and applying artificial intelligence methods to enhance decision making in healthcare",
+      "source_url": "https://shengpu-tang.me/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "AI for healthcare decision making",
+        "text": "artificial intelligence methods to enhance decision making in healthcare",
+        "source_url": "https://shengpu-tang.me/",
+        "check": "verified"
+      },
+      {
+        "keyword": "reinforcement learning",
+        "text": "with a particular emphasis on reinforcement learning",
+        "source_url": "https://shengpu-tang.me/",
+        "check": "verified"
+      },
+      {
+        "keyword": "time series",
+        "text": "time-series",
+        "source_url": "https://shengpu-tang.me/",
+        "check": "verified"
+      },
+      {
+        "keyword": "dataset bias",
+        "text": "dataset bias",
+        "source_url": "https://shengpu-tang.me/",
+        "check": "verified"
+      },
+      {
+        "keyword": "precision medicine",
+        "text": "translating AI solutions to advance precision medicine",
+        "source_url": "https://shengpu-tang.me/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "Students who are interested in working on a research project with me, please read this first",
+        "source_url": "https://shengpu-tang.me/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "My research focuses on developing and applying artificial intelligence methods to enhance decision making in healthcare, with a particular emphasis on reinforcement learning. Inspired by specific real-world use cases, my work identifies technical challenges and proposes novel solutions that are broadly relevant to fundamental AI/ML research .",
+      "machine learning, reinforcement learning, healthcare informatics, precision medicine, electronic health records"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-steven-la-fleur",
+    "name": "Steven La Fleur",
+    "department": "Computer Science",
+    "title": "Associate Teaching Professor; Director Of Undergraduate Studies (DUS)",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Undergraduate Studies (DUS)"
+    ],
+    "office": "MSC W402",
+    "email": "slafleu@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Theory & Systems"
+    ],
+    "directory_research_areas": "Theory/Systems",
+    "research_statement": null,
+    "keywords": [
+      {
+        "keyword": "theory/systems",
+        "text": "Theory/Systems",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-subhasish-das",
+    "name": "Subhasish Das",
+    "department": "Computer Science",
+    "title": "Assistant Teaching Professor",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "MSC W302-E",
+    "email": "subhasish.das@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": "https://scholar.google.com/citations?hl=en&user=_3JE_a8AAAAJ",
+    "research_areas": [
+      "Data Mining & Machine Learning"
+    ],
+    "directory_research_areas": "Machine Learning, Predictive Analytics, Time-Series Forecasting",
+    "research_statement": {
+      "text": "research focuses on machine learning and statistical signal processing and their application to the field of time series and predictive analytics.",
+      "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "machine learning",
+        "text": "research focuses on machine learning",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      },
+      {
+        "keyword": "statistical signal processing",
+        "text": "statistical signal processing",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      },
+      {
+        "keyword": "time series",
+        "text": "the field of time series and predictive analytics",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      },
+      {
+        "keyword": "predictive analytics",
+        "text": "time series and predictive analytics",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      },
+      {
+        "keyword": "time-series forecasting",
+        "text": "Time-Series Forecasting",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-temiloluwa-prioleau",
+    "name": "Temiloluwa Prioleau",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC W302J",
+    "email": "temiloluwa.prioleau@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Augmented Health Lab",
+    "lab_url": "https://ah-lab.t-prioleau.com/",
+    "personal_url": "https://www.t-prioleau.com/",
+    "scholar_url": "https://scholar.google.com/citations?user=D0YdmxwAAAAJ&hl=en&oi=ao",
+    "research_areas": [
+      "Bio/Health Informatics",
+      "Data Mining & Machine Learning",
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Biomedical Informatics, Data Mining and Machine Learning, Human Computer Interaction",
+    "research_statement": {
+      "text": "The Augmented Health Lab is a consortium of interdisciplinary researchers in computer science, health data science, and medicine working together to tackle grand challenges in healthcare.",
+      "source_url": "https://ah-lab.t-prioleau.com/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "AI for healthcare",
+        "text": "Research Areas: AI for Healthcare",
+        "source_url": "https://www.t-prioleau.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "digital health",
+        "text": "Digital and Computational Health",
+        "source_url": "https://www.t-prioleau.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "wearable technology",
+        "text": "Wearable Technology",
+        "source_url": "https://www.t-prioleau.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "human behavior sensing",
+        "text": "Human Behavior Sensing",
+        "source_url": "https://www.t-prioleau.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "human-AI interaction",
+        "text": "Human-AI Interaction",
+        "source_url": "https://www.t-prioleau.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "diabetes",
+        "text": "Topics include diabetes and related cardiometabolic conditions",
+        "source_url": "https://ah-lab.t-prioleau.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "continuous glucose monitoring",
+        "text": "Open continuous glucose datasets",
+        "source_url": "https://ah-lab.t-prioleau.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "mobile health",
+        "text": "Integrating mobile health data",
+        "source_url": "https://ah-lab.t-prioleau.com/",
+        "check": "verified"
+      },
+      {
+        "keyword": "personal health data question answering",
+        "text": "question-answering about personal health data with agentic models",
+        "source_url": "https://ah-lab.t-prioleau.com/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "My research is in digital and computational health, mobile/wearable technology, and data science/machine learning, with a focus on developing human-centered computing solutions that enable personalized health."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-vaidy-sunderam",
+    "name": "Vaidy Sunderam",
+    "department": "Computer Science",
+    "title": "Professor; Department Chair",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Department Chair"
+    ],
+    "office": "MSC W418",
+    "email": "vss@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "http://www.cs.emory.edu/~vss/",
+    "scholar_url": null,
+    "research_areas": [
+      "Theory & Systems",
+      "Scientific Computing & HPC"
+    ],
+    "directory_research_areas": "Theory/Systems, Scientific Computing/HPC",
+    "research_statement": {
+      "text": "His research interests are in parallel and distributed processing systems and infrastructures for collaborative computing.",
+      "source_url": "http://www.cs.emory.edu/~vss/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "parallel and distributed systems",
+        "text": "parallel and distributed processing systems",
+        "source_url": "http://www.cs.emory.edu/~vss/",
+        "check": "verified"
+      },
+      {
+        "keyword": "collaborative computing",
+        "text": "infrastructures for collaborative computing",
+        "source_url": "http://www.cs.emory.edu/~vss/",
+        "check": "verified"
+      },
+      {
+        "keyword": "heterogeneous metacomputing",
+        "text": "heterogeneous metacomputing",
+        "source_url": "http://www.cs.emory.edu/~vss/",
+        "check": "verified"
+      },
+      {
+        "keyword": "Parallel Virtual Machine (PVM)",
+        "text": "Parallel Virtual Machine (PVM)",
+        "source_url": "http://www.cs.emory.edu/~vss/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computer systems",
+        "text": "in the area of computer systems",
+        "source_url": "http://www.cs.emory.edu/~vss/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Concurrent and Distributed Heterogeneous Computing Systems",
+      "Collaborative Computing Methodologies and Tools",
+      "Software Infrastructures for Networked Data Management and Computation"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-wei-jin",
+    "name": "Wei Jin",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "MSC N430",
+    "email": "wei.jin@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "http://www.cs.emory.edu/~wjin30/",
+    "scholar_url": "https://scholar.google.com/citations?user=eWow24EAAAAJ&hl=en",
+    "research_areas": [
+      "Data Mining & Machine Learning",
+      "Bio/Health Informatics"
+    ],
+    "directory_research_areas": "Data Mining and Machine Learning",
+    "research_statement": null,
+    "keywords": [
+      {
+        "keyword": "graph machine learning",
+        "text": "Graph Machine Learning",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      },
+      {
+        "keyword": "graph neural networks",
+        "text": "Graph Neural Networks",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "time-series analysis",
+        "text": "Time-Series Analysis (e.g., Forecasting and Classification)",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AI for epidemiology",
+        "text": "AI for Epidemiology, Science and Healthcare",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      },
+      {
+        "keyword": "epidemic modeling",
+        "text": "Machine Learning in Epidemic Modeling",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      },
+      {
+        "keyword": "large language models",
+        "text": "Large Language Models (LLMs)",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      },
+      {
+        "keyword": "ML robustness and interpretability",
+        "text": "Machine Learning Robustness and Interpretability",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      },
+      {
+        "keyword": "data-centric AI",
+        "text": "Data-Centric AI",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "single-cell analysis",
+        "text": "Benchmark for Single-Cell Analysis",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "with a secondary appointment in the Department of Biostatistics and Bioinformatics",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [
+      {
+        "text": "I am actively seeking highly-motivated students for Ph.D.",
+        "source_url": "http://www.cs.emory.edu/~wjin30/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "Graph Neural Networks, Graph Machine Learning",
+      "Data-Centric AI",
+      "Trustworthy AI: Robustness, Privacy, Fairness",
+      "AI for Science, AI for Healthcare",
+      "PhD. (2023), Michigan State University",
+      "B.E. (2019), Zhejiang University",
+      "CS 570 (1) - Data Mining MW 4:00PM - 5:15PM"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-yana-bromberg",
+    "name": "Yana Bromberg",
+    "department": "Computer Science",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Rollins 1001",
+    "email": "yana.bromberg@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Bromberg Lab",
+    "lab_url": "https://www.bromberglab.org/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Bio/Health Informatics",
+      "Data Mining & Machine Learning"
+    ],
+    "directory_research_areas": "Biomedical Informatics, Data Mining and Machine Learning",
+    "research_statement": {
+      "text": "the Bromberg Lab develops computational, machine learning, and network-based methods for annotation and analysis of molecular functions.",
+      "source_url": "https://computerscience.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "bioinformatics",
+        "text": "Professor of Bioinformatics",
+        "source_url": "https://www.bromberglab.org/project/rns/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computational biology",
+        "text": "computational biologists",
+        "source_url": "https://www.bromberglab.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "molecular function",
+        "text": "annotation and analysis of molecular functions",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "genome variation and phenotype",
+        "text": "Correlate genome variation to phenotype",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "protein function annotation",
+        "text": "annotate protein function",
+        "source_url": "https://www.bromberglab.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "metagenomics",
+        "text": "a genome, a metagenome",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "host-microbiome interactions",
+        "text": "interactions between the host and the microbiome",
+        "source_url": "https://www.bromberglab.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning",
+        "text": "computational, machine learning, and network-based methods",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "network analysis",
+        "text": "network analysis",
+        "source_url": "https://www.bromberglab.org/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "Two post-doctoral positions are immediately available in the lab of Dr. Yana Bromberg",
+        "source_url": "https://www.bromberglab.org/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "directory_passages": [
+      "The primary focus of the research in my lab can be summarized two words – molecular function. Where does the molecular functional machinery of life come from? Why and how does it run? Is there a minimum set of the functional gears that represents a viable entity? Biological machinery is a complex system of many molecular interactions, both within and outside a single cell. We believe that the DNA blueprint of this machinery, the understanding of which is currently being improved with increasingly high-throughput techniques, holds many of the answers to our questions. Thus, our long-term goal is to understand how biological functionality is encoded in genomic data, whether by a single gene, a genome, a metagenome, or some combination of these. To this end, the Bromberg Lab develops computational, machine learning, and network-based methods for annotation and analysis of molecular functions.",
+      "Specifically, we are developing methods to (1) Correlate genome variation to phenotype, (2) Identify the specifics of sequence-encoded molecular functions, and (3) Elucidate complex microbial community (and host) interactions.",
+      "Tech Times highlight: 50 years of women at Tech (2020)",
+      "Stony Brook University 40 under Forty (2020)",
+      "Research Excellence Award, School of Environmental and Biological Sciences, Rutgers University (2017)",
+      "NSF CAREER Award (2016)",
+      "Rutgers Board of Trustees Research Fellowship for Scholarly Excellence (2016)",
+      "Theobald Smith Society Young Investigator Award (2016)",
+      "PhRMA Foundation Research Starter Award (2015)",
+      "Hans Fischer Fellowship for Outstanding Early Career Scientists, Institute of Advanced Studies at Technical University of Munich (2014)",
+      "Brooklyn Tech Younger Alumni Recognition Award for Career Progress (2014)",
+      "Member, Technical Advisory Board, IIT Madras, India (2021-Present)",
+      "Member, Critical Assessment of Genome Interpretation (CAGI) Scientific Council (2020-Present)",
+      "Member, Brooklyn Technical High School Advisory Board (2020-Present)",
+      "Member, ISCB COVID-19 Taskforce (2020-2021)",
+      "Vice-Chair, GRC Human Single Nucleotide Polymorphisms & Disease (2018)",
+      "Chair, Proceedings, ISCB-Latin America conference (2018)",
+      "Chair, 4-D Workshop for Deep-Time Data Driven Discovery (2018)",
+      "Member, Editorial Board, Journal of Bacteriology (2018-Present)",
+      "Program Chair, IEEE International Conference on Bioinformatics and Biomedicine (BIBM) (2017)",
+      "Chair, Computational Approaches to Understanding the Evolution of Molecular Function, PSB (2017)",
+      "Chair, Computational Approaches to Study Microbes and Microbiomes workshop, PSB (2016)",
+      "Guest Associate Editor, PLoS Computational Biology 2013-Present",
+      "Chair (and VarI-COSI representative since 2014), VarI-SIG 2011-2019"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-yolanda-rankin",
+    "name": "Yolanda Rankin",
+    "department": "Computer Science",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "White Hall 312",
+    "email": "yrankin@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "DETOUR Lab (Designing Technology with and for Underserved Populations)",
+    "lab_url": "https://yolandarankin.org/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Human Computer Interaction",
+    "research_statement": {
+      "text": "work spans human-computer interaction, participatory design, qualitative inquiry, and computing education.",
+      "source_url": "https://yolandarankin.org/about",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "human-computer interaction",
+        "text": "spans human-computer interaction",
+        "source_url": "https://yolandarankin.org/about",
+        "check": "verified"
+      },
+      {
+        "keyword": "participatory design",
+        "text": "participatory design, qualitative inquiry",
+        "source_url": "https://yolandarankin.org/about",
+        "check": "verified"
+      },
+      {
+        "keyword": "qualitative methods",
+        "text": "Qualitative Methods & Sister Circles",
+        "source_url": "https://yolandarankin.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computing education",
+        "text": "qualitative inquiry, and computing education",
+        "source_url": "https://yolandarankin.org/about",
+        "check": "verified"
+      },
+      {
+        "keyword": "Black feminist epistemologies",
+        "text": "Black Feminist Epistemologies in Computing",
+        "source_url": "https://yolandarankin.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "broadening participation in computing",
+        "text": "Broadening Participation in Computing",
+        "source_url": "https://yolandarankin.org/",
+        "check": "verified"
+      },
+      {
+        "keyword": "Afrofuturism",
+        "text": "rooted in Afrofuturism",
+        "source_url": "https://yolandarankin.org/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "equity in CS education",
+        "text": "CS education & equity",
+        "source_url": "https://yolandarankin.org/research",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-youngjoong-kwon",
+    "name": "Youngjoong Kwon",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "WH 215",
+    "email": "youngjoong.kwon@emory.edu",
+    "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "lab_name": "Emory Vision and Graphics Lab (EVGL)",
+    "lab_url": "https://emory-evgl.github.io/",
+    "personal_url": "https://youngjoongunc.github.io/",
+    "scholar_url": "https://scholar.google.com/citations?user=j9RL6X0AAAAJ&hl=en",
+    "research_areas": [
+      "Computer Vision & Graphics",
+      "Human-Computer Interaction"
+    ],
+    "directory_research_areas": "Human Digitization, 3D Reconstruction, AR & VR, Healthcare",
+    "research_statement": {
+      "text": "My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence.",
+      "source_url": "https://youngjoongunc.github.io/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "computer vision",
+        "text": "intersection of computer vision and computer graphics",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computer graphics",
+        "text": "computer vision and computer graphics",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "human digitization",
+        "text": "with a focus on human digitization",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "3D reconstruction",
+        "text": "3D reconstruction",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "AR/VR",
+        "text": "AR/VR and telepresence",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "telepresence",
+        "text": "AR/VR and telepresence",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      },
+      {
+        "keyword": "generative AI",
+        "text": "3D/4D reconstruction, generative AI",
+        "source_url": "https://college.emory.edu/stories/new-faculty-2025/",
+        "check": "verified"
+      },
+      {
+        "keyword": "human performance capture",
+        "text": "Human Performance Capture",
+        "source_url": "https://youngjoongunc.github.io/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "directory_passages": [
+      "Computer Vision",
+      "Computer Graphics"
+    ],
+    "last_verified_at": "2026-10-06"
+  }
+]

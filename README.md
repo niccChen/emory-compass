@@ -89,6 +89,19 @@ Catalog lifecycle uses `America/New_York`. Events are active until their timezon
 
 `GET /api/catalog` returns `lifecycle_status` and hides expired events by default; `?include_expired=true` includes them for inspection. `GET /api/health` reports total, visible, stale and expired counts. Search and follow-ups also filter expired records, and search result cards receive the same lifecycle field. Explore keeps stale records visible with “Needs re-verification” and the original verification date. My Plan's personal progress statuses are separate from catalog lifecycle.
 
+## Catalog Data
+
+Catalog data is collected offline; the agent only searches the stored catalog and never fetches websites at query time. [SOURCE_REGISTRY.csv](docs/SOURCE_REGISTRY.csv) is the maintainers' list of official entry points, re-check intervals and caveats.
+
+CS faculty (all 31 core faculty in the official directory) are built in two steps:
+
+```bash
+PYTHONPATH=backend .venv/bin/python scripts/build_cs_faculty.py   # directory + curation -> backend/data/cs_faculty.json
+PYTHONPATH=backend .venv/bin/python scripts/ingest_cs_faculty.py  # cs_faculty.json -> seed_catalog.json
+```
+
+Hand-curated links, research areas and keywords live in `backend/data/curation/cs_faculty_curation.json`. Each keyword carries a verbatim quote and source URL; the build re-checks every quote against the live page and fails if one is missing. Lab links are standalone lab sites only; otherwise the personal homepage is used. Faculty-written notes about students or leave are stored separately and are not presented as recruiting status. Rebuild assets after ingesting.
+
 ## Documentation
 
 - [Project proposal](docs/PROJECT_PROPOSAL.md)
