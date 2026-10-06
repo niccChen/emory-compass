@@ -77,9 +77,12 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     top_k = request.top_k
     if plan.action == "retrieve_new":
         recall_k = max(top_k * 4, 12)
-        recalled = runtime.index.search(effective_query, recall_k)
-        candidates = filter_records([record for record, _ in recalled], plan.filters, now)
-        trace.append(StageTrace(stage="recall", mode="faiss", detail=f"IndexFlatIP; requested={recall_k}; recalled={len(recalled)}; eligible={len(candidates)}"))
+        # Rank the whole (exact, small) index and filter before truncating, so a department or type
+        # filter cannot empty the pool just because no matching record made the unfiltered top-k.
+        ranked = runtime.index.search(effective_query, len(runtime.index.records))
+        eligible = filter_records([record for record, _ in ranked], plan.filters, now)
+        candidates = eligible[:recall_k]
+        trace.append(StageTrace(stage="recall", mode="faiss", detail=f"IndexFlatIP; requested={recall_k}; ranked={len(ranked)}; eligible={len(eligible)}; kept={len(candidates)}"))
     else:
         candidates = filter_records([r.record for r in previous], plan.filters, now)
         trace.append(StageTrace(stage="recall", mode="working_set", detail=f"Reused {len(candidates)} previous records; no fresh corpus retrieval."))

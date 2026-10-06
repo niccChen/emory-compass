@@ -27,6 +27,13 @@ def test_full_agent_uses_persistent_recall_learned_ranking_alignment(catalog, ru
     assert any("illustrative" in warning for warning in response.warnings)
 
 
+def test_department_filter_applies_before_recall_truncation(catalog, runtime, config):
+    # With many departments, no CS record may rank in the unfiltered top 12; the filter must still find them.
+    response = run_search(SearchRequest(query="Find CS research faculty", top_k=2), catalog, runtime, config)
+    assert response.results
+    assert all(r.record.department == "Computer Science" for r in response.results)
+
+
 def test_comparison_and_aspect_filter_never_recall_outside_working_set(catalog, runtime, config, monkeypatch):
     first = run_search(SearchRequest(query="Find CS research faculty", top_k=2), catalog, runtime, config)
     def unexpected(*args, **kwargs):
