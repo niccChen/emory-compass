@@ -1,0 +1,154 @@
+{
+  "_about": "Hand-curated research data for faculty with primary appointments in Emory NBB (retired faculty excluded). Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department nbb checks each against the live page. Source keys: 'bio' = the person's official NBB biography page (added automatically), 'dir' = NBB faculty list, other keys are defined per person in 'sources'.",
+  "verified_on": "2026-10-06",
+  "research_area_vocabulary": [
+    "Behavioral Neuroscience",
+    "Cellular & Molecular Neuroscience",
+    "Neuropharmacology & Addiction",
+    "Neurodegenerative Disease",
+    "Neuroendocrinology",
+    "Neuroethology & Animal Communication",
+    "Neuroethics",
+    "Neuroscience Education",
+    "Feminist Science Studies"
+  ],
+  "shared_sources": {
+    "dir": "https://nbb.emory.edu/people/index.html"
+  },
+  "rendered_sources": [],
+  "faculty": {
+    "Keith Easterling": {
+      "research_areas": ["Neuropharmacology & Addiction"],
+      "statement": ["His research interests include opioids, stimulants, and club drugs, particularly their involvement in addiction and disease.", "bio"],
+      "keywords": [
+        ["opioids", "His research interests include opioids", "bio"],
+        ["stimulants", "opioids, stimulants, and club drugs", "bio"],
+        ["club drugs", "stimulants, and club drugs", "bio"],
+        ["drug addiction", "The mechanisms of the initial stages of drug addiction", "bio"],
+        ["early-life stress", "the effects of early-life stress on later drug use", "bio"],
+        ["neurotransmitter receptors", "Neurotransmitter receptors mediate drug actions in the brain", "bio"],
+        ["prescription drug abuse epidemiology", "the epidemiology of prescription drug abuse", "bio"],
+        ["neuropharmacology", "Neuropharmacology & Placebo", "bio"],
+        ["medical neuropathology", "Medical Neuropathology", "bio"]
+      ],
+      "secondary_appointments": [["NBB & Pharmacology", "dir"]],
+      "status_notes": [["He teaches full-time now and no longer operates a research laboratory.", "bio"]]
+    },
+    "Alex Grizzell": {
+      "research_areas": ["Behavioral Neuroscience", "Neuroscience Education"],
+      "statement": ["began a research career broadly aimed at better understanding how the prefrontal cortex and limbic system structures respond to adversity when driving motivation and behavior.", "bio"],
+      "keywords": [
+        ["behavioral neuroscience", "Using behavioral neuroscience techniques", "bio"],
+        ["prefrontal cortex and limbic system", "how the prefrontal cortex and limbic system structures respond to adversity", "bio"],
+        ["stress resilience", "continue research on stress resilience", "bio"],
+        ["fear and anxiety", "hyperexcitable states such as stress, fear, and anxiety", "bio"],
+        ["social behavior", "social behaviors (e.g. conflict/dominance, maternal care, play)", "bio"],
+        ["neurodegeneration", "neurodegeneration (e.g. Alzheimer's, Parkinson's", "bio"],
+        ["alcohol and nicotine", "the costs/benefits of alcohol or nicotine consumption", "bio"],
+        ["neuroscience pedagogy", "effective practices for teaching and learning neuroscience", "bio"],
+        ["neurodiversity in education", "undergraduate students with and without neurodivergent conditions", "bio"],
+        ["science communication", "science communication training programs", "bio"]
+      ],
+      "student_notes": [
+        ["welcomes the opportunity to chat with students about growing from the challenges in life in order to obtain their goals", "bio"],
+        ["He also welcomes open conversations with students about navigating college and graduate school", "bio"]
+      ]
+    },
+    "Gillian Hue": {
+      "research_areas": ["Neuroethics", "Neuroscience Education"],
+      "statement": ["helped establish a neuroethics minor at Emory College, the first neuroethics minor at any college or university.", "bio"],
+      "keywords": [
+        ["neuroethics", "helped establish a neuroethics minor at Emory College", "bio"],
+        ["bioethics", "American Journal of Bioethics Neuroscience", "bio"],
+        ["neuroscience for Tibetan monastics", "teaching neuroscience to Tibetan monastics", "bio"],
+        ["Emory Tibet Science Initiative", "Emory Tibet Science Initiative", "bio"],
+        ["responsible conduct of research", "responsible conduct of research training", "bio"],
+        ["neurobiology of sleep", "The Clinical Neurobiology of Sleep", "bio"],
+        ["mentoring underrepresented students", "students underrepresented in the sciences", "bio"]
+      ]
+    },
+    "Alexa Iannitelli": {
+      "research_areas": ["Neurodegenerative Disease", "Cellular & Molecular Neuroscience"],
+      "statement": ["Dr. Iannitelli's research focuses on neurodegenerative diseases, neuromelanin, and environmental neuroscience.", "bio"],
+      "keywords": [
+        ["neurodegenerative diseases", "research focuses on neurodegenerative diseases", "bio"],
+        ["neuromelanin", "neurodegenerative diseases, neuromelanin", "bio"],
+        ["environmental neuroscience", "neuromelanin, and environmental neuroscience", "bio"],
+        ["neurochemistry", "Neurochemistry", "bio"]
+      ]
+    },
+    "Megan Massa": {
+      "sources": {"home": "https://megangmassa.com/"},
+      "personal_url": "https://megangmassa.com/",
+      "research_areas": ["Neuroendocrinology", "Feminist Science Studies", "Neuroscience Education"],
+      "statement": ["they are particularly interested in the effects of estrogens and androgens (e.g., estradiol and testosterone, respectively) on behavior and disease.", "bio"],
+      "keywords": [
+        ["neuroendocrinology", "focused on the study of neuroendocrinology", "bio"],
+        ["estrogens and androgens", "the effects of estrogens and androgens", "bio"],
+        ["feeding behavior", "metabolic and reproductive cues from the ovaries integrate to alter feeding behavior", "bio"],
+        ["multiple sclerosis", "a mouse model of multiple sclerosis", "bio"],
+        ["queer feminist neuroscience", "Queer Feminist Neuroscience", "bio"],
+        ["science and technology studies", "scholarship from science and technology studies", "bio"],
+        ["sex-related biology", "Teaching accurate sex-related biology", "bio"],
+        ["critical pedagogy", "feedback-driven critical pedagogy", "bio"],
+        ["ungrading", "ungrading", "home"]
+      ]
+    },
+    "Leah Anderson Roesch": {
+      "research_areas": ["Neurodegenerative Disease", "Neuroscience Education"],
+      "statement": ["In addition to my research interests in the molecular basis of neurodegenerative disease, I work to improve science education and mentored research experiences for trainees at all levels.", "bio"],
+      "keywords": [
+        ["neurodegenerative disease", "the molecular basis of neurodegenerative disease", "bio"],
+        ["Parkinson's disease genetics", "may be linked to Parkinson's disease susceptibility", "bio"],
+        ["science education", "I work to improve science education", "bio"],
+        ["mentored undergraduate research", "mentored research experiences for trainees at all levels", "bio"],
+        ["active learning", "student-centered, active-learning teaching methods", "bio"],
+        ["inclusive teaching", "improving equity, inclusivity, and effectiveness in their teaching and mentoring practices", "bio"]
+      ]
+    },
+    "Deboleena Roy": {
+      "research_areas": ["Feminist Science Studies", "Cellular & Molecular Neuroscience", "Neuroendocrinology"],
+      "statement": ["she has dedicated her career to creating new conversations between feminism, philosophy of science, reproductive justice, molecular biology, and neuroscience.", "bio"],
+      "keywords": [
+        ["feminist science and technology studies", "Feminist Science and Technology Studies", "bio"],
+        ["feminist theory", "Feminist Theory", "bio"],
+        ["molecular biology", "Molecular Biology", "bio"],
+        ["postcolonial studies", "Postcolonial Studies", "bio"],
+        ["reproductive justice", "Reproductive Justice Movements", "bio"],
+        ["philosophy of science", "feminism, philosophy of science", "bio"],
+        ["reproductive neuroendocrinology", "reproductive neuroendocrinology and molecular biology", "bio"],
+        ["neuroethics and gender", "Neuroethics, Gender, and the Response to Difference", "bio"]
+      ],
+      "secondary_appointments": [
+        ["She is Professor of Neuroscience and Behavioral Biology (NBB) and Women's, Gender, and Sexuality Studies (WGSS) at Emory.", "bio"],
+        ["She also serves as Associate Faculty in the Neuroscience Program, Graduate Division of Biological and Biomedical Sciences at Emory.", "bio"]
+      ]
+    },
+    "Andrea (Roeser) Slawiak": {
+      "research_areas": ["Neuroethology & Animal Communication", "Neuroscience Education"],
+      "statement": ["Dr. Slawiak investigated the neural mechanisms underlying song learning in zebra finches and communication in parrots.", "bio"],
+      "keywords": [
+        ["birdsong learning", "song learning in zebra finches", "bio"],
+        ["vocal communication", "communication in parrots", "bio"],
+        ["dopamine", "dynamic dopamine tuning in the striatum", "bio"],
+        ["striatum", "dopamine tuning in the striatum", "bio"],
+        ["multisensory integration", "weakly electric fish and their capacity for multisensory integration", "bio"],
+        ["music and the brain", "The Musical Brain", "bio"],
+        ["science outreach", "a prolific outreach program", "bio"]
+      ]
+    },
+    "Bob Wyttenbach": {
+      "research_areas": ["Neuroethology & Animal Communication", "Neuroscience Education"],
+      "statement": ["continue his research on insect hearing and to develop teaching materials with support from the NSF.", "bio"],
+      "keywords": [
+        ["insect hearing", "his research on insect hearing", "bio"],
+        ["neurophysiology", "Crawdad (neurophysiology lab manual)", "bio"],
+        ["perception and cognition", "PsyCog (experiments in perception and cognition)", "bio"],
+        ["evolutionary game theory", "GameBug (evolutionary game theory tutorial)", "bio"],
+        ["neuroscience teaching materials", "faculty neurophysiology teaching workshops", "bio"],
+        ["neuroethology", "Neuroethology Seminar", "bio"],
+        ["music and the brain", "The Musical Brain", "bio"]
+      ]
+    }
+  }
+}

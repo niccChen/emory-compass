@@ -1,8 +1,8 @@
-"""Convert backend/data/cs_faculty.json into faculty records in the seed catalog.
+"""Convert backend/data/<dept>_faculty.json into faculty records in the seed catalog.
 
 Usage:
-    PYTHONPATH=backend .venv/bin/python scripts/build_cs_faculty.py   # refresh cs_faculty.json first
-    PYTHONPATH=backend .venv/bin/python scripts/ingest_cs_faculty.py [--dry-run]
+    PYTHONPATH=backend .venv/bin/python scripts/build_faculty.py --department nbb   # refresh the JSON first
+    PYTHONPATH=backend .venv/bin/python scripts/ingest_faculty.py --department nbb [--dry-run]
 
 Each record cites one page: the page its research statement came from (or, without a
 statement, the page most of its keywords came from). Only text from that page goes into
@@ -20,18 +20,19 @@ from app.models import OpportunityRecord
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "backend/data/seed_catalog.json"
-FACULTY_PATH = ROOT / "backend/data/cs_faculty.json"
-DEPARTMENT = "Computer Science"
 NOT_RECRUITING_NOTE = "Research profile; availability of student positions is not confirmed."
 SOURCE_NAMES = {
     "https://computerscience.emory.edu/people/index.html": "Emory Computer Science Faculty Directory",
     "https://college.emory.edu/stories/new-faculty-2025/": "Emory College New Faculty 2025",
+    "https://nbb.emory.edu/people/index.html": "Emory NBB Faculty & Staff",
 }
 
 
 def source_name(faculty: dict, url: str) -> str:
     if url in SOURCE_NAMES:
         return SOURCE_NAMES[url]
+    if url == faculty["profile_url"]:
+        return f"{faculty['department']} faculty biography"
     if faculty["lab_url"] and url.startswith(faculty["lab_url"]) and faculty["lab_name"]:
         return faculty["lab_name"]
     return f"{faculty['name']} research website"
@@ -43,13 +44,17 @@ def to_record(faculty: dict) -> dict:
     statement = faculty["research_statement"]
     cited_url = statement["source_url"] if statement else Counter(k["source_url"] for k in faculty["keywords"]).most_common(1)[0][0]
     passages = list(dict.fromkeys(item["text"] for item in evidence if item["source_url"] == cited_url))
-    if cited_url == faculty["directory_url"]:
+    # Directory and bio text were parsed from these pages, so they may be cited alongside the statement.
+    if cited_url in {faculty["directory_url"], faculty.get("profile_url")}:
         passages += [p for p in faculty["directory_passages"] if p not in passages]
+    if faculty.get("courses") and cited_url == faculty.get("profile_url"):
+        passages.append("Courses taught: " + "; ".join(faculty["courses"]))
     keywords = [k["keyword"] for k in faculty["keywords"]]
     summary = " ".join(filter(None, [
         f"{faculty['title']}." if faculty["title"] else "",
         f"Research interests: {', '.join(keywords)}." if keywords else "",
-        *(f"Note from {source_name(faculty, n['source_url'])}: {n['text']}." for n in faculty["status_notes"]),
+        *(f"Note from {source_name(faculty, n['source_url'])}: {n['text']}" + ("" if n["text"].endswith(".") else ".")
+          for n in faculty["status_notes"]),
         NOT_RECRUITING_NOTE,
     ]))
     record = {
@@ -67,7 +72,7 @@ def to_record(faculty: dict) -> dict:
         "source_name": source_name(faculty, cited_url),
         "source_url": cited_url,
         "source_excerpt": statement["text"] if statement else "; ".join(passages[:3]),
-        "contact_url": faculty["directory_url"],
+        "contact_url": faculty.get("profile_url") or faculty["directory_url"],
         "registration_url": None,
         "lab_url": faculty["lab_url"],
         "personal_url": faculty["personal_url"],
@@ -78,24 +83,31 @@ def to_record(faculty: dict) -> dict:
     return record
 
 
-def merge(catalog: list[dict], new_records: list[dict]) -> list[dict]:
-    """Replace this department's faculty records and keep every other record."""
-    others = [r for r in catalog if not (r["record_type"] == "faculty" and r.get("department") == DEPARTMENT)]
-    return sorted(new_records, key=lambda r: r["id"]) + others
+def merge(catalog: list[dict], new_records: list[dict], department: str) -> list[dict]:
+    """Replace this department's faculty records (matched by department or id) and keep every other record."""
+    new_ids = {r["id"] for r in new_records}
+    others = [r for r in catalog if r["id"] not in new_ids
+              and not (r["record_type"] == "faculty" and r.get("department") == department)]
+    faculty = [r for r in catalog if r["record_type"] == "faculty" and r["id"] not in new_ids
+               and r.get("department") != department]
+    rest = [r for r in others if r["record_type"] != "faculty"]
+    return sorted(faculty + new_records, key=lambda r: r["id"]) + rest
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--department", required=True, help="Department key, e.g. cs or nbb.")
     parser.add_argument("--dry-run", action="store_true", help="Print records instead of writing the catalog.")
     args = parser.parse_args()
-    records = [to_record(f) for f in json.loads(FACULTY_PATH.read_text(encoding="utf-8"))]
+    faculty = json.loads((ROOT / f"backend/data/{args.department}_faculty.json").read_text(encoding="utf-8"))
+    records = [to_record(f) for f in faculty]
     if args.dry_run:
         print(json.dumps(records, indent=2, ensure_ascii=False))
         return
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-    merged = merge(catalog, records)
+    merged = merge(catalog, records, faculty[0]["department"])
     CATALOG_PATH.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Wrote {len(records)} CS faculty records; catalog now has {len(merged)} records.")
+    print(f"Wrote {len(records)} {faculty[0]['department']} faculty records; catalog now has {len(merged)} records.")
 
 
 if __name__ == "__main__":

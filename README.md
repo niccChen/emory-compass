@@ -93,14 +93,14 @@ Catalog lifecycle uses `America/New_York`. Events are active until their timezon
 
 Catalog data is collected offline; the agent only searches the stored catalog and never fetches websites at query time. [SOURCE_REGISTRY.csv](docs/SOURCE_REGISTRY.csv) is the maintainers' list of official entry points, re-check intervals and caveats.
 
-CS faculty (all 31 core faculty in the official directory) are built in two steps:
+Faculty are built per department (`cs`: all 31 core CS faculty; `nbb`: the 9 active faculty with primary NBB appointments) in two steps:
 
 ```bash
-PYTHONPATH=backend .venv/bin/python scripts/build_cs_faculty.py   # directory + curation -> backend/data/cs_faculty.json
-PYTHONPATH=backend .venv/bin/python scripts/ingest_cs_faculty.py  # cs_faculty.json -> seed_catalog.json
+PYTHONPATH=backend .venv/bin/python scripts/build_faculty.py --department nbb   # directory + curation -> backend/data/nbb_faculty.json
+PYTHONPATH=backend .venv/bin/python scripts/ingest_faculty.py --department nbb  # nbb_faculty.json -> seed_catalog.json
 ```
 
-Hand-curated links, research areas and keywords live in `backend/data/curation/cs_faculty_curation.json`. Each keyword carries a verbatim quote and source URL; the build re-checks every quote against the live page and fails if one is missing. Lab links are standalone lab sites only; otherwise the personal homepage is used. Faculty-written notes about students or leave are stored separately and are not presented as recruiting status. Rebuild assets after ingesting.
+Hand-curated links, research areas and keywords live in `backend/data/curation/<dept>_faculty_curation.json`; each department has its own research-area vocabulary. Each keyword carries a verbatim quote and source URL; the build re-checks every quote against the live page and fails if one is missing. Lab links are standalone lab sites only; otherwise the personal homepage is used. Faculty-written notes about students or leave are stored separately and are not presented as recruiting status. Rebuild assets after ingesting.
 
 ## Documentation
 

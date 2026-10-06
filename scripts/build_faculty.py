@@ -1,19 +1,22 @@
-"""Build backend/data/cs_faculty.json from the CS directory plus hand-curated research data.
+"""Build backend/data/<dept>_faculty.json from a department directory plus hand-curated research data.
 
 Usage:
-    PYTHONPATH=backend .venv/bin/python scripts/build_cs_faculty.py
+    PYTHONPATH=backend .venv/bin/python scripts/build_faculty.py --department cs
+    PYTHONPATH=backend .venv/bin/python scripts/build_faculty.py --department nbb
 
-Identity, rank, office and directory bio come from the official CS directory. Links,
-research areas, keywords and notes come from backend/data/curation/cs_faculty_curation.json.
+Identity, rank, office and official bio text come from the department's faculty directory.
+Links, research areas, keywords and notes come from backend/data/curation/<dept>_faculty_curation.json.
 Every evidence quote is checked against its live source page; the build fails if any quote
 is missing, so a changed page surfaces as an error instead of an unsupported keyword.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 from functools import lru_cache
 from pathlib import Path
@@ -22,10 +25,7 @@ from bs4 import BeautifulSoup
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CURATION_PATH = ROOT / "backend/data/curation/cs_faculty_curation.json"
-OUTPUT_PATH = ROOT / "backend/data/cs_faculty.json"
-DIRECTORY_URL = "https://computerscience.emory.edu/people/index.html"
-DEPARTMENT = "Computer Science"
+DATA_DIR = ROOT / "backend/data"
 USER_AGENT = "Mozilla/5.0 (EmoryCompass catalog ingestion)"
 
 RANKS = ["Assistant Teaching Professor", "Associate Teaching Professor", "Teaching Professor",
@@ -33,12 +33,18 @@ RANKS = ["Assistant Teaching Professor", "Associate Teaching Professor", "Teachi
 ADMIN_ROLES = {
     r"Director of Undergraduate Research": "Director of Undergraduate Research (DUR)",
     r"Director Of Undergraduate Studies": "Director of Undergraduate Studies (DUS)",
+    r"Director of Undergraduate Studies": "Director of Undergraduate Studies (DUS)",
     r"Director of Graduate Studies CS MS": "Director of Graduate Studies, CS MS",
     r"Director of Graduate Studies, PhD Program": "Director of Graduate Studies, PhD Program",
+    r"Director of Neuroethics": "Director of Neuroethics",
+    r"Program Director": "Program Director",
     r"Department Chair": "Department Chair",
+    r"Senior Associate Dean": "Senior Associate Dean, Emory College",
     r"Winship Research Professor": "Winship Research Professor",
 }
-SKIP_SECTIONS = {"education", "recent publications", "publications", "office hours", "portfolio"}
+SKIP_SECTIONS = {"education", "recent publications", "publications", "sample publications", "office hours",
+                 "portfolio", "teaching", "contact information", "service"}
+COURSE_CODE = re.compile(r"^[A-Z]{2,4} \d{3}")
 LINK_LABELS = re.compile(r"^(google scholar( profile)?|personal website|publications|github|lab/group website)$", re.I)
 
 
@@ -56,6 +62,7 @@ def normalize(text: str) -> str:
     return re.sub(r"([(\[])\s+", r"\1", text).lower()
 
 
+@lru_cache(maxsize=None)
 def fetch(url: str) -> str:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     return urllib.request.urlopen(request, timeout=30).read().decode("utf-8", "ignore")
@@ -71,8 +78,37 @@ def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", ascii_name.lower()).strip("-")
 
 
-def parse_directory(html: str) -> list[dict]:
-    soup = BeautifulSoup(html, "html.parser")
+def section_lines(heading) -> list[str]:
+    """Lines between a heading and the next one; courses may be <li>s, <br>-separated, or bare text."""
+    lines = []
+    for sibling in heading.next_siblings:
+        if getattr(sibling, "name", None) in {"h2", "h4"}:
+            break
+        text = sibling.get_text("\n") if hasattr(sibling, "get_text") else str(sibling)
+        lines += [clean(line) for line in text.split("\n") if clean(line)]
+    return lines
+
+
+def sectioned_text(container) -> tuple[list[str], list[str]]:
+    """Split a bio into research passages and taught courses, skipping education/contact sections."""
+    for nav in container.select("nav, .breadcrumb"):
+        nav.decompose()
+    passages, courses, section = [], [], ""
+    for el in container.find_all(["h2", "h4", "p", "li"]):
+        text = clean(el.get_text(" "))
+        if el.name in {"h2", "h4"}:
+            section = text.lower().rstrip(":")
+            if section == "teaching":
+                courses += [line for line in section_lines(el) if COURSE_CODE.match(line)]
+        elif (text and section not in SKIP_SECTIONS and not LINK_LABELS.match(text)
+              and len(text) >= 15 and text not in passages):
+            passages.append(text)
+    return passages, courses
+
+
+def parse_cs_directory(directory_url: str) -> list[dict]:
+    """CS lists core faculty on one page; each bio lives in a modal on that page."""
+    soup = BeautifulSoup(fetch(directory_url), "html.parser")
     people = []
     for card in soup.select("div.card-contact"):
         if "core" not in json.loads(card.get("data-tags", "[]")):
@@ -89,36 +125,70 @@ def parse_directory(html: str) -> list[dict]:
             if box is not None:
                 areas = clean(" ".join(p.get_text(" ") for p in box.find_all(["p", "li"])))
                 box.extract()
-            section = ""
-            for el in body.find_all(["h4", "p", "li"]):
-                text = clean(el.get_text(" "))
-                if el.name == "h4":
-                    section = text.lower().rstrip(":")
-                elif (text and section not in SKIP_SECTIONS and not LINK_LABELS.match(text)
-                      and len(text) >= 15 and text not in passages):
-                    passages.append(text)
+            passages, _ = sectioned_text(body)
         people.append({
             "name": clean(card.select_one("h5").get_text()),
             "role": clean(card.select_one("h6").get_text()) if card.select_one("h6") else "",
             "office": clean(office.get_text()) if office else None,
             "email": clean(email.get_text()) if email else None,
             "scholar_url": scholar,
+            "profile_url": None,
             "directory_areas": areas,
             "directory_passages": passages,
+            "courses": [],
         })
     return people
 
 
-class EvidenceError(Exception):
-    pass
+def parse_nbb_directory(directory_url: str) -> list[dict]:
+    """NBB lists primary-appointment faculty on one page and links each to a separate bio page."""
+    soup = BeautifulSoup(fetch(directory_url), "html.parser")
+    people = []
+    for card in soup.select("div.card-contact"):
+        role = clean(card.select_one("h6").get_text()) if card.select_one("h6") else ""
+        if "faculty" not in json.loads(card.get("data-tags", "[]")) or "Retired" in role:
+            continue
+        link = card.select_one(".card__titles a")
+        office = card.select_one(".contact__office")
+        email = card.select_one(".contact__email a")
+        profile_url = urllib.parse.urljoin(directory_url, link["href"])
+        bio = BeautifulSoup(fetch(profile_url), "html.parser")
+        main = bio.select_one("main") or bio.body
+        passages, courses = sectioned_text(main)
+        scholar = next((a["href"] for a in main.find_all("a", href=True) if "scholar.google" in a["href"]), None)
+        people.append({
+            "name": clean(card.select_one("h5").get_text()),
+            "role": role.replace(" | ", ", "),
+            "office": clean(office.get_text()) if office else None,
+            "email": clean(email.get_text()) if email else None,
+            "scholar_url": scholar,
+            "profile_url": profile_url,
+            "directory_areas": "",
+            "directory_passages": passages,
+            "courses": courses,
+        })
+    return people
 
 
-def make_resolver(curation: dict, person: dict, rendered: set[str], errors: list[str]):
-    sources = {**curation["shared_sources"], **person.get("sources", {})}
+DEPARTMENTS = {
+    "cs": {
+        "name": "Computer Science",
+        "directory_url": "https://computerscience.emory.edu/people/index.html",
+        "parser": parse_cs_directory,
+    },
+    "nbb": {
+        "name": "Neuroscience and Behavioral Biology",
+        "directory_url": "https://nbb.emory.edu/people/index.html",
+        "parser": parse_nbb_directory,
+    },
+}
 
+
+def make_resolver(sources: dict, rendered: set[str], errors: list[str]):
     def resolve(text: str, key: str, label: str) -> dict:
         if key not in sources:
-            raise EvidenceError(f"unknown source key {key!r}")
+            errors.append(f"{label}: unknown source key {key!r}")
+            return {"text": text, "source_url": None, "check": "unknown source"}
         url = sources[key]
         if url in rendered:
             status = "manual"
@@ -134,25 +204,29 @@ def make_resolver(curation: dict, person: dict, rendered: set[str], errors: list
     return resolve
 
 
-def build_person(directory: dict, curation: dict, entry: dict, rendered: set[str], errors: list[str]) -> dict:
+def build_person(dept: dict, directory: dict, curation: dict, entry: dict, errors: list[str]) -> dict:
     name, role = directory["name"], directory["role"]
-    resolve = make_resolver(curation, entry, rendered, errors)
-    vocabulary = set(curation["research_area_vocabulary"])
-    unknown = [a for a in entry["research_areas"] if a not in vocabulary]
+    sources = {**curation["shared_sources"], **entry.get("sources", {})}
+    if directory["profile_url"]:
+        sources.setdefault("bio", directory["profile_url"])
+    resolve = make_resolver(sources, set(curation["rendered_sources"]), errors)
+    unknown = [a for a in entry["research_areas"] if a not in curation["research_area_vocabulary"]]
     if unknown:
         errors.append(f"{name}: research areas not in vocabulary: {unknown}")
     statement = entry.get("statement")
     return {
         "id": f"faculty-{slug(name)}",
         "name": name,
-        "department": DEPARTMENT,
+        "department": dept["name"],
         "title": role,
-        "rank": next((r for r in RANKS if role.startswith(r)), None),
+        "rank": next((r for segment in re.split(r"[;,]", role) for r in RANKS
+                      if segment.strip().startswith(r)), None),
         "appointment_type": "teaching" if "Teaching" in role else "tenure_track",
-        "admin_roles": [v for k, v in ADMIN_ROLES.items() if k in role],
+        "admin_roles": list(dict.fromkeys(v for k, v in ADMIN_ROLES.items() if k in role)),
         "office": directory["office"],
         "email": directory["email"],
-        "directory_url": DIRECTORY_URL,
+        "directory_url": dept["directory_url"],
+        "profile_url": directory["profile_url"],
         "lab_name": entry.get("lab_name"),
         "lab_url": entry.get("lab_url"),
         "personal_url": entry.get("personal_url"),
@@ -165,31 +239,36 @@ def build_person(directory: dict, curation: dict, entry: dict, rendered: set[str
         "secondary_appointments": [resolve(t, k, f"{name} appointment") for t, k in entry.get("secondary_appointments", [])],
         "student_notes": [resolve(t, k, f"{name} student note") for t, k in entry.get("student_notes", [])],
         "status_notes": [resolve(t, k, f"{name} status note") for t, k in entry.get("status_notes", [])],
+        "courses": directory["courses"],
         "directory_passages": directory["directory_passages"],
         "last_verified_at": curation["verified_on"],
     }
 
 
 def main() -> None:
-    curation = json.loads(CURATION_PATH.read_text(encoding="utf-8"))
-    directory = parse_directory(fetch(DIRECTORY_URL))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--department", required=True, choices=sorted(DEPARTMENTS))
+    args = parser.parse_args()
+    dept = DEPARTMENTS[args.department]
+    curation_path = DATA_DIR / f"curation/{args.department}_faculty_curation.json"
+    output_path = DATA_DIR / f"{args.department}_faculty.json"
+    curation = json.loads(curation_path.read_text(encoding="utf-8"))
+    directory = dept["parser"](dept["directory_url"])
     curated = curation["faculty"]
     names = {p["name"] for p in directory}
-    missing = sorted(names - curated.keys())
-    extra = sorted(curated.keys() - names)
+    missing, extra = sorted(names - curated.keys()), sorted(curated.keys() - names)
     if missing or extra:
         sys.exit(f"Directory and curation disagree. Not curated: {missing}. No longer listed: {extra}.")
-    rendered = set(curation["rendered_sources"])
     errors: list[str] = []
-    faculty = sorted((build_person(p, curation, curated[p["name"]], rendered, errors) for p in directory),
+    faculty = sorted((build_person(dept, p, curation, curated[p["name"]], errors) for p in directory),
                      key=lambda f: f["id"])
     if errors:
         print("\n".join(errors), file=sys.stderr)
         sys.exit(f"{len(errors)} evidence checks failed; fix the curation file and re-run.")
     manual = sum(item["check"] == "manual" for f in faculty
                  for item in [f["research_statement"] or {}, *f["keywords"], *f["student_notes"]] if item)
-    OUTPUT_PATH.write_text(json.dumps(faculty, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Wrote {len(faculty)} faculty to {OUTPUT_PATH.relative_to(ROOT)} "
+    output_path.write_text(json.dumps(faculty, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Wrote {len(faculty)} faculty to {output_path.relative_to(ROOT)} "
           f"({sum(len(f['keywords']) for f in faculty)} keywords; {manual} quotes from JS pages need manual checks).")
 
 
