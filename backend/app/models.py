@@ -36,6 +36,8 @@ class OpportunityRecord(BaseModel):
     source_excerpt: str
     contact_url: HttpUrl | None = None
     registration_url: HttpUrl | None = None
+    lab_url: HttpUrl | None = None
+    personal_url: HttpUrl | None = None
     last_verified_at: date
     source_passages: list[str] = Field(default_factory=list)
 

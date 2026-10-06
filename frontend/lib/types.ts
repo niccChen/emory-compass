@@ -18,6 +18,8 @@ export type OpportunityRecord = {
   source_excerpt: string;
   contact_url: string | null;
   registration_url: string | null;
+  lab_url?: string | null;
+  personal_url?: string | null;
   last_verified_at: string;
   lifecycle_status: LifecycleStatus;
   source_passages?: string[];

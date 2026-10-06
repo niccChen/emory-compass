@@ -37,7 +37,9 @@ export function OpportunityCard({ record }: { record: OpportunityRecord }) {
       </details>
       <div className="card-actions">
         <button onClick={() => saveRecord(record)}><BookmarkPlus size={16} />Save to My Plan</button>
-        <a href={record.source_url} target="_blank" rel="noreferrer">Official source<ExternalLink size={15} /></a>
+        {record.lab_url && <a href={record.lab_url} target="_blank" rel="noreferrer">Lab website<ExternalLink size={15} /></a>}
+        {record.personal_url && <a href={record.personal_url} target="_blank" rel="noreferrer">Personal website<ExternalLink size={15} /></a>}
+        {!record.lab_url && !record.personal_url && <a href={record.source_url} target="_blank" rel="noreferrer">Official source<ExternalLink size={15} /></a>}
       </div>
     </article>
   );
