@@ -1,0 +1,457 @@
+{
+  "_about": "Hand-curated research data for faculty with primary appointments in Emory Chemistry (cards tagged Faculty; emeritus, staff and associated faculty excluded). Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department chemistry checks each against the live page. 'dir' = the Chemistry people page, whose modals give each person's tagline and official keyword line; group websites add specifics. Research areas follow the department's division tags. scholarblogs.emory.edu pages block scripts, so quotes from them are listed in rendered_sources and were checked in a browser.",
+  "verified_on": "2026-10-06",
+  "research_area_vocabulary": [
+    "Organic Chemistry",
+    "Biomolecular Chemistry",
+    "Inorganic Chemistry",
+    "Physical Chemistry (Theoretical)",
+    "Physical Chemistry (Experimental)",
+    "Chemistry Education"
+  ],
+  "shared_sources": {
+    "dir": "https://chemistry.emory.edu/people/index.html"
+  },
+  "rendered_sources": [
+    "https://scholarblogs.emory.edu/kindtgroup/",
+    "https://scholarblogs.emory.edu/liebeskindlab/"
+  ],
+  "faculty": {
+    "Laura Ackerman-Biegasiewicz": {
+      "sources": {"research": "https://labz.emorychem.science/research/"},
+      "lab_name": "LABz @ Emory",
+      "lab_url": "https://labz.emorychem.science/",
+      "research_areas": ["Organic Chemistry", "Inorganic Chemistry"],
+      "statement": ["Our lab develops \"Informed High-Throughput Experimentation\" (I-HTE) for the discovery and development of sustainable catalysis.", "research"],
+      "keywords": [
+        ["reaction discovery technology", "reaction discovery technology", "dir"],
+        ["sustainable catalysis", "sustainable catalysis, high-throughput experimentation", "dir"],
+        ["high-throughput experimentation", "high-throughput experimentation, synergistic catalysis", "dir"],
+        ["synergistic catalysis", "synergistic catalysis", "dir"],
+        ["earth-abundant catalysts", "selecting earth-abundant catalysts", "research"]
+      ]
+    },
+    "Kyle F. Biegasiewicz": {
+      "sources": {"research": "https://kfb.emorychem.science/research/"},
+      "lab_name": "Biegasiewicz Group",
+      "lab_url": "https://kfb.emorychem.science/",
+      "research_areas": ["Organic Chemistry", "Biomolecular Chemistry"],
+      "statement": ["We then ask if we can capitalize on synthetic processes in biology to develop a biocatalyst platform to provide a selective, sustainable, and general solution to the challenge.", "research"],
+      "keywords": [
+        ["biocatalysis", "biocatalysis, chemoenzymatic reaction discovery", "dir"],
+        ["chemoenzymatic reaction discovery", "chemoenzymatic reaction discovery", "dir"],
+        ["chemical biology", "chemoenzymatic reaction discovery, chemical biology", "dir"],
+        ["selective chemical synthesis", "Selective chemical synthesis is central to our problem choice", "research"]
+      ]
+    },
+    "Simon Blakey": {
+      "sources": {"research": "https://www.blakeylab.org/research"},
+      "lab_name": "Blakey Lab",
+      "lab_url": "https://www.blakeylab.org/",
+      "research_areas": ["Organic Chemistry"],
+      "statement": ["inventing reactions and revolutionizing synthetic strategy", "dir"],
+      "keywords": [
+        ["organic synthesis", "organic synthesis, catalysis, organometallic", "dir"],
+        ["catalysis", "organic synthesis, catalysis", "dir"],
+        ["organometallic chemistry", "catalysis, organometallic, reaction development", "dir"],
+        ["reaction development", "organometallic, reaction development", "dir"],
+        ["plant alkaloids", "plant alkaloids from Madagascar", "research"],
+        ["drug-resistant malaria", "the treatment of drug-resistant malaria", "research"],
+        ["cancer chemotherapy", "impact cancer chemotherapy", "research"]
+      ]
+    },
+    "Antonio Brathwaite": {
+      "research_areas": ["Chemistry Education", "Physical Chemistry (Experimental)"],
+      "statement": ["committed to student engagement and success", "dir"],
+      "keywords": [
+        ["advising", "advising, spectroscopy, mentoring", "dir"],
+        ["spectroscopy", "advising, spectroscopy", "dir"],
+        ["mentoring", "spectroscopy, mentoring, undergraduate research", "dir"],
+        ["undergraduate research", "mentoring, undergraduate research", "dir"]
+      ]
+    },
+    "Daniela Buccella": {
+      "sources": {"research": "https://buccella.emorychem.science/research/"},
+      "lab_name": "Buccella Research Group",
+      "lab_url": "https://buccella.emorychem.science/",
+      "research_areas": ["Biomolecular Chemistry", "Inorganic Chemistry"],
+      "statement": ["Research in the Buccella laboratory focuses on the development and application of novel molecular tools and imaging strategies for the study of metal ions and metalloenzymes in vitro and in vivo", "research"],
+      "keywords": [
+        ["bioinorganic chemistry", "bioinorganic chemistry, chemical biology", "dir"],
+        ["chemical biology", "bioinorganic chemistry, chemical biology, molecular imaging", "dir"],
+        ["molecular imaging", "chemical biology, molecular imaging", "dir"],
+        ["metal homeostasis", "the mechanisms that regulate metal homeostasis at the cellular level", "research"],
+        ["metalloenzymes", "the study of metal ions and metalloenzymes", "research"]
+      ]
+    },
+    "Vincent Conticello": {
+      "sources": {"lab": "https://conticello.emorychem.science/"},
+      "lab_name": "Conticello Lab",
+      "lab_url": "https://conticello.emorychem.science/",
+      "research_areas": ["Biomolecular Chemistry"],
+      "statement": ["we design synthetic helical peptide filaments inspired by naturally occurring filamentous protein assemblies.", "lab"],
+      "keywords": [
+        ["self-assembly", "self-assembly, peptides, proteins", "dir"],
+        ["peptides", "self-assembly, peptides", "dir"],
+        ["proteins", "peptides, proteins, nanomaterials", "dir"],
+        ["nanomaterials", "proteins, nanomaterials, Cryo-EM", "dir"],
+        ["cryo-EM", "nanomaterials, Cryo-EM", "dir"],
+        ["peptide filaments", "synthetic helical peptide filaments", "lab"]
+      ]
+    },
+    "Mingji Dai": {
+      "sources": {"lab": "https://dai.emorychem.science/"},
+      "lab_name": "Dai Research Group",
+      "lab_url": "https://dai.emorychem.science/",
+      "research_areas": ["Organic Chemistry"],
+      "statement": ["Our research program centers on organic synthesis (natural product total synthesis, synthetic methodology and catalysis) and expands into drug discovery and chemical biology.", "lab"],
+      "keywords": [
+        ["total synthesis", "total synthesis, synthetic methodology", "dir"],
+        ["synthetic methodology", "total synthesis, synthetic methodology, drug discovery", "dir"],
+        ["drug discovery", "synthetic methodology, drug discovery, catalysis", "dir"],
+        ["catalysis", "drug discovery, catalysis, chemical biology", "dir"],
+        ["chemical biology", "catalysis, chemical biology", "dir"],
+        ["natural products", "natural product total synthesis", "lab"]
+      ]
+    },
+    "Huw M.L. Davies": {
+      "sources": {"lab": "https://www.daviesresearchgroup.com/"},
+      "lab_name": "Davies Research Group",
+      "lab_url": "https://www.daviesresearchgroup.com/",
+      "research_areas": ["Organic Chemistry"],
+      "statement": ["we aim to make organic molecules faster, cleaner, cheaper", "dir"],
+      "keywords": [
+        ["C-H functionalization", "C-H functionalization, asymmetric catalysis", "dir"],
+        ["asymmetric catalysis", "asymmetric catalysis, drug discovery", "dir"],
+        ["drug discovery", "asymmetric catalysis, drug discovery", "dir"],
+        ["asymmetric synthesis", "an established knowledge of asymmetric synthesis and catalysis", "lab"]
+      ]
+    },
+    "Katherine M. Davis": {
+      "sources": {"lab": "https://davis.emorychem.science/"},
+      "lab_name": "Davis Lab",
+      "lab_url": "https://davis.emorychem.science/",
+      "research_areas": ["Physical Chemistry (Experimental)", "Biomolecular Chemistry"],
+      "statement": ["Our lab focuses on the development and application of time-resolved physical methods to elucidate the mechanisms of metal-containing enzymes important for human health and medicine.", "lab"],
+      "keywords": [
+        ["metalloenzyme dynamics", "metalloenzyme dynamics, biophysical methods", "dir"],
+        ["biophysical methods", "biophysical methods, structural biology", "dir"],
+        ["structural biology", "structural biology, x-ray spectroscopy", "dir"],
+        ["x-ray spectroscopy", "x-ray spectroscopy", "dir"],
+        ["time-resolved methods", "time-resolved physical methods", "lab"]
+      ]
+    },
+    "Letian Dou": {
+      "sources": {"research": "https://letiandougroup.com/research/"},
+      "lab_name": "Letian Dou Group",
+      "lab_url": "https://letiandougroup.com/",
+      "research_areas": ["Organic Chemistry", "Physical Chemistry (Experimental)", "Inorganic Chemistry"],
+      "statement": ["Currently, we are using halide perovskites and organic semiconductors as the model system to develop new hybrid materials with unique functionality.", "research"],
+      "keywords": [
+        ["materials chemistry", "materials chemistry, energy and sustainability", "dir"],
+        ["energy and sustainability", "energy and sustainability, optoelectronics", "dir"],
+        ["optoelectronics", "optoelectronics, photonics", "dir"],
+        ["photonics", "optoelectronics, photonics", "dir"],
+        ["halide perovskites", "we are using halide perovskites and organic semiconductors", "research"],
+        ["organic semiconductors", "halide perovskites and organic semiconductors", "research"]
+      ]
+    },
+    "Christine M. Dunham": {
+      "sources": {"research": "https://dunham.emorychem.science/research/"},
+      "lab_name": "Dunham Lab",
+      "lab_url": "https://dunham.emorychem.science/",
+      "research_areas": ["Biomolecular Chemistry"],
+      "statement": ["deciphering mechanistic insights of novel pathways that promote antibiotic tolerance", "dir"],
+      "keywords": [
+        ["antibiotic tolerance", "novel pathways that promote antibiotic tolerance", "dir"],
+        ["macromolecular complex structure and function", "macromolecular complex structure/function", "dir"],
+        ["ribosome", "to identify ribosomal changes", "research"],
+        ["tRNA", "frameshift suppressor tRNAs", "research"],
+        ["mRNA frameshifting and miscoding", "establish frameshifting and miscoding event timings", "research"]
+      ]
+    },
+    "Francesco Evangelista": {
+      "sources": {"lab": "http://evangelistalab.org/"},
+      "lab_name": "Evangelista Lab",
+      "lab_url": "http://evangelistalab.org/",
+      "research_areas": ["Physical Chemistry (Theoretical)"],
+      "statement": ["Our focus is the development of new electronic structure methods to address chemical phenomena that are not well understood.", "lab"],
+      "keywords": [
+        ["electronic structure theory", "electronic structure theory, strongly correlated electrons", "dir"],
+        ["strongly correlated electrons", "strongly correlated electrons, excited states", "dir"],
+        ["excited states", "strongly correlated electrons, excited states", "dir"],
+        ["theoretical chemistry", "We are a research group in theoretical chemistry", "lab"]
+      ],
+      "student_notes": [["We are always interested in recruiting new talented graduate students", "lab"]]
+    },
+    "Andres Gonzalez Socorro": {
+      "research_areas": ["Chemistry Education", "Biomolecular Chemistry"],
+      "statement": ["helping students develop a passion for chemistry", "dir"],
+      "keywords": [
+        ["laboratory methods", "laboratory methods, curriculum design, mentoring", "dir"],
+        ["curriculum design", "laboratory methods, curriculum design", "dir"],
+        ["mentoring", "curriculum design, mentoring, structural biochemistry", "dir"],
+        ["structural biochemistry", "structural biochemistry", "dir"]
+      ]
+    },
+    "Michael C. Heaven": {
+      "sources": {"research": "https://heaven.emorychem.science/research/"},
+      "lab_name": "Heaven Lab",
+      "lab_url": "https://heaven.emorychem.science/",
+      "research_areas": ["Physical Chemistry (Experimental)"],
+      "statement": ["We are interested in the gas phase molecular spectroscopy of small metallic species, in order to understand unique cases of electronic structure.", "research"],
+      "keywords": [
+        ["chemical bonding", "chemical bonding, transient intermediates", "dir"],
+        ["transient intermediates", "transient intermediates, electronic structure", "dir"],
+        ["electronic structure", "transient intermediates, electronic structure", "dir"],
+        ["gas phase spectroscopy", "the gas phase molecular spectroscopy of small metallic species", "research"],
+        ["anion photoelectron spectroscopy", "anion photoelectron spectroscopy", "research"],
+        ["laser induced fluorescence", "and laser induced fluorescence", "research"]
+      ]
+    },
+    "Richard Himes": {
+      "research_areas": ["Chemistry Education", "Organic Chemistry"],
+      "statement": ["my favorite things: synthesizing molecules and new chemists", "dir"],
+      "keywords": [
+        ["problem solving", "problem solving, enthusiasm for learning", "dir"],
+        ["undergraduate research training", "undergrad research training", "dir"],
+        ["drug development", "undergrad research training, drug development", "dir"],
+        ["science entrepreneurship", "drug development, science entrepreneurship", "dir"]
+      ]
+    },
+    "James T. Kindt": {
+      "sources": {"lab": "https://scholarblogs.emory.edu/kindtgroup/"},
+      "lab_name": "Kindt Research Group",
+      "lab_url": "https://scholarblogs.emory.edu/kindtgroup/",
+      "research_areas": ["Physical Chemistry (Theoretical)"],
+      "statement": ["predicting how molecular structure determines super-molecular aggregation", "dir"],
+      "keywords": [
+        ["self-assembly", "self-assembly, surfactants", "dir"],
+        ["surfactants", "self-assembly, surfactants, molecular dynamics", "dir"],
+        ["molecular dynamics", "surfactants, molecular dynamics, nucleation", "dir"],
+        ["nucleation", "molecular dynamics, nucleation, lipids", "dir"],
+        ["lipids", "nucleation, lipids, proteins", "dir"],
+        ["computer simulation", "We use computer simulation and formal theory to study the fascinating phenomenon of molecular self-assembly", "lab"]
+      ],
+      "status_notes": [["The Kindt group is not currently taking students or postdoctoral fellows.", "lab"]]
+    },
+    "Lanny Liebeskind": {
+      "sources": {"lab": "https://scholarblogs.emory.edu/liebeskindlab/"},
+      "research_areas": ["Organic Chemistry"],
+      "statement": ["we make tools for molecular manipulation used in drug design", "dir"],
+      "keywords": [
+        ["molecular synthetic science", "molecular synthetic science, catalysis", "dir"],
+        ["catalysis", "molecular synthetic science, catalysis", "dir"],
+        ["drug design", "tools for molecular manipulation used in drug design", "dir"]
+      ],
+      "status_notes": [
+        ["while not retired, I have shut down my laboratory and moved on to other academic pursuits within Emory University.", "lab"],
+        ["I am no longer accepting undergraduate or graduate students or visiting scholars/postdoctoral associates", "lab"]
+      ]
+    },
+    "Dennis C. Liotta": {
+      "sources": {"projects": "https://www.liottaresearch.org/projects/"},
+      "lab_name": "Liotta Research Group",
+      "lab_url": "https://www.liottaresearch.org/",
+      "research_areas": ["Organic Chemistry"],
+      "statement": ["discovering new drugs to address unmet medical needs", "dir"],
+      "keywords": [
+        ["HIV/AIDS", "HIV/AIDS, medicinal", "dir"],
+        ["medicinal chemistry", "HIV/AIDS, medicinal, synthetic organic", "dir"],
+        ["synthetic organic chemistry", "medicinal, synthetic organic, catalysis", "dir"],
+        ["drug discovery", "catalysis, drug discovery", "dir"],
+        ["prodrugs", "synthesizing C20-oxime-based prodrugs for neurosteroids", "projects"],
+        ["neurosteroids", "prodrugs for neurosteroids", "projects"]
+      ]
+    },
+    "Fang Liu": {
+      "sources": {"research": "https://flgroup.emorychem.science/research/"},
+      "lab_name": "Liu Group",
+      "lab_url": "https://flgroup.emorychem.science/",
+      "research_areas": ["Physical Chemistry (Theoretical)"],
+      "statement": ["Fast and Accurate Quantum Chemistry Discovery in Realistic Environments Enabled by High Performance Computing", "research"],
+      "keywords": [
+        ["quantum chemistry", "quantum chemistry, solvent effects", "dir"],
+        ["solvent effects", "quantum chemistry, solvent effects, machine learning", "dir"],
+        ["machine learning", "solvent effects, machine learning, excited states", "dir"],
+        ["excited states", "machine learning, excited states", "dir"],
+        ["high performance computing", "Enabled by High Performance Computing", "research"],
+        ["computer-aided chemistry discovery", "Computer-aided chemistry discovery is a promising route", "research"]
+      ]
+    },
+    "David G. Lynn": {
+      "sources": {"research": "https://lynn.emorychem.science/research/"},
+      "lab_name": "Lynn Lab",
+      "lab_url": "https://lynn.emorychem.science/",
+      "research_areas": ["Biomolecular Chemistry"],
+      "statement": ["design and construction of dynamic chemical networks", "dir"],
+      "keywords": [
+        ["systems chemistry", "systems chemistry, synthetic biology", "dir"],
+        ["synthetic biology", "systems chemistry, synthetic biology, biophysical chemistry", "dir"],
+        ["biophysical chemistry", "synthetic biology, biophysical chemistry", "dir"],
+        ["plant microbiome", "The Plant Microbiome as an External Organ", "research"],
+        ["rhizosphere", "reaction-diffusion networks within the rhizosphere", "research"],
+        ["climate change", "their impact on climate change", "research"]
+      ]
+    },
+    "Frank McDonald": {
+      "lab_name": "Frank E. McDonald's Lab",
+      "lab_url": "https://scholarblogs.emory.edu/frankmcdonaldchemistry/",
+      "research_areas": ["Organic Chemistry"],
+      "statement": ["novel transformations enable unique strategies for chemical synthesis", "dir"],
+      "keywords": [
+        ["chemical synthesis", "chemical synthesis, catalysis", "dir"],
+        ["catalysis", "chemical synthesis, catalysis, natural products", "dir"],
+        ["natural products", "catalysis, natural products, medicinal chemistry", "dir"],
+        ["medicinal chemistry", "natural products, medicinal chemistry", "dir"]
+      ]
+    },
+    "Tracy McGill": {
+      "research_areas": ["Chemistry Education"],
+      "statement": ["designing chemistry education for the modern world", "dir"],
+      "keywords": [
+        ["chemistry education", "chemistry education, curriculum development", "dir"],
+        ["curriculum development", "chemistry education, curriculum development, pedagogical change", "dir"],
+        ["pedagogical change", "curriculum development, pedagogical change, mentoring", "dir"],
+        ["mentoring", "pedagogical change, mentoring", "dir"]
+      ]
+    },
+    "Doug Mulford": {
+      "research_areas": ["Chemistry Education"],
+      "statement": ["teaching with a pyrotechnic flair", "dir"],
+      "keywords": [
+        ["curriculum design", "curriculum design, pedagogical innovation", "dir"],
+        ["pedagogical innovation", "curriculum design, pedagogical innovation, demos", "dir"],
+        ["chemistry demonstrations", "pedagogical innovation, demos, outreach", "dir"],
+        ["outreach", "demos, outreach", "dir"]
+      ]
+    },
+    "Monika Raj": {
+      "sources": {"research": "https://raj.emorychem.science/research/"},
+      "lab_name": "Raj Group",
+      "lab_url": "https://raj.emorychem.science/",
+      "research_areas": ["Organic Chemistry", "Biomolecular Chemistry"],
+      "statement": ["we develop novel probes, biosensors, molecular imaging agents, and new chemoselective reactions for global profiling of undruggable proteome", "research"],
+      "keywords": [
+        ["peptide mimics", "peptide mimics, cyclic peptides", "dir"],
+        ["cyclic peptides", "peptide mimics, cyclic peptides, protein-protein interactions", "dir"],
+        ["protein-protein interactions", "cyclic peptides, protein-protein interactions", "dir"],
+        ["bioconjugation", "protein-protein interactions, bioconjugation", "dir"],
+        ["posttranslational modifications", "tagging posttranslational modifications", "dir"],
+        ["biosensors", "novel probes, biosensors, molecular imaging agents", "research"],
+        ["cancer diagnostics", "affordable diagnostic tools for early detection of cancer", "research"]
+      ]
+    },
+    "Raphael F. Ribeiro": {
+      "sources": {"research": "https://ribeiro.emorychem.science/research/"},
+      "lab_name": "Ribeiro Group",
+      "lab_url": "https://ribeiro.emorychem.science/",
+      "research_areas": ["Physical Chemistry (Theoretical)"],
+      "statement": ["The Ribeiro Group develops mathematical theories and computational methods to understand and control molecular processes in nano-, meso-, and quantum-material environments.", "research"],
+      "keywords": [
+        ["chemical theory", "chemical theory, nanoscience", "dir"],
+        ["nanoscience", "chemical theory, nanoscience, light", "dir"],
+        ["photochemistry", "light, photochemistry, reaction dynamics", "dir"],
+        ["reaction dynamics", "photochemistry, reaction dynamics", "dir"],
+        ["polaritonic chemistry", "Polaritonic chemistry and molecular energy flow", "research"],
+        ["light-matter coupling", "strong light-matter coupling", "research"],
+        ["charge transport", "chemical reactivity, charge transport", "research"]
+      ]
+    },
+    "Khalid Salaita": {
+      "sources": {"research": "https://www.salaitalab.com/research"},
+      "lab_name": "Salaita Lab",
+      "lab_url": "https://www.salaitalab.com/",
+      "research_areas": ["Biomolecular Chemistry"],
+      "statement": ["where materials chemistry and nanotechnology meet biology", "dir"],
+      "keywords": [
+        ["nanoscience", "nanoscience, chemical biology", "dir"],
+        ["chemical biology", "nanoscience, chemical biology, materials", "dir"],
+        ["materials", "chemical biology, materials, imaging", "dir"],
+        ["imaging", "materials, imaging, biophysical", "dir"],
+        ["mechanobiology", "Focus Area 1: Mechanobiology", "research"],
+        ["molecular tension fluorescence microscopy", "molecular tension fluorescence microscopy", "research"],
+        ["cell traction forces", "map cell traction forces", "research"],
+        ["DNA motors", "DNA Motors & Devices", "research"]
+      ]
+    },
+    "Julia Smith": {
+      "research_areas": ["Chemistry Education"],
+      "statement": ["Macromolecules in the lab: initiating learning, propagating scientists", "dir"],
+      "keywords": [
+        ["polymer chemistry", "polymer chemistry, laboratory methods", "dir"],
+        ["laboratory methods", "polymer chemistry, laboratory methods, curriculum design", "dir"],
+        ["curriculum design", "laboratory methods, curriculum design", "dir"]
+      ]
+    },
+    "Lili Wang": {
+      "sources": {"research": "https://wang.emorychem.science/research/"},
+      "lab_name": "Wang Group (Light into Quantum and Energy)",
+      "lab_url": "https://wang.emorychem.science/",
+      "research_areas": ["Physical Chemistry (Experimental)", "Inorganic Chemistry"],
+      "statement": ["we strive to manipulate the excited-state dynamics of functional materials for applications of renewable energy conversion, photocatalysis, and quantum information science.", "research"],
+      "keywords": [
+        ["functional materials", "functional materials, photophysics", "dir"],
+        ["photophysics", "functional materials, photophysics, ultrafast spectroscopy", "dir"],
+        ["ultrafast spectroscopy", "photophysics, ultrafast spectroscopy", "dir"],
+        ["renewable energy", "ultrafast spectroscopy, renewable energy", "dir"],
+        ["quantum information science", "renewable energy, quantum information science", "dir"],
+        ["photocatalysis", "renewable energy conversion, photocatalysis", "research"],
+        ["excited-state dynamics", "manipulate the excited-state dynamics of functional materials", "research"]
+      ]
+    },
+    "Yao Wang": {
+      "sources": {"research": "https://quantum.emorychem.science/research/"},
+      "lab_name": "Quantum Many-Body Theory Group",
+      "lab_url": "https://quantum.emorychem.science/",
+      "research_areas": ["Physical Chemistry (Theoretical)"],
+      "statement": ["The Wang group is dedicated to advancing our understanding of quantum many-body systems through sophisticated computational methodologies", "research"],
+      "keywords": [
+        ["quantum materials", "quantum materials, nonequilibrium dynamics", "dir"],
+        ["nonequilibrium dynamics", "quantum materials, nonequilibrium dynamics", "dir"],
+        ["pump-probe spectroscopy", "advanced and pump-probe spectroscopies", "dir"],
+        ["quantum simulation and computing", "quantum simulations and computing", "dir"],
+        ["quantum many-body algorithms", "quantum many-body algorithms", "dir"],
+        ["high-performance computing", "high-performance computing, quantum computing, and quantum simulations", "research"]
+      ]
+    },
+    "Matthew Weinschenk": {
+      "research_areas": ["Chemistry Education", "Organic Chemistry"],
+      "statement": ["the Bob Dylan of chemistry", "dir"],
+      "keywords": [
+        ["Chemistry Unbound", "Chemistry Unbound, organic chemistry", "dir"],
+        ["organic chemistry", "Chemistry Unbound, organic chemistry", "dir"]
+      ]
+    },
+    "Bill Wuest": {
+      "sources": {"lab": "https://wuest.emorychem.science/"},
+      "lab_name": "Wuest Lab",
+      "lab_url": "https://wuest.emorychem.science/",
+      "research_areas": ["Organic Chemistry", "Biomolecular Chemistry"],
+      "statement": ["We synthesize natural products with interesting antibacterial activity to identify their biological targets.", "lab"],
+      "keywords": [
+        ["total synthesis", "total synthesis, chemical biology", "dir"],
+        ["chemical biology", "total synthesis, chemical biology, antibiotic development", "dir"],
+        ["antibiotic development", "chemical biology, antibiotic development", "dir"],
+        ["natural products", "We synthesize natural products with interesting antibacterial activity", "lab"],
+        ["pathogenic bacteria", "pathogenic species such as Staphylococcus aureus", "lab"]
+      ]
+    },
+    "Feng Zhai": {
+      "sources": {"lab": "https://zhai.emorychem.science/"},
+      "lab_name": "Zhai Group",
+      "lab_url": "https://zhai.emorychem.science/",
+      "research_areas": ["Organic Chemistry", "Inorganic Chemistry"],
+      "statement": ["Our group focuses on new frontiers of transition-metal and main-group coordination chemistry to solve problems in sustainable catalysis.", "lab"],
+      "keywords": [
+        ["organometallic chemistry", "organometallic chemistry, catalysis", "dir"],
+        ["catalysis", "organometallic chemistry, catalysis, sustainability", "dir"],
+        ["reaction mechanisms", "passion into reaction mechanisms", "dir"],
+        ["reaction intermediates", "synthesis, reaction intermediates", "dir"],
+        ["coordination chemistry", "transition-metal and main-group coordination chemistry", "lab"],
+        ["earth-abundant elements", "earth-abundant d-block and p-block elements", "lab"],
+        ["small-molecule activation", "converting small gaseous molecules", "lab"]
+      ]
+    }
+  }
+}

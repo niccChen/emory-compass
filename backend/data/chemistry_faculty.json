@@ -1,0 +1,2230 @@
+[
+  {
+    "id": "faculty-andres-gonzalez-socorro",
+    "name": "Andres Gonzalez Socorro",
+    "department": "Chemistry",
+    "title": "Assistant Teaching Professor",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "Atwood 304",
+    "email": "andres.gonzalez.socorro@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education",
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "laboratory methods, curriculum design, mentoring, structural biochemistry",
+    "research_statement": {
+      "text": "helping students develop a passion for chemistry",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "laboratory methods",
+        "text": "laboratory methods, curriculum design, mentoring",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "curriculum design",
+        "text": "laboratory methods, curriculum design",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "mentoring",
+        "text": "curriculum design, mentoring, structural biochemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "structural biochemistry",
+        "text": "structural biochemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"helping students develop a passion for chemistry\"",
+      "laboratory methods, curriculum design, mentoring, structural biochemistry"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-antonio-brathwaite",
+    "name": "Antonio Brathwaite",
+    "department": "Chemistry",
+    "title": "Director of Undergraduate Research, Teaching Professor",
+    "rank": "Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Undergraduate Research"
+    ],
+    "office": "Atwood 210",
+    "email": "antonio.brathwaite@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education",
+      "Physical Chemistry (Experimental)"
+    ],
+    "directory_research_areas": "advising, spectroscopy, mentoring, undergraduate research",
+    "research_statement": {
+      "text": "committed to student engagement and success",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "advising",
+        "text": "advising, spectroscopy, mentoring",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "spectroscopy",
+        "text": "advising, spectroscopy",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "mentoring",
+        "text": "spectroscopy, mentoring, undergraduate research",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "undergraduate research",
+        "text": "mentoring, undergraduate research",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"committed to student engagement and success\"",
+      "advising, spectroscopy, mentoring, undergraduate research"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-bill-wuest",
+    "name": "Bill Wuest",
+    "department": "Chemistry",
+    "title": "Professor, Georgia Research Alliance Distinguished Investigator",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Georgia Research Alliance Distinguished Investigator"
+    ],
+    "office": "Atwood 557",
+    "email": "william.wuest@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Wuest Lab",
+    "lab_url": "https://wuest.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry",
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "total synthesis, chemical biology, antibiotic development",
+    "research_statement": {
+      "text": "We synthesize natural products with interesting antibacterial activity to identify their biological targets.",
+      "source_url": "https://wuest.emorychem.science/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "total synthesis",
+        "text": "total synthesis, chemical biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemical biology",
+        "text": "total synthesis, chemical biology, antibiotic development",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "antibiotic development",
+        "text": "chemical biology, antibiotic development",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "natural products",
+        "text": "We synthesize natural products with interesting antibacterial activity",
+        "source_url": "https://wuest.emorychem.science/",
+        "check": "verified"
+      },
+      {
+        "keyword": "pathogenic bacteria",
+        "text": "pathogenic species such as Staphylococcus aureus",
+        "source_url": "https://wuest.emorychem.science/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"slaying superbugs one antibiotic at a time\"",
+      "total synthesis, chemical biology, antibiotic development"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-christine-m-dunham",
+    "name": "Christine M. Dunham",
+    "department": "Chemistry",
+    "title": "Samuel Candler Dobbs Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 455",
+    "email": "christine.m.dunham@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Dunham Lab",
+    "lab_url": "https://dunham.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "macromolecular complex structure/function",
+    "research_statement": {
+      "text": "deciphering mechanistic insights of novel pathways that promote antibiotic tolerance",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "antibiotic tolerance",
+        "text": "novel pathways that promote antibiotic tolerance",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "macromolecular complex structure and function",
+        "text": "macromolecular complex structure/function",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "ribosome",
+        "text": "to identify ribosomal changes",
+        "source_url": "https://dunham.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "tRNA",
+        "text": "frameshift suppressor tRNAs",
+        "source_url": "https://dunham.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "mRNA frameshifting and miscoding",
+        "text": "establish frameshifting and miscoding event timings",
+        "source_url": "https://dunham.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"deciphering mechanistic insights of novel pathways that promote antibiotic tolerance\"",
+      "macromolecular complex structure/function"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-daniela-buccella",
+    "name": "Daniela Buccella",
+    "department": "Chemistry",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 508",
+    "email": "daniela.buccella@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Buccella Research Group",
+    "lab_url": "https://buccella.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Biomolecular Chemistry",
+      "Inorganic Chemistry"
+    ],
+    "directory_research_areas": "bioinorganic chemistry, chemical biology, molecular imaging",
+    "research_statement": {
+      "text": "Research in the Buccella laboratory focuses on the development and application of novel molecular tools and imaging strategies for the study of metal ions and metalloenzymes in vitro and in vivo",
+      "source_url": "https://buccella.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "bioinorganic chemistry",
+        "text": "bioinorganic chemistry, chemical biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemical biology",
+        "text": "bioinorganic chemistry, chemical biology, molecular imaging",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "molecular imaging",
+        "text": "chemical biology, molecular imaging",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "metal homeostasis",
+        "text": "the mechanisms that regulate metal homeostasis at the cellular level",
+        "source_url": "https://buccella.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "metalloenzymes",
+        "text": "the study of metal ions and metalloenzymes",
+        "source_url": "https://buccella.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"shining new light on metals and reactive species in biology\"",
+      "bioinorganic chemistry, chemical biology, molecular imaging"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-david-g-lynn",
+    "name": "David G. Lynn",
+    "department": "Chemistry",
+    "title": "Asa Griggs Candler Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E407",
+    "email": "dlynn2@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Lynn Lab",
+    "lab_url": "https://lynn.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "systems chemistry, synthetic biology, biophysical chemistry",
+    "research_statement": {
+      "text": "design and construction of dynamic chemical networks",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "systems chemistry",
+        "text": "systems chemistry, synthetic biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "synthetic biology",
+        "text": "systems chemistry, synthetic biology, biophysical chemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "biophysical chemistry",
+        "text": "synthetic biology, biophysical chemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "plant microbiome",
+        "text": "The Plant Microbiome as an External Organ",
+        "source_url": "https://lynn.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "rhizosphere",
+        "text": "reaction-diffusion networks within the rhizosphere",
+        "source_url": "https://lynn.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "climate change",
+        "text": "their impact on climate change",
+        "source_url": "https://lynn.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"design and construction of dynamic chemical networks\"",
+      "systems chemistry, synthetic biology, biophysical chemistry"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-dennis-c-liotta",
+    "name": "Dennis C. Liotta",
+    "department": "Chemistry",
+    "title": "Samuel Candler Dobbs Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E305",
+    "email": "dliotta@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Liotta Research Group",
+    "lab_url": "https://www.liottaresearch.org/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "HIV/AIDS, medicinal, synthetic organic, catalysis, drug discovery",
+    "research_statement": {
+      "text": "discovering new drugs to address unmet medical needs",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "HIV/AIDS",
+        "text": "HIV/AIDS, medicinal",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "medicinal chemistry",
+        "text": "HIV/AIDS, medicinal, synthetic organic",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "synthetic organic chemistry",
+        "text": "medicinal, synthetic organic, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "drug discovery",
+        "text": "catalysis, drug discovery",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "prodrugs",
+        "text": "synthesizing C20-oxime-based prodrugs for neurosteroids",
+        "source_url": "https://www.liottaresearch.org/projects/",
+        "check": "verified"
+      },
+      {
+        "keyword": "neurosteroids",
+        "text": "prodrugs for neurosteroids",
+        "source_url": "https://www.liottaresearch.org/projects/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"discovering new drugs to address unmet medical needs\"",
+      "HIV/AIDS, medicinal, synthetic organic, catalysis, drug discovery"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-doug-mulford",
+    "name": "Doug Mulford",
+    "department": "Chemistry",
+    "title": "Nat C. Roberston Teaching Professor of Science and Society",
+    "rank": "Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "Atwood 306",
+    "email": "douglas.mulford@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education"
+    ],
+    "directory_research_areas": "curriculum design, pedagogical innovation, demos, outreach",
+    "research_statement": {
+      "text": "teaching with a pyrotechnic flair",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "curriculum design",
+        "text": "curriculum design, pedagogical innovation",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "pedagogical innovation",
+        "text": "curriculum design, pedagogical innovation, demos",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemistry demonstrations",
+        "text": "pedagogical innovation, demos, outreach",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "outreach",
+        "text": "demos, outreach",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"teaching with a pyrotechnic flair\"",
+      "curriculum design, pedagogical innovation, demos, outreach"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-fang-liu",
+    "name": "Fang Liu",
+    "department": "Chemistry",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E523",
+    "email": "fang.liu@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Liu Group",
+    "lab_url": "https://flgroup.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Theoretical)"
+    ],
+    "directory_research_areas": "quantum chemistry, solvent effects, machine learning, excited states",
+    "research_statement": {
+      "text": "Fast and Accurate Quantum Chemistry Discovery in Realistic Environments Enabled by High Performance Computing",
+      "source_url": "https://flgroup.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "quantum chemistry",
+        "text": "quantum chemistry, solvent effects",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "solvent effects",
+        "text": "quantum chemistry, solvent effects, machine learning",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning",
+        "text": "solvent effects, machine learning, excited states",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "excited states",
+        "text": "machine learning, excited states",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "high performance computing",
+        "text": "Enabled by High Performance Computing",
+        "source_url": "https://flgroup.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "computer-aided chemistry discovery",
+        "text": "Computer-aided chemistry discovery is a promising route",
+        "source_url": "https://flgroup.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"small molecules, big data\"",
+      "quantum chemistry, solvent effects, machine learning, excited states"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-feng-zhai",
+    "name": "Feng Zhai",
+    "department": "Chemistry",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E209",
+    "email": "feng.zhai@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Zhai Group",
+    "lab_url": "https://zhai.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry",
+      "Inorganic Chemistry"
+    ],
+    "directory_research_areas": "organometallic chemistry, catalysis, sustainability, mechanism, synthesis, reaction intermediates",
+    "research_statement": {
+      "text": "Our group focuses on new frontiers of transition-metal and main-group coordination chemistry to solve problems in sustainable catalysis.",
+      "source_url": "https://zhai.emorychem.science/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "organometallic chemistry",
+        "text": "organometallic chemistry, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "catalysis",
+        "text": "organometallic chemistry, catalysis, sustainability",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "reaction mechanisms",
+        "text": "passion into reaction mechanisms",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "reaction intermediates",
+        "text": "synthesis, reaction intermediates",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "coordination chemistry",
+        "text": "transition-metal and main-group coordination chemistry",
+        "source_url": "https://zhai.emorychem.science/",
+        "check": "verified"
+      },
+      {
+        "keyword": "earth-abundant elements",
+        "text": "earth-abundant d-block and p-block elements",
+        "source_url": "https://zhai.emorychem.science/",
+        "check": "verified"
+      },
+      {
+        "keyword": "small-molecule activation",
+        "text": "converting small gaseous molecules",
+        "source_url": "https://zhai.emorychem.science/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"passion into reaction mechanisms\"",
+      "organometallic chemistry, catalysis, sustainability, mechanism, synthesis, reaction intermediates"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-francesco-evangelista",
+    "name": "Francesco Evangelista",
+    "department": "Chemistry",
+    "title": "Winship Distinguished Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E519",
+    "email": "fevange@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Evangelista Lab",
+    "lab_url": "http://evangelistalab.org/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Theoretical)"
+    ],
+    "directory_research_areas": "electronic structure theory, strongly correlated electrons, excited states",
+    "research_statement": {
+      "text": "Our focus is the development of new electronic structure methods to address chemical phenomena that are not well understood.",
+      "source_url": "http://evangelistalab.org/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "electronic structure theory",
+        "text": "electronic structure theory, strongly correlated electrons",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "strongly correlated electrons",
+        "text": "strongly correlated electrons, excited states",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "excited states",
+        "text": "strongly correlated electrons, excited states",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "theoretical chemistry",
+        "text": "We are a research group in theoretical chemistry",
+        "source_url": "http://evangelistalab.org/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "We are always interested in recruiting new talented graduate students",
+        "source_url": "http://evangelistalab.org/",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"we simulate the quantum world\"",
+      "electronic structure theory, strongly correlated electrons, excited states"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-frank-mcdonald",
+    "name": "Frank McDonald",
+    "department": "Chemistry",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 608",
+    "email": "fmcdona@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Frank E. McDonald's Lab",
+    "lab_url": "https://scholarblogs.emory.edu/frankmcdonaldchemistry/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "chemical synthesis, catalysis, natural products, medicinal chemistry",
+    "research_statement": {
+      "text": "novel transformations enable unique strategies for chemical synthesis",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "chemical synthesis",
+        "text": "chemical synthesis, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "catalysis",
+        "text": "chemical synthesis, catalysis, natural products",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "natural products",
+        "text": "catalysis, natural products, medicinal chemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "medicinal chemistry",
+        "text": "natural products, medicinal chemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"novel transformations enable unique strategies for chemical synthesis”",
+      "chemical synthesis, catalysis, natural products, medicinal chemistry"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-huw-m-l-davies",
+    "name": "Huw M.L. Davies",
+    "department": "Chemistry",
+    "title": "Asa Griggs Candler Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 440",
+    "email": "hmdavie@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Davies Research Group",
+    "lab_url": "https://www.daviesresearchgroup.com/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "C-H functionalization, asymmetric catalysis, drug discovery",
+    "research_statement": {
+      "text": "we aim to make organic molecules faster, cleaner, cheaper",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "C-H functionalization",
+        "text": "C-H functionalization, asymmetric catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "asymmetric catalysis",
+        "text": "asymmetric catalysis, drug discovery",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "drug discovery",
+        "text": "asymmetric catalysis, drug discovery",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "asymmetric synthesis",
+        "text": "an established knowledge of asymmetric synthesis and catalysis",
+        "source_url": "https://www.daviesresearchgroup.com/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"we aim to make organic molecules faster, cleaner, cheaper\"",
+      "C-H functionalization, asymmetric catalysis, drug discovery"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-james-t-kindt",
+    "name": "James T. Kindt",
+    "department": "Chemistry",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E521",
+    "email": "jkindt@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Kindt Research Group",
+    "lab_url": "https://scholarblogs.emory.edu/kindtgroup/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Theoretical)"
+    ],
+    "directory_research_areas": "self-assembly, surfactants, molecular dynamics, nucleation, lipids, proteins",
+    "research_statement": {
+      "text": "predicting how molecular structure determines super-molecular aggregation",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "self-assembly",
+        "text": "self-assembly, surfactants",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "surfactants",
+        "text": "self-assembly, surfactants, molecular dynamics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "molecular dynamics",
+        "text": "surfactants, molecular dynamics, nucleation",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "nucleation",
+        "text": "molecular dynamics, nucleation, lipids",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "lipids",
+        "text": "nucleation, lipids, proteins",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "computer simulation",
+        "text": "We use computer simulation and formal theory to study the fascinating phenomenon of molecular self-assembly",
+        "source_url": "https://scholarblogs.emory.edu/kindtgroup/",
+        "check": "manual"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [
+      {
+        "text": "The Kindt group is not currently taking students or postdoctoral fellows.",
+        "source_url": "https://scholarblogs.emory.edu/kindtgroup/",
+        "check": "manual"
+      }
+    ],
+    "courses": [],
+    "directory_passages": [
+      "\"predicting how molecular structure determines super-molecular aggregation\"",
+      "self-assembly, surfactants, molecular dynamics, nucleation, lipids, proteins"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-julia-smith",
+    "name": "Julia Smith",
+    "department": "Chemistry",
+    "title": "Assistant Teaching Professor",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "Atwood 310",
+    "email": "julia.smith@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education"
+    ],
+    "directory_research_areas": "polymer chemistry, laboratory methods, curriculum design",
+    "research_statement": {
+      "text": "Macromolecules in the lab: initiating learning, propagating scientists",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "polymer chemistry",
+        "text": "polymer chemistry, laboratory methods",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "laboratory methods",
+        "text": "polymer chemistry, laboratory methods, curriculum design",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "curriculum design",
+        "text": "laboratory methods, curriculum design",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"Macromolecules in the lab: initiating learning, propagating scientists\"",
+      "polymer chemistry, laboratory methods, curriculum design"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-katherine-m-davis",
+    "name": "Katherine M. Davis",
+    "department": "Chemistry",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E403",
+    "email": "katherine.davis@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Davis Lab",
+    "lab_url": "https://davis.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Experimental)",
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "metalloenzyme dynamics, biophysical methods, structural biology, x-ray spectroscopy",
+    "research_statement": {
+      "text": "Our lab focuses on the development and application of time-resolved physical methods to elucidate the mechanisms of metal-containing enzymes important for human health and medicine.",
+      "source_url": "https://davis.emorychem.science/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "metalloenzyme dynamics",
+        "text": "metalloenzyme dynamics, biophysical methods",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "biophysical methods",
+        "text": "biophysical methods, structural biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "structural biology",
+        "text": "structural biology, x-ray spectroscopy",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "x-ray spectroscopy",
+        "text": "x-ray spectroscopy",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "time-resolved methods",
+        "text": "time-resolved physical methods",
+        "source_url": "https://davis.emorychem.science/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"making metalloenzyme movies\"",
+      "metalloenzyme dynamics, biophysical methods, structural biology, x-ray spectroscopy"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-khalid-salaita",
+    "name": "Khalid Salaita",
+    "department": "Chemistry",
+    "title": "Samuel Candler Dobbs Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 410",
+    "email": "k.salaita@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Salaita Lab",
+    "lab_url": "https://www.salaitalab.com/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "nanoscience, chemical biology, materials, imaging, biophysical",
+    "research_statement": {
+      "text": "where materials chemistry and nanotechnology meet biology",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "nanoscience",
+        "text": "nanoscience, chemical biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemical biology",
+        "text": "nanoscience, chemical biology, materials",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "materials",
+        "text": "chemical biology, materials, imaging",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "imaging",
+        "text": "materials, imaging, biophysical",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "mechanobiology",
+        "text": "Focus Area 1: Mechanobiology",
+        "source_url": "https://www.salaitalab.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "molecular tension fluorescence microscopy",
+        "text": "molecular tension fluorescence microscopy",
+        "source_url": "https://www.salaitalab.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "cell traction forces",
+        "text": "map cell traction forces",
+        "source_url": "https://www.salaitalab.com/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "DNA motors",
+        "text": "DNA Motors & Devices",
+        "source_url": "https://www.salaitalab.com/research",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"where materials chemistry and nanotechnology meet biology\"",
+      "nanoscience, chemical biology, materials, imaging, biophysical"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-kyle-f-biegasiewicz",
+    "name": "Kyle F. Biegasiewicz",
+    "department": "Chemistry",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 555",
+    "email": "kyle.francis.biegasiewicz@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Biegasiewicz Group",
+    "lab_url": "https://kfb.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry",
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "biocatalysis, chemoenzymatic reaction discovery, chemical biology",
+    "research_statement": {
+      "text": "We then ask if we can capitalize on synthetic processes in biology to develop a biocatalyst platform to provide a selective, sustainable, and general solution to the challenge.",
+      "source_url": "https://kfb.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "biocatalysis",
+        "text": "biocatalysis, chemoenzymatic reaction discovery",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemoenzymatic reaction discovery",
+        "text": "chemoenzymatic reaction discovery",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemical biology",
+        "text": "chemoenzymatic reaction discovery, chemical biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "selective chemical synthesis",
+        "text": "Selective chemical synthesis is central to our problem choice",
+        "source_url": "https://kfb.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"turning enzymes into biocatalysts\"",
+      "biocatalysis, chemoenzymatic reaction discovery, chemical biology"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-lanny-liebeskind",
+    "name": "Lanny Liebeskind",
+    "department": "Chemistry",
+    "title": "Samuel Candler Dobbs Professor of Chemistry (On Sabattical)",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 725",
+    "email": "chemll1@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "molecular synthetic science, catalysis",
+    "research_statement": {
+      "text": "we make tools for molecular manipulation used in drug design",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "molecular synthetic science",
+        "text": "molecular synthetic science, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "catalysis",
+        "text": "molecular synthetic science, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "drug design",
+        "text": "tools for molecular manipulation used in drug design",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [
+      {
+        "text": "while not retired, I have shut down my laboratory and moved on to other academic pursuits within Emory University.",
+        "source_url": "https://scholarblogs.emory.edu/liebeskindlab/",
+        "check": "manual"
+      },
+      {
+        "text": "I am no longer accepting undergraduate or graduate students or visiting scholars/postdoctoral associates",
+        "source_url": "https://scholarblogs.emory.edu/liebeskindlab/",
+        "check": "manual"
+      }
+    ],
+    "courses": [],
+    "directory_passages": [
+      "\"we make tools for molecular manipulation used in drug design\"",
+      "molecular synthetic science, catalysis"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-laura-ackerman-biegasiewicz",
+    "name": "Laura Ackerman-Biegasiewicz",
+    "department": "Chemistry",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 554",
+    "email": "laura.ackerman@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "LABz @ Emory",
+    "lab_url": "https://labz.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry",
+      "Inorganic Chemistry"
+    ],
+    "directory_research_areas": "reaction discovery technology, sustainable catalysis, high-throughput experimentation, synergistic catalysis",
+    "research_statement": {
+      "text": "Our lab develops \"Informed High-Throughput Experimentation\" (I-HTE) for the discovery and development of sustainable catalysis.",
+      "source_url": "https://labz.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "reaction discovery technology",
+        "text": "reaction discovery technology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "sustainable catalysis",
+        "text": "sustainable catalysis, high-throughput experimentation",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "high-throughput experimentation",
+        "text": "high-throughput experimentation, synergistic catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "synergistic catalysis",
+        "text": "synergistic catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "earth-abundant catalysts",
+        "text": "selecting earth-abundant catalysts",
+        "source_url": "https://labz.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"sustainable solutions through high-throughput discovery\"",
+      "reaction discovery technology, sustainable catalysis, high-throughput experimentation, synergistic catalysis"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-letian-dou",
+    "name": "Letian Dou",
+    "department": "Chemistry",
+    "title": "Paul & Phyllis Fireman Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 430",
+    "email": "letian.dou@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Letian Dou Group",
+    "lab_url": "https://letiandougroup.com/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry",
+      "Physical Chemistry (Experimental)",
+      "Inorganic Chemistry"
+    ],
+    "directory_research_areas": "materials chemistry, energy and sustainability, optoelectronics, photonics",
+    "research_statement": {
+      "text": "Currently, we are using halide perovskites and organic semiconductors as the model system to develop new hybrid materials with unique functionality.",
+      "source_url": "https://letiandougroup.com/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "materials chemistry",
+        "text": "materials chemistry, energy and sustainability",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "energy and sustainability",
+        "text": "energy and sustainability, optoelectronics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "optoelectronics",
+        "text": "optoelectronics, photonics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "photonics",
+        "text": "optoelectronics, photonics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "halide perovskites",
+        "text": "we are using halide perovskites and organic semiconductors",
+        "source_url": "https://letiandougroup.com/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "organic semiconductors",
+        "text": "halide perovskites and organic semiconductors",
+        "source_url": "https://letiandougroup.com/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"designing materials for a sustainable future\"",
+      "materials chemistry, energy and sustainability, optoelectronics, photonics"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-lili-wang",
+    "name": "Lili Wang",
+    "department": "Chemistry",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 457",
+    "email": "lili.wang@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Wang Group (Light into Quantum and Energy)",
+    "lab_url": "https://wang.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Experimental)",
+      "Inorganic Chemistry"
+    ],
+    "directory_research_areas": "functional materials, photophysics, ultrafast spectroscopy, renewable energy, quantum information science",
+    "research_statement": {
+      "text": "we strive to manipulate the excited-state dynamics of functional materials for applications of renewable energy conversion, photocatalysis, and quantum information science.",
+      "source_url": "https://wang.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "functional materials",
+        "text": "functional materials, photophysics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "photophysics",
+        "text": "functional materials, photophysics, ultrafast spectroscopy",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "ultrafast spectroscopy",
+        "text": "photophysics, ultrafast spectroscopy",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "renewable energy",
+        "text": "ultrafast spectroscopy, renewable energy",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "quantum information science",
+        "text": "renewable energy, quantum information science",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "photocatalysis",
+        "text": "renewable energy conversion, photocatalysis",
+        "source_url": "https://wang.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "excited-state dynamics",
+        "text": "manipulate the excited-state dynamics of functional materials",
+        "source_url": "https://wang.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"light into quantum and energy\"",
+      "functional materials, photophysics, ultrafast spectroscopy, renewable energy, quantum information science"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-matthew-weinschenk",
+    "name": "Matthew Weinschenk",
+    "department": "Chemistry",
+    "title": "Director of Undergraduate Studies, Associate Teaching Professor",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Undergraduate Studies"
+    ],
+    "office": "Atwood 206",
+    "email": "mweinsc@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education",
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "Chemistry Unbound, organic chemistry",
+    "research_statement": {
+      "text": "the Bob Dylan of chemistry",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "Chemistry Unbound",
+        "text": "Chemistry Unbound, organic chemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "organic chemistry",
+        "text": "Chemistry Unbound, organic chemistry",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"the Bob Dylan of chemistry\"",
+      "Chemistry Unbound, organic chemistry"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-michael-c-heaven",
+    "name": "Michael C. Heaven",
+    "department": "Chemistry",
+    "title": "Samuel Candler Dobbs Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 230",
+    "email": "mheaven@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Heaven Lab",
+    "lab_url": "https://heaven.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Experimental)"
+    ],
+    "directory_research_areas": "chemical bonding, transient intermediates, electronic structure",
+    "research_statement": {
+      "text": "We are interested in the gas phase molecular spectroscopy of small metallic species, in order to understand unique cases of electronic structure.",
+      "source_url": "https://heaven.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "chemical bonding",
+        "text": "chemical bonding, transient intermediates",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "transient intermediates",
+        "text": "transient intermediates, electronic structure",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "electronic structure",
+        "text": "transient intermediates, electronic structure",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "gas phase spectroscopy",
+        "text": "the gas phase molecular spectroscopy of small metallic species",
+        "source_url": "https://heaven.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "anion photoelectron spectroscopy",
+        "text": "anion photoelectron spectroscopy",
+        "source_url": "https://heaven.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "laser induced fluorescence",
+        "text": "and laser induced fluorescence",
+        "source_url": "https://heaven.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"what are these electrons doing?\"",
+      "chemical bonding, transient intermediates, electronic structure"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-mingji-dai",
+    "name": "Mingji Dai",
+    "department": "Chemistry",
+    "title": "Director of Graduate Studies, Asa Griggs Candler Professor of Chemistry",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Director of Graduate Studies"
+    ],
+    "office": "Atwood 456",
+    "email": "mingji.dai@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Dai Research Group",
+    "lab_url": "https://dai.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "total synthesis, synthetic methodology, drug discovery, catalysis, chemical biology",
+    "research_statement": {
+      "text": "Our research program centers on organic synthesis (natural product total synthesis, synthetic methodology and catalysis) and expands into drug discovery and chemical biology.",
+      "source_url": "https://dai.emorychem.science/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "total synthesis",
+        "text": "total synthesis, synthetic methodology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "synthetic methodology",
+        "text": "total synthesis, synthetic methodology, drug discovery",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "drug discovery",
+        "text": "synthetic methodology, drug discovery, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "catalysis",
+        "text": "drug discovery, catalysis, chemical biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "chemical biology",
+        "text": "catalysis, chemical biology",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "natural products",
+        "text": "natural product total synthesis",
+        "source_url": "https://dai.emorychem.science/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"making synthesis beautiful and useful\"",
+      "total synthesis, synthetic methodology, drug discovery, catalysis, chemical biology"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-monika-raj",
+    "name": "Monika Raj",
+    "department": "Chemistry",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Atwood 506",
+    "email": "monika.raj@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Raj Group",
+    "lab_url": "https://raj.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry",
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "peptide mimics, cyclic peptides, protein-protein interactions, bioconjugation, tagging posttranslational modifications",
+    "research_statement": {
+      "text": "we develop novel probes, biosensors, molecular imaging agents, and new chemoselective reactions for global profiling of undruggable proteome",
+      "source_url": "https://raj.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "peptide mimics",
+        "text": "peptide mimics, cyclic peptides",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "cyclic peptides",
+        "text": "peptide mimics, cyclic peptides, protein-protein interactions",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "protein-protein interactions",
+        "text": "cyclic peptides, protein-protein interactions",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "bioconjugation",
+        "text": "protein-protein interactions, bioconjugation",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "posttranslational modifications",
+        "text": "tagging posttranslational modifications",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "biosensors",
+        "text": "novel probes, biosensors, molecular imaging agents",
+        "source_url": "https://raj.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "cancer diagnostics",
+        "text": "affordable diagnostic tools for early detection of cancer",
+        "source_url": "https://raj.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "“Organic Chemistry Tools for Understanding Biology”",
+      "peptide mimics, cyclic peptides, protein-protein interactions, bioconjugation, tagging posttranslational modifications"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-raphael-f-ribeiro",
+    "name": "Raphael F. Ribeiro",
+    "department": "Chemistry",
+    "title": "Assistant Professor",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E520",
+    "email": "raphael.ribeiro@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Ribeiro Group",
+    "lab_url": "https://ribeiro.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Theoretical)"
+    ],
+    "directory_research_areas": "",
+    "research_statement": {
+      "text": "The Ribeiro Group develops mathematical theories and computational methods to understand and control molecular processes in nano-, meso-, and quantum-material environments.",
+      "source_url": "https://ribeiro.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "chemical theory",
+        "text": "chemical theory, nanoscience",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "nanoscience",
+        "text": "chemical theory, nanoscience, light",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "photochemistry",
+        "text": "light, photochemistry, reaction dynamics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "reaction dynamics",
+        "text": "photochemistry, reaction dynamics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "polaritonic chemistry",
+        "text": "Polaritonic chemistry and molecular energy flow",
+        "source_url": "https://ribeiro.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "light-matter coupling",
+        "text": "strong light-matter coupling",
+        "source_url": "https://ribeiro.emorychem.science/research/",
+        "check": "verified"
+      },
+      {
+        "keyword": "charge transport",
+        "text": "chemical reactivity, charge transport",
+        "source_url": "https://ribeiro.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"solving matter mysteries\""
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-richard-himes",
+    "name": "Richard Himes",
+    "department": "Chemistry",
+    "title": "Associate Teaching Professor",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "Atwood 308",
+    "email": "richard.allen.himes@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education",
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "problem solving, enthusiasm for learning, undergrad research training, drug development, science entrepreneurship",
+    "research_statement": {
+      "text": "my favorite things: synthesizing molecules and new chemists",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "problem solving",
+        "text": "problem solving, enthusiasm for learning",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "undergraduate research training",
+        "text": "undergrad research training",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "drug development",
+        "text": "undergrad research training, drug development",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "science entrepreneurship",
+        "text": "drug development, science entrepreneurship",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"my favorite things: synthesizing molecules and new chemists\"",
+      "problem solving, enthusiasm for learning, undergrad research training, drug development, science entrepreneurship"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-simon-blakey",
+    "name": "Simon Blakey",
+    "department": "Chemistry",
+    "title": "Chair, Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Chair"
+    ],
+    "office": "Atwood 630",
+    "email": "sblakey@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Blakey Lab",
+    "lab_url": "https://www.blakeylab.org/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Organic Chemistry"
+    ],
+    "directory_research_areas": "organic synthesis, catalysis, organometallic, reaction development",
+    "research_statement": {
+      "text": "inventing reactions and revolutionizing synthetic strategy",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "organic synthesis",
+        "text": "organic synthesis, catalysis, organometallic",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "catalysis",
+        "text": "organic synthesis, catalysis",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "organometallic chemistry",
+        "text": "catalysis, organometallic, reaction development",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "reaction development",
+        "text": "organometallic, reaction development",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "plant alkaloids",
+        "text": "plant alkaloids from Madagascar",
+        "source_url": "https://www.blakeylab.org/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "drug-resistant malaria",
+        "text": "the treatment of drug-resistant malaria",
+        "source_url": "https://www.blakeylab.org/research",
+        "check": "verified"
+      },
+      {
+        "keyword": "cancer chemotherapy",
+        "text": "impact cancer chemotherapy",
+        "source_url": "https://www.blakeylab.org/research",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"inventing reactions and revolutionizing synthetic strategy\"",
+      "organic synthesis, catalysis, organometallic, reaction development"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-tracy-mcgill",
+    "name": "Tracy McGill",
+    "department": "Chemistry",
+    "title": "Teaching Professor, Director of Diversity, Equity, and Inclusion",
+    "rank": "Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Diversity, Equity, and Inclusion"
+    ],
+    "office": "Atwood 208",
+    "email": "tmorkin@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Chemistry Education"
+    ],
+    "directory_research_areas": "chemistry education, curriculum development, pedagogical change, mentoring",
+    "research_statement": {
+      "text": "designing chemistry education for the modern world",
+      "source_url": "https://chemistry.emory.edu/people/index.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "chemistry education",
+        "text": "chemistry education, curriculum development",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "curriculum development",
+        "text": "chemistry education, curriculum development, pedagogical change",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "pedagogical change",
+        "text": "curriculum development, pedagogical change, mentoring",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "mentoring",
+        "text": "pedagogical change, mentoring",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "“designing chemistry education for the modern world”",
+      "chemistry education, curriculum development, pedagogical change, mentoring"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-vincent-conticello",
+    "name": "Vincent Conticello",
+    "department": "Chemistry",
+    "title": "Professor",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E203",
+    "email": "vcontic@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Conticello Lab",
+    "lab_url": "https://conticello.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Biomolecular Chemistry"
+    ],
+    "directory_research_areas": "self-assembly, peptides, proteins, nanomaterials, Cryo-EM",
+    "research_statement": {
+      "text": "we design synthetic helical peptide filaments inspired by naturally occurring filamentous protein assemblies.",
+      "source_url": "https://conticello.emorychem.science/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "self-assembly",
+        "text": "self-assembly, peptides, proteins",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "peptides",
+        "text": "self-assembly, peptides",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "proteins",
+        "text": "peptides, proteins, nanomaterials",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "nanomaterials",
+        "text": "proteins, nanomaterials, Cryo-EM",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "cryo-EM",
+        "text": "nanomaterials, Cryo-EM",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "peptide filaments",
+        "text": "synthetic helical peptide filaments",
+        "source_url": "https://conticello.emorychem.science/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"bettering nature's macromolecular machines\"",
+      "self-assembly, peptides, proteins, nanomaterials, Cryo-EM"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-yao-wang",
+    "name": "Yao Wang",
+    "department": "Chemistry",
+    "title": "Associate Professor",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Emerson E524",
+    "email": "yao.wang@emory.edu",
+    "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "profile_url": null,
+    "lab_name": "Quantum Many-Body Theory Group",
+    "lab_url": "https://quantum.emorychem.science/",
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Physical Chemistry (Theoretical)"
+    ],
+    "directory_research_areas": "quantum materials, nonequilibrium dynamics, advanced and pump-probe spectroscopies, quantum simulations and computing, quantum many-body algorithms",
+    "research_statement": {
+      "text": "The Wang group is dedicated to advancing our understanding of quantum many-body systems through sophisticated computational methodologies",
+      "source_url": "https://quantum.emorychem.science/research/",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "quantum materials",
+        "text": "quantum materials, nonequilibrium dynamics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "nonequilibrium dynamics",
+        "text": "quantum materials, nonequilibrium dynamics",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "pump-probe spectroscopy",
+        "text": "advanced and pump-probe spectroscopies",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "quantum simulation and computing",
+        "text": "quantum simulations and computing",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "quantum many-body algorithms",
+        "text": "quantum many-body algorithms",
+        "source_url": "https://chemistry.emory.edu/people/index.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "high-performance computing",
+        "text": "high-performance computing, quantum computing, and quantum simulations",
+        "source_url": "https://quantum.emorychem.science/research/",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "\"in quantum we trust\"",
+      "quantum materials, nonequilibrium dynamics, advanced and pump-probe spectroscopies, quantum simulations and computing, quantum many-body algorithms"
+    ],
+    "last_verified_at": "2026-10-06"
+  }
+]

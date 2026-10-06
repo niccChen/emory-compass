@@ -16,7 +16,7 @@ def test_real_faiss_cosine_matches_brute_force(assets, catalog):
     query = "information retrieval and web search"
     vectors = normalized_matrix(encoder, [query, *[r.searchable_text for r in index.records]])
     scores = vectors[1:] @ vectors[0]
-    recalled = index.search(query, 100)
+    recalled = index.search(query, len(index.records))
     assert len(recalled) == len(index.records)
     assert recalled[0][0].id == index.records[int(np.argmax(scores))].id
     assert np.allclose([score for _, score in recalled], sorted(scores, reverse=True))

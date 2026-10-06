@@ -93,7 +93,7 @@ Catalog lifecycle uses `America/New_York`. Events are active until their timezon
 
 Catalog data is collected offline; the agent only searches the stored catalog and never fetches websites at query time. [SOURCE_REGISTRY.csv](docs/SOURCE_REGISTRY.csv) is the maintainers' list of official entry points, re-check intervals and caveats.
 
-Faculty are built per department (`cs`: all 31 core CS faculty; `nbb`: the 9 active faculty with primary NBB appointments; `biology`: 38 of the 40 listed Biology faculty, with exclusions and reasons recorded in the curation file) in two steps:
+Faculty are built per department (`cs`: all 31 core CS faculty; `nbb`: the 9 active faculty with primary NBB appointments; `biology`: 38 of the 40 listed Biology faculty, with exclusions and reasons recorded in the curation file; `chemistry`: the 32 primary-appointment Chemistry faculty) in two steps:
 
 ```bash
 PYTHONPATH=backend .venv/bin/python scripts/build_faculty.py --department nbb   # directory + curation -> backend/data/nbb_faculty.json

@@ -278,6 +278,41 @@
     ]
   },
   {
+    "id": "faculty-andres-gonzalez-socorro",
+    "record_type": "faculty",
+    "title": "Andres Gonzalez Socorro",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Teaching Professor. Research interests: laboratory methods, curriculum design, mentoring, structural biochemistry. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "laboratory methods",
+      "curriculum design",
+      "mentoring",
+      "structural biochemistry"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 304",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "helping students develop a passion for chemistry",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "helping students develop a passion for chemistry",
+      "laboratory methods, curriculum design, mentoring",
+      "laboratory methods, curriculum design",
+      "curriculum design, mentoring, structural biochemistry",
+      "structural biochemistry",
+      "\"helping students develop a passion for chemistry\"",
+      "laboratory methods, curriculum design, mentoring, structural biochemistry"
+    ]
+  },
+  {
     "id": "faculty-anita-corbett",
     "record_type": "faculty",
     "title": "Anita Corbett",
@@ -369,6 +404,41 @@
     ]
   },
   {
+    "id": "faculty-antonio-brathwaite",
+    "record_type": "faculty",
+    "title": "Antonio Brathwaite",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Director of Undergraduate Research, Teaching Professor. Research interests: advising, spectroscopy, mentoring, undergraduate research. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "advising",
+      "spectroscopy",
+      "mentoring",
+      "undergraduate research"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 210",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "committed to student engagement and success",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "committed to student engagement and success",
+      "advising, spectroscopy, mentoring",
+      "advising, spectroscopy",
+      "spectroscopy, mentoring, undergraduate research",
+      "mentoring, undergraduate research",
+      "\"committed to student engagement and success\"",
+      "advising, spectroscopy, mentoring, undergraduate research"
+    ]
+  },
+  {
     "id": "faculty-arri-eisen",
     "record_type": "faculty",
     "title": "Arri Eisen",
@@ -389,7 +459,7 @@
     "event_start": null,
     "event_end": null,
     "location": "Rollins 1101",
-    "source_name": "Arri Eisen research website",
+    "source_name": "Emory Center for Ethics",
     "source_url": "https://ethics.emory.edu/our-people/faculty/core/eisen-arri.html",
     "source_excerpt": "Dr. Eisen publishes academic articles in science, science education, and bioethics",
     "contact_url": "https://biology.emory.edu/people/bios/faculty/eisen-arri.html",
@@ -407,6 +477,38 @@
       "Science and religion",
       "Buddhism and science",
       "a leader of the Emory-Tibet Science Initiative"
+    ]
+  },
+  {
+    "id": "faculty-bill-wuest",
+    "record_type": "faculty",
+    "title": "Bill Wuest",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Professor, Georgia Research Alliance Distinguished Investigator. Research interests: total synthesis, chemical biology, antibiotic development, natural products, pathogenic bacteria. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "total synthesis",
+      "chemical biology",
+      "antibiotic development",
+      "natural products",
+      "pathogenic bacteria"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 557",
+    "source_name": "Wuest Lab",
+    "source_url": "https://wuest.emorychem.science/",
+    "source_excerpt": "We synthesize natural products with interesting antibacterial activity to identify their biological targets.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://wuest.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "We synthesize natural products with interesting antibacterial activity to identify their biological targets.",
+      "We synthesize natural products with interesting antibacterial activity",
+      "pathogenic species such as Staphylococcus aureus"
     ]
   },
   {
@@ -571,6 +673,71 @@
     ]
   },
   {
+    "id": "faculty-christine-m-dunham",
+    "record_type": "faculty",
+    "title": "Christine M. Dunham",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Samuel Candler Dobbs Professor of Chemistry. Research interests: antibiotic tolerance, macromolecular complex structure and function, ribosome, tRNA, mRNA frameshifting and miscoding. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "antibiotic tolerance",
+      "macromolecular complex structure and function",
+      "ribosome",
+      "tRNA",
+      "mRNA frameshifting and miscoding"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 455",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "deciphering mechanistic insights of novel pathways that promote antibiotic tolerance",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://dunham.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "deciphering mechanistic insights of novel pathways that promote antibiotic tolerance",
+      "novel pathways that promote antibiotic tolerance",
+      "macromolecular complex structure/function",
+      "\"deciphering mechanistic insights of novel pathways that promote antibiotic tolerance\""
+    ]
+  },
+  {
+    "id": "faculty-daniela-buccella",
+    "record_type": "faculty",
+    "title": "Daniela Buccella",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Professor. Research interests: bioinorganic chemistry, chemical biology, molecular imaging, metal homeostasis, metalloenzymes. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "bioinorganic chemistry",
+      "chemical biology",
+      "molecular imaging",
+      "metal homeostasis",
+      "metalloenzymes"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 508",
+    "source_name": "Buccella Research Group",
+    "source_url": "https://buccella.emorychem.science/research/",
+    "source_excerpt": "Research in the Buccella laboratory focuses on the development and application of novel molecular tools and imaging strategies for the study of metal ions and metalloenzymes in vitro and in vivo",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://buccella.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Research in the Buccella laboratory focuses on the development and application of novel molecular tools and imaging strategies for the study of metal ions and metalloenzymes in vitro and in vivo",
+      "the mechanisms that regulate metal homeostasis at the cellular level",
+      "the study of metal ions and metalloenzymes"
+    ]
+  },
+  {
     "id": "faculty-dave-civitello",
     "record_type": "faculty",
     "title": "Dave Civitello",
@@ -609,6 +776,41 @@
       "relevant for conservation and human health",
       "Why do epidemics grow large in some places but not others? Our research strives to explain and predict the enormous variation in disease outbreaks we see in the natural world. We examine how environmental and physiological factors drive two key processes that influence disease outbreaks, parasite transmission to new hosts and parasite reproduction within hosts. These traits are highly dynamic, and depend on characteristics of abiotic environment, community ecological context, and traits of the hosts themselves. Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments. To achieve this, we combine field surveys, experiments, and mathematical modeling to improve predictions and control of disease outbreaks with a general focus on aquatic systems that are also relevant for conservation and human health.",
       "Why do epidemics grow large in some places but not others? Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments. We combine field surveys, experiments, and mathematical modeling to improve predictions and control of disease outbreaks that are relevant for biodiversity conservation and human health."
+    ]
+  },
+  {
+    "id": "faculty-david-g-lynn",
+    "record_type": "faculty",
+    "title": "David G. Lynn",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Asa Griggs Candler Professor of Chemistry. Research interests: systems chemistry, synthetic biology, biophysical chemistry, plant microbiome, rhizosphere, climate change. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "systems chemistry",
+      "synthetic biology",
+      "biophysical chemistry",
+      "plant microbiome",
+      "rhizosphere",
+      "climate change"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E407",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "design and construction of dynamic chemical networks",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://lynn.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "design and construction of dynamic chemical networks",
+      "systems chemistry, synthetic biology",
+      "systems chemistry, synthetic biology, biophysical chemistry",
+      "synthetic biology, biophysical chemistry",
+      "\"design and construction of dynamic chemical networks\""
     ]
   },
   {
@@ -761,6 +963,43 @@
     ]
   },
   {
+    "id": "faculty-dennis-c-liotta",
+    "record_type": "faculty",
+    "title": "Dennis C. Liotta",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Samuel Candler Dobbs Professor of Chemistry. Research interests: HIV/AIDS, medicinal chemistry, synthetic organic chemistry, drug discovery, prodrugs, neurosteroids. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "HIV/AIDS",
+      "medicinal chemistry",
+      "synthetic organic chemistry",
+      "drug discovery",
+      "prodrugs",
+      "neurosteroids"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E305",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "discovering new drugs to address unmet medical needs",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://www.liottaresearch.org/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "discovering new drugs to address unmet medical needs",
+      "HIV/AIDS, medicinal",
+      "HIV/AIDS, medicinal, synthetic organic",
+      "medicinal, synthetic organic, catalysis",
+      "catalysis, drug discovery",
+      "\"discovering new drugs to address unmet medical needs\"",
+      "HIV/AIDS, medicinal, synthetic organic, catalysis, drug discovery"
+    ]
+  },
+  {
     "id": "faculty-dieter-jaeger",
     "record_type": "faculty",
     "title": "Dieter Jaeger",
@@ -872,6 +1111,41 @@
       "and Middleware",
       "Computing/STEM Education and Workforce Development",
       "I am on leave from Emory, working with AMD Research and Advanced Development (RAD) - Austin, TX from July 2026 to August 2027"
+    ]
+  },
+  {
+    "id": "faculty-doug-mulford",
+    "record_type": "faculty",
+    "title": "Doug Mulford",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Nat C. Roberston Teaching Professor of Science and Society. Research interests: curriculum design, pedagogical innovation, chemistry demonstrations, outreach. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "curriculum design",
+      "pedagogical innovation",
+      "chemistry demonstrations",
+      "outreach"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 306",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "teaching with a pyrotechnic flair",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "teaching with a pyrotechnic flair",
+      "curriculum design, pedagogical innovation",
+      "curriculum design, pedagogical innovation, demos",
+      "pedagogical innovation, demos, outreach",
+      "demos, outreach",
+      "\"teaching with a pyrotechnic flair\"",
+      "curriculum design, pedagogical innovation, demos, outreach"
     ]
   },
   {
@@ -1005,7 +1279,7 @@
     "event_start": null,
     "event_end": null,
     "location": "Rollins 1019",
-    "source_name": "Eric Battaglioli research website",
+    "source_name": "Emory College New Faculty 2023",
     "source_url": "https://college.emory.edu/stories/new-faculty-2023/",
     "source_excerpt": "Dr. Battaglioli's research focuses on microbiome, gnotobiotic animal models, metabolomics, transcriptomics, genomics, microbiology, molecular biology, physiology and bacterial genome manipulation.",
     "contact_url": "https://biology.emory.edu/people/bios/faculty/battaglioli-eric.html",
@@ -1097,6 +1371,139 @@
       "I combine methods from HCI, NLP, and statistics",
       "methods from HCI, NLP, and statistics",
       "how these interactions shape how people communicate and make decisions"
+    ]
+  },
+  {
+    "id": "faculty-fang-liu",
+    "record_type": "faculty",
+    "title": "Fang Liu",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Associate Professor. Research interests: quantum chemistry, solvent effects, machine learning, excited states, high performance computing, computer-aided chemistry discovery. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "quantum chemistry",
+      "solvent effects",
+      "machine learning",
+      "excited states",
+      "high performance computing",
+      "computer-aided chemistry discovery"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E523",
+    "source_name": "Liu Group",
+    "source_url": "https://flgroup.emorychem.science/research/",
+    "source_excerpt": "Fast and Accurate Quantum Chemistry Discovery in Realistic Environments Enabled by High Performance Computing",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://flgroup.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Fast and Accurate Quantum Chemistry Discovery in Realistic Environments Enabled by High Performance Computing",
+      "Enabled by High Performance Computing",
+      "Computer-aided chemistry discovery is a promising route"
+    ]
+  },
+  {
+    "id": "faculty-feng-zhai",
+    "record_type": "faculty",
+    "title": "Feng Zhai",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Professor. Research interests: organometallic chemistry, catalysis, reaction mechanisms, reaction intermediates, coordination chemistry, earth-abundant elements, small-molecule activation. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "organometallic chemistry",
+      "catalysis",
+      "reaction mechanisms",
+      "reaction intermediates",
+      "coordination chemistry",
+      "earth-abundant elements",
+      "small-molecule activation"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E209",
+    "source_name": "Zhai Group",
+    "source_url": "https://zhai.emorychem.science/",
+    "source_excerpt": "Our group focuses on new frontiers of transition-metal and main-group coordination chemistry to solve problems in sustainable catalysis.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://zhai.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Our group focuses on new frontiers of transition-metal and main-group coordination chemistry to solve problems in sustainable catalysis.",
+      "transition-metal and main-group coordination chemistry",
+      "earth-abundant d-block and p-block elements",
+      "converting small gaseous molecules"
+    ]
+  },
+  {
+    "id": "faculty-francesco-evangelista",
+    "record_type": "faculty",
+    "title": "Francesco Evangelista",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Winship Distinguished Professor of Chemistry. Research interests: electronic structure theory, strongly correlated electrons, excited states, theoretical chemistry. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "electronic structure theory",
+      "strongly correlated electrons",
+      "excited states",
+      "theoretical chemistry"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E519",
+    "source_name": "Evangelista Lab",
+    "source_url": "http://evangelistalab.org/",
+    "source_excerpt": "Our focus is the development of new electronic structure methods to address chemical phenomena that are not well understood.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "http://evangelistalab.org/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Our focus is the development of new electronic structure methods to address chemical phenomena that are not well understood.",
+      "We are a research group in theoretical chemistry"
+    ]
+  },
+  {
+    "id": "faculty-frank-mcdonald",
+    "record_type": "faculty",
+    "title": "Frank McDonald",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Professor. Research interests: chemical synthesis, catalysis, natural products, medicinal chemistry. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "chemical synthesis",
+      "catalysis",
+      "natural products",
+      "medicinal chemistry"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 608",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "novel transformations enable unique strategies for chemical synthesis",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://scholarblogs.emory.edu/frankmcdonaldchemistry/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "novel transformations enable unique strategies for chemical synthesis",
+      "chemical synthesis, catalysis",
+      "chemical synthesis, catalysis, natural products",
+      "catalysis, natural products, medicinal chemistry",
+      "natural products, medicinal chemistry",
+      "\"novel transformations enable unique strategies for chemical synthesis”",
+      "chemical synthesis, catalysis, natural products, medicinal chemistry"
     ]
   },
   {
@@ -1227,6 +1634,39 @@
     ]
   },
   {
+    "id": "faculty-huw-m-l-davies",
+    "record_type": "faculty",
+    "title": "Huw M.L. Davies",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Asa Griggs Candler Professor of Chemistry. Research interests: C-H functionalization, asymmetric catalysis, drug discovery, asymmetric synthesis. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "C-H functionalization",
+      "asymmetric catalysis",
+      "drug discovery",
+      "asymmetric synthesis"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 440",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "we aim to make organic molecules faster, cleaner, cheaper",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://www.daviesresearchgroup.com/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "we aim to make organic molecules faster, cleaner, cheaper",
+      "C-H functionalization, asymmetric catalysis",
+      "asymmetric catalysis, drug discovery",
+      "\"we aim to make organic molecules faster, cleaner, cheaper\"",
+      "C-H functionalization, asymmetric catalysis, drug discovery"
+    ]
+  },
+  {
     "id": "faculty-iain-shepherd",
     "record_type": "faculty",
     "title": "Iain Shepherd",
@@ -1342,6 +1782,44 @@
       "We experimentally test the evolutionary theories that virulence can evolve as a by-product of natural selection optimizing between-host parasite transmission, and that within-host competition between parasite genotypes can select for more harmful parasites. Although some of our work focuses on malaria parasites in laboratory mice, most of our work involves monarch butterflies and their protozoan parasites. Monarchs occur worldwide in populations that differ in the larval host plants that they consume, and host plants can change parasite virulence.",
       "This allows us to investigate how local environmental conditions (in this case host plants) can select for lower or higher virulence. We use a combination of experiments, field work, theoretical models and molecular biology. Apart from carrying out research, we also organize scientific outreach to the community.",
       "We study the evolution of parasites and their hosts. One of our main questions is how environmental conditions can select for more or less harmful parasites."
+    ]
+  },
+  {
+    "id": "faculty-james-t-kindt",
+    "record_type": "faculty",
+    "title": "James T. Kindt",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Professor. Research interests: self-assembly, surfactants, molecular dynamics, nucleation, lipids, computer simulation. Note from Kindt Research Group: The Kindt group is not currently taking students or postdoctoral fellows. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "self-assembly",
+      "surfactants",
+      "molecular dynamics",
+      "nucleation",
+      "lipids",
+      "computer simulation"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E521",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "predicting how molecular structure determines super-molecular aggregation",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://scholarblogs.emory.edu/kindtgroup/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "predicting how molecular structure determines super-molecular aggregation",
+      "self-assembly, surfactants",
+      "self-assembly, surfactants, molecular dynamics",
+      "surfactants, molecular dynamics, nucleation",
+      "molecular dynamics, nucleation, lipids",
+      "nucleation, lipids, proteins",
+      "\"predicting how molecular structure determines super-molecular aggregation\"",
+      "self-assembly, surfactants, molecular dynamics, nucleation, lipids, proteins"
     ]
   },
   {
@@ -1480,7 +1958,7 @@
     "event_start": null,
     "event_end": null,
     "location": "Rollins 1031",
-    "source_name": "Josephine Bou Dagher research website",
+    "source_name": "Emory College New Faculty 2024",
     "source_url": "https://college.emory.edu/stories/new-faculty-2024/",
     "source_excerpt": "Dr. Bou Dagher's research focuses on the prenatal programming effects of endocrine-disrupting chemicals and the metabolic consequences in adulthood.",
     "contact_url": "https://biology.emory.edu/people/bios/faculty/bou-dagher-josephine.html",
@@ -1530,6 +2008,38 @@
       "data mining and machine learning algorithms",
       "to address problems in healthcare",
       "fusing different modalities of data"
+    ]
+  },
+  {
+    "id": "faculty-julia-smith",
+    "record_type": "faculty",
+    "title": "Julia Smith",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Teaching Professor. Research interests: polymer chemistry, laboratory methods, curriculum design. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "polymer chemistry",
+      "laboratory methods",
+      "curriculum design"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 310",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "Macromolecules in the lab: initiating learning, propagating scientists",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Macromolecules in the lab: initiating learning, propagating scientists",
+      "polymer chemistry, laboratory methods",
+      "polymer chemistry, laboratory methods, curriculum design",
+      "laboratory methods, curriculum design",
+      "\"Macromolecules in the lab: initiating learning, propagating scientists\""
     ]
   },
   {
@@ -1615,6 +2125,37 @@
       "creative lessons using case studies based on current research",
       "a student-centered learning environment",
       "The biological world is amazing and learning about it should be interesting, and fun, and accessible to everyone. As an undergraduate biology lecturer, I strive to establish a student-centered learning environment in order to reach people with different learning preferences and different kinds of minds. To serve this goal I am constantly developing creative lessons using case studies based on current research and inquiry driven activities to guide students through their discovery of new content. Assessments are designed to engage students in critical thinking and foster the written and verbal scientific communication skills that are essential in a successful citizen scientist. My own research training has focused on understanding the role of transmembrane proteins in cellular functions, in particular, how ion channels mediate neurotransmission in normal and disease states of the adult nervous system. But my ultimate passion has always been science education. After completing my Ph.D., I pursued a nontraditional postdoctoral fellowship at Tufts University in Boston, MA that allowed me to develop my skills as a researcher, a mentor, and an educator. Science doesn’t just happen in the classroom or in the laboratory. I want my students to be able to transfer the knowledge and skills that are learned to the rest of their daily lives and future careers. My strong research background facilitates my teaching style which uses authentic inquiry to focus on skills along with an understanding of biological processes."
+    ]
+  },
+  {
+    "id": "faculty-katherine-m-davis",
+    "record_type": "faculty",
+    "title": "Katherine M. Davis",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Associate Professor. Research interests: metalloenzyme dynamics, biophysical methods, structural biology, x-ray spectroscopy, time-resolved methods. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "metalloenzyme dynamics",
+      "biophysical methods",
+      "structural biology",
+      "x-ray spectroscopy",
+      "time-resolved methods"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E403",
+    "source_name": "Davis Lab",
+    "source_url": "https://davis.emorychem.science/",
+    "source_excerpt": "Our lab focuses on the development and application of time-resolved physical methods to elucidate the mechanisms of metal-containing enzymes important for human health and medicine.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://davis.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Our lab focuses on the development and application of time-resolved physical methods to elucidate the mechanisms of metal-containing enzymes important for human health and medicine.",
+      "time-resolved physical methods"
     ]
   },
   {
@@ -1736,6 +2277,45 @@
     ]
   },
   {
+    "id": "faculty-khalid-salaita",
+    "record_type": "faculty",
+    "title": "Khalid Salaita",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Samuel Candler Dobbs Professor of Chemistry. Research interests: nanoscience, chemical biology, materials, imaging, mechanobiology, molecular tension fluorescence microscopy, cell traction forces, DNA motors. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "nanoscience",
+      "chemical biology",
+      "materials",
+      "imaging",
+      "mechanobiology",
+      "molecular tension fluorescence microscopy",
+      "cell traction forces",
+      "DNA motors"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 410",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "where materials chemistry and nanotechnology meet biology",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://www.salaitalab.com/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "where materials chemistry and nanotechnology meet biology",
+      "nanoscience, chemical biology",
+      "nanoscience, chemical biology, materials",
+      "chemical biology, materials, imaging",
+      "materials, imaging, biophysical",
+      "\"where materials chemistry and nanotechnology meet biology\"",
+      "nanoscience, chemical biology, materials, imaging, biophysical"
+    ]
+  },
+  {
     "id": "faculty-kristin-williams",
     "record_type": "faculty",
     "title": "Kristin Williams",
@@ -1772,6 +2352,98 @@
       "using paper-based computing, wireless networking, and fabrication",
       "wireless networking, and fabrication",
       "I work alongside communities to design, prototype, and develop"
+    ]
+  },
+  {
+    "id": "faculty-kyle-f-biegasiewicz",
+    "record_type": "faculty",
+    "title": "Kyle F. Biegasiewicz",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Professor. Research interests: biocatalysis, chemoenzymatic reaction discovery, chemical biology, selective chemical synthesis. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "biocatalysis",
+      "chemoenzymatic reaction discovery",
+      "chemical biology",
+      "selective chemical synthesis"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 555",
+    "source_name": "Biegasiewicz Group",
+    "source_url": "https://kfb.emorychem.science/research/",
+    "source_excerpt": "We then ask if we can capitalize on synthetic processes in biology to develop a biocatalyst platform to provide a selective, sustainable, and general solution to the challenge.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://kfb.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "We then ask if we can capitalize on synthetic processes in biology to develop a biocatalyst platform to provide a selective, sustainable, and general solution to the challenge.",
+      "Selective chemical synthesis is central to our problem choice"
+    ]
+  },
+  {
+    "id": "faculty-lanny-liebeskind",
+    "record_type": "faculty",
+    "title": "Lanny Liebeskind",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Samuel Candler Dobbs Professor of Chemistry (On Sabattical). Research interests: molecular synthetic science, catalysis, drug design. Note from Lanny Liebeskind research website: while not retired, I have shut down my laboratory and moved on to other academic pursuits within Emory University. Note from Lanny Liebeskind research website: I am no longer accepting undergraduate or graduate students or visiting scholars/postdoctoral associates. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "molecular synthetic science",
+      "catalysis",
+      "drug design"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 725",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "we make tools for molecular manipulation used in drug design",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "we make tools for molecular manipulation used in drug design",
+      "molecular synthetic science, catalysis",
+      "tools for molecular manipulation used in drug design",
+      "\"we make tools for molecular manipulation used in drug design\""
+    ]
+  },
+  {
+    "id": "faculty-laura-ackerman-biegasiewicz",
+    "record_type": "faculty",
+    "title": "Laura Ackerman-Biegasiewicz",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Professor. Research interests: reaction discovery technology, sustainable catalysis, high-throughput experimentation, synergistic catalysis, earth-abundant catalysts. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "reaction discovery technology",
+      "sustainable catalysis",
+      "high-throughput experimentation",
+      "synergistic catalysis",
+      "earth-abundant catalysts"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 554",
+    "source_name": "LABz @ Emory",
+    "source_url": "https://labz.emorychem.science/research/",
+    "source_excerpt": "Our lab develops \"Informed High-Throughput Experimentation\" (I-HTE) for the discovery and development of sustainable catalysis.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://labz.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Our lab develops \"Informed High-Throughput Experimentation\" (I-HTE) for the discovery and development of sustainable catalysis.",
+      "selecting earth-abundant catalysts"
     ]
   },
   {
@@ -1851,6 +2523,39 @@
       "When are domains initiated during development",
       "The nucleus is a crowded environment, yet a healthy cell accomplishes stunningly efficient gene regulation, in part due to elegant genome organization. One strategy the cell employs to orchestrate gene regulation is the formation of specialized domains within the nucleus, which concentrate genes and regulatory proteins to facilitate otherwise rare interactions. Using a combination of classical genetics, biochemistry, microscopy, and modern genomics, we investigate nuclear domain formation and function using the important genetic model system Drosophila melanogaster.",
       "Our research focuses on major questions, including: What are key signals that organize domains? When are domains initiated during development and how are they maintained? How did domains evolve and how are they flexible? While nuclear domains represent one level of genome organization, the efficient formation of these domains is critical for widespread gene regulation, development, and organism survival."
+    ]
+  },
+  {
+    "id": "faculty-letian-dou",
+    "record_type": "faculty",
+    "title": "Letian Dou",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Paul & Phyllis Fireman Professor of Chemistry. Research interests: materials chemistry, energy and sustainability, optoelectronics, photonics, halide perovskites, organic semiconductors. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "materials chemistry",
+      "energy and sustainability",
+      "optoelectronics",
+      "photonics",
+      "halide perovskites",
+      "organic semiconductors"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 430",
+    "source_name": "Letian Dou Group",
+    "source_url": "https://letiandougroup.com/research/",
+    "source_excerpt": "Currently, we are using halide perovskites and organic semiconductors as the model system to develop new hybrid materials with unique functionality.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://letiandougroup.com/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Currently, we are using halide perovskites and organic semiconductors as the model system to develop new hybrid materials with unique functionality.",
+      "we are using halide perovskites and organic semiconductors",
+      "halide perovskites and organic semiconductors"
     ]
   },
   {
@@ -1973,6 +2678,40 @@
     ]
   },
   {
+    "id": "faculty-lili-wang",
+    "record_type": "faculty",
+    "title": "Lili Wang",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Professor. Research interests: functional materials, photophysics, ultrafast spectroscopy, renewable energy, quantum information science, photocatalysis, excited-state dynamics. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "functional materials",
+      "photophysics",
+      "ultrafast spectroscopy",
+      "renewable energy",
+      "quantum information science",
+      "photocatalysis",
+      "excited-state dynamics"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 457",
+    "source_name": "Wang Group (Light into Quantum and Energy)",
+    "source_url": "https://wang.emorychem.science/research/",
+    "source_excerpt": "we strive to manipulate the excited-state dynamics of functional materials for applications of renewable energy conversion, photocatalysis, and quantum information science.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://wang.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "we strive to manipulate the excited-state dynamics of functional materials for applications of renewable energy conversion, photocatalysis, and quantum information science.",
+      "renewable energy conversion, photocatalysis",
+      "manipulate the excited-state dynamics of functional materials"
+    ]
+  },
+  {
     "id": "faculty-malavika-murugan",
     "record_type": "faculty",
     "title": "Malavika Murugan",
@@ -2061,7 +2800,7 @@
     "event_start": null,
     "event_end": null,
     "location": "Rollins 1029",
-    "source_name": "Matthew Ellis research website",
+    "source_name": "Emory College New Faculty 2026",
     "source_url": "https://college.emory.edu/stories/new-faculty-2026/",
     "source_excerpt": "His research focuses on using patient-derived stem cells to model and treat cardiovascular disease.",
     "contact_url": "https://biology.emory.edu/people/bios/faculty/ellis-matthew.html",
@@ -2075,6 +2814,35 @@
       "to model and treat cardiovascular disease",
       "stem cells to model and treat cardiovascular disease",
       "PhD in Cellular & Molecular Physiology"
+    ]
+  },
+  {
+    "id": "faculty-matthew-weinschenk",
+    "record_type": "faculty",
+    "title": "Matthew Weinschenk",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Director of Undergraduate Studies, Associate Teaching Professor. Research interests: Chemistry Unbound, organic chemistry. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "Chemistry Unbound",
+      "organic chemistry"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 206",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "the Bob Dylan of chemistry",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "the Bob Dylan of chemistry",
+      "Chemistry Unbound, organic chemistry",
+      "\"the Bob Dylan of chemistry\""
     ]
   },
   {
@@ -2155,6 +2923,40 @@
       "Megan Massa joined Emory NBB in the Fall of 2023. Most of their academic journey has focused on the study of neuroendocrinology, and they are particularly interested in the effects of estrogens and androgens (e.g., estradiol and testosterone, respectively) on behavior and disease. As an undergraduate, Dr. Massa investigated rapid, non-genomic effects of testosterone on goldfish mating behavior. Following graduation, she conducted research on the differential effects of androgen treatment on inflammation and neurodegeneration in a mouse model of multiple sclerosis while on a Fulbright Study/Research Grant to Germany. Dr. Massa then transitioned (aromatized?!) to estrogens for their graduate work, studying how metabolic and reproductive cues from the ovaries integrate to alter feeding behavior. In addition to this, Dr. Massa engages queer and feminist theories alongside scholarship from science and technology studies to interrogate how social frameworks contribute to the neuroscientific study of sexed physiologies.",
       "As an instructor, Dr. Massa practices student-centered, feedback-driven critical pedagogy grounded in compassion and accessibility. Her current teaching research and innovations include the development of student-driven course design and assessment strategies.",
       "Courses taught: NBB 401W - Perspectives in Neuroscience and Behavior [every fall]; NBB 302 - Behavioral Neuroscience [spring, odd-numbered years; some summers]; NBB 318 / WGS 318 - Intro to Feminist Neurosceince [fall, even-numbered years]; NBB 418 / WGS 418 - Queer Feminist Neuroscience [spring, odd-numbered years]; NBB 270 - Feeding and Metabolism [fall, odd-numbered years]; NBB 270 - Indigenous (Neuro)science [S26]"
+    ]
+  },
+  {
+    "id": "faculty-michael-c-heaven",
+    "record_type": "faculty",
+    "title": "Michael C. Heaven",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Samuel Candler Dobbs Professor of Chemistry. Research interests: chemical bonding, transient intermediates, electronic structure, gas phase spectroscopy, anion photoelectron spectroscopy, laser induced fluorescence. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "chemical bonding",
+      "transient intermediates",
+      "electronic structure",
+      "gas phase spectroscopy",
+      "anion photoelectron spectroscopy",
+      "laser induced fluorescence"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 230",
+    "source_name": "Heaven Lab",
+    "source_url": "https://heaven.emorychem.science/research/",
+    "source_excerpt": "We are interested in the gas phase molecular spectroscopy of small metallic species, in order to understand unique cases of electronic structure.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://heaven.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "We are interested in the gas phase molecular spectroscopy of small metallic species, in order to understand unique cases of electronic structure.",
+      "the gas phase molecular spectroscopy of small metallic species",
+      "anion photoelectron spectroscopy",
+      "and laser induced fluorescence"
     ]
   },
   {
@@ -2269,6 +3071,72 @@
       "physiological tradeoffs between symbiont maintenance and reproductive ability",
       "My research focuses on how host polyphenism impacts the ability to establish and maintain symbiotic bacteria and respond to environmental stressors. The model system I utilize in my research, the pea aphid (Acyrthosiphon pisum), exhibits environmental-induced polyphenism as a response to stress, and provides a unique opportunity to study physiological tradeoffs between symbiont maintenance and reproductive ability.",
       "Apart from research, I am passionate about teaching, and I enjoy teaching distinct types of courses including Foundations of Biology, Ecology, Evolution and Physiology. My aim is to provide lectures that are interactive, engaging, and where students can acquire the skills and knowledge for a career in the sciences."
+    ]
+  },
+  {
+    "id": "faculty-mingji-dai",
+    "record_type": "faculty",
+    "title": "Mingji Dai",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Director of Graduate Studies, Asa Griggs Candler Professor of Chemistry. Research interests: total synthesis, synthetic methodology, drug discovery, catalysis, chemical biology, natural products. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "total synthesis",
+      "synthetic methodology",
+      "drug discovery",
+      "catalysis",
+      "chemical biology",
+      "natural products"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 456",
+    "source_name": "Dai Research Group",
+    "source_url": "https://dai.emorychem.science/",
+    "source_excerpt": "Our research program centers on organic synthesis (natural product total synthesis, synthetic methodology and catalysis) and expands into drug discovery and chemical biology.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://dai.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Our research program centers on organic synthesis (natural product total synthesis, synthetic methodology and catalysis) and expands into drug discovery and chemical biology.",
+      "natural product total synthesis"
+    ]
+  },
+  {
+    "id": "faculty-monika-raj",
+    "record_type": "faculty",
+    "title": "Monika Raj",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Professor. Research interests: peptide mimics, cyclic peptides, protein-protein interactions, bioconjugation, posttranslational modifications, biosensors, cancer diagnostics. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "peptide mimics",
+      "cyclic peptides",
+      "protein-protein interactions",
+      "bioconjugation",
+      "posttranslational modifications",
+      "biosensors",
+      "cancer diagnostics"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 506",
+    "source_name": "Raj Group",
+    "source_url": "https://raj.emorychem.science/research/",
+    "source_excerpt": "we develop novel probes, biosensors, molecular imaging agents, and new chemoselective reactions for global profiling of undruggable proteome",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://raj.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "we develop novel probes, biosensors, molecular imaging agents, and new chemoselective reactions for global profiling of undruggable proteome",
+      "novel probes, biosensors, molecular imaging agents",
+      "affordable diagnostic tools for early detection of cancer"
     ]
   },
   {
@@ -2456,6 +3324,76 @@
       "intelligent resource management mechanisms",
       "energy and carbon footprint",
       "efficient data centers"
+    ]
+  },
+  {
+    "id": "faculty-raphael-f-ribeiro",
+    "record_type": "faculty",
+    "title": "Raphael F. Ribeiro",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Assistant Professor. Research interests: chemical theory, nanoscience, photochemistry, reaction dynamics, polaritonic chemistry, light-matter coupling, charge transport. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "chemical theory",
+      "nanoscience",
+      "photochemistry",
+      "reaction dynamics",
+      "polaritonic chemistry",
+      "light-matter coupling",
+      "charge transport"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E520",
+    "source_name": "Ribeiro Group",
+    "source_url": "https://ribeiro.emorychem.science/research/",
+    "source_excerpt": "The Ribeiro Group develops mathematical theories and computational methods to understand and control molecular processes in nano-, meso-, and quantum-material environments.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://ribeiro.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "The Ribeiro Group develops mathematical theories and computational methods to understand and control molecular processes in nano-, meso-, and quantum-material environments.",
+      "Polaritonic chemistry and molecular energy flow",
+      "strong light-matter coupling",
+      "chemical reactivity, charge transport"
+    ]
+  },
+  {
+    "id": "faculty-richard-himes",
+    "record_type": "faculty",
+    "title": "Richard Himes",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Associate Teaching Professor. Research interests: problem solving, undergraduate research training, drug development, science entrepreneurship. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "problem solving",
+      "undergraduate research training",
+      "drug development",
+      "science entrepreneurship"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 308",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "my favorite things: synthesizing molecules and new chemists",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "my favorite things: synthesizing molecules and new chemists",
+      "problem solving, enthusiasm for learning",
+      "undergrad research training",
+      "undergrad research training, drug development",
+      "drug development, science entrepreneurship",
+      "\"my favorite things: synthesizing molecules and new chemists\"",
+      "problem solving, enthusiasm for learning, undergrad research training, drug development, science entrepreneurship"
     ]
   },
   {
@@ -2700,6 +3638,44 @@
     ]
   },
   {
+    "id": "faculty-simon-blakey",
+    "record_type": "faculty",
+    "title": "Simon Blakey",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Chair, Professor. Research interests: organic synthesis, catalysis, organometallic chemistry, reaction development, plant alkaloids, drug-resistant malaria, cancer chemotherapy. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "organic synthesis",
+      "catalysis",
+      "organometallic chemistry",
+      "reaction development",
+      "plant alkaloids",
+      "drug-resistant malaria",
+      "cancer chemotherapy"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 630",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "inventing reactions and revolutionizing synthetic strategy",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://www.blakeylab.org/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "inventing reactions and revolutionizing synthetic strategy",
+      "organic synthesis, catalysis, organometallic",
+      "organic synthesis, catalysis",
+      "catalysis, organometallic, reaction development",
+      "organometallic, reaction development",
+      "\"inventing reactions and revolutionizing synthetic strategy\"",
+      "organic synthesis, catalysis, organometallic, reaction development"
+    ]
+  },
+  {
     "id": "faculty-skye-comstra",
     "record_type": "faculty",
     "title": "Skye Comstra",
@@ -2718,7 +3694,7 @@
     "event_start": null,
     "event_end": null,
     "location": "Rollins 2027",
-    "source_name": "Skye Comstra research website",
+    "source_name": "Emory College New Faculty 2022",
     "source_url": "https://college.emory.edu/stories/new-faculty-2022/",
     "source_excerpt": "Dr. Comstra's research focuses on how nuclear organization is established and maintained in the early embryo of Drosophila melanogaster.",
     "contact_url": "https://biology.emory.edu/people/bios/faculty/comstra-skye.html",
@@ -2873,6 +3849,41 @@
     ]
   },
   {
+    "id": "faculty-tracy-mcgill",
+    "record_type": "faculty",
+    "title": "Tracy McGill",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Teaching Professor, Director of Diversity, Equity, and Inclusion. Research interests: chemistry education, curriculum development, pedagogical change, mentoring. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "chemistry education",
+      "curriculum development",
+      "pedagogical change",
+      "mentoring"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Atwood 208",
+    "source_name": "Emory Chemistry People Directory",
+    "source_url": "https://chemistry.emory.edu/people/index.html",
+    "source_excerpt": "designing chemistry education for the modern world",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "designing chemistry education for the modern world",
+      "chemistry education, curriculum development",
+      "chemistry education, curriculum development, pedagogical change",
+      "curriculum development, pedagogical change, mentoring",
+      "pedagogical change, mentoring",
+      "“designing chemistry education for the modern world”",
+      "chemistry education, curriculum development, pedagogical change, mentoring"
+    ]
+  },
+  {
     "id": "faculty-vaidy-sunderam",
     "record_type": "faculty",
     "title": "Vaidy Sunderam",
@@ -2905,6 +3916,38 @@
       "heterogeneous metacomputing",
       "Parallel Virtual Machine (PVM)",
       "in the area of computer systems"
+    ]
+  },
+  {
+    "id": "faculty-vincent-conticello",
+    "record_type": "faculty",
+    "title": "Vincent Conticello",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Professor. Research interests: self-assembly, peptides, proteins, nanomaterials, cryo-EM, peptide filaments. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "self-assembly",
+      "peptides",
+      "proteins",
+      "nanomaterials",
+      "cryo-EM",
+      "peptide filaments"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E203",
+    "source_name": "Conticello Lab",
+    "source_url": "https://conticello.emorychem.science/",
+    "source_excerpt": "we design synthetic helical peptide filaments inspired by naturally occurring filamentous protein assemblies.",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://conticello.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "we design synthetic helical peptide filaments inspired by naturally occurring filamentous protein assemblies.",
+      "synthetic helical peptide filaments"
     ]
   },
   {
@@ -3046,6 +4089,38 @@
       "Chair, Computational Approaches to Study Microbes and Microbiomes workshop, PSB (2016)",
       "Guest Associate Editor, PLoS Computational Biology 2013-Present",
       "Chair (and VarI-COSI representative since 2014), VarI-SIG 2011-2019"
+    ]
+  },
+  {
+    "id": "faculty-yao-wang",
+    "record_type": "faculty",
+    "title": "Yao Wang",
+    "organization": "Emory University",
+    "department": "Chemistry",
+    "summary": "Associate Professor. Research interests: quantum materials, nonequilibrium dynamics, pump-probe spectroscopy, quantum simulation and computing, quantum many-body algorithms, high-performance computing. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "quantum materials",
+      "nonequilibrium dynamics",
+      "pump-probe spectroscopy",
+      "quantum simulation and computing",
+      "quantum many-body algorithms",
+      "high-performance computing"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Emerson E524",
+    "source_name": "Quantum Many-Body Theory Group",
+    "source_url": "https://quantum.emorychem.science/research/",
+    "source_excerpt": "The Wang group is dedicated to advancing our understanding of quantum many-body systems through sophisticated computational methodologies",
+    "contact_url": "https://chemistry.emory.edu/people/index.html",
+    "registration_url": null,
+    "lab_url": "https://quantum.emorychem.science/",
+    "personal_url": null,
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "The Wang group is dedicated to advancing our understanding of quantum many-body systems through sophisticated computational methodologies",
+      "high-performance computing, quantum computing, and quantum simulations"
     ]
   },
   {

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -23,14 +24,19 @@ CATALOG_PATH = ROOT / "backend/data/seed_catalog.json"
 NOT_RECRUITING_NOTE = "Research profile; availability of student positions is not confirmed."
 SOURCE_NAMES = {
     "https://computerscience.emory.edu/people/index.html": "Emory Computer Science Faculty Directory",
-    "https://college.emory.edu/stories/new-faculty-2025/": "Emory College New Faculty 2025",
     "https://nbb.emory.edu/people/index.html": "Emory NBB Faculty & Staff",
+    "https://biology.emory.edu/people/index.html": "Emory Biology Faculty",
+    "https://chemistry.emory.edu/people/index.html": "Emory Chemistry People Directory",
+    "https://ethics.emory.edu/our-people/faculty/core/eisen-arri.html": "Emory Center for Ethics",
 }
+COLLEGE_NEW_FACULTY = re.compile(r"^https://college\.emory\.edu/stories/new-faculty-(\d{4})/$")
 
 
 def source_name(faculty: dict, url: str) -> str:
     if url in SOURCE_NAMES:
         return SOURCE_NAMES[url]
+    if match := COLLEGE_NEW_FACULTY.match(url):
+        return f"Emory College New Faculty {match.group(1)}"
     if url == faculty["profile_url"]:
         return f"{faculty['department']} faculty biography"
     if faculty["lab_url"] and url.startswith(faculty["lab_url"]) and faculty["lab_name"]:

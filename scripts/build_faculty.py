@@ -206,6 +206,38 @@ def parse_biology_directory(directory_url: str) -> list[dict]:
     return people
 
 
+def parse_chemistry_directory(directory_url: str) -> list[dict]:
+    """Chemistry keeps everyone on one page; each modal has a tagline (h4) and a keyword line (h6)."""
+    soup = BeautifulSoup(fetch(directory_url), "html.parser")
+    people = []
+    for card in soup.select("div.card-contact"):
+        tags = json.loads(card.get("data-tags", "[]"))
+        if "Faculty" not in tags or "Emeritus" in tags:
+            continue
+        link = card.select_one(".card__titles a")
+        office = card.select_one(".contact__office")
+        email = card.select_one(".contact__email a")
+        modal = soup.find(id=link["href"][1:])
+        titles = [clean(s.get_text()) for s in modal.select("h1 small")]
+        body = modal.select_one("#modal-column") or modal
+        tagline = clean(body.find("h4").get_text()) if body.find("h4") else ""
+        keywords = clean(body.find("h6").get_text()) if body.find("h6") else ""
+        people.append({
+            "name": clean(card.select_one("h5").get_text()),
+            "role": ", ".join(titles),
+            # Titles without a rank are roles ("Chair", "Director of Undergraduate Studies").
+            "admin_roles": [t for t in titles if not any(r in t for r in RANKS)],
+            "office": clean(office.get_text()) if office else None,
+            "email": clean(email.get_text()) if email else None,
+            "scholar_url": None,
+            "profile_url": None,
+            "directory_areas": keywords,
+            "directory_passages": [p for p in (tagline, keywords) if p],
+            "courses": [],
+        })
+    return people
+
+
 DEPARTMENTS = {
     "cs": {
         "name": "Computer Science",
@@ -221,6 +253,11 @@ DEPARTMENTS = {
         "name": "Biology",
         "directory_url": "https://biology.emory.edu/people/index.html",
         "parser": parse_biology_directory,
+    },
+    "chemistry": {
+        "name": "Chemistry",
+        "directory_url": "https://chemistry.emory.edu/people/index.html",
+        "parser": parse_chemistry_directory,
     },
 }
 
