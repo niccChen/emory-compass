@@ -7,7 +7,7 @@ Emory Compass is a source-grounded discovery and planning application for Emory 
 - Source-backed faculty, event, and career-resource catalog
 - Heuristic and structured LLM turn planning with multi-turn working-set reuse
 - Shared persistent FAISS IndexFlatIP index over normalized sentence embeddings
-- Coarse recall of max(4k, 12) candidates, followed by a trained three-feature linear reranker
+- Coarse recall of max(4k, 12) filter-eligible candidates, followed by a trained three-feature linear reranker
 - Requirement-to-passage alignment using segment BM25 and heuristic or LLM evidence checks
 - Evidence-bounded answer generation and a separate answer verification stage
 - Explore, Ask Compass, and My Plan interfaces
@@ -93,14 +93,14 @@ Catalog lifecycle uses `America/New_York`. Events are active until their timezon
 
 Catalog data is collected offline; the agent only searches the stored catalog and never fetches websites at query time. [SOURCE_REGISTRY.csv](docs/SOURCE_REGISTRY.csv) is the maintainers' list of official entry points, re-check intervals and caveats.
 
-Faculty are built per department (`cs`: all 31 core CS faculty; `nbb`: the 9 active faculty with primary NBB appointments; `biology`: 38 of the 40 listed Biology faculty, with exclusions and reasons recorded in the curation file; `chemistry`: the 32 primary-appointment Chemistry faculty) in two steps:
+Faculty are built per department (`cs`: all 31 core CS faculty; `nbb`: the 9 active faculty with primary NBB appointments; `biology`: 38 of the 40 listed Biology faculty, with exclusions and reasons recorded in the curation file; `chemistry`: the 32 primary-appointment Chemistry faculty; `dds`: 24 of the 26 core Data & Decision Sciences faculty) in two steps:
 
 ```bash
 PYTHONPATH=backend .venv/bin/python scripts/build_faculty.py --department nbb   # directory + curation -> backend/data/nbb_faculty.json
 PYTHONPATH=backend .venv/bin/python scripts/ingest_faculty.py --department nbb  # nbb_faculty.json -> seed_catalog.json
 ```
 
-Hand-curated links, research areas and keywords live in `backend/data/curation/<dept>_faculty_curation.json`; each department has its own research-area vocabulary. Each keyword carries a verbatim quote and source URL; the build re-checks every quote against the live page and fails if one is missing. Lab links are standalone lab sites only; otherwise the personal homepage is used. Faculty-written notes about students or leave are stored separately and are not presented as recruiting status. Rebuild assets after ingesting.
+Hand-curated links, research areas and keywords live in `backend/data/curation/<dept>_faculty_curation.json`; each department has its own research-area vocabulary. Each keyword carries a verbatim quote and source URL; the build re-checks every quote against the live page and fails if one is missing. Lab links are standalone lab sites only; otherwise the personal homepage is used. Every faculty record also has a `profile_url`: the official bio page, or for CS and Chemistry (one-page directories with no per-person anchors) the directory with a `#:~:text=` fragment that scrolls to the name in supporting browsers. Faculty-written notes about students or leave are stored separately and are not presented as recruiting status. Rebuild assets after ingesting.
 
 ## Documentation
 

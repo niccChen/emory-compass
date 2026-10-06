@@ -45,8 +45,9 @@
       ]
     },
     "Michal Arbilly": {
-      "sources": {"home": "https://michalarbilly.com/"},
+      "sources": {"home": "https://michalarbilly.com/", "dds": "https://datascience.emory.edu/people/bios/arbilly-michal.html"},
       "personal_url": "https://michalarbilly.com/",
+      "secondary_appointments": [["Associate Teaching Professor | Data & Decision Sciences & Biology", "dds"]],
       "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology", "Science Education"],
       "statement": ["The focus of my research is how sociality promotes the evolution of complex cognitive abilities, and how it may limit them.", "bio"],
       "keywords": [

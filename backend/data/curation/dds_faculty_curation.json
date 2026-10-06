@@ -1,0 +1,326 @@
+{
+  "_about": "Hand-curated research data for Emory Data & Decision Sciences core faculty. Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department dds checks each against the live page. 'bio' = the person's DDS bio page (added automatically), 'dir' = DDS faculty list, 'labs' = DDS research labs page. Research areas follow the DDS directory's groups (social science, methods, humanities, natural science).",
+  "verified_on": "2026-10-06",
+  "research_area_vocabulary": [
+    "Social Science Applications",
+    "Statistical & Computational Methods",
+    "Humanities & Data",
+    "Natural Science Applications"
+  ],
+  "shared_sources": {
+    "dir": "https://datascience.emory.edu/people/index.html",
+    "labs": "https://datascience.emory.edu/research/research-labs.html"
+  },
+  "rendered_sources": [],
+  "excluded": {
+    "Jinho Choi": "Recorded once, in the CS dataset; his CS record already lists Data & Decision Sciences.",
+    "Michal Arbilly": "Recorded once, in the Biology dataset; Data & Decision Sciences is noted there as a second department."
+  },
+  "faculty": {
+    "Weihua An": {
+      "personal_url": "https://www.weihuaan.net/",
+      "research_areas": ["Social Science Applications", "Statistical & Computational Methods"],
+      "statement": ["His research advances theories and methods for network analysis and causal inference with applications to studying inequality and social policy", "bio"],
+      "keywords": [
+        ["network analysis", "theories and methods for network analysis", "bio"],
+        ["causal inference", "network analysis and causal inference", "bio"],
+        ["inequality and social policy", "studying inequality and social policy", "bio"],
+        ["immigration, education, and housing", "immigration, education, housing, and redistributive policy", "bio"],
+        ["peer effects", "peer effects, networked interventions", "bio"],
+        ["networked interventions", "networked interventions, perceived risk", "bio"],
+        ["pandemic preparedness", "and pandemic preparedness", "bio"]
+      ],
+      "secondary_appointments": [["Dr. Weihua An is Professor of Sociology & Data & Decision Sciences", "bio"]]
+    },
+    "Abhishek Ananth": {
+      "personal_url": "https://abhiananthecon.github.io/",
+      "research_areas": ["Social Science Applications", "Statistical & Computational Methods"],
+      "statement": ["He is an econometrician, and his research focuses on problems arising in networks and industrial organization.", "bio"],
+      "keywords": [
+        ["econometrics", "He is an econometrician", "bio"],
+        ["networks", "problems arising in networks and industrial organization", "bio"],
+        ["industrial organization", "networks and industrial organization", "bio"],
+        ["vaccine allocation", "the optimal allocation of a limited number of vaccines", "bio"],
+        ["spillovers", "in the presence of spillovers", "bio"]
+      ]
+    },
+    "Clifford Carrubba": {
+      "lab_name": "Legislative Accountability Lab",
+      "research_areas": ["Social Science Applications"],
+      "statement": ["His specialization is in comparative legislative and judicial politics, comparative institutions, European politics, and game theory.", "bio"],
+      "keywords": [
+        ["legislative politics", "comparative legislative and judicial politics", "bio"],
+        ["judicial politics", "legislative and judicial politics", "bio"],
+        ["comparative institutions", "comparative institutions, European politics", "bio"],
+        ["European politics", "European politics, and game theory", "bio"],
+        ["game theory", "and game theory", "bio"],
+        ["roll-call vote analysis", "legislative behavior and roll-call vote analysis", "bio"],
+        ["European Court of Justice", "application to the European Court of Justice", "bio"]
+      ],
+      "secondary_appointments": [["Samuel Candler Dobbs Professor | Political Science", "bio"]],
+      "status_notes": [["Data & Decision Sciences (Sabbatical 2026-27)", "bio"]]
+    },
+    "Hun Chung": {
+      "personal_url": "http://hunchung.com/",
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Hun Chung works at the intersection of Political Philosophy and Formal Theory (Game/Social Choice Theory).", "bio"],
+      "keywords": [
+        ["political philosophy", "the intersection of Political Philosophy and Formal Theory", "bio"],
+        ["formal theory", "Political Philosophy and Formal Theory", "bio"],
+        ["game and social choice theory", "(Game/Social Choice Theory)", "bio"],
+        ["philosophy, politics, and economics", "PPE (Philosophy, Politics, & Economics)", "bio"],
+        ["democratic theory", "foundational questions in democratic theory", "bio"],
+        ["distributive justice", "democratic theory, distributive justice", "bio"],
+        ["political legitimacy", "political/democratic legitimacy", "bio"]
+      ]
+    },
+    "Jacopo Di Iorio": {
+      "research_areas": ["Statistical & Computational Methods"],
+      "statement": ["Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing", "bio"],
+      "keywords": [
+        ["functional data analysis", "Functional Data Analysis (FDA)", "bio"],
+        ["unsupervised learning", "unsupervised learning and statistical computing", "bio"],
+        ["statistical computing", "and statistical computing", "bio"],
+        ["statistics education", "a passion for Statistics Education", "bio"]
+      ]
+    },
+    "Adam Glynn": {
+      "sources": {"ps": "https://polisci.emory.edu/people/biography/glynn-adam.html"},
+      "personal_url": "https://www.adamnglynn.com/",
+      "research_areas": ["Statistical & Computational Methods", "Social Science Applications"],
+      "statement": ["Glynn's research focuses on causal inference and sampling/survey design for political science applications.", "bio"],
+      "keywords": [
+        ["causal inference", "research focuses on causal inference", "bio"],
+        ["survey design", "sampling/survey design", "bio"],
+        ["political science methods", "for political science applications", "bio"]
+      ],
+      "secondary_appointments": [
+        ["Professor | Data & Decision Sciences & Political Science", "bio"],
+        ["Secondary Appointment | The Department of Biostatistics and Bioinformatics, RSPH", "bio"]
+      ]
+    },
+    "Zhiyun Gong": {
+      "research_areas": ["Statistical & Computational Methods"],
+      "statement": ["Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes.", "bio"],
+      "keywords": [
+        ["extreme value theory", "Extreme Value Theory, Actuarial Science", "bio"],
+        ["actuarial science", "Actuarial Science, Time Series Analysis", "bio"],
+        ["time series analysis", "Time Series Analysis, and Stochastic Processes", "bio"],
+        ["stochastic processes", "and Stochastic Processes", "bio"]
+      ]
+    },
+    "Jo Guldi": {
+      "personal_url": "https://www.joguldi.com/",
+      "lab_name": "Guldi Lab",
+      "research_areas": ["Humanities & Data"],
+      "statement": ["She is also a scholar of history who uses machine learning, statistics, and other big-data methods to approach the traditional concerns of the humanities.", "bio"],
+      "keywords": [
+        ["history of land and water", "the history of land and water", "bio"],
+        ["climate change", "an era of climate change", "bio"],
+        ["machine learning for history", "uses machine learning, statistics, and other big-data methods", "bio"],
+        ["British history", "as they flow through Britain", "bio"],
+        ["text analysis", "We apply computational analysis to collections of text", "labs"],
+        ["institutional and cultural change", "patterns of institutional and cultural change", "labs"]
+      ],
+      "student_notes": [["Students should have taken DATASCI/QTM 340, Text as Data to qualify for a research position.", "labs"]]
+    },
+    "Craig Hadley": {
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Craig's research centers on the social and cultural production of health", "bio"],
+      "keywords": [
+        ["anthropological demography", "the intersection of anthropological demography", "bio"],
+        ["population studies", "anthropological demography, population studies", "bio"],
+        ["public health nutrition", "public health nutrition, and population health", "bio"],
+        ["food insecurity", "issues of food insecurity", "bio"],
+        ["physical and mental wellbeing", "influence physical and mental wellbeing", "bio"]
+      ],
+      "secondary_appointments": [["Professor | Data & Decision Sciences and Anthropology", "bio"]]
+    },
+    "David Hirshberg": {
+      "personal_url": "https://davidahirshberg.bitbucket.io/",
+      "research_areas": ["Statistical & Computational Methods"],
+      "statement": ["His research focuses on methods for estimating causal effects from observational studies and experiments.", "bio"],
+      "keywords": [
+        ["causal inference", "Dr. Hirshberg works in causal inference", "bio"],
+        ["semiparametric statistics", "causal inference, semiparametric statistics", "bio"],
+        ["high dimensional statistics", "and high dimensional statistics", "bio"],
+        ["policy evaluation", "methods to evaluate policy changes and health interventions", "bio"],
+        ["observational studies and experiments", "from observational studies and experiments", "bio"]
+      ]
+    },
+    "Ho Jin Kim": {
+      "research_areas": ["Statistical & Computational Methods"],
+      "statement": null,
+      "keywords": [
+        ["infant perceptual and cognitive development", "Infant perceptual / cognitive development", "bio"],
+        ["emotion matching in infancy", "intermodal emotion matching in infancy", "bio"],
+        ["infant face preferences", "infants' face preferences", "bio"]
+      ]
+    },
+    "Lauren Klein": {
+      "lab_name": "Digital Humanities Lab at Emory",
+      "lab_url": "https://dhlab.quantitative.emory.edu/",
+      "personal_url": "https://lklein.com/",
+      "research_areas": ["Humanities & Data"],
+      "statement": ["Klein's research brings together computational and critical methods in order to explore questions of gender, race, and justice.", "bio"],
+      "keywords": [
+        ["digital humanities", "Digital Humanities, Data Justice", "bio"],
+        ["data justice", "Data Justice, Data Studies", "bio"],
+        ["data studies", "Data Studies, Quantitative Literary Studies", "bio"],
+        ["quantitative literary studies", "Quantitative Literary Studies", "bio"],
+        ["gender, race, and justice", "questions of gender, race, and justice", "bio"]
+      ],
+      "secondary_appointments": [["Professor | Data & Decision Sciences & English", "bio"]]
+    },
+    "Kevin McAlister": {
+      "personal_url": "https://kevinmcalister.org/",
+      "research_areas": ["Social Science Applications", "Statistical & Computational Methods"],
+      "statement": ["His work exists at the intersection of formal models of political behavior, statistical modeling, and legislative behavior.", "bio"],
+      "keywords": [
+        ["Bayesian statistics", "Bayesian Statistics, Bayesian Nonparametric Methods", "bio"],
+        ["Bayesian nonparametric methods", "Bayesian Nonparametric Methods", "bio"],
+        ["machine learning", "Machine Learning, Statistical Computing", "bio"],
+        ["statistical computing", "Statistical Computing, Social Choice Theory", "bio"],
+        ["social choice theory", "Social Choice Theory", "bio"],
+        ["electoral systems and representation", "Electoral Systems and Representation", "bio"],
+        ["legislative studies", "Legislative Studies", "bio"]
+      ]
+    },
+    "Pablo Montagnes": {
+      "sources": {"ps": "https://polisci.emory.edu/people/biography/montagnes-pablo.html"},
+      "personal_url": "https://www.pablomontagnes.com/",
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Montagnes's primary research focus is formal political theory and political economy.", "bio"],
+      "keywords": [
+        ["formal political theory", "formal political theory and political economy", "bio"],
+        ["political economy", "and political economy", "bio"],
+        ["game theory", "Game Theory", "bio"]
+      ],
+      "secondary_appointments": [["Associate Professor | Data & Decision Sciences & Political Science", "bio"]]
+    },
+    "John W. Patty": {
+      "personal_url": "https://www.johnwpatty.net/",
+      "lab_name": "Theory and Models Workshop",
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Professor Patty's research focuses on mathematical models of political institutions.", "bio"],
+      "keywords": [
+        ["mathematical models of political institutions", "mathematical models of political institutions", "bio"],
+        ["political legitimacy", "include political legitimacy", "bio"],
+        ["US Congress", "the US Congress", "bio"],
+        ["federal bureaucracy", "the federal bureaucracy", "bio"],
+        ["American political development", "American political development", "bio"],
+        ["democratic theory", "and democratic theory", "bio"],
+        ["algorithms and fairness", "algorithms, fairness, and classification of individuals", "labs"]
+      ],
+      "secondary_appointments": [["Professor | Data & Decision Sciences & Political Science", "bio"]]
+    },
+    "Maggie Penn": {
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions.", "bio"],
+      "keywords": [
+        ["formal political theory", "Maggie Penn is a formal political theorist", "bio"],
+        ["social choice theory", "focuses on social choice theory", "bio"],
+        ["political institutions", "social choice theory and political institutions", "bio"]
+      ],
+      "secondary_appointments": [["Professor & Chair | Political Science", "bio"]]
+    },
+    "Kevin Quinn": {
+      "research_areas": ["Humanities & Data", "Statistical & Computational Methods"],
+      "statement": ["His research focuses on questions of empirical legal studies and statistical methodology.", "bio"],
+      "keywords": [
+        ["empirical legal studies", "questions of empirical legal studies", "bio"],
+        ["statistical methodology", "empirical legal studies and statistical methodology", "bio"],
+        ["political methodology", "President of the Society for Political Methodology", "bio"]
+      ],
+      "secondary_appointments": [["Professor Quinn is currently a Professor at Emory in both the Department of Data and Decision Sciences and the School of Law.", "bio"]]
+    },
+    "Alejandro Sanchez Becerra": {
+      "personal_url": "https://sites.google.com/site/sanchezbecerraalejandro/home",
+      "research_areas": ["Social Science Applications", "Statistical & Computational Methods"],
+      "statement": ["His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs.", "bio"],
+      "keywords": [
+        ["econometrics", "works in the areas of econometrics", "bio"],
+        ["causal inference", "econometrics, causal inference", "bio"],
+        ["machine learning", "causal inference, machine learning", "bio"],
+        ["network analysis", "machine learning, and network analysis", "bio"],
+        ["poverty-alleviation programs", "the evaluation of poverty-alleviation programs", "bio"]
+      ]
+    },
+    "Peter Sentz": {
+      "research_areas": ["Statistical & Computational Methods"],
+      "statement": null,
+      "keywords": [
+        ["model order reduction", "Model Order Reduction", "bio"],
+        ["scientific machine learning", "Scientific Machine Learning for Differential Equations", "bio"],
+        ["differential equations", "Machine Learning for Differential Equations", "bio"],
+        ["scientific computing", "Special Topics: Scientific Computing", "bio"]
+      ]
+    },
+    "Sandeep Soni": {
+      "personal_url": "https://sandeepsoni.github.io/",
+      "research_areas": ["Statistical & Computational Methods", "Humanities & Data"],
+      "statement": ["Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.", "bio"],
+      "keywords": [
+        ["natural language processing", "unsupervised machine learning, natural language processing, and network science", "bio"],
+        ["computational social science", "applications in computational social science", "bio"],
+        ["cultural analytics", "computational social science and cultural analytics", "bio"],
+        ["text as data", "social and cultural phenomena using text data", "bio"],
+        ["network science", "and network science", "bio"],
+        ["language change", "network influence in the process of language change", "bio"]
+      ]
+    },
+    "Allison Stashko": {
+      "personal_url": "https://sites.google.com/view/allisonstashko/home",
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Her work combines theory and empirical analysis to study how political institutions shape policy outcomes.", "bio"],
+      "keywords": [
+        ["political economy", "main field of interest is political economy", "bio"],
+        ["applied microeconomics", "She is an applied microeconomist", "bio"],
+        ["local public finance", "local public finance, gerrymandering", "bio"],
+        ["gerrymandering", "gerrymandering, voting behavior", "bio"],
+        ["voting behavior", "voting behavior, and law enforcement", "bio"],
+        ["law enforcement", "and law enforcement", "bio"]
+      ]
+    },
+    "Alexander Tolbert": {
+      "personal_url": "https://www.alexanderwilliamstolbert.com/",
+      "lab_name": "Diana-Tolbert AI & Philosophy Lab",
+      "research_areas": ["Humanities & Data"],
+      "statement": ["Dr. Tolbert's areas of specialization include Philosophy of Science, Moral & Political Philosophy, and Philosophy of AI, with technical expertise in Machine Learning and Causal Inference.", "bio"],
+      "keywords": [
+        ["philosophy of science", "include Philosophy of Science", "bio"],
+        ["moral and political philosophy", "Moral & Political Philosophy", "bio"],
+        ["philosophy of AI", "and Philosophy of AI", "bio"],
+        ["machine learning", "technical expertise in Machine Learning", "bio"],
+        ["causal inference", "Machine Learning and Causal Inference", "bio"],
+        ["algorithmic fairness", "issues of algorithmic fairness", "labs"]
+      ],
+      "secondary_appointments": [["with secondary appointments in Philosophy, Computer Science, and African American Studies", "bio"]]
+    },
+    "Allison Wasson (née Cuttner)": {
+      "personal_url": "https://www.allisoncuttner.com/",
+      "research_areas": ["Social Science Applications"],
+      "statement": ["Her research focuses on distributive politics, governance, and personnel in non-democracies and developing countries.", "bio"],
+      "keywords": [
+        ["distributive politics", "research focuses on distributive politics", "bio"],
+        ["governance", "distributive politics, governance", "bio"],
+        ["elite politics", "personnel and elite politics", "bio"],
+        ["non-democracies", "in non-democracies and developing countries", "bio"],
+        ["public goods distribution", "the impact these relationships have on public goods distribution", "bio"],
+        ["mixed methods", "formal theory, observational quantitative and qualitative analyses, focus groups, and surveys", "bio"]
+      ]
+    },
+    "Ruoxuan Xiong": {
+      "research_areas": ["Statistical & Computational Methods"],
+      "statement": ["Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.", "bio"],
+      "keywords": [
+        ["econometrics", "the intersection of econometrics and operations management", "bio"],
+        ["operations management", "econometrics and operations management", "bio"],
+        ["causal inference", "focusing on causal inference", "bio"],
+        ["experimental design", "causal inference, experimental design", "bio"],
+        ["factor modeling", "experimental design and factor modeling", "bio"],
+        ["finance and healthcare", "applications in finance and healthcare", "bio"]
+      ]
+    }
+  }
+}

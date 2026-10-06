@@ -47,7 +47,7 @@ SKIP_SECTIONS = {"education", "recent publications", "publications", "sample pub
                  "portfolio", "teaching", "contact information", "service", "research area",
                  "graduate program affiliation"}
 HEADINGS = {"h2", "h3", "h4"}
-COURSE_CODE = re.compile(r"^[A-Z]{2,4} \d{3}")
+COURSE_CODE = re.compile(r"^(?:Fall and Spring - )?[A-Z]{2,8} \d{3}")
 LINK_LABELS = re.compile(r"^(google scholar( profile)?|personal website|publications|github|lab/group website)$", re.I)
 
 
@@ -206,6 +206,49 @@ def parse_biology_directory(directory_url: str) -> list[dict]:
     return people
 
 
+def parse_dds_directory(directory_url: str) -> list[dict]:
+    """DDS links core faculty to bio pages built from heading/description blocks (text is not in <p>s)."""
+    soup = BeautifulSoup(fetch(directory_url), "html.parser")
+    people = []
+    for card in soup.select("div.card-contact"):
+        if "core" not in json.loads(card.get("data-tags", "[]")):
+            continue
+        link = card.select_one(".card__titles a")
+        office = card.select_one(".contact__office")
+        email = card.select_one(".contact__email a")
+        profile_url = urllib.parse.urljoin(directory_url, link["href"])
+        bio = BeautifulSoup(fetch(profile_url), "html.parser")
+        titles = [clean(s.get_text()).replace(" | ", ", ") for s in bio.select("main h1 small")]
+        passages, courses, areas = [], [], ""
+        for heading in bio.select('[id$="-heading"]'):
+            section = clean(heading.get_text()).lower()
+            block = bio.find(id=heading["id"][: -len("-heading")] + "-description")
+            if block is None:
+                continue
+            lines = [clean(line) for line in block.get_text("\n").split("\n") if clean(line)]
+            if section == "teaching":
+                courses += [line for line in lines if COURSE_CODE.match(line)]
+            elif section.startswith("research"):
+                areas = clean(block.get_text(" "))
+                passages.append(areas)
+            elif section not in SKIP_SECTIONS and "publication" not in section and lines:
+                passages.append(clean(block.get_text(" ")))
+        people.append({
+            "name": clean(card.select_one("h5").get_text()),
+            "role": "; ".join(titles),
+            "admin_roles": [t.split(",")[0] for t in titles if not any(r in t.split(",")[0] for r in RANKS)
+                            and not t.startswith("Secondary Appointment")],
+            "office": clean(office.get_text()) if office else None,
+            "email": clean(email.get_text()) if email else None,
+            "scholar_url": None,
+            "profile_url": profile_url,
+            "directory_areas": areas,
+            "directory_passages": [p for p in passages if len(p) >= 15],
+            "courses": list(dict.fromkeys(courses)),
+        })
+    return people
+
+
 def parse_chemistry_directory(directory_url: str) -> list[dict]:
     """Chemistry keeps everyone on one page; each modal has a tagline (h4) and a keyword line (h6)."""
     soup = BeautifulSoup(fetch(directory_url), "html.parser")
@@ -253,6 +296,11 @@ DEPARTMENTS = {
         "name": "Biology",
         "directory_url": "https://biology.emory.edu/people/index.html",
         "parser": parse_biology_directory,
+    },
+    "dds": {
+        "name": "Data and Decision Sciences",
+        "directory_url": "https://datascience.emory.edu/people/index.html",
+        "parser": parse_dds_directory,
     },
     "chemistry": {
         "name": "Chemistry",

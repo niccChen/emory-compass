@@ -2055,7 +2055,13 @@
         "check": "verified"
       }
     ],
-    "secondary_appointments": [],
+    "secondary_appointments": [
+      {
+        "text": "Associate Teaching Professor | Data & Decision Sciences & Biology",
+        "source_url": "https://datascience.emory.edu/people/bios/arbilly-michal.html",
+        "check": "verified"
+      }
+    ],
     "student_notes": [],
     "status_notes": [],
     "courses": [],

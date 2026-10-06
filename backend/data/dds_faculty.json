@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "faculty-abhishek-ananth",
+    "name": "Abhishek Ananth",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 589",
+    "email": "abhishek.ananth@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://abhiananthecon.github.io/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications",
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Econometrics Networks Industrial Organization",
+    "research_statement": {
+      "text": "He is an econometrician, and his research focuses on problems arising in networks and industrial organization.",
+      "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "econometrics",
+        "text": "He is an econometrician",
+        "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "networks",
+        "text": "problems arising in networks and industrial organization",
+        "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "industrial organization",
+        "text": "networks and industrial organization",
+        "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "vaccine allocation",
+        "text": "the optimal allocation of a limited number of vaccines",
+        "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "spillovers",
+        "text": "in the presence of spillovers",
+        "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 345: Advanced Statistics (in process of being renamed \"Causal Inference I\")",
+      "DATASCI 520: Applied I"
+    ],
+    "directory_passages": [
+      "Dr. Ananth joined the department of Data and Decision Sciences in Fall 2022 as an Assistant Professor. Before coming to Emory, Dr. Ananth was a postdoctoral fellowship at the Institute of Economics and Econometrics in the University of Geneva. He is an econometrician, and his research focuses on problems arising in networks and industrial organization. For example in his current work, he examines the optimal allocation of a limited number of vaccines among members of a networked population in the presence of spillovers.",
+      "Econometrics Networks Industrial Organization"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-adam-glynn",
+    "name": "Adam Glynn",
+    "department": "Data and Decision Sciences",
+    "title": "Associate Chair, Data & Decision Sciences; Professor, Data & Decision Sciences & Political Science; Secondary Appointment, The Department of Biostatistics and Bioinformatics, RSPH",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Associate Chair"
+    ],
+    "office": "PAIS 577",
+    "email": "adam.glynn@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.adamnglynn.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods",
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Glynn's research focuses on causal inference and sampling/survey design for political science applications. His articles have been published in a number of leading journals including the American Journal of Political Science, the Journal of the American Statistical Association, the Journal of the Royal Statistical Society, Political Analysis, and Public Opinion Quarterly.",
+    "research_statement": {
+      "text": "Glynn's research focuses on causal inference and sampling/survey design for political science applications.",
+      "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "causal inference",
+        "text": "research focuses on causal inference",
+        "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "survey design",
+        "text": "sampling/survey design",
+        "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "political science methods",
+        "text": "for political science applications",
+        "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Professor | Data & Decision Sciences & Political Science",
+        "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+        "check": "verified"
+      },
+      {
+        "text": "Secondary Appointment | The Department of Biostatistics and Bioinformatics, RSPH",
+        "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 220: Regression Analysis",
+      "DATASCI 490R: Advanced Topics in QTM",
+      "POLS 490R: Experiments in Methodology"
+    ],
+    "directory_passages": [
+      "Prior to joining the faculty at Emory in 2014, Glynn held positions as Assistant and Associate Professor at Harvard University.",
+      "Glynn's research focuses on causal inference and sampling/survey design for political science applications. His articles have been published in a number of leading journals including the American Journal of Political Science, the Journal of the American Statistical Association, the Journal of the Royal Statistical Society, Political Analysis, and Public Opinion Quarterly."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-alejandro-sanchez-becerra",
+    "name": "Alejandro Sanchez Becerra",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 571",
+    "email": "alejandro.sanchez.becerra@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://sites.google.com/site/sanchezbecerraalejandro/home",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications",
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Dr. Sanchez-Becerra works in the areas of econometrics, causal inference, machine learning, and network analysis. His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs.",
+    "research_statement": {
+      "text": "His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs.",
+      "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "econometrics",
+        "text": "works in the areas of econometrics",
+        "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "causal inference",
+        "text": "econometrics, causal inference",
+        "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning",
+        "text": "causal inference, machine learning",
+        "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "network analysis",
+        "text": "machine learning, and network analysis",
+        "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "poverty-alleviation programs",
+        "text": "the evaluation of poverty-alleviation programs",
+        "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 151: Introduction to Statistical Computing II (Python version)",
+      "DATASCI 530: Computing I"
+    ],
+    "directory_passages": [
+      "Dr. Sanchez-Becerra is an Assistant Professor at Emory University's QTM department. Prior to joining Emory, he was a postdoctoral fellow at NYU's Development Research Institute. He holds a Ph.D. and M.A. in Economics from the University of Pennsylvania, in addition to a bachelors and masters degree from Universidad de los Andes, Colombia.",
+      "Dr. Sanchez-Becerra works in the areas of econometrics, causal inference, machine learning, and network analysis. His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-alexander-tolbert",
+    "name": "Alexander Tolbert",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 570",
+    "email": "alexander.tolbert@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+    "lab_name": "Diana-Tolbert AI & Philosophy Lab",
+    "lab_url": null,
+    "personal_url": "https://www.alexanderwilliamstolbert.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Humanities & Data"
+    ],
+    "directory_research_areas": "Philosophy of Science, Moral and Political Philosophy, Philosophy of AI, Machine Learning, and Causal Inference",
+    "research_statement": {
+      "text": "Dr. Tolbert's areas of specialization include Philosophy of Science, Moral & Political Philosophy, and Philosophy of AI, with technical expertise in Machine Learning and Causal Inference.",
+      "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "philosophy of science",
+        "text": "include Philosophy of Science",
+        "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "moral and political philosophy",
+        "text": "Moral & Political Philosophy",
+        "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "philosophy of AI",
+        "text": "and Philosophy of AI",
+        "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning",
+        "text": "technical expertise in Machine Learning",
+        "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "causal inference",
+        "text": "Machine Learning and Causal Inference",
+        "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "algorithmic fairness",
+        "text": "issues of algorithmic fairness",
+        "source_url": "https://datascience.emory.edu/research/research-labs.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "with secondary appointments in Philosophy, Computer Science, and African American Studies",
+        "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "Alexander Williams Tolbert is Assistant Professor in the Department of Data and Decision Sciences at Emory University, with secondary appointments in Philosophy, Computer Science, and African American Studies. He serves as Faculty Fellow at the Emory Center for Ethics and Faculty Affiliate at the Emory Center for Mind, Brain, and Culture. Dr. Tolbert's areas of specialization include Philosophy of Science, Moral & Political Philosophy, and Philosophy of AI, with technical expertise in Machine Learning and Causal Inference. His research has appeared in journals including Philosophy of Science, Synthese, Philosophy of the Social Sciences, Critical Philosophy of Race, and American Philosophical Quarterly, as well as venues such as the ACM Conference on Fairness, Accountability, and Transparency (FAccT) and the Symposium on Foundations of Responsible Computing (FORC). He earned his PhD in Philosophy from the University of Pennsylvania (2019-2023), where he was advised by Michael Kearns, Quayshawn Spencer, and Anita Allen, with committee members Samuel Freeman, Aaron Roth, and Scott Weinstein. He also holds an M.A. in Statistics from the Wharton School at the University of Pennsylvania, an M.S. in Biochemistry and M.A. in Philosophy from Virginia Tech, and a B.S. in Biology from the University of Mobile. During his doctoral studies, he served as a Visiting Graduate Scholar at the CUNY Graduate Center under the supervision of Charles Mills and was a Fontaine Fellow.",
+      "Philosophy of Science, Moral and Political Philosophy, Philosophy of AI, Machine Learning, and Causal Inference"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-allison-stashko",
+    "name": "Allison Stashko",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 580",
+    "email": "allison.stashko@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://sites.google.com/view/allisonstashko/home",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Dr. Stashko uses both theory and empirical methods in her research . Some topics of interest include local public finance, gerrymandering, voting behavior, and law enforcement. Check out her latest podcast interview below:",
+    "research_statement": {
+      "text": "Her work combines theory and empirical analysis to study how political institutions shape policy outcomes.",
+      "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "political economy",
+        "text": "main field of interest is political economy",
+        "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "applied microeconomics",
+        "text": "She is an applied microeconomist",
+        "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "local public finance",
+        "text": "local public finance, gerrymandering",
+        "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "gerrymandering",
+        "text": "gerrymandering, voting behavior",
+        "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "voting behavior",
+        "text": "voting behavior, and law enforcement",
+        "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "law enforcement",
+        "text": "and law enforcement",
+        "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 315 Game Theory I"
+    ],
+    "directory_passages": [
+      "Before joining Emory, Dr. Allison Stashko served as Assistant Professor at the David Eccles School of Business, University of Utah. She is an applied microeconomist whose main field of interest is political economy. Her work combines theory and empirical analysis to study how political institutions shape policy outcomes.",
+      "Dr. Stashko uses both theory and empirical methods in her research . Some topics of interest include local public finance, gerrymandering, voting behavior, and law enforcement. Check out her latest podcast interview below:"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-allison-wasson-nee-cuttner",
+    "name": "Allison Wasson (née Cuttner)",
+    "department": "Data and Decision Sciences",
+    "title": "Director of Undergraduate Research, Data & Decision Sciences; Assistant Teaching Professor",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Undergraduate Research"
+    ],
+    "office": "PAIS 572",
+    "email": "allison.wasson@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.allisoncuttner.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Dr. Wasson's research agenda explores the relationships between leaders and their supporting elites, whether in the inner circle of regime leadership, staffing the bureaucracy, or controlling local machines, and the impact these relationships have on public goods distribution. Overall, Dr. Wasson's research can be categorized into two streams: distributive politics and governance, and personnel and elite politics. She utilizes formal theory, observational quantitative and qualitative analyses, focus groups, and surveys.",
+    "research_statement": {
+      "text": "Her research focuses on distributive politics, governance, and personnel in non-democracies and developing countries.",
+      "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "distributive politics",
+        "text": "research focuses on distributive politics",
+        "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "governance",
+        "text": "distributive politics, governance",
+        "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "elite politics",
+        "text": "personnel and elite politics",
+        "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "non-democracies",
+        "text": "in non-democracies and developing countries",
+        "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "public goods distribution",
+        "text": "the impact these relationships have on public goods distribution",
+        "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "mixed methods",
+        "text": "formal theory, observational quantitative and qualitative analyses, focus groups, and surveys",
+        "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 110: Introduction to Scientific Methods",
+      "DATASCI 220: Regression Analysis",
+      "DATASCI 305W: Human Subjects",
+      "DATASCI 498: Capstone"
+    ],
+    "directory_passages": [
+      "Allison Wasson completed her PhD in Political Science at Emory University in 2021. Prior to joining Data and Decision Sciences as an Assistant Teaching Professor, Dr. Wasson was a post-doctoral fellow at the University of Toronto. Her research focuses on distributive politics, governance, and personnel in non-democracies and developing countries. In addition to teaching research design and methods, Dr. Wasson is a certified yoga instructor with experience teaching power vinyasa, hot power fusion, and yoga sculpt as well as coaching power yoga teacher training.",
+      "Dr. Wasson's research agenda explores the relationships between leaders and their supporting elites, whether in the inner circle of regime leadership, staffing the bureaucracy, or controlling local machines, and the impact these relationships have on public goods distribution. Overall, Dr. Wasson's research can be categorized into two streams: distributive politics and governance, and personnel and elite politics. She utilizes formal theory, observational quantitative and qualitative analyses, focus groups, and surveys."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-clifford-carrubba",
+    "name": "Clifford Carrubba",
+    "department": "Data and Decision Sciences",
+    "title": "Department Chair, Data & Decision Sciences (Sabbatical 2026-27); Samuel Candler Dobbs Professor, Political Science",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Department Chair"
+    ],
+    "office": "PAIS 585",
+    "email": "ccarrub@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+    "lab_name": "Legislative Accountability Lab",
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Research Interests Comparative legislative and judicial politics, comparative institutions, European politics, game theory Current research projects include studies of legislative behavior and roll call vote analysis, the design and change of judicial institutions (with application to the European Court of Justice), and statistical tests of game theoretic models",
+    "research_statement": {
+      "text": "His specialization is in comparative legislative and judicial politics, comparative institutions, European politics, and game theory.",
+      "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "legislative politics",
+        "text": "comparative legislative and judicial politics",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "judicial politics",
+        "text": "legislative and judicial politics",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "comparative institutions",
+        "text": "comparative institutions, European politics",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "European politics",
+        "text": "European politics, and game theory",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "game theory",
+        "text": "and game theory",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "roll-call vote analysis",
+        "text": "legislative behavior and roll-call vote analysis",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "European Court of Justice",
+        "text": "application to the European Court of Justice",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Samuel Candler Dobbs Professor | Political Science",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [
+      {
+        "text": "Data & Decision Sciences (Sabbatical 2026-27)",
+        "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+        "check": "verified"
+      }
+    ],
+    "courses": [
+      "DATASCI 315: Game Theory",
+      "DATASCI 498R: Quantitative Sciences Capstone",
+      "DATASCI 499R: Quantitative Sciences Research Lab"
+    ],
+    "directory_passages": [
+      "Dr. Carrubba earned his PhD from Stanford University in 1998 and previously served as an assistant professor at SUNY–Stony Brook. In addition to his role at Emory, he currently serves as the director of the Centre for the Study of Law, Politics and Economics. His specialization is in comparative legislative and judicial politics, comparative institutions, European politics, and game theory. Current research projects include studies of legislative behavior and roll-call vote analysis, the design and change of judicial institutions (with application to the European Court of Justice), and statistical tests of game theoretical models. Clifford Carrubba was the founding director of The Institute for Quantitative Theory and Methods (IQTM), which was later renamed the Department of Data & Decision Sciences (DD&S). In his role as founding director, Dr. Carrubba worked closely with the Dean of the College and other senior administrators on priorities and direction, such as joint hiring, outreach and fundraising, curriculum development and implementation, and other DD&S extracurricular programming. His main accomplishments in the role were: Rapid and effective implementation . Since 2011, DD&S has developed four majors and one minor (2018-2019). Projected to be among three largest majors on campus Extensive interdisciplinary partnerships. DD&S has engaged in substantial joint hiring with departments including Biology, Computer Science, English, Economics, Political Science, and Sociology. DD&S's undergraduate programs span 16 college units in the natural sciences, social sciences, humanities, and business school Departmental Transition . As DD&S's founding director, Dr. Carrubba oversaw the transition from Institute to Department in Fall 2019.",
+      "Research Interests Comparative legislative and judicial politics, comparative institutions, European politics, game theory Current research projects include studies of legislative behavior and roll call vote analysis, the design and change of judicial institutions (with application to the European Court of Justice), and statistical tests of game theoretic models"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-craig-hadley",
+    "name": "Craig Hadley",
+    "department": "Data and Decision Sciences",
+    "title": "Director of Graduate Studies, Data & Decision Sciences; Professor, Data & Decision Sciences and Anthropology",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Director of Graduate Studies"
+    ],
+    "office": "PAIS 567",
+    "email": "chadley@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Craig's research centers on the social and cultural production of health and is at the intersection of anthropological demography, population studies, public health nutrition, and population health. He is interested in issues of food insecurity and how uncertain and unpredictable household environments influence physical and mental wellbeing across the life course and across generations. This interest is motivated by the observations that food insecurity and hunger are increasing in many parts of the world, that 850 million people go to bed hungry each night, and hunger kills more people than HIV/AIDS, TB and malaria, combined. Recent increases in the demand for meat, volatility in regional and local production, and non-food used of grains will all place upward pressure on food prices. This trend will have a dramatic impact on access to food. Understanding the consequences of these changes and the impact of food insecurity on population health motivated much of my research program. With colleagues, Craig is also examining the occurrence of food insecurity among refugees and immigrants to the US and examining how insecure access to food might generate health disparities. Finally, much of his research also touches on issues of infant and young child feeding practices, and how cultural norms around infant feeding impact on health and demographic outcomes. In Ethiopia and Tanzania, Craig and his colleagues are also exploring the potential intergenerational transmission of infant and young child feeding behaviors. All of the above projects are multi-method, multi-disciplinary, multi-university and multi-country collaborative projects.",
+    "research_statement": {
+      "text": "Craig's research centers on the social and cultural production of health",
+      "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "anthropological demography",
+        "text": "the intersection of anthropological demography",
+        "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "population studies",
+        "text": "anthropological demography, population studies",
+        "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "public health nutrition",
+        "text": "public health nutrition, and population health",
+        "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "food insecurity",
+        "text": "issues of food insecurity",
+        "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "physical and mental wellbeing",
+        "text": "influence physical and mental wellbeing",
+        "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Professor | Data & Decision Sciences and Anthropology",
+        "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 110 Introduction to Scientific Methods",
+      "DATASCI 540 Communication"
+    ],
+    "directory_passages": [
+      "Craig's research centers on the social and cultural production of health and is at the intersection of anthropological demography, population studies, public health nutrition, and population health. He is interested in issues of food insecurity and how uncertain and unpredictable household environments influence physical and mental wellbeing across the life course and across generations. This interest is motivated by the observations that food insecurity and hunger are increasing in many parts of the world, that 850 million people go to bed hungry each night, and hunger kills more people than HIV/AIDS, TB and malaria, combined. Recent increases in the demand for meat, volatility in regional and local production, and non-food used of grains will all place upward pressure on food prices. This trend will have a dramatic impact on access to food. Understanding the consequences of these changes and the impact of food insecurity on population health motivated much of my research program. With colleagues, Craig is also examining the occurrence of food insecurity among refugees and immigrants to the US and examining how insecure access to food might generate health disparities. Finally, much of his research also touches on issues of infant and young child feeding practices, and how cultural norms around infant feeding impact on health and demographic outcomes. In Ethiopia and Tanzania, Craig and his colleagues are also exploring the potential intergenerational transmission of infant and young child feeding behaviors. All of the above projects are multi-method, multi-disciplinary, multi-university and multi-country collaborative projects."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-david-hirshberg",
+    "name": "David Hirshberg",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 583",
+    "email": "david.abraham.hirshberg@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://davidahirshberg.bitbucket.io/",
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Dr. Hirshberg works in causal inference, semiparametric statistics, and high dimensional statistics. He is primarily interested in developing methods to evaluate policy changes and health interventions.",
+    "research_statement": {
+      "text": "His research focuses on methods for estimating causal effects from observational studies and experiments.",
+      "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "causal inference",
+        "text": "Dr. Hirshberg works in causal inference",
+        "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "semiparametric statistics",
+        "text": "causal inference, semiparametric statistics",
+        "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "high dimensional statistics",
+        "text": "and high dimensional statistics",
+        "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "policy evaluation",
+        "text": "methods to evaluate policy changes and health interventions",
+        "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "observational studies and experiments",
+        "text": "from observational studies and experiments",
+        "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 220: Regression Analysis",
+      "DATASCI 385: Non-Parametric Statistics"
+    ],
+    "directory_passages": [
+      "Dr. Hirshberg joined the Department of Data & Decision Sciences at Emory University as an Assistant Professor in Fall 2021. He and Dr. Ruoxuan Xiong run the annual DD&S departmental speaker series. His research focuses on methods for estimating causal effects from observational studies and experiments. He also is actively developing R packages synthdid and grf . Prior to joining Emory, David Hirshberg was a postdoctoral fellow at Stanford University working with Susan Athey , Guido Imbens , and Stefan Wager of Stanford Graduate School of Business. He completed his Ph.D. studies in the Statistics Department at Columbia in 2018.",
+      "Dr. Hirshberg works in causal inference, semiparametric statistics, and high dimensional statistics. He is primarily interested in developing methods to evaluate policy changes and health interventions."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-ho-jin-kim",
+    "name": "Ho Jin Kim",
+    "department": "Data and Decision Sciences",
+    "title": "Director of Undergraduate Studies, Data & Decision Sciences; Associate Teaching Professor",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [
+      "Director of Undergraduate Studies"
+    ],
+    "office": "PAIS 591",
+    "email": "jin.kim3@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Research Interests Infant perceptual / cognitive development Publications Kim, H. I., Kahana-Kalman, R., & Johnson, S. P. (under review). Development of intermodal emotion matching in infancy. Kim, H. I., Johnson, K. L., & Johnson, S. P. (2015). Gendered race: Are infants’ face preferences guided by intersectionality of sex and race? Frontiers in Psychology, 6:1330 Kim, H. I., & Johnson, S. P. (2014). Detecting “infant-directedness” in face and voice. Developmental Science. Kim, H. I., & Johnson, S. P. (2013). Do young infants prefer an infant-directed face or a happy face? International Journal of Behavioral Development, 37, 125-130. Kim, H. I., & Johnson, S. P. (2009). Infant Perception. Encyclopedia of Perception (Vol 1, pp. 496-501). Thousand Oaks, CA: SAGE Publications.",
+    "research_statement": null,
+    "keywords": [
+      {
+        "keyword": "infant perceptual and cognitive development",
+        "text": "Infant perceptual / cognitive development",
+        "source_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "emotion matching in infancy",
+        "text": "intermodal emotion matching in infancy",
+        "source_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "infant face preferences",
+        "text": "infants' face preferences",
+        "source_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 100: Introduction to Statistical Inference",
+      "DATASCI 150: Intro to Statistical Computing I",
+      "DATASCI 151: Intro to Statistical Computing II"
+    ],
+    "directory_passages": [
+      "Research Interests Infant perceptual / cognitive development Publications Kim, H. I., Kahana-Kalman, R., & Johnson, S. P. (under review). Development of intermodal emotion matching in infancy. Kim, H. I., Johnson, K. L., & Johnson, S. P. (2015). Gendered race: Are infants’ face preferences guided by intersectionality of sex and race? Frontiers in Psychology, 6:1330 Kim, H. I., & Johnson, S. P. (2014). Detecting “infant-directedness” in face and voice. Developmental Science. Kim, H. I., & Johnson, S. P. (2013). Do young infants prefer an infant-directed face or a happy face? International Journal of Behavioral Development, 37, 125-130. Kim, H. I., & Johnson, S. P. (2009). Infant Perception. Encyclopedia of Perception (Vol 1, pp. 496-501). Thousand Oaks, CA: SAGE Publications."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-hun-chung",
+    "name": "Hun Chung",
+    "department": "Data and Decision Sciences",
+    "title": "Associate Professor, Data & Decision Sciences",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 575",
+    "email": "hun.chung@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "http://hunchung.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Any normative political theory presumes an understanding of the positive processes of its proposed institutional arrangements. As such, Dr. Chung believes that formal theory (viz. game theory or social choice theory), by offering a better understanding of the positive processes of different kinds of political institutions, can greatly help the normative theorizing of political theorists by showing what can and what cannot be realistically achieved from the practical implementation of their proposed political theory. Formal theory can also help us clarify the precise logical relationships between fundamental normative concepts and, thereby, allow us to understand which set of normative concepts can be coherently endorsed without committing any logical inconsistencies. Hun Chung's work has been published in various journals such as the American Political Science Review, American Journal of Political Science, Journal of Politics, Journal of Theoretical Politics, Journal of Philosophy, Philosophical Studies, Analysis, Journal of the American Philosophical Association, Economics and Philosophy, Synthese, Erkenntnis, Episteme, Ethical Perspectives, etc. Most of Hun Chung's research can be accessed at his website at: http://hunchung.com",
+    "research_statement": {
+      "text": "Hun Chung works at the intersection of Political Philosophy and Formal Theory (Game/Social Choice Theory).",
+      "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "political philosophy",
+        "text": "the intersection of Political Philosophy and Formal Theory",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "formal theory",
+        "text": "Political Philosophy and Formal Theory",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "game and social choice theory",
+        "text": "(Game/Social Choice Theory)",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "philosophy, politics, and economics",
+        "text": "PPE (Philosophy, Politics, & Economics)",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "democratic theory",
+        "text": "foundational questions in democratic theory",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "distributive justice",
+        "text": "democratic theory, distributive justice",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "political legitimacy",
+        "text": "political/democratic legitimacy",
+        "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "Fall and Spring - DATASCI 385 Topics: Quantitative PPE"
+    ],
+    "directory_passages": [
+      "Dr. Hun Chung is an Associate Professor (with tenure) in the Department of Data and Decision Sciences at Emory University. Prior to joining Emory University, he was a Full Professor (with tenure) in the Faculty of Political Science and Economics at Waseda University, Tokyo, Japan. Hun Chung works at the intersection of Political Philosophy and Formal Theory (Game/Social Choice Theory). In short, PPE (Philosophy, Politics, & Economics). Specifically, Hun Chung constructs analytic formal models (utilizing the tools of game/social choice theory) to derive important normative insights that may help answer foundational questions in democratic theory, distributive justice, political/democratic legitimacy, political stability, liberal rights, and the interpretation of major figures in the history of political philosophy.",
+      "Any normative political theory presumes an understanding of the positive processes of its proposed institutional arrangements. As such, Dr. Chung believes that formal theory (viz. game theory or social choice theory), by offering a better understanding of the positive processes of different kinds of political institutions, can greatly help the normative theorizing of political theorists by showing what can and what cannot be realistically achieved from the practical implementation of their proposed political theory. Formal theory can also help us clarify the precise logical relationships between fundamental normative concepts and, thereby, allow us to understand which set of normative concepts can be coherently endorsed without committing any logical inconsistencies. Hun Chung's work has been published in various journals such as the American Political Science Review, American Journal of Political Science, Journal of Politics, Journal of Theoretical Politics, Journal of Philosophy, Philosophical Studies, Analysis, Journal of the American Philosophical Association, Economics and Philosophy, Synthese, Erkenntnis, Episteme, Ethical Perspectives, etc. Most of Hun Chung's research can be accessed at his website at: http://hunchung.com"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-jacopo-di-iorio",
+    "name": "Jacopo Di Iorio",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Teaching Professor, Data & Decision Sciences",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "PAIS 554",
+    "email": "jacopo.di.iorio@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing – motivated by complex, challenging applications, as well as a passion for Statistics Education.",
+    "research_statement": {
+      "text": "Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing",
+      "source_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "functional data analysis",
+        "text": "Functional Data Analysis (FDA)",
+        "source_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "unsupervised learning",
+        "text": "unsupervised learning and statistical computing",
+        "source_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "statistical computing",
+        "text": "and statistical computing",
+        "source_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "statistics education",
+        "text": "a passion for Statistics Education",
+        "source_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 210",
+      "DATASCI 220 Regression Analysis",
+      "DATASCI 465 Semiparametric Statistics"
+    ],
+    "directory_passages": [
+      "Dr. Jacopo Di Iorio clearly recalls when, as an undergraduate student, he used to go to class and sit in the second row to take notes. He did not sit in the first row; that made him feel too exposed, as if the instructor could notice his yawns or “read” the confusion in his mind. And sometimes that was in fact the case; Di Iorio was taking notes as fast as he could, his hand moving automatically over the note pad, but he was rolling his eyes and asking himself, “Why is this so boring?” or “Why can’t I grasp anything?” It did not occur to him then that he could raise his hand and ask questions — or rather, it kind of did, but the instructor was almost always in a rush, and he did not want to look stupid. Now that he's older (and perhaps wiser) and had moved from the second row of the classroom to the blackboard, he finally understands two things. First, that trying not to look stupid is, in the end, really stupid; and second, that if the instructor had transmitted to the younger him the message that “stupid is ok” (and mostly normal), he would have raised that hand. As an instructor, Dr. Di Iorio always remembers how hard it was to be a student and how good it felt to be noticed and cared for, especially when one got lost in a particularly complicated lecture. Teaching is not the act of showing off one’s shimmering knowledge hoping that students will shine of reflected light; it is instead trying as hard as one can to act as a lighthouse, pointing towards the harbor as those in front of you move across the waves.",
+      "Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing – motivated by complex, challenging applications, as well as a passion for Statistics Education."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-jo-guldi",
+    "name": "Jo Guldi",
+    "department": "Data and Decision Sciences",
+    "title": "Professor, Data & Decision Sciences",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 569",
+    "email": "jo_guldi@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+    "lab_name": "Guldi Lab",
+    "lab_url": null,
+    "personal_url": "https://www.joguldi.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Humanities & Data"
+    ],
+    "directory_research_areas": "Most of Jo Guldi's research follows themes like the history of the state and the experience of the landscape as they flow through Britain. Her first book, Roads to Power, examined Britain’s inter-kingdom highway system from 1740 to 1848. Her next monograph, The Long Land War , tells the history of ideas about ending eviction, especially around the mid-century rise of “land reform” at the United Nations and its satellites. Dr. Guldi's work has steadily moved forward in time and broader in geography to focus on the history of British ideas about property rights, land law, and agronomy in international governance and economic development.",
+    "research_statement": {
+      "text": "She is also a scholar of history who uses machine learning, statistics, and other big-data methods to approach the traditional concerns of the humanities.",
+      "source_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "history of land and water",
+        "text": "the history of land and water",
+        "source_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "climate change",
+        "text": "an era of climate change",
+        "source_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning for history",
+        "text": "uses machine learning, statistics, and other big-data methods",
+        "source_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "British history",
+        "text": "as they flow through Britain",
+        "source_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "text analysis",
+        "text": "We apply computational analysis to collections of text",
+        "source_url": "https://datascience.emory.edu/research/research-labs.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "institutional and cultural change",
+        "text": "patterns of institutional and cultural change",
+        "source_url": "https://datascience.emory.edu/research/research-labs.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [
+      {
+        "text": "Students should have taken DATASCI/QTM 340, Text as Data to qualify for a research position.",
+        "source_url": "https://datascience.emory.edu/research/research-labs.html",
+        "check": "verified"
+      }
+    ],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "Because we all live in an era of climate change, Dr. Jo Guldi mostly thinks in terms of the history of land and water: who got evicted; who controlled the water; how land was mapped, owned, connected, and used, and what stories we tell about those displacements that have shaped the world that came after. She is also a scholar of history who uses machine learning, statistics, and other big-data methods to approach the traditional concerns of the humanities. Before joining Emory, Dr. Jo Guldi served as Associate Professor of History at Southern Methodist University and was also previously Hans Rothfels Assistant Professor of History at Brown.",
+      "Most of Jo Guldi's research follows themes like the history of the state and the experience of the landscape as they flow through Britain. Her first book, Roads to Power, examined Britain’s inter-kingdom highway system from 1740 to 1848. Her next monograph, The Long Land War , tells the history of ideas about ending eviction, especially around the mid-century rise of “land reform” at the United Nations and its satellites. Dr. Guldi's work has steadily moved forward in time and broader in geography to focus on the history of British ideas about property rights, land law, and agronomy in international governance and economic development.",
+      "Dr. Guldi's latest book, published by Cambridge University Press, describes how a smarter data science is possible through the use of algorithms that treat humanists' concerns about the bias of sources and historians' concerns for the modeling of temporal experience. Click the book cover to pre-order a copy before its release on August 31st!"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-john-w-patty",
+    "name": "John W. Patty",
+    "department": "Data and Decision Sciences",
+    "title": "Professor, Data & Decision Sciences & Political Science",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Tarbutton 320",
+    "email": "john.wiggs.patty@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+    "lab_name": "Theory and Models Workshop",
+    "lab_url": null,
+    "personal_url": "https://www.johnwpatty.net/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "",
+    "research_statement": {
+      "text": "Professor Patty's research focuses on mathematical models of political institutions.",
+      "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "mathematical models of political institutions",
+        "text": "mathematical models of political institutions",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      },
+      {
+        "keyword": "political legitimacy",
+        "text": "include political legitimacy",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      },
+      {
+        "keyword": "US Congress",
+        "text": "the US Congress",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      },
+      {
+        "keyword": "federal bureaucracy",
+        "text": "the federal bureaucracy",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      },
+      {
+        "keyword": "American political development",
+        "text": "American political development",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      },
+      {
+        "keyword": "democratic theory",
+        "text": "and democratic theory",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      },
+      {
+        "keyword": "algorithms and fairness",
+        "text": "algorithms, fairness, and classification of individuals",
+        "source_url": "https://datascience.emory.edu/research/research-labs.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Professor | Data & Decision Sciences & Political Science",
+        "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 310: Data Justice"
+    ],
+    "directory_passages": [
+      "John W. Patty is a Professor of Political Science and Data & Decision Sciences at Emory University. He is currently Co-editor of the Journal of Theoretical Politics and the Political Economy of Institutions and Decisions series at Cambridge University Press. Professor Patty’s research focuses on mathematical models of political institutions. His substantive interests include political legitimacy, the US Congress, the federal bureaucracy, American political development, and democratic theory. His work has been published in multiple journals, including American Journal of Political Science, Annual Review of Political Science, Games & Economic Behavior, Journal of Politics, Journal of Public Policy, Journal of Theoretical Politics, and Quarterly Journal of Political Science. He also coauthored Learning While Governing (University of Chicago Press, 2012) with Sean Gailmard, which won the 2013 William H. Riker book award and the 2017 Herbert A. Simon book award, and Social Choice and Legitimacy: The Possibilities of Impossibility (Cambridge University Press, 2014) with Elizabeth Maggie Penn. Prior to coming to Emory, Professor Patty was Assistant Professor of Political Economy & Decision Sciences at Carnegie Mellon University, Assistant Professor of Government at Harvard University, Professor of Political Science & Director of the Center for New Institutional Social Sciences at Washington University in Saint Louis, and Professor of Political Science at the University of Chicago."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-kevin-mcalister",
+    "name": "Kevin McAlister",
+    "department": "Data and Decision Sciences",
+    "title": "Associate Teaching Professor, Data & Decision Sciences",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "PAIS 579",
+    "email": "kevin.mcalister@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://kevinmcalister.org/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications",
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Bayesian Statistics, Bayesian Nonparametric Methods, Machine Learning, Statistical Computing, Social Choice Theory, Electoral Systems and Representation, Legislative Studies",
+    "research_statement": {
+      "text": "His work exists at the intersection of formal models of political behavior, statistical modeling, and legislative behavior.",
+      "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "Bayesian statistics",
+        "text": "Bayesian Statistics, Bayesian Nonparametric Methods",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "Bayesian nonparametric methods",
+        "text": "Bayesian Nonparametric Methods",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "machine learning",
+        "text": "Machine Learning, Statistical Computing",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "statistical computing",
+        "text": "Statistical Computing, Social Choice Theory",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "social choice theory",
+        "text": "Social Choice Theory",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "electoral systems and representation",
+        "text": "Electoral Systems and Representation",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "legislative studies",
+        "text": "Legislative Studies",
+        "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 110: Introduction to Scientific Methods",
+      "DATSCI 347: Causal Inference & Machine Learning (being renamed to Machine Learning I)",
+      "DATASCI 510: Reasoning I"
+    ],
+    "directory_passages": [
+      "Kevin McAlister is a political methodologist who studies American political institutions. His work exists at the intersection of formal models of political behavior, statistical modeling, and legislative behavior. His work in this area received the John T. Williams Dissertation Prize in 2018 from the Society for Political Methodology (for the best dissertation proposal in the area of political methodology). In Fall 2022, he joined Emory University's Department of Data and Decision Sciences as a Teaching Assistant Professor.",
+      "Bayesian Statistics, Bayesian Nonparametric Methods, Machine Learning, Statistical Computing, Social Choice Theory, Electoral Systems and Representation, Legislative Studies"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-kevin-quinn",
+    "name": "Kevin Quinn",
+    "department": "Data and Decision Sciences",
+    "title": "Interim Department Chair, Data & Decision Sciences; Charles Candler Howard Professor of Law",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [
+      "Interim Department Chair"
+    ],
+    "office": "PAIS 573",
+    "email": "kevin.michael.quinn@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Humanities & Data",
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Dr. Quinn's research focuses on questions of empirical legal studies and statistical methodology, and has been supported by the National Science Foundation. His work appears in leading journals in political science, statistics, and law, and has earned multiple professional awards.",
+    "research_statement": {
+      "text": "His research focuses on questions of empirical legal studies and statistical methodology.",
+      "source_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "empirical legal studies",
+        "text": "questions of empirical legal studies",
+        "source_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "statistical methodology",
+        "text": "empirical legal studies and statistical methodology",
+        "source_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "political methodology",
+        "text": "President of the Society for Political Methodology",
+        "source_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Professor Quinn is currently a Professor at Emory in both the Department of Data and Decision Sciences and the School of Law.",
+        "source_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [],
+    "directory_passages": [
+      "Prior to joining the Emory faculty, Professor Quinn was a Professor of Political Science at the University of Michigan. His research focuses on questions of empirical legal studies and statistical methodology. His research has been supported by the National Science Foundation and has appeared in leading journals in political science, statistics, and law. Professor Quinn is a former President of the Society for Political Methodology and his research has received multiple professional awards. Professor Quinn is currently a Professor at Emory in both the Department of Data and Decision Sciences and the School of Law.",
+      "Dr. Quinn's research focuses on questions of empirical legal studies and statistical methodology, and has been supported by the National Science Foundation. His work appears in leading journals in political science, statistics, and law, and has earned multiple professional awards."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-lauren-klein",
+    "name": "Lauren Klein",
+    "department": "Data and Decision Sciences",
+    "title": "Professor, Data & Decision Sciences & English",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 587",
+    "email": "lauren.klein@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+    "lab_name": "Digital Humanities Lab at Emory",
+    "lab_url": "https://dhlab.quantitative.emory.edu/",
+    "personal_url": "https://lklein.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Humanities & Data"
+    ],
+    "directory_research_areas": "Digital Humanities, Data Justice, Data Studies, Quantitative Literary Studies",
+    "research_statement": {
+      "text": "Klein's research brings together computational and critical methods in order to explore questions of gender, race, and justice.",
+      "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "digital humanities",
+        "text": "Digital Humanities, Data Justice",
+        "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "data justice",
+        "text": "Data Justice, Data Studies",
+        "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "data studies",
+        "text": "Data Studies, Quantitative Literary Studies",
+        "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "quantitative literary studies",
+        "text": "Quantitative Literary Studies",
+        "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "gender, race, and justice",
+        "text": "questions of gender, race, and justice",
+        "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Professor | Data & Decision Sciences & English",
+        "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 310: Data Justice",
+      "DATASCI 340: Practical Approaches to Data Science w/Text",
+      "DATASCI 385: Special Topics in QTM",
+      "DATASCI 490W: Seminar in DATASCI"
+    ],
+    "directory_passages": [
+      "Lauren Klein is Winship Distinguished Research Professor and Associate Professor in the departments of Data & Decision Sciences and English at Emory University. She also serves as director of the Emory Digital Humanities Lab and PI of the Mellon-funded Atlanta Interdisciplinary AI Network . Before moving to Emory, she taught in the School of Literature, Media, and Communication at Georgia Tech. Klein’s research brings together computational and critical methods in order to explore questions of gender, race, and justice. She is the author of An Archive of Taste: Race and Eating in the Early United States (University of Minnesota Press, 2020) and, with Catherine D’Ignazio, the award-winning Data Feminism (MIT Press, 2020). With Matthew K. Gold, she edits Debates in the Digital Humanities , a hybrid print-digital publication stream that explores debates in the field as they emerge. Her work has appeared in leading humanities journals including PMLA, American Literature, and American Quarterly ; and at technical conferences including ACL , EMNLP , and IEEE VIS . Her research has been supported by grants and fellowships from the ACLS, the NEH, and the Mellon Foundation.",
+      "Digital Humanities, Data Justice, Data Studies, Quantitative Literary Studies"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-maggie-penn",
+    "name": "Maggie Penn",
+    "department": "Data and Decision Sciences",
+    "title": "Professor, Data & Decision Sciences, Professor & Chair, Political Science",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Tarbutton 320",
+    "email": "empenn@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "",
+    "research_statement": {
+      "text": "Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions.",
+      "source_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "formal political theory",
+        "text": "Maggie Penn is a formal political theorist",
+        "source_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "social choice theory",
+        "text": "focuses on social choice theory",
+        "source_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "political institutions",
+        "text": "social choice theory and political institutions",
+        "source_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Professor & Chair | Political Science",
+        "source_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 310: Data Justice"
+    ],
+    "directory_passages": [
+      "Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions. Her work has been published with Cambridge University Press and in the American Journal of Political Science, Journal of Politics, Journal of Theoretical Politics, Mathematical & Computer Modeling, Political Analysis, Political Science Research & Methods, PS: Political Science and Politics, Public Choice, Social Choice & Welfare, The Good Society, and Complexity. Since the fall of 2015 she has been a Managing Editor of Social Choice & Welfare . She also co-edits the Political Economy of Institutions and Decisions book series at Cambridge University Press . Prior to arriving at Emory University, she was Assistant Professor of Social and Decision Sciences at Carnegie Mellon University (2003-2005), Assistant Professor of Government at Harvard University (2005-2009), Associate Professor of Political Science at Washington University in St. Louis (2009-2015), and Professor of Political Science at the University of Chicago (2015-2018)."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-pablo-montagnes",
+    "name": "Pablo Montagnes",
+    "department": "Data and Decision Sciences",
+    "title": "Associate Professor, Data & Decision Sciences & Political Science",
+    "rank": "Associate Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "311 Tarbutton Hall",
+    "email": "pablo.montagnes@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.pablomontagnes.com/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications"
+    ],
+    "directory_research_areas": "Montagnes's primary research focus is formal political theory and political economy. His articles have been published in a number of leading journals including the Proceedings of the National Academy of Science (PNAS), the Journal of Public Economics and Political Science Research and Methods.",
+    "research_statement": {
+      "text": "Montagnes's primary research focus is formal political theory and political economy.",
+      "source_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "formal political theory",
+        "text": "formal political theory and political economy",
+        "source_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "political economy",
+        "text": "and political economy",
+        "source_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "game theory",
+        "text": "Game Theory",
+        "source_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Associate Professor | Data & Decision Sciences & Political Science",
+        "source_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 110: Introduction to Scientific Methods",
+      "DATASCI 315: Game Theory"
+    ],
+    "directory_passages": [
+      "B. Pablo Montagnes completed his PhD in in Managerial Economics and Strategy at the Kellogg School of Management at Northwestern University in 2010. Prior to joining the faculty at Emory in 2015, Montagnes was an assistant professor at the Harris School of Public Policy at the University of Chicago.",
+      "Montagnes's primary research focus is formal political theory and political economy. His articles have been published in a number of leading journals including the Proceedings of the National Academy of Science (PNAS), the Journal of Public Economics and Political Science Research and Methods."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-peter-sentz",
+    "name": "Peter Sentz",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Teaching Professor, Data & Decision Sciences",
+    "rank": "Assistant Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "PAIS 557",
+    "email": "peter.thomas.sentz@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Model Order Reduction Scientific Machine Learning for Differential Equations",
+    "research_statement": null,
+    "keywords": [
+      {
+        "keyword": "model order reduction",
+        "text": "Model Order Reduction",
+        "source_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "scientific machine learning",
+        "text": "Scientific Machine Learning for Differential Equations",
+        "source_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "differential equations",
+        "text": "Machine Learning for Differential Equations",
+        "source_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "scientific computing",
+        "text": "Special Topics: Scientific Computing",
+        "source_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATSCI 385: Special Topics: Scientific Computing",
+      "DATASCI 151: Into to Stat Computing II"
+    ],
+    "directory_passages": [
+      "Prior to joining the faculty at Emory in 2025, Dr. Sentz held a position at Brown University. His articles have been published in a number of leading journals including SIAM Journal on Scientific Computing and Foundations of Data Science.",
+      "Model Order Reduction Scientific Machine Learning for Differential Equations"
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-ruoxuan-xiong",
+    "name": "Ruoxuan Xiong",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 581",
+    "email": "ruoxuan.xiong@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.",
+    "research_statement": {
+      "text": "Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.",
+      "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "econometrics",
+        "text": "the intersection of econometrics and operations management",
+        "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "operations management",
+        "text": "econometrics and operations management",
+        "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "causal inference",
+        "text": "focusing on causal inference",
+        "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "experimental design",
+        "text": "causal inference, experimental design",
+        "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "factor modeling",
+        "text": "experimental design and factor modeling",
+        "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "finance and healthcare",
+        "text": "applications in finance and healthcare",
+        "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 347: Causal Inference & Machine Learning",
+      "DATASCI 385: Quantitative Finance"
+    ],
+    "directory_passages": [
+      "Ruoxuan received her Ph.D. in Management Science and Engineering from Stanford, advised by Markus Pelger . She was a postdoctoral fellow at the Stanford Graduate School of Business mentored by Susan Athey and Mohsen Bayati .",
+      "Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-sandeep-soni",
+    "name": "Sandeep Soni",
+    "department": "Data and Decision Sciences",
+    "title": "Assistant Professor, Data & Decision Sciences",
+    "rank": "Assistant Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "PAIS 588",
+    "email": "sandeep.soni@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://sandeepsoni.github.io/",
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods",
+      "Humanities & Data"
+    ],
+    "directory_research_areas": "Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.This work often involves the use of methods in unsupervised machine learning, natural language processing, and network science. Sandeep's Ph.D. thesis was on using computational methods to model and quantify network influence in the process of language change. His articles have been published in a number of leading conferences and journals including ACL, EMNLP and JCA.",
+    "research_statement": {
+      "text": "Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.",
+      "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "natural language processing",
+        "text": "unsupervised machine learning, natural language processing, and network science",
+        "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "computational social science",
+        "text": "applications in computational social science",
+        "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "cultural analytics",
+        "text": "computational social science and cultural analytics",
+        "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "text as data",
+        "text": "social and cultural phenomena using text data",
+        "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "network science",
+        "text": "and network science",
+        "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "language change",
+        "text": "network influence in the process of language change",
+        "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 340"
+    ],
+    "directory_passages": [
+      "Sandeep Soni completed his PhD in Computer Science at Georgia Institute of Technology (2021). Prior to joining the faculty at Emory in 2023, Sandeep was a postdoctoral scholar at the University of California, Berkeley. Academic and industry collaborations have exposed him to different research styles and perspectives, and taught him the value of diversity of ideas within research. These collaborations have helped form and further his own work, and as faculty, Sandeep aims to foster diverse collaborations for his students.",
+      "Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.This work often involves the use of methods in unsupervised machine learning, natural language processing, and network science. Sandeep's Ph.D. thesis was on using computational methods to model and quantify network influence in the process of language change. His articles have been published in a number of leading conferences and journals including ACL, EMNLP and JCA."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-weihua-an",
+    "name": "Weihua An",
+    "department": "Data and Decision Sciences",
+    "title": "Professor, Data & Decision Sciences, Professor & Chair, Sociology",
+    "rank": "Professor",
+    "appointment_type": "tenure_track",
+    "admin_roles": [],
+    "office": "Tarbutton 102",
+    "email": "weihua.an@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": "https://www.weihuaan.net/",
+    "scholar_url": null,
+    "research_areas": [
+      "Social Science Applications",
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "",
+    "research_statement": {
+      "text": "His research advances theories and methods for network analysis and causal inference with applications to studying inequality and social policy",
+      "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "network analysis",
+        "text": "theories and methods for network analysis",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "causal inference",
+        "text": "network analysis and causal inference",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "inequality and social policy",
+        "text": "studying inequality and social policy",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "immigration, education, and housing",
+        "text": "immigration, education, housing, and redistributive policy",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "peer effects",
+        "text": "peer effects, networked interventions",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "networked interventions",
+        "text": "networked interventions, perceived risk",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "pandemic preparedness",
+        "text": "and pandemic preparedness",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [
+      {
+        "text": "Dr. Weihua An is Professor of Sociology & Data & Decision Sciences",
+        "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+        "check": "verified"
+      }
+    ],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 220: Regression Analysis",
+      "DATASCI 385: Advanced Network Analysis"
+    ],
+    "directory_passages": [
+      "Dr. Weihua An is Professor of Sociology & Data & Decision Sciences and associated faculty of the East Asian Studies Program , the Goizueta Business School , and the Rollins School of Public Health at Emory University . He received a Ph.D. in Sociology and an A.M. in Statistics from Harvard University and was a doctoral fellow and a postdoc fellow at Harvard Kennedy School. His research advances theories and methods for network analysis and causal inference with applications to studying inequality and social policy (e.g., immigration, education, housing, and redistributive policy), health (e.g., peer effects, networked interventions, perceived risk, and pandemic preparedness), and organizations. He has published widely in both methodological and substantive journals including Annual Review of Sociology , Social Forces , Social Networks , Social Science Research, Sociological Methodology , Sociological Methods and Research , Journal of Statistical Software , and The R Journal and has edited several special issues at top journals. He is also an author of multiple statistical packages, including \" fglsnet ,\" \" LARF ,\" and \" keyplayer \" in R and \" DIDMatch \" in Stata."
+    ],
+    "last_verified_at": "2026-10-06"
+  },
+  {
+    "id": "faculty-zhiyun-gong",
+    "name": "Zhiyun Gong",
+    "department": "Data and Decision Sciences",
+    "title": "Associate Teaching Professor, Data & Decision Sciences",
+    "rank": "Associate Teaching Professor",
+    "appointment_type": "teaching",
+    "admin_roles": [],
+    "office": "PAIS 554",
+    "email": "zgong5@emory.edu",
+    "directory_url": "https://datascience.emory.edu/people/index.html",
+    "profile_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+    "lab_name": null,
+    "lab_url": null,
+    "personal_url": null,
+    "scholar_url": null,
+    "research_areas": [
+      "Statistical & Computational Methods"
+    ],
+    "directory_research_areas": "Research Interests Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes.",
+    "research_statement": {
+      "text": "Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes.",
+      "source_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+      "check": "verified"
+    },
+    "keywords": [
+      {
+        "keyword": "extreme value theory",
+        "text": "Extreme Value Theory, Actuarial Science",
+        "source_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "actuarial science",
+        "text": "Actuarial Science, Time Series Analysis",
+        "source_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "time series analysis",
+        "text": "Time Series Analysis, and Stochastic Processes",
+        "source_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+        "check": "verified"
+      },
+      {
+        "keyword": "stochastic processes",
+        "text": "and Stochastic Processes",
+        "source_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+        "check": "verified"
+      }
+    ],
+    "secondary_appointments": [],
+    "student_notes": [],
+    "status_notes": [],
+    "courses": [
+      "DATASCI 100: Introduction to Statistical Inference",
+      "DATASCI 150: Intro to Statistical Computing I",
+      "DATASCI 151: Intro to Statistical Computing II",
+      "DATASCI 200: Applied Regression Analysis",
+      "DATASCI 210: Probability & Statistics",
+      "DATASCI 220: Regression Analysis"
+    ],
+    "directory_passages": [
+      "Research Interests Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes."
+    ],
+    "last_verified_at": "2026-10-06"
+  }
+]

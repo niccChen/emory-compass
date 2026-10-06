@@ -15,6 +15,7 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from urllib.parse import quote
 
 from app.models import OpportunityRecord
 
@@ -30,6 +31,19 @@ SOURCE_NAMES = {
     "https://ethics.emory.edu/our-people/faculty/core/eisen-arri.html": "Emory Center for Ethics",
 }
 COLLEGE_NEW_FACULTY = re.compile(r"^https://college\.emory\.edu/stories/new-faculty-(\d{4})/$")
+
+
+def official_profile_url(faculty: dict) -> str:
+    """The person's own bio page, else the directory with a text fragment that scrolls to their name.
+
+    CS and Chemistry put everyone on one page with no per-person anchor. Browsers that support
+    text fragments (Chrome, Edge, Safari 16.1+, Firefox 131+) jump to and highlight the name;
+    others open the directory at the top. '-', '&' and ',' are reserved in fragment syntax.
+    """
+    if faculty.get("profile_url"):
+        return faculty["profile_url"]
+    text = quote(faculty["name"], safe="").replace("-", "%2D")
+    return f"{faculty['directory_url']}#:~:text={text}"
 
 
 def source_name(faculty: dict, url: str) -> str:
@@ -82,6 +96,7 @@ def to_record(faculty: dict) -> dict:
         "registration_url": None,
         "lab_url": faculty["lab_url"],
         "personal_url": faculty["personal_url"],
+        "profile_url": official_profile_url(faculty),
         "last_verified_at": faculty["last_verified_at"],
         "source_passages": passages,
     }

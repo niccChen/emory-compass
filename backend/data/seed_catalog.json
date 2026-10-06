@@ -24,6 +24,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://cs.emory.edu/~akrobe4/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Abbey%20Julian",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "These days I am focused on teaching and pedagogy, especially concerning AI and introductory programming.",
@@ -32,6 +33,119 @@
       "AI and introductory programming",
       "efficient optimization and hyperparameter tuning",
       "faculty advisor for M||E Competitive Programming"
+    ]
+  },
+  {
+    "id": "faculty-abhishek-ananth",
+    "record_type": "faculty",
+    "title": "Abhishek Ananth",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: econometrics, networks, industrial organization, vaccine allocation, spillovers. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "econometrics",
+      "networks",
+      "industrial organization",
+      "vaccine allocation",
+      "spillovers"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 589",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+    "source_excerpt": "He is an econometrician, and his research focuses on problems arising in networks and industrial organization.",
+    "contact_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://abhiananthecon.github.io/",
+    "profile_url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "He is an econometrician, and his research focuses on problems arising in networks and industrial organization.",
+      "He is an econometrician",
+      "problems arising in networks and industrial organization",
+      "networks and industrial organization",
+      "the optimal allocation of a limited number of vaccines",
+      "in the presence of spillovers",
+      "Dr. Ananth joined the department of Data and Decision Sciences in Fall 2022 as an Assistant Professor. Before coming to Emory, Dr. Ananth was a postdoctoral fellowship at the Institute of Economics and Econometrics in the University of Geneva. He is an econometrician, and his research focuses on problems arising in networks and industrial organization. For example in his current work, he examines the optimal allocation of a limited number of vaccines among members of a networked population in the presence of spillovers.",
+      "Econometrics Networks Industrial Organization",
+      "Courses taught: DATASCI 345: Advanced Statistics (in process of being renamed \"Causal Inference I\"); DATASCI 520: Applied I"
+    ]
+  },
+  {
+    "id": "faculty-adam-glynn",
+    "record_type": "faculty",
+    "title": "Adam Glynn",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Associate Chair, Data & Decision Sciences; Professor, Data & Decision Sciences & Political Science; Secondary Appointment, The Department of Biostatistics and Bioinformatics, RSPH. Research interests: causal inference, survey design, political science methods. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "causal inference",
+      "survey design",
+      "political science methods"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 577",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+    "source_excerpt": "Glynn's research focuses on causal inference and sampling/survey design for political science applications.",
+    "contact_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.adamnglynn.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Glynn's research focuses on causal inference and sampling/survey design for political science applications.",
+      "research focuses on causal inference",
+      "sampling/survey design",
+      "for political science applications",
+      "Prior to joining the faculty at Emory in 2014, Glynn held positions as Assistant and Associate Professor at Harvard University.",
+      "Glynn's research focuses on causal inference and sampling/survey design for political science applications. His articles have been published in a number of leading journals including the American Journal of Political Science, the Journal of the American Statistical Association, the Journal of the Royal Statistical Society, Political Analysis, and Public Opinion Quarterly.",
+      "Courses taught: DATASCI 220: Regression Analysis; DATASCI 490R: Advanced Topics in QTM; POLS 490R: Experiments in Methodology"
+    ]
+  },
+  {
+    "id": "faculty-alejandro-sanchez-becerra",
+    "record_type": "faculty",
+    "title": "Alejandro Sanchez Becerra",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: econometrics, causal inference, machine learning, network analysis, poverty-alleviation programs. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "econometrics",
+      "causal inference",
+      "machine learning",
+      "network analysis",
+      "poverty-alleviation programs"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 571",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+    "source_excerpt": "His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs.",
+    "contact_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://sites.google.com/site/sanchezbecerraalejandro/home",
+    "profile_url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs.",
+      "works in the areas of econometrics",
+      "econometrics, causal inference",
+      "causal inference, machine learning",
+      "machine learning, and network analysis",
+      "the evaluation of poverty-alleviation programs",
+      "Dr. Sanchez-Becerra is an Assistant Professor at Emory University's QTM department. Prior to joining Emory, he was a postdoctoral fellow at NYU's Development Research Institute. He holds a Ph.D. and M.A. in Economics from the University of Pennsylvania, in addition to a bachelors and masters degree from Universidad de los Andes, Colombia.",
+      "Dr. Sanchez-Becerra works in the areas of econometrics, causal inference, machine learning, and network analysis. His current research agenda is dedicated to developing statistical tools to improve the evaluation of poverty-alleviation programs.",
+      "Courses taught: DATASCI 151: Introduction to Statistical Computing II (Python version); DATASCI 530: Computing I"
     ]
   },
   {
@@ -64,6 +178,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/grizzell-alex.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "began a research career broadly aimed at better understanding how the prefrontal cortex and limbic system structures respond to adversity when driving motivation and behavior.",
@@ -109,6 +224,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/iannitelli-alexa.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Dr. Iannitelli's research focuses on neurodegenerative diseases, neuromelanin, and environmental neuroscience.",
@@ -145,6 +261,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/escobar-alexander.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "the agonist binding site of the N-methyl-D-aspartate receptor",
@@ -155,6 +272,45 @@
       "After receiving my Ph.D., I completed my post-doctoral studies at Emory University in the Department of Pharmacology, with Dr. Raymond Dingledine. We worked to identify the agonist binding site of the N-methyl-D-aspartate receptor by constructing receptor chimeras. Chimeras were characterized pharmacologically through transient expression studies in Xenopus laevis oocytes.",
       "The focus of my teaching is student engagement. The form this takes has changed throughout the years and although I still ask my students to think about questions I ask in class, I am moving more and more into using the technological tools we educators have at our disposal. I am currently developing a course in the flipped style of teaching that has students accessing lectures online and outside of class. In class, we work through case studies and other forms of thinking exercises that ask students to use their critical thinking skills.",
       "I am also very interested in the field of visual awareness and am developing tools that I plan to use to teach students about the neural structures that underlie our visual experience. The hope is that students can actually be involved in some primary research while they are learning about neurobiology."
+    ]
+  },
+  {
+    "id": "faculty-alexander-tolbert",
+    "record_type": "faculty",
+    "title": "Alexander Tolbert",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: philosophy of science, moral and political philosophy, philosophy of AI, machine learning, causal inference, algorithmic fairness. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "philosophy of science",
+      "moral and political philosophy",
+      "philosophy of AI",
+      "machine learning",
+      "causal inference",
+      "algorithmic fairness"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 570",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+    "source_excerpt": "Dr. Tolbert's areas of specialization include Philosophy of Science, Moral & Political Philosophy, and Philosophy of AI, with technical expertise in Machine Learning and Causal Inference.",
+    "contact_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.alexanderwilliamstolbert.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Dr. Tolbert's areas of specialization include Philosophy of Science, Moral & Political Philosophy, and Philosophy of AI, with technical expertise in Machine Learning and Causal Inference.",
+      "include Philosophy of Science",
+      "Moral & Political Philosophy",
+      "and Philosophy of AI",
+      "technical expertise in Machine Learning",
+      "Machine Learning and Causal Inference",
+      "Alexander Williams Tolbert is Assistant Professor in the Department of Data and Decision Sciences at Emory University, with secondary appointments in Philosophy, Computer Science, and African American Studies. He serves as Faculty Fellow at the Emory Center for Ethics and Faculty Affiliate at the Emory Center for Mind, Brain, and Culture. Dr. Tolbert's areas of specialization include Philosophy of Science, Moral & Political Philosophy, and Philosophy of AI, with technical expertise in Machine Learning and Causal Inference. His research has appeared in journals including Philosophy of Science, Synthese, Philosophy of the Social Sciences, Critical Philosophy of Race, and American Philosophical Quarterly, as well as venues such as the ACM Conference on Fairness, Accountability, and Transparency (FAccT) and the Symposium on Foundations of Responsible Computing (FORC). He earned his PhD in Philosophy from the University of Pennsylvania (2019-2023), where he was advised by Michael Kearns, Quayshawn Spencer, and Anita Allen, with committee members Samuel Freeman, Aaron Roth, and Scott Weinstein. He also holds an M.A. in Statistics from the Wharton School at the University of Pennsylvania, an M.S. in Biochemistry and M.A. in Philosophy from Virginia Tech, and a B.S. in Biology from the University of Mobile. During his doctoral studies, he served as a Visiting Graduate Scholar at the CUNY Graduate Center under the supervision of Charles Mills and was a Fontaine Fellow.",
+      "Philosophy of Science, Moral and Political Philosophy, Philosophy of AI, Machine Learning, and Causal Inference"
     ]
   },
   {
@@ -186,6 +342,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://ali-emami.com/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Ali%20Emami",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "I work in natural language processing, with a focus on the evaluation and interpretability of large language models.",
@@ -198,6 +355,88 @@
       "cultural analytics",
       "computational social science",
       "human-AI interaction"
+    ]
+  },
+  {
+    "id": "faculty-allison-stashko",
+    "record_type": "faculty",
+    "title": "Allison Stashko",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: political economy, applied microeconomics, local public finance, gerrymandering, voting behavior, law enforcement. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "political economy",
+      "applied microeconomics",
+      "local public finance",
+      "gerrymandering",
+      "voting behavior",
+      "law enforcement"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 580",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+    "source_excerpt": "Her work combines theory and empirical analysis to study how political institutions shape policy outcomes.",
+    "contact_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://sites.google.com/view/allisonstashko/home",
+    "profile_url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Her work combines theory and empirical analysis to study how political institutions shape policy outcomes.",
+      "main field of interest is political economy",
+      "She is an applied microeconomist",
+      "local public finance, gerrymandering",
+      "gerrymandering, voting behavior",
+      "voting behavior, and law enforcement",
+      "and law enforcement",
+      "Before joining Emory, Dr. Allison Stashko served as Assistant Professor at the David Eccles School of Business, University of Utah. She is an applied microeconomist whose main field of interest is political economy. Her work combines theory and empirical analysis to study how political institutions shape policy outcomes.",
+      "Dr. Stashko uses both theory and empirical methods in her research . Some topics of interest include local public finance, gerrymandering, voting behavior, and law enforcement. Check out her latest podcast interview below:",
+      "Courses taught: DATASCI 315 Game Theory I"
+    ]
+  },
+  {
+    "id": "faculty-allison-wasson-nee-cuttner",
+    "record_type": "faculty",
+    "title": "Allison Wasson (née Cuttner)",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Director of Undergraduate Research, Data & Decision Sciences; Assistant Teaching Professor. Research interests: distributive politics, governance, elite politics, non-democracies, public goods distribution, mixed methods. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "distributive politics",
+      "governance",
+      "elite politics",
+      "non-democracies",
+      "public goods distribution",
+      "mixed methods"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 572",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+    "source_excerpt": "Her research focuses on distributive politics, governance, and personnel in non-democracies and developing countries.",
+    "contact_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.allisoncuttner.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Her research focuses on distributive politics, governance, and personnel in non-democracies and developing countries.",
+      "research focuses on distributive politics",
+      "distributive politics, governance",
+      "personnel and elite politics",
+      "in non-democracies and developing countries",
+      "the impact these relationships have on public goods distribution",
+      "formal theory, observational quantitative and qualitative analyses, focus groups, and surveys",
+      "Allison Wasson completed her PhD in Political Science at Emory University in 2021. Prior to joining Data and Decision Sciences as an Assistant Teaching Professor, Dr. Wasson was a post-doctoral fellow at the University of Toronto. Her research focuses on distributive politics, governance, and personnel in non-democracies and developing countries. In addition to teaching research design and methods, Dr. Wasson is a certified yoga instructor with experience teaching power vinyasa, hot power fusion, and yoga sculpt as well as coaching power yoga teacher training.",
+      "Dr. Wasson's research agenda explores the relationships between leaders and their supporting elites, whether in the inner circle of regime leadership, staffing the bureaucracy, or controlling local machines, and the impact these relationships have on public goods distribution. Overall, Dr. Wasson's research can be categorized into two streams: distributive politics and governance, and personnel and elite politics. She utilizes formal theory, observational quantitative and qualitative analyses, focus groups, and surveys.",
+      "Courses taught: DATASCI 110: Introduction to Scientific Methods; DATASCI 220: Regression Analysis; DATASCI 305W: Human Subjects; DATASCI 498: Capstone"
     ]
   },
   {
@@ -227,6 +466,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/slawiak-andrea.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Dr. Slawiak investigated the neural mechanisms underlying song learning in zebra finches and communication in parrots.",
@@ -269,6 +509,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://www.zuefle.org/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Andreas%20Z%C3%BCfle",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Databases, Data Mining, Simulation, Efficient Algorithms, Spatial Computing",
@@ -301,6 +542,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Andres%20Gonzalez%20Socorro",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "helping students develop a passion for chemistry",
@@ -341,6 +583,7 @@
     "registration_url": null,
     "lab_url": "https://faculty.college.emory.edu/sites/corbett/index.html",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/corbett-anita.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Research in our laboratory primarily focuses on determining the function of evolutionarily-conserved RNA binding proteins.",
@@ -388,6 +631,7 @@
     "registration_url": null,
     "lab_url": "https://devinenilab.org/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/devineni-anita.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our lab studies how neural circuits transform sensory cues from the world into flexible behavioral responses.",
@@ -427,6 +671,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Antonio%20Brathwaite",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "committed to student engagement and success",
@@ -466,6 +711,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/eisen-arri.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Dr. Eisen publishes academic articles in science, science education, and bioethics",
@@ -504,6 +750,7 @@
     "registration_url": null,
     "lab_url": "https://wuest.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Bill%20Wuest",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We synthesize natural products with interesting antibacterial activity to identify their biological targets.",
@@ -538,6 +785,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/wyttenbach-bob.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "continue his research on insect hearing and to develop teaching materials with support from the NSF.",
@@ -579,6 +827,7 @@
     "registration_url": null,
     "lab_url": "https://www.eclf.net/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/levin-bruce.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We do theoretical and empirical studies of the population biology and evolution of bacteria and their accessory genetic elements and the population dynamics, evolution, and control of infectious disease.",
@@ -620,6 +869,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "http://www.cs.emory.edu/~jyang71/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Carl%20Yang",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "His research areas span data mining, deep learning, multimodality foundation models and trustworthy AI, with applications in graph analytics, neuroscience, biomedicine and healthcare.",
@@ -658,6 +908,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/beck-chris.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "I am interested in scientific studies of laboratory teaching.",
@@ -697,12 +948,95 @@
     "registration_url": null,
     "lab_url": "https://dunham.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Christine%20M.%20Dunham",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "deciphering mechanistic insights of novel pathways that promote antibiotic tolerance",
       "novel pathways that promote antibiotic tolerance",
       "macromolecular complex structure/function",
       "\"deciphering mechanistic insights of novel pathways that promote antibiotic tolerance\""
+    ]
+  },
+  {
+    "id": "faculty-clifford-carrubba",
+    "record_type": "faculty",
+    "title": "Clifford Carrubba",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Department Chair, Data & Decision Sciences (Sabbatical 2026-27); Samuel Candler Dobbs Professor, Political Science. Research interests: legislative politics, judicial politics, comparative institutions, European politics, game theory, roll-call vote analysis, European Court of Justice. Note from Data and Decision Sciences faculty biography: Data & Decision Sciences (Sabbatical 2026-27). Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "legislative politics",
+      "judicial politics",
+      "comparative institutions",
+      "European politics",
+      "game theory",
+      "roll-call vote analysis",
+      "European Court of Justice"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 585",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+    "source_excerpt": "His specialization is in comparative legislative and judicial politics, comparative institutions, European politics, and game theory.",
+    "contact_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "His specialization is in comparative legislative and judicial politics, comparative institutions, European politics, and game theory.",
+      "comparative legislative and judicial politics",
+      "legislative and judicial politics",
+      "comparative institutions, European politics",
+      "European politics, and game theory",
+      "and game theory",
+      "legislative behavior and roll-call vote analysis",
+      "application to the European Court of Justice",
+      "Data & Decision Sciences (Sabbatical 2026-27)",
+      "Dr. Carrubba earned his PhD from Stanford University in 1998 and previously served as an assistant professor at SUNY–Stony Brook. In addition to his role at Emory, he currently serves as the director of the Centre for the Study of Law, Politics and Economics. His specialization is in comparative legislative and judicial politics, comparative institutions, European politics, and game theory. Current research projects include studies of legislative behavior and roll-call vote analysis, the design and change of judicial institutions (with application to the European Court of Justice), and statistical tests of game theoretical models. Clifford Carrubba was the founding director of The Institute for Quantitative Theory and Methods (IQTM), which was later renamed the Department of Data & Decision Sciences (DD&S). In his role as founding director, Dr. Carrubba worked closely with the Dean of the College and other senior administrators on priorities and direction, such as joint hiring, outreach and fundraising, curriculum development and implementation, and other DD&S extracurricular programming. His main accomplishments in the role were: Rapid and effective implementation . Since 2011, DD&S has developed four majors and one minor (2018-2019). Projected to be among three largest majors on campus Extensive interdisciplinary partnerships. DD&S has engaged in substantial joint hiring with departments including Biology, Computer Science, English, Economics, Political Science, and Sociology. DD&S's undergraduate programs span 16 college units in the natural sciences, social sciences, humanities, and business school Departmental Transition . As DD&S's founding director, Dr. Carrubba oversaw the transition from Institute to Department in Fall 2019.",
+      "Research Interests Comparative legislative and judicial politics, comparative institutions, European politics, game theory Current research projects include studies of legislative behavior and roll call vote analysis, the design and change of judicial institutions (with application to the European Court of Justice), and statistical tests of game theoretic models",
+      "Courses taught: DATASCI 315: Game Theory; DATASCI 498R: Quantitative Sciences Capstone; DATASCI 499R: Quantitative Sciences Research Lab"
+    ]
+  },
+  {
+    "id": "faculty-craig-hadley",
+    "record_type": "faculty",
+    "title": "Craig Hadley",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Director of Graduate Studies, Data & Decision Sciences; Professor, Data & Decision Sciences and Anthropology. Research interests: anthropological demography, population studies, public health nutrition, food insecurity, physical and mental wellbeing. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "anthropological demography",
+      "population studies",
+      "public health nutrition",
+      "food insecurity",
+      "physical and mental wellbeing"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 567",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+    "source_excerpt": "Craig's research centers on the social and cultural production of health",
+    "contact_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Craig's research centers on the social and cultural production of health",
+      "the intersection of anthropological demography",
+      "anthropological demography, population studies",
+      "public health nutrition, and population health",
+      "issues of food insecurity",
+      "influence physical and mental wellbeing",
+      "Craig's research centers on the social and cultural production of health and is at the intersection of anthropological demography, population studies, public health nutrition, and population health. He is interested in issues of food insecurity and how uncertain and unpredictable household environments influence physical and mental wellbeing across the life course and across generations. This interest is motivated by the observations that food insecurity and hunger are increasing in many parts of the world, that 850 million people go to bed hungry each night, and hunger kills more people than HIV/AIDS, TB and malaria, combined. Recent increases in the demand for meat, volatility in regional and local production, and non-food used of grains will all place upward pressure on food prices. This trend will have a dramatic impact on access to food. Understanding the consequences of these changes and the impact of food insecurity on population health motivated much of my research program. With colleagues, Craig is also examining the occurrence of food insecurity among refugees and immigrants to the US and examining how insecure access to food might generate health disparities. Finally, much of his research also touches on issues of infant and young child feeding practices, and how cultural norms around infant feeding impact on health and demographic outcomes. In Ethiopia and Tanzania, Craig and his colleagues are also exploring the potential intergenerational transmission of infant and young child feeding behaviors. All of the above projects are multi-method, multi-disciplinary, multi-university and multi-country collaborative projects.",
+      "Courses taught: DATASCI 110 Introduction to Scientific Methods; DATASCI 540 Communication"
     ]
   },
   {
@@ -730,6 +1064,7 @@
     "registration_url": null,
     "lab_url": "https://buccella.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Daniela%20Buccella",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Research in the Buccella laboratory focuses on the development and application of novel molecular tools and imaging strategies for the study of metal ions and metalloenzymes in vitro and in vivo",
@@ -764,6 +1099,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/civitello/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/civitello-dave.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments.",
@@ -804,6 +1140,7 @@
     "registration_url": null,
     "lab_url": "https://lynn.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=David%20G.%20Lynn",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "design and construction of dynamic chemical networks",
@@ -839,6 +1176,7 @@
     "registration_url": null,
     "lab_url": "https://gorkinlab.org/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/gorkin-david.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My research uses genomic approaches to understand how this epigenetic machinery works, and what happens when it malfunctions.",
@@ -861,22 +1199,38 @@
     "title": "David Hirshberg",
     "organization": "Emory University",
     "department": "Data and Decision Sciences",
-    "summary": "Causal inference and statistical methods for evaluating policies and health interventions. Research profile; student openings are not confirmed.",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: causal inference, semiparametric statistics, high dimensional statistics, policy evaluation, observational studies and experiments. Research profile; availability of student positions is not confirmed.",
     "tags": [
       "causal inference",
-      "statistics",
-      "policy evaluation"
+      "semiparametric statistics",
+      "high dimensional statistics",
+      "policy evaluation",
+      "observational studies and experiments"
     ],
     "audience": [],
     "event_start": null,
     "event_end": null,
     "location": "PAIS 583",
-    "source_name": "Emory DDS: David Hirshberg",
+    "source_name": "Data and Decision Sciences faculty biography",
     "source_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
     "source_excerpt": "His research focuses on methods for estimating causal effects from observational studies and experiments.",
     "contact_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
     "registration_url": null,
-    "last_verified_at": "2026-10-05"
+    "lab_url": null,
+    "personal_url": "https://davidahirshberg.bitbucket.io/",
+    "profile_url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "His research focuses on methods for estimating causal effects from observational studies and experiments.",
+      "Dr. Hirshberg works in causal inference",
+      "causal inference, semiparametric statistics",
+      "and high dimensional statistics",
+      "methods to evaluate policy changes and health interventions",
+      "from observational studies and experiments",
+      "Dr. Hirshberg joined the Department of Data & Decision Sciences at Emory University as an Assistant Professor in Fall 2021. He and Dr. Ruoxuan Xiong run the annual DD&S departmental speaker series. His research focuses on methods for estimating causal effects from observational studies and experiments. He also is actively developing R packages synthdid and grf . Prior to joining Emory, David Hirshberg was a postdoctoral fellow at Stanford University working with Susan Athey , Guido Imbens , and Stefan Wager of Stanford Graduate School of Business. He completed his Ph.D. studies in the Statistics Department at Columbia in 2018.",
+      "Dr. Hirshberg works in causal inference, semiparametric statistics, and high dimensional statistics. He is primarily interested in developing methods to evaluate policy changes and health interventions.",
+      "Courses taught: DATASCI 220: Regression Analysis; DATASCI 385: Non-Parametric Statistics"
+    ]
   },
   {
     "id": "faculty-davide-fossati",
@@ -905,6 +1259,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Davide%20Fossati",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing.",
@@ -946,6 +1301,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/roy-deboleena.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "she has dedicated her career to creating new conversations between feminism, philosophy of science, reproductive justice, molecular biology, and neuroscience.",
@@ -988,6 +1344,7 @@
     "registration_url": null,
     "lab_url": "https://www.liottaresearch.org/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Dennis%20C.%20Liotta",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "discovering new drugs to address unmet medical needs",
@@ -1024,6 +1381,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/jaegerlab/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/jaeger-dieter.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We study detailed realistic single-cell models in conjunction with slice and in vivo electrophysiology to examine computational properties of cerebellar and basal ganglia networks.",
@@ -1061,6 +1419,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://dishitaturakhia.com/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Dishita%20Turakhia",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "I work at the intersection of Human-Computer Interaction and Learning Sciences, specifically focused on designing systems for learning physical skills",
@@ -1100,6 +1459,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://dorianarnold.github.io/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Dorian%20Arnold",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "working in Distributed, Runtime, and Operating Systems, especially in extreme scale High-Performance Computing contexts",
@@ -1137,6 +1497,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Doug%20Mulford",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "teaching with a pyrotechnic flair",
@@ -1174,6 +1535,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/nam-edward.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My scientific training is in the field of DNA damage and DNA replication stress responses.",
@@ -1212,6 +1574,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/abreu-eladio.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My primary research focus is protein localization and trafficking.",
@@ -1251,6 +1614,7 @@
     "registration_url": null,
     "lab_url": "https://cav-lab.github.io/",
     "personal_url": "https://emilywall.github.io/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Emily%20Wall",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My research involves decision making using data visualization and visual analytics.",
@@ -1286,6 +1650,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/battaglioli-eric.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Dr. Battaglioli's research focuses on microbiome, gnotobiotic animal models, metabolomics, transcriptomics, genomics, microbiology, molecular biology, physiology and bacterial genome manipulation.",
@@ -1327,6 +1692,7 @@
     "registration_url": null,
     "lab_url": "https://ir.cs.emory.edu/",
     "personal_url": "http://www.cs.emory.edu/~eugene/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Eugene%20Agichtein",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
@@ -1363,6 +1729,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://eugeniarho.com/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Eugenia%20Rho",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My research examines how interaction changes intelligent behavior as AI systems become participants in larger social and computational worlds.",
@@ -1399,6 +1766,7 @@
     "registration_url": null,
     "lab_url": "https://flgroup.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Fang%20Liu",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Fast and Accurate Quantum Chemistry Discovery in Realistic Environments Enabled by High Performance Computing",
@@ -1433,6 +1801,7 @@
     "registration_url": null,
     "lab_url": "https://zhai.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Feng%20Zhai",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our group focuses on new frontiers of transition-metal and main-group coordination chemistry to solve problems in sustainable catalysis.",
@@ -1465,6 +1834,7 @@
     "registration_url": null,
     "lab_url": "http://evangelistalab.org/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Francesco%20Evangelista",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our focus is the development of new electronic structure methods to address chemical phenomena that are not well understood.",
@@ -1495,6 +1865,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/frankmcdonaldchemistry/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Frank%20McDonald",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "novel transformations enable unique strategies for chemical synthesis",
@@ -1533,6 +1904,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/hue-gillian.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "helped establish a neuroethics minor at Emory College, the first neuroethics minor at any college or university.",
@@ -1574,6 +1946,7 @@
     "registration_url": null,
     "lab_url": "https://faculty.college.emory.edu/sites/berman/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/berman-gordon.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our lab uses theoretical, computational, and data-driven approaches to gain quantitative insight into entire repertoires of animal behaviors",
@@ -1617,6 +1990,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/shiozaki-hiroshi.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our lab investigates neural circuit evolution by comparing courtship across closely related Drosophila species.",
@@ -1631,6 +2005,82 @@
       "Our research addresses three broad questions: How do evolutionary changes in synaptic connectivity alter neural circuit activity and behavioral output? How do neural circuits preserve essential behaviors while allowing others to evolve? And how do species-specific circuits arise through changes in developmental programs?",
       "To address these questions, we integrate comparative connectomics, in vivo neurophysiology, cell-type-specific genetic manipulation, developmental genetics, single-cell genomics, quantitative behavior, and computational modeling. By combining these approaches, we aim to establish mechanistic links from genetic change to neural circuit assembly, neural computation, and ultimately behavior.",
       "We study how neural circuits evolve to generate behavioral diversity across species. By combining comparative connectomics, neurophysiology, genetics, and quantitative behavior across Drosophila species, we investigate how evolutionary changes in neural circuit development, connectivity, and computation give rise to new behaviors."
+    ]
+  },
+  {
+    "id": "faculty-ho-jin-kim",
+    "record_type": "faculty",
+    "title": "Ho Jin Kim",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Director of Undergraduate Studies, Data & Decision Sciences; Associate Teaching Professor. Research interests: infant perceptual and cognitive development, emotion matching in infancy, infant face preferences. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "infant perceptual and cognitive development",
+      "emotion matching in infancy",
+      "infant face preferences"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 591",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+    "source_excerpt": "Infant perceptual / cognitive development; intermodal emotion matching in infancy; infants' face preferences",
+    "contact_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Infant perceptual / cognitive development",
+      "intermodal emotion matching in infancy",
+      "infants' face preferences",
+      "Research Interests Infant perceptual / cognitive development Publications Kim, H. I., Kahana-Kalman, R., & Johnson, S. P. (under review). Development of intermodal emotion matching in infancy. Kim, H. I., Johnson, K. L., & Johnson, S. P. (2015). Gendered race: Are infants’ face preferences guided by intersectionality of sex and race? Frontiers in Psychology, 6:1330 Kim, H. I., & Johnson, S. P. (2014). Detecting “infant-directedness” in face and voice. Developmental Science. Kim, H. I., & Johnson, S. P. (2013). Do young infants prefer an infant-directed face or a happy face? International Journal of Behavioral Development, 37, 125-130. Kim, H. I., & Johnson, S. P. (2009). Infant Perception. Encyclopedia of Perception (Vol 1, pp. 496-501). Thousand Oaks, CA: SAGE Publications.",
+      "Courses taught: DATASCI 100: Introduction to Statistical Inference; DATASCI 150: Intro to Statistical Computing I; DATASCI 151: Intro to Statistical Computing II"
+    ]
+  },
+  {
+    "id": "faculty-hun-chung",
+    "record_type": "faculty",
+    "title": "Hun Chung",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Associate Professor, Data & Decision Sciences. Research interests: political philosophy, formal theory, game and social choice theory, philosophy, politics, and economics, democratic theory, distributive justice, political legitimacy. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "political philosophy",
+      "formal theory",
+      "game and social choice theory",
+      "philosophy, politics, and economics",
+      "democratic theory",
+      "distributive justice",
+      "political legitimacy"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 575",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+    "source_excerpt": "Hun Chung works at the intersection of Political Philosophy and Formal Theory (Game/Social Choice Theory).",
+    "contact_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "http://hunchung.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Hun Chung works at the intersection of Political Philosophy and Formal Theory (Game/Social Choice Theory).",
+      "the intersection of Political Philosophy and Formal Theory",
+      "Political Philosophy and Formal Theory",
+      "(Game/Social Choice Theory)",
+      "PPE (Philosophy, Politics, & Economics)",
+      "foundational questions in democratic theory",
+      "democratic theory, distributive justice",
+      "political/democratic legitimacy",
+      "Dr. Hun Chung is an Associate Professor (with tenure) in the Department of Data and Decision Sciences at Emory University. Prior to joining Emory University, he was a Full Professor (with tenure) in the Faculty of Political Science and Economics at Waseda University, Tokyo, Japan. Hun Chung works at the intersection of Political Philosophy and Formal Theory (Game/Social Choice Theory). In short, PPE (Philosophy, Politics, & Economics). Specifically, Hun Chung constructs analytic formal models (utilizing the tools of game/social choice theory) to derive important normative insights that may help answer foundational questions in democratic theory, distributive justice, political/democratic legitimacy, political stability, liberal rights, and the interpretation of major figures in the history of political philosophy.",
+      "Any normative political theory presumes an understanding of the positive processes of its proposed institutional arrangements. As such, Dr. Chung believes that formal theory (viz. game theory or social choice theory), by offering a better understanding of the positive processes of different kinds of political institutions, can greatly help the normative theorizing of political theorists by showing what can and what cannot be realistically achieved from the practical implementation of their proposed political theory. Formal theory can also help us clarify the precise logical relationships between fundamental normative concepts and, thereby, allow us to understand which set of normative concepts can be coherently endorsed without committing any logical inconsistencies. Hun Chung's work has been published in various journals such as the American Political Science Review, American Journal of Political Science, Journal of Politics, Journal of Theoretical Politics, Journal of Philosophy, Philosophical Studies, Analysis, Journal of the American Philosophical Association, Economics and Philosophy, Synthese, Erkenntnis, Episteme, Ethical Perspectives, etc. Most of Hun Chung's research can be accessed at his website at: http://hunchung.com",
+      "Courses taught: Fall and Spring - DATASCI 385 Topics: Quantitative PPE"
     ]
   },
   {
@@ -1657,6 +2107,7 @@
     "registration_url": null,
     "lab_url": "https://www.daviesresearchgroup.com/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Huw%20M.L.%20Davies",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we aim to make organic molecules faster, cleaner, cheaper",
@@ -1690,6 +2141,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/shepherdlab/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/shepherd-iain.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My lab studies the genetic basis of the development of the enteric nervous system (ENS) - the nervous system of the intestine.",
@@ -1726,6 +2178,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/nemenman-ilya.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My group is applying methods of theoretical physics and information theory to understand how biological systems",
@@ -1767,6 +2220,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://www.jaapderoode.com/",
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/de-roode-jaap.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We study the ecology and evolution of parasites and their hosts",
@@ -1782,6 +2236,43 @@
       "We experimentally test the evolutionary theories that virulence can evolve as a by-product of natural selection optimizing between-host parasite transmission, and that within-host competition between parasite genotypes can select for more harmful parasites. Although some of our work focuses on malaria parasites in laboratory mice, most of our work involves monarch butterflies and their protozoan parasites. Monarchs occur worldwide in populations that differ in the larval host plants that they consume, and host plants can change parasite virulence.",
       "This allows us to investigate how local environmental conditions (in this case host plants) can select for lower or higher virulence. We use a combination of experiments, field work, theoretical models and molecular biology. Apart from carrying out research, we also organize scientific outreach to the community.",
       "We study the evolution of parasites and their hosts. One of our main questions is how environmental conditions can select for more or less harmful parasites."
+    ]
+  },
+  {
+    "id": "faculty-jacopo-di-iorio",
+    "record_type": "faculty",
+    "title": "Jacopo Di Iorio",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Assistant Teaching Professor, Data & Decision Sciences. Research interests: functional data analysis, unsupervised learning, statistical computing, statistics education. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "functional data analysis",
+      "unsupervised learning",
+      "statistical computing",
+      "statistics education"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 554",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+    "source_excerpt": "Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing",
+    "contact_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing",
+      "Functional Data Analysis (FDA)",
+      "unsupervised learning and statistical computing",
+      "and statistical computing",
+      "a passion for Statistics Education",
+      "Dr. Jacopo Di Iorio clearly recalls when, as an undergraduate student, he used to go to class and sit in the second row to take notes. He did not sit in the first row; that made him feel too exposed, as if the instructor could notice his yawns or “read” the confusion in his mind. And sometimes that was in fact the case; Di Iorio was taking notes as fast as he could, his hand moving automatically over the note pad, but he was rolling his eyes and asking himself, “Why is this so boring?” or “Why can’t I grasp anything?” It did not occur to him then that he could raise his hand and ask questions — or rather, it kind of did, but the instructor was almost always in a rush, and he did not want to look stupid. Now that he's older (and perhaps wiser) and had moved from the second row of the classroom to the blackboard, he finally understands two things. First, that trying not to look stupid is, in the end, really stupid; and second, that if the instructor had transmitted to the younger him the message that “stupid is ok” (and mostly normal), he would have raised that hand. As an instructor, Dr. Di Iorio always remembers how hard it was to be a student and how good it felt to be noticed and cared for, especially when one got lost in a particularly complicated lecture. Teaching is not the act of showing off one’s shimmering knowledge hoping that students will shine of reflected light; it is instead trying as hard as one can to act as a lighthouse, pointing towards the harbor as those in front of you move across the waves.",
+      "Jacopo Di Iorio's research is sitting at the intersection of Functional Data Analysis (FDA), unsupervised learning and statistical computing – motivated by complex, challenging applications, as well as a passion for Statistics Education.",
+      "Courses taught: DATASCI 210; DATASCI 220 Regression Analysis; DATASCI 465 Semiparametric Statistics"
     ]
   },
   {
@@ -1810,6 +2301,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/kindtgroup/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=James%20T.%20Kindt",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "predicting how molecular structure determines super-molecular aggregation",
@@ -1848,6 +2340,7 @@
     "registration_url": null,
     "lab_url": "https://emorynlp.org/",
     "personal_url": "http://cs.emory.edu/~choi/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Jinho%20Choi",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "research has transitioned from core NLP to Conversational AI, spanning both foundational advances and applied systems for real-world challenges in education, healthcare, and other high-stakes domains.",
@@ -1883,6 +2376,7 @@
     "registration_url": null,
     "lab_url": "https://www.thakurlab.com/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/thakur-jitendra.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our primary focus is to investigate how centromeric chromatin is established and maintained in different mammalian species",
@@ -1897,6 +2391,86 @@
       "We are also interested in understanding the structural organization of distinct chromatin domains in the nucleus. Besides chromatin modifier proteins, chromatin is also associated with a significant fraction of mature transcripts, mostly long non-coding RNAs. The ability of RNA to form multivalent interactions via its sequence and extensive secondary structures makes it an excellent modifier of chromatin structure.",
       "Emerging evidence suggests that chromatin-associated RNA is indeed involved in chromatin organization. To understand how lncRNAs modify chromatin structure, we are investigating chromatin-RNA interactions using the latest chromatin profiling techniques combined with cytological visualization.",
       "We are interested in following two specific research areas under the broad umbrella of the Epigenetics & Chromatin field: Genetics and epigenetics of centromeres and Role of RNA in chromatin organization."
+    ]
+  },
+  {
+    "id": "faculty-jo-guldi",
+    "record_type": "faculty",
+    "title": "Jo Guldi",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Professor, Data & Decision Sciences. Research interests: history of land and water, climate change, machine learning for history, British history, text analysis, institutional and cultural change. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "history of land and water",
+      "climate change",
+      "machine learning for history",
+      "British history",
+      "text analysis",
+      "institutional and cultural change"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 569",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+    "source_excerpt": "She is also a scholar of history who uses machine learning, statistics, and other big-data methods to approach the traditional concerns of the humanities.",
+    "contact_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.joguldi.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "She is also a scholar of history who uses machine learning, statistics, and other big-data methods to approach the traditional concerns of the humanities.",
+      "the history of land and water",
+      "an era of climate change",
+      "uses machine learning, statistics, and other big-data methods",
+      "as they flow through Britain",
+      "Because we all live in an era of climate change, Dr. Jo Guldi mostly thinks in terms of the history of land and water: who got evicted; who controlled the water; how land was mapped, owned, connected, and used, and what stories we tell about those displacements that have shaped the world that came after. She is also a scholar of history who uses machine learning, statistics, and other big-data methods to approach the traditional concerns of the humanities. Before joining Emory, Dr. Jo Guldi served as Associate Professor of History at Southern Methodist University and was also previously Hans Rothfels Assistant Professor of History at Brown.",
+      "Most of Jo Guldi's research follows themes like the history of the state and the experience of the landscape as they flow through Britain. Her first book, Roads to Power, examined Britain’s inter-kingdom highway system from 1740 to 1848. Her next monograph, The Long Land War , tells the history of ideas about ending eviction, especially around the mid-century rise of “land reform” at the United Nations and its satellites. Dr. Guldi's work has steadily moved forward in time and broader in geography to focus on the history of British ideas about property rights, land law, and agronomy in international governance and economic development.",
+      "Dr. Guldi's latest book, published by Cambridge University Press, describes how a smarter data science is possible through the use of algorithms that treat humanists' concerns about the bias of sources and historians' concerns for the modeling of temporal experience. Click the book cover to pre-order a copy before its release on August 31st!"
+    ]
+  },
+  {
+    "id": "faculty-john-w-patty",
+    "record_type": "faculty",
+    "title": "John W. Patty",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Professor, Data & Decision Sciences & Political Science. Research interests: mathematical models of political institutions, political legitimacy, US Congress, federal bureaucracy, American political development, democratic theory, algorithms and fairness. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "mathematical models of political institutions",
+      "political legitimacy",
+      "US Congress",
+      "federal bureaucracy",
+      "American political development",
+      "democratic theory",
+      "algorithms and fairness"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Tarbutton 320",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+    "source_excerpt": "Professor Patty's research focuses on mathematical models of political institutions.",
+    "contact_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.johnwpatty.net/",
+    "profile_url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Professor Patty's research focuses on mathematical models of political institutions.",
+      "mathematical models of political institutions",
+      "include political legitimacy",
+      "the US Congress",
+      "the federal bureaucracy",
+      "American political development",
+      "and democratic theory",
+      "John W. Patty is a Professor of Political Science and Data & Decision Sciences at Emory University. He is currently Co-editor of the Journal of Theoretical Politics and the Political Economy of Institutions and Decisions series at Cambridge University Press. Professor Patty’s research focuses on mathematical models of political institutions. His substantive interests include political legitimacy, the US Congress, the federal bureaucracy, American political development, and democratic theory. His work has been published in multiple journals, including American Journal of Political Science, Annual Review of Political Science, Games & Economic Behavior, Journal of Politics, Journal of Public Policy, Journal of Theoretical Politics, and Quarterly Journal of Political Science. He also coauthored Learning While Governing (University of Chicago Press, 2012) with Sean Gailmard, which won the 2013 William H. Riker book award and the 2017 Herbert A. Simon book award, and Social Choice and Legitimacy: The Possibilities of Impossibility (Cambridge University Press, 2014) with Elizabeth Maggie Penn. Prior to coming to Emory, Professor Patty was Assistant Professor of Political Economy & Decision Sciences at Carnegie Mellon University, Assistant Professor of Government at Harvard University, Professor of Political Science & Director of the Center for New Institutional Social Sciences at Washington University in Saint Louis, and Professor of Political Science at the University of Chicago.",
+      "Courses taught: DATASCI 310: Data Justice"
     ]
   },
   {
@@ -1928,6 +2502,7 @@
     "registration_url": null,
     "lab_url": "https://cs.emory.edu/~ais/",
     "personal_url": "https://www.joonseok.org/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Joon%2DSeok%20Kim",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "leveraging cutting-edge computational techniques to address complex challenges across domains such as healthcare, public health, urban systems, transportation, human behavior, environmental science, and national security.",
@@ -1965,6 +2540,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/bou-dagher-josephine.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Dr. Bou Dagher's research focuses on the prenatal programming effects of endocrine-disrupting chemicals and the metabolic consequences in adulthood.",
@@ -2001,6 +2577,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://joyceho.github.io/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Joyce%20Ho",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My research focuses on the development of novel data mining and machine learning algorithms to address problems in healthcare.",
@@ -2033,6 +2610,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Julia%20Smith",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Macromolecules in the lab: initiating learning, propagating scientists",
@@ -2074,6 +2652,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://www.cs.emory.edu/~kshu5/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Kai%20Shu",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "His research lies in machine learning, data mining, social computing with applications such as healthcare, security and education.",
@@ -2115,6 +2694,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/otoole-kate.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My own research training has focused on understanding the role of transmembrane proteins in cellular functions",
@@ -2152,6 +2732,7 @@
     "registration_url": null,
     "lab_url": "https://davis.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Katherine%20M.%20Davis",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our lab focuses on the development and application of time-resolved physical methods to elucidate the mechanisms of metal-containing enzymes important for human health and medicine.",
@@ -2184,6 +2765,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/koellelab/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/koelle-katia.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We study the ecological, evolutionary, and within-host dynamics of RNA viruses.",
@@ -2229,6 +2811,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/easterling-keith.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "His research interests include opioids, stimulants, and club drugs, particularly their involvement in addiction and disease.",
@@ -2270,10 +2853,88 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Ken%20Mandelberg",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Operating Systems, Networking, Graphics",
       "Director Math & Comp Sci Computing Facility"
+    ]
+  },
+  {
+    "id": "faculty-kevin-mcalister",
+    "record_type": "faculty",
+    "title": "Kevin McAlister",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Associate Teaching Professor, Data & Decision Sciences. Research interests: Bayesian statistics, Bayesian nonparametric methods, machine learning, statistical computing, social choice theory, electoral systems and representation, legislative studies. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "Bayesian statistics",
+      "Bayesian nonparametric methods",
+      "machine learning",
+      "statistical computing",
+      "social choice theory",
+      "electoral systems and representation",
+      "legislative studies"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 579",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+    "source_excerpt": "His work exists at the intersection of formal models of political behavior, statistical modeling, and legislative behavior.",
+    "contact_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://kevinmcalister.org/",
+    "profile_url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "His work exists at the intersection of formal models of political behavior, statistical modeling, and legislative behavior.",
+      "Bayesian Statistics, Bayesian Nonparametric Methods",
+      "Bayesian Nonparametric Methods",
+      "Machine Learning, Statistical Computing",
+      "Statistical Computing, Social Choice Theory",
+      "Social Choice Theory",
+      "Electoral Systems and Representation",
+      "Legislative Studies",
+      "Kevin McAlister is a political methodologist who studies American political institutions. His work exists at the intersection of formal models of political behavior, statistical modeling, and legislative behavior. His work in this area received the John T. Williams Dissertation Prize in 2018 from the Society for Political Methodology (for the best dissertation proposal in the area of political methodology). In Fall 2022, he joined Emory University's Department of Data and Decision Sciences as a Teaching Assistant Professor.",
+      "Bayesian Statistics, Bayesian Nonparametric Methods, Machine Learning, Statistical Computing, Social Choice Theory, Electoral Systems and Representation, Legislative Studies",
+      "Courses taught: DATASCI 110: Introduction to Scientific Methods; DATSCI 347: Causal Inference & Machine Learning (being renamed to Machine Learning I); DATASCI 510: Reasoning I"
+    ]
+  },
+  {
+    "id": "faculty-kevin-quinn",
+    "record_type": "faculty",
+    "title": "Kevin Quinn",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Interim Department Chair, Data & Decision Sciences; Charles Candler Howard Professor of Law. Research interests: empirical legal studies, statistical methodology, political methodology. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "empirical legal studies",
+      "statistical methodology",
+      "political methodology"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 573",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+    "source_excerpt": "His research focuses on questions of empirical legal studies and statistical methodology.",
+    "contact_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "His research focuses on questions of empirical legal studies and statistical methodology.",
+      "questions of empirical legal studies",
+      "empirical legal studies and statistical methodology",
+      "President of the Society for Political Methodology",
+      "Prior to joining the Emory faculty, Professor Quinn was a Professor of Political Science at the University of Michigan. His research focuses on questions of empirical legal studies and statistical methodology. His research has been supported by the National Science Foundation and has appeared in leading journals in political science, statistics, and law. Professor Quinn is a former President of the Society for Political Methodology and his research has received multiple professional awards. Professor Quinn is currently a Professor at Emory in both the Department of Data and Decision Sciences and the School of Law.",
+      "Dr. Quinn's research focuses on questions of empirical legal studies and statistical methodology, and has been supported by the National Science Foundation. His work appears in leading journals in political science, statistics, and law, and has earned multiple professional awards."
     ]
   },
   {
@@ -2304,6 +2965,7 @@
     "registration_url": null,
     "lab_url": "https://www.salaitalab.com/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Khalid%20Salaita",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "where materials chemistry and nanotechnology meet biology",
@@ -2342,6 +3004,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://www.cs.emory.edu/~kwil271/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Kristin%20Williams",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.",
@@ -2378,6 +3041,7 @@
     "registration_url": null,
     "lab_url": "https://kfb.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Kyle%20F.%20Biegasiewicz",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We then ask if we can capitalize on synthetic processes in biology to develop a biocatalyst platform to provide a selective, sustainable, and general solution to the challenge.",
@@ -2407,6 +3071,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Lanny%20Liebeskind",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we make tools for molecular manipulation used in drug design",
@@ -2440,10 +3105,50 @@
     "registration_url": null,
     "lab_url": "https://labz.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Laura%20Ackerman%2DBiegasiewicz",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our lab develops \"Informed High-Throughput Experimentation\" (I-HTE) for the discovery and development of sustainable catalysis.",
       "selecting earth-abundant catalysts"
+    ]
+  },
+  {
+    "id": "faculty-lauren-klein",
+    "record_type": "faculty",
+    "title": "Lauren Klein",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Professor, Data & Decision Sciences & English. Research interests: digital humanities, data justice, data studies, quantitative literary studies, gender, race, and justice. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "digital humanities",
+      "data justice",
+      "data studies",
+      "quantitative literary studies",
+      "gender, race, and justice"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 587",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+    "source_excerpt": "Klein's research brings together computational and critical methods in order to explore questions of gender, race, and justice.",
+    "contact_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+    "registration_url": null,
+    "lab_url": "https://dhlab.quantitative.emory.edu/",
+    "personal_url": "https://lklein.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Klein's research brings together computational and critical methods in order to explore questions of gender, race, and justice.",
+      "Digital Humanities, Data Justice",
+      "Data Justice, Data Studies",
+      "Data Studies, Quantitative Literary Studies",
+      "Quantitative Literary Studies",
+      "questions of gender, race, and justice",
+      "Lauren Klein is Winship Distinguished Research Professor and Associate Professor in the departments of Data & Decision Sciences and English at Emory University. She also serves as director of the Emory Digital Humanities Lab and PI of the Mellon-funded Atlanta Interdisciplinary AI Network . Before moving to Emory, she taught in the School of Literature, Media, and Communication at Georgia Tech. Klein’s research brings together computational and critical methods in order to explore questions of gender, race, and justice. She is the author of An Archive of Taste: Race and Eating in the Early United States (University of Minnesota Press, 2020) and, with Catherine D’Ignazio, the award-winning Data Feminism (MIT Press, 2020). With Matthew K. Gold, she edits Debates in the Digital Humanities , a hybrid print-digital publication stream that explores debates in the field as they emerge. Her work has appeared in leading humanities journals including PMLA, American Literature, and American Quarterly ; and at technical conferences including ACL , EMNLP , and IEEE VIS . Her research has been supported by grants and fellowships from the ACLS, the NEH, and the Mellon Foundation.",
+      "Digital Humanities, Data Justice, Data Studies, Quantitative Literary Studies",
+      "Courses taught: DATASCI 310: Data Justice; DATASCI 340: Practical Approaches to Data Science w/Text; DATASCI 385: Special Topics in QTM; DATASCI 490W: Seminar in DATASCI"
     ]
   },
   {
@@ -2472,6 +3177,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://nbb.emory.edu/people/bios/roesch-leah-anderson.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "In addition to my research interests in the molecular basis of neurodegenerative disease, I work to improve science education and mentored research experiences for trainees at all levels.",
@@ -2512,6 +3218,7 @@
     "registration_url": null,
     "lab_url": "https://www.riederlab.org/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/rieder-leila.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we investigate nuclear domain formation and function using the important genetic model system Drosophila melanogaster.",
@@ -2551,6 +3258,7 @@
     "registration_url": null,
     "lab_url": "https://letiandougroup.com/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Letian%20Dou",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Currently, we are using halide perovskites and organic semiconductors as the model system to develop new hybrid materials with unique functionality.",
@@ -2583,6 +3291,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/morran-levi.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "The primary goal of our research is to identify and characterize factors that either facilitate or constrain adaptive evolution.",
@@ -2623,6 +3332,7 @@
     "registration_url": null,
     "lab_url": "https://www.cs.emory.edu/site/aims/",
     "personal_url": "http://www.cs.emory.edu/~lxiong/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Li%20Xiong",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "The AIMS lab conducts research in the intersection of data management, machine learning, and information security, with a recent focus on privacy-enhancing and trustworthy machine learning and data sharing algorithms to advance data driven-AI systems for healthcare and public health.",
@@ -2663,6 +3373,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://cs.emory.edu/~lzhao41/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Liang%20Zhao",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "A unifying goal of my work is to build AI that can represent, infer, simulate, and steer complex systems through graph learning, spatial AI, RAG beyond text, LLM agents, world models, optimization, and trustworthy AI.",
@@ -2704,11 +3415,46 @@
     "registration_url": null,
     "lab_url": "https://wang.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Lili%20Wang",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we strive to manipulate the excited-state dynamics of functional materials for applications of renewable energy conversion, photocatalysis, and quantum information science.",
       "renewable energy conversion, photocatalysis",
       "manipulate the excited-state dynamics of functional materials"
+    ]
+  },
+  {
+    "id": "faculty-maggie-penn",
+    "record_type": "faculty",
+    "title": "Maggie Penn",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Professor, Data & Decision Sciences, Professor & Chair, Political Science. Research interests: formal political theory, social choice theory, political institutions. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "formal political theory",
+      "social choice theory",
+      "political institutions"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Tarbutton 320",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+    "source_excerpt": "Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions.",
+    "contact_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions.",
+      "Maggie Penn is a formal political theorist",
+      "focuses on social choice theory",
+      "social choice theory and political institutions",
+      "Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions. Her work has been published with Cambridge University Press and in the American Journal of Political Science, Journal of Politics, Journal of Theoretical Politics, Mathematical & Computer Modeling, Political Analysis, Political Science Research & Methods, PS: Political Science and Politics, Public Choice, Social Choice & Welfare, The Good Society, and Complexity. Since the fall of 2015 she has been a Managing Editor of Social Choice & Welfare . She also co-edits the Political Economy of Institutions and Decisions book series at Cambridge University Press . Prior to arriving at Emory University, she was Assistant Professor of Social and Decision Sciences at Carnegie Mellon University (2003-2005), Assistant Professor of Government at Harvard University (2005-2009), Associate Professor of Political Science at Washington University in St. Louis (2009-2015), and Professor of Political Science at the University of Chicago (2015-2018).",
+      "Courses taught: DATASCI 310: Data Justice"
     ]
   },
   {
@@ -2737,6 +3483,7 @@
     "registration_url": null,
     "lab_url": "https://www.muruganlab.com/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/murugan-malavika.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we are interested in elucidating neural mechanisms that support social recognition (the ability to identify conspecifics).",
@@ -2776,6 +3523,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Martha%20Barker",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "research focuses on using dataflow representation to facilitate accelerator design",
@@ -2807,6 +3555,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/ellis-matthew.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "His research focuses on using patient-derived stem cells to model and treat cardiovascular disease.",
@@ -2838,6 +3587,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Matthew%20Weinschenk",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "the Bob Dylan of chemistry",
@@ -2869,6 +3619,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/cole-megan.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "I am interested in how exposure of introductory students to real research experiences affects their attitudes towards science and critical thinking skills.",
@@ -2909,6 +3660,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://megangmassa.com/",
+    "profile_url": "https://nbb.emory.edu/people/bios/massa-megan.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "they are particularly interested in the effects of estrogens and androgens (e.g., estradiol and testosterone, respectively) on behavior and disease.",
@@ -2951,6 +3703,7 @@
     "registration_url": null,
     "lab_url": "https://heaven.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Michael%20C.%20Heaven",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We are interested in the gas phase molecular spectroscopy of small metallic species, in order to understand unique cases of electronic structure.",
@@ -2984,6 +3737,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://michalarbilly.com/",
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/arbilly-michal.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "The focus of my research is how sociality promotes the evolution of complex cognitive abilities, and how it may limit them.",
@@ -3022,6 +3776,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "http://www.cs.emory.edu/~mic/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Michelangelo%20Grigni",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Theory of computation: approximate subgraph optimization problems (such as metric traveling salesman), graph decomposition algorithms (spanners and separators), metric approximation, bioinformatic algorithms.",
@@ -3061,6 +3816,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/reyes-miguel.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My research focuses on how host polyphenism impacts the ability to establish and maintain symbiotic bacteria and respond to environmental stressors.",
@@ -3099,6 +3855,7 @@
     "registration_url": null,
     "lab_url": "https://dai.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Mingji%20Dai",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our research program centers on organic synthesis (natural product total synthesis, synthetic methodology and catalysis) and expands into drug discovery and chemical biology.",
@@ -3132,6 +3889,7 @@
     "registration_url": null,
     "lab_url": "https://raj.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Monika%20Raj",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we develop novel probes, biosensors, molecular imaging agents, and new chemoselective reactions for global profiling of undruggable proteome",
@@ -3166,6 +3924,7 @@
     "registration_url": null,
     "lab_url": "https://www.vegalab.org/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/vega-nic.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We are interested in the ecology of the microbes and microbial communities that live with eukaryotic hosts.",
@@ -3207,6 +3966,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/gerardolab/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/gerardo-nicole.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "We are broadly interested in how hosts and beneficial microbes establish and maintain relationships and how they collaborate to defend against pathogens and parasites.",
@@ -3248,6 +4008,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "http://www.cs.emory.edu/~nelsay2/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Nosayba%20El%2DSayed",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Designing datacenters that are reliable, energy-efficient, and deliver high performance and high utilization is a nontrivial problem.",
@@ -3256,6 +4017,41 @@
       "I design predictive models",
       "optimize fault-tolerance policies",
       "reliable, energy-efficient"
+    ]
+  },
+  {
+    "id": "faculty-pablo-montagnes",
+    "record_type": "faculty",
+    "title": "Pablo Montagnes",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Associate Professor, Data & Decision Sciences & Political Science. Research interests: formal political theory, political economy, game theory. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "formal political theory",
+      "political economy",
+      "game theory"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "311 Tarbutton Hall",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+    "source_excerpt": "Montagnes's primary research focus is formal political theory and political economy.",
+    "contact_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.pablomontagnes.com/",
+    "profile_url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Montagnes's primary research focus is formal political theory and political economy.",
+      "formal political theory and political economy",
+      "and political economy",
+      "Game Theory",
+      "B. Pablo Montagnes completed his PhD in in Managerial Economics and Strategy at the Kellogg School of Management at Northwestern University in 2010. Prior to joining the faculty at Emory in 2015, Montagnes was an assistant professor at the Harris School of Public Policy at the University of Chicago.",
+      "Montagnes's primary research focus is formal political theory and political economy. His articles have been published in a number of leading journals including the Proceedings of the National Academy of Science (PNAS), the Journal of Public Economics and Political Science Research and Methods.",
+      "Courses taught: DATASCI 110: Introduction to Scientific Methods; DATASCI 315: Game Theory"
     ]
   },
   {
@@ -3282,6 +4078,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/cafferty-patrick.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "the biochemistry of proteins underlying Alzheimer's Disease pathology",
@@ -3317,6 +4114,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://paultownend.com/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Paul%20Townend",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "develop intelligent resource management mechanisms for massive-scale distributed systems",
@@ -3324,6 +4122,42 @@
       "intelligent resource management mechanisms",
       "energy and carbon footprint",
       "efficient data centers"
+    ]
+  },
+  {
+    "id": "faculty-peter-sentz",
+    "record_type": "faculty",
+    "title": "Peter Sentz",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Assistant Teaching Professor, Data & Decision Sciences. Research interests: model order reduction, scientific machine learning, differential equations, scientific computing. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "model order reduction",
+      "scientific machine learning",
+      "differential equations",
+      "scientific computing"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 557",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+    "source_excerpt": "Model Order Reduction; Scientific Machine Learning for Differential Equations; Machine Learning for Differential Equations",
+    "contact_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Model Order Reduction",
+      "Scientific Machine Learning for Differential Equations",
+      "Machine Learning for Differential Equations",
+      "Special Topics: Scientific Computing",
+      "Prior to joining the faculty at Emory in 2025, Dr. Sentz held a position at Brown University. His articles have been published in a number of leading journals including SIAM Journal on Scientific Computing and Foundations of Data Science.",
+      "Model Order Reduction Scientific Machine Learning for Differential Equations",
+      "Courses taught: DATSCI 385: Special Topics: Scientific Computing; DATASCI 151: Into to Stat Computing II"
     ]
   },
   {
@@ -3353,6 +4187,7 @@
     "registration_url": null,
     "lab_url": "https://ribeiro.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Raphael%20F.%20Ribeiro",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "The Ribeiro Group develops mathematical theories and computational methods to understand and control molecular processes in nano-, meso-, and quantum-material environments.",
@@ -3385,6 +4220,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Richard%20Himes",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "my favorite things: synthesizing molecules and new chemists",
@@ -3422,6 +4258,7 @@
     "registration_url": null,
     "lab_url": "https://scholarblogs.emory.edu/liulab/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/liu-robert.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our Computational Neuroethology Laboratory is interested in understanding how behaviorally-relevant sensory signals are encoded by cortical neurons",
@@ -3463,6 +4300,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/deal-roger.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Our research is driven by a desire to understand the fundamental mechanisms of chromatin-based gene regulation.",
@@ -3487,22 +4325,39 @@
     "title": "Ruoxuan Xiong",
     "organization": "Emory University",
     "department": "Data and Decision Sciences",
-    "summary": "Studies causal estimation, experiment design and factor models, including applications to finance and healthcare. Research profile; student openings are not confirmed.",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: econometrics, operations management, causal inference, experimental design, factor modeling, finance and healthcare. Research profile; availability of student positions is not confirmed.",
     "tags": [
+      "econometrics",
+      "operations management",
       "causal inference",
       "experimental design",
-      "factor modeling"
+      "factor modeling",
+      "finance and healthcare"
     ],
     "audience": [],
     "event_start": null,
     "event_end": null,
     "location": "PAIS 581",
-    "source_name": "Emory DDS: Ruoxuan Xiong",
+    "source_name": "Data and Decision Sciences faculty biography",
     "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
-    "source_excerpt": "focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.",
+    "source_excerpt": "Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.",
     "contact_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
     "registration_url": null,
-    "last_verified_at": "2026-10-05"
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.",
+      "the intersection of econometrics and operations management",
+      "econometrics and operations management",
+      "focusing on causal inference",
+      "causal inference, experimental design",
+      "experimental design and factor modeling",
+      "applications in finance and healthcare",
+      "Ruoxuan received her Ph.D. in Management Science and Engineering from Stanford, advised by Markus Pelger . She was a postdoctoral fellow at the Stanford Graduate School of Business mentored by Susan Athey and Mohsen Bayati .",
+      "Courses taught: DATASCI 347: Causal Inference & Machine Learning; DATASCI 385: Quantitative Finance"
+    ]
   },
   {
     "id": "faculty-rustom-antia",
@@ -3529,6 +4384,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/antia-rustom.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "I am interested in developing a quantitative understanding of the dynamics of pathogens and immune responses.",
@@ -3566,6 +4422,7 @@
     "registration_url": null,
     "lab_url": "https://sober-lab.org/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/sober-sam.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Work in my lab uses the songbird vocal control system to investigate how the brain controls vocal behavior and learns from experience.",
@@ -3585,22 +4442,40 @@
     "title": "Sandeep Soni",
     "organization": "Emory University",
     "department": "Data and Decision Sciences",
-    "summary": "Uses text analysis, NLP and machine learning to study social and cultural patterns. Research profile; student openings are not confirmed.",
+    "summary": "Assistant Professor, Data & Decision Sciences. Research interests: natural language processing, computational social science, cultural analytics, text as data, network science, language change. Research profile; availability of student positions is not confirmed.",
     "tags": [
       "natural language processing",
       "computational social science",
-      "machine learning"
+      "cultural analytics",
+      "text as data",
+      "network science",
+      "language change"
     ],
     "audience": [],
     "event_start": null,
     "event_end": null,
     "location": "PAIS 588",
-    "source_name": "Emory DDS: Sandeep Soni",
+    "source_name": "Data and Decision Sciences faculty biography",
     "source_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
-    "source_excerpt": "This work often involves the use of methods in unsupervised machine learning, natural language processing, and network science.",
+    "source_excerpt": "Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.",
     "contact_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
     "registration_url": null,
-    "last_verified_at": "2026-10-05"
+    "lab_url": null,
+    "personal_url": "https://sandeepsoni.github.io/",
+    "profile_url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.",
+      "unsupervised machine learning, natural language processing, and network science",
+      "applications in computational social science",
+      "computational social science and cultural analytics",
+      "social and cultural phenomena using text data",
+      "and network science",
+      "network influence in the process of language change",
+      "Sandeep Soni completed his PhD in Computer Science at Georgia Institute of Technology (2021). Prior to joining the faculty at Emory in 2023, Sandeep was a postdoctoral scholar at the University of California, Berkeley. Academic and industry collaborations have exposed him to different research styles and perspectives, and taught him the value of diversity of ideas within research. These collaborations have helped form and further his own work, and as faculty, Sandeep aims to foster diverse collaborations for his students.",
+      "Sandeep's research focuses on developing computational methods to measure social and cultural phenomena using text data with applications in computational social science and cultural analytics.This work often involves the use of methods in unsupervised machine learning, natural language processing, and network science. Sandeep's Ph.D. thesis was on using computational methods to model and quantify network influence in the process of language change. His articles have been published in a number of leading conferences and journals including ACL, EMNLP and JCA.",
+      "Courses taught: DATASCI 340"
+    ]
   },
   {
     "id": "faculty-shengpu-tang",
@@ -3627,6 +4502,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://shengpu-tang.me/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Shengpu%20Tang",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "developing and applying artificial intelligence methods to enhance decision making in healthcare",
@@ -3664,6 +4540,7 @@
     "registration_url": null,
     "lab_url": "https://www.blakeylab.org/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Simon%20Blakey",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "inventing reactions and revolutionizing synthetic strategy",
@@ -3701,6 +4578,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/comstra-skye.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Dr. Comstra's research focuses on how nuclear organization is established and maintained in the early embryo of Drosophila melanogaster.",
@@ -3735,6 +4613,7 @@
     "registration_url": null,
     "lab_url": "https://faculty.college.emory.edu/sites/lhernault/",
     "personal_url": null,
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/lhernault-steven.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Spermatozoa in all species, including humans, must create a unique cell surface to participate in fertilization.",
@@ -3771,6 +4650,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Steven%20La%20Fleur",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Theory/Systems"
@@ -3801,6 +4681,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Subhasish%20Das",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "research focuses on machine learning and statistical signal processing and their application to the field of time series and predictive analytics.",
@@ -3839,6 +4720,7 @@
     "registration_url": null,
     "lab_url": "https://ah-lab.t-prioleau.com/",
     "personal_url": "https://www.t-prioleau.com/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Temiloluwa%20Prioleau",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "The Augmented Health Lab is a consortium of interdisciplinary researchers in computer science, health data science, and medicine working together to tackle grand challenges in healthcare.",
@@ -3872,6 +4754,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Tracy%20McGill",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "designing chemistry education for the modern world",
@@ -3908,6 +4791,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "http://www.cs.emory.edu/~vss/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Vaidy%20Sunderam",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "His research interests are in parallel and distributed processing systems and infrastructures for collaborative computing.",
@@ -3944,6 +4828,7 @@
     "registration_url": null,
     "lab_url": "https://conticello.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Vincent%20Conticello",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "we design synthetic helical peptide filaments inspired by naturally occurring filamentous protein assemblies.",
@@ -3979,6 +4864,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "http://www.cs.emory.edu/~wjin30/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Wei%20Jin",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "Graph Machine Learning",
@@ -3988,6 +4874,48 @@
       "Large Language Models (LLMs)",
       "Machine Learning Robustness and Interpretability",
       "Benchmark for Single-Cell Analysis"
+    ]
+  },
+  {
+    "id": "faculty-weihua-an",
+    "record_type": "faculty",
+    "title": "Weihua An",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Professor, Data & Decision Sciences, Professor & Chair, Sociology. Research interests: network analysis, causal inference, inequality and social policy, immigration, education, and housing, peer effects, networked interventions, pandemic preparedness. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "network analysis",
+      "causal inference",
+      "inequality and social policy",
+      "immigration, education, and housing",
+      "peer effects",
+      "networked interventions",
+      "pandemic preparedness"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "Tarbutton 102",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+    "source_excerpt": "His research advances theories and methods for network analysis and causal inference with applications to studying inequality and social policy",
+    "contact_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": "https://www.weihuaan.net/",
+    "profile_url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "His research advances theories and methods for network analysis and causal inference with applications to studying inequality and social policy",
+      "theories and methods for network analysis",
+      "network analysis and causal inference",
+      "studying inequality and social policy",
+      "immigration, education, housing, and redistributive policy",
+      "peer effects, networked interventions",
+      "networked interventions, perceived risk",
+      "and pandemic preparedness",
+      "Dr. Weihua An is Professor of Sociology & Data & Decision Sciences and associated faculty of the East Asian Studies Program , the Goizueta Business School , and the Rollins School of Public Health at Emory University . He received a Ph.D. in Sociology and an A.M. in Statistics from Harvard University and was a doctoral fellow and a postdoc fellow at Harvard Kennedy School. His research advances theories and methods for network analysis and causal inference with applications to studying inequality and social policy (e.g., immigration, education, housing, and redistributive policy), health (e.g., peer effects, networked interventions, perceived risk, and pandemic preparedness), and organizations. He has published widely in both methodological and substantive journals including Annual Review of Sociology , Social Forces , Social Networks , Social Science Research, Sociological Methodology , Sociological Methods and Research , Journal of Statistical Software , and The R Journal and has edited several special issues at top journals. He is also an author of multiple statistical packages, including \" fglsnet ,\" \" LARF ,\" and \" keyplayer \" in R and \" DIDMatch \" in Stata.",
+      "Courses taught: DATASCI 220: Regression Analysis; DATASCI 385: Advanced Network Analysis"
     ]
   },
   {
@@ -4016,6 +4944,7 @@
     "registration_url": null,
     "lab_url": null,
     "personal_url": "https://yhinling.com/",
+    "profile_url": "https://biology.emory.edu/people/bios/faculty/ling-y-hin.html",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My lab combines yeast genetics with single-molecule imaging to dissect the live-cell dynamics of the complete transcriptional landscape",
@@ -4058,6 +4987,7 @@
     "registration_url": null,
     "lab_url": "https://www.bromberglab.org/",
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Yana%20Bromberg",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "the Bromberg Lab develops computational, machine learning, and network-based methods for annotation and analysis of molecular functions.",
@@ -4117,6 +5047,7 @@
     "registration_url": null,
     "lab_url": "https://quantum.emorychem.science/",
     "personal_url": null,
+    "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=Yao%20Wang",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "The Wang group is dedicated to advancing our understanding of quantum many-body systems through sophisticated computational methodologies",
@@ -4151,6 +5082,7 @@
     "registration_url": null,
     "lab_url": "https://yolandarankin.org/",
     "personal_url": null,
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Yolanda%20Rankin",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "work spans human-computer interaction, participatory design, qualitative inquiry, and computing education.",
@@ -4187,6 +5119,7 @@
     "registration_url": null,
     "lab_url": "https://emory-evgl.github.io/",
     "personal_url": "https://youngjoongunc.github.io/",
+    "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Youngjoong%20Kwon",
     "last_verified_at": "2026-10-06",
     "source_passages": [
       "My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence.",
@@ -4196,6 +5129,42 @@
       "3D reconstruction",
       "AR/VR and telepresence",
       "Human Performance Capture"
+    ]
+  },
+  {
+    "id": "faculty-zhiyun-gong",
+    "record_type": "faculty",
+    "title": "Zhiyun Gong",
+    "organization": "Emory University",
+    "department": "Data and Decision Sciences",
+    "summary": "Associate Teaching Professor, Data & Decision Sciences. Research interests: extreme value theory, actuarial science, time series analysis, stochastic processes. Research profile; availability of student positions is not confirmed.",
+    "tags": [
+      "extreme value theory",
+      "actuarial science",
+      "time series analysis",
+      "stochastic processes"
+    ],
+    "audience": [],
+    "event_start": null,
+    "event_end": null,
+    "location": "PAIS 554",
+    "source_name": "Data and Decision Sciences faculty biography",
+    "source_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+    "source_excerpt": "Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes.",
+    "contact_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+    "registration_url": null,
+    "lab_url": null,
+    "personal_url": null,
+    "profile_url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+    "last_verified_at": "2026-10-06",
+    "source_passages": [
+      "Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes.",
+      "Extreme Value Theory, Actuarial Science",
+      "Actuarial Science, Time Series Analysis",
+      "Time Series Analysis, and Stochastic Processes",
+      "and Stochastic Processes",
+      "Research Interests Extreme Value Theory, Actuarial Science, Time Series Analysis, and Stochastic Processes.",
+      "Courses taught: DATASCI 100: Introduction to Statistical Inference; DATASCI 150: Intro to Statistical Computing I; DATASCI 151: Intro to Statistical Computing II; DATASCI 200: Applied Regression Analysis; DATASCI 210: Probability & Statistics; DATASCI 220: Regression Analysis"
     ]
   },
   {
