@@ -1,0 +1,533 @@
+{
+  "_about": "Hand-curated research data for faculty listed on the Emory Biology faculty page. Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department biology checks each against the live page. Source keys: 'bio' = the person's official Biology bio page (added automatically), 'dir' = Biology faculty list, 'collegeYY' = Emory College new-faculty pages; other keys are defined per person. Research areas use the department's official areas plus Science Education and Biophysics. Lab links on scholarblogs.emory.edu block scripts, so they were checked in a browser and are not used as evidence sources.",
+  "verified_on": "2026-10-06",
+  "research_area_vocabulary": [
+    "Genetics, Cell, and Developmental Biology",
+    "Population Biology, Ecology, and Evolution",
+    "Neuroscience",
+    "Computational Biology",
+    "Biophysics",
+    "Science Education"
+  ],
+  "shared_sources": {
+    "dir": "https://biology.emory.edu/people/index.html",
+    "college22": "https://college.emory.edu/stories/new-faculty-2022/",
+    "college23": "https://college.emory.edu/stories/new-faculty-2023/",
+    "college24": "https://college.emory.edu/stories/new-faculty-2024/",
+    "college26": "https://college.emory.edu/stories/new-faculty-2026/"
+  },
+  "rendered_sources": [],
+  "excluded": {
+    "Yana Bromberg": "Recorded once, in the CS dataset (CS core faculty); Biology is noted there as a second department.",
+    "Georgii Bazykin": "Visiting Professor; not a standing appointment."
+  },
+  "faculty": {
+    "Eladio Abreu": {
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Science Education"],
+      "statement": ["My primary research focus is protein localization and trafficking.", "bio"],
+      "keywords": [
+        ["protein localization and trafficking", "My primary research focus is protein localization and trafficking", "bio"],
+        ["telomerase", "the trafficking of telomerase components in cancer cells", "bio"],
+        ["cancer cell biology", "telomerase components in cancer cells", "bio"],
+        ["primary ciliogenesis", "the consequences of epigenetic silencing on primary ciliogenesis", "bio"],
+        ["active learning", "the application of active learning in science education", "bio"]
+      ]
+    },
+    "Rustom Antia": {
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology"],
+      "statement": ["I am interested in developing a quantitative understanding of the dynamics of pathogens and immune responses.", "bio"],
+      "keywords": [
+        ["mathematical modeling", "the use of mathematical models and computer simulations", "bio"],
+        ["computer simulation", "mathematical models and computer simulations", "bio"],
+        ["pathogen dynamics", "the dynamics of pathogens and immune responses", "bio"],
+        ["immune responses", "dynamics of pathogens and immune responses", "bio"],
+        ["immunology", "close collaboration with experimental immunologists", "bio"]
+      ]
+    },
+    "Michal Arbilly": {
+      "sources": {"home": "https://michalarbilly.com/"},
+      "personal_url": "https://michalarbilly.com/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology", "Science Education"],
+      "statement": ["The focus of my research is how sociality promotes the evolution of complex cognitive abilities, and how it may limit them.", "bio"],
+      "keywords": [
+        ["evolution of behavior and cognition", "the evolution of behavior and cognition", "bio"],
+        ["learning and decision-making", "the evolution of learning and decision-making processes in social animals", "bio"],
+        ["social animals", "decision-making processes in social animals", "bio"],
+        ["computer models", "I study these questions using computer models", "bio"],
+        ["mathematical modeling", "skills in mathematical modeling", "bio"]
+      ]
+    },
+    "Eric Battaglioli": {
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Science Education"],
+      "statement": ["Dr. Battaglioli's research focuses on microbiome, gnotobiotic animal models, metabolomics, transcriptomics, genomics, microbiology, molecular biology, physiology and bacterial genome manipulation.", "college23"],
+      "keywords": [
+        ["microbiome", "research focuses on microbiome", "college23"],
+        ["gnotobiotic animal models", "gnotobiotic animal models", "college23"],
+        ["metabolomics", "metabolomics, transcriptomics, genomics", "college23"],
+        ["transcriptomics", "transcriptomics, genomics, microbiology", "college23"],
+        ["microbiology", "genomics, microbiology, molecular biology", "college23"],
+        ["bacterial genome manipulation", "bacterial genome manipulation", "college23"]
+      ]
+    },
+    "Chris Beck": {
+      "research_areas": ["Science Education", "Population Biology, Ecology, and Evolution"],
+      "statement": ["I am interested in scientific studies of laboratory teaching.", "bio"],
+      "keywords": [
+        ["course-based undergraduate research experiences (CUREs)", "course-based undergraduate research experiences (CUREs)", "bio"],
+        ["science identity and self-efficacy", "student self-efficacy and science identity", "bio"],
+        ["discipline-based education research", "discipline-based education research", "bio"],
+        ["bean beetle microbiome", "the microbiome of the bean beetle", "bio"],
+        ["evolutionary ecology", "evolutionary ecology and microbiome research", "bio"],
+        ["diet and life history", "the effect of diet type on life history traits", "bio"]
+      ],
+      "student_notes": [["students in my lab conduct evolutionary ecology and microbiome research with the bean beetle", "bio"]]
+    },
+    "Gordon Berman": {
+      "lab_name": "Berman Lab",
+      "lab_url": "https://faculty.college.emory.edu/sites/berman/",
+      "research_areas": ["Neuroscience", "Computational Biology"],
+      "statement": ["Our lab uses theoretical, computational, and data-driven approaches to gain quantitative insight into entire repertoires of animal behaviors", "bio"],
+      "keywords": [
+        ["animal behavior", "quantitative insight into entire repertoires of animal behaviors", "bio"],
+        ["data-driven approaches", "a particular emphasis on data-driven approaches", "bio"],
+        ["behavioral measurement tools", "building new computational tools for measuring behavioral structures", "bio"],
+        ["insect biomechanics", "the biomechanical basis of rapid control in insects", "bio"],
+        ["rodent vocalizations", "temporal patterning in rodent vocalizations", "bio"],
+        ["evolution of behavior", "the evolution of behavior in fruit flies", "bio"],
+        ["optogenetics", "data from optogenetic and targeted genetic introgression screens", "bio"]
+      ]
+    },
+    "Josephine Bou Dagher": {
+      "research_areas": ["Neuroscience", "Science Education"],
+      "statement": ["Dr. Bou Dagher's research focuses on the prenatal programming effects of endocrine-disrupting chemicals and the metabolic consequences in adulthood.", "college24"],
+      "keywords": [
+        ["endocrine-disrupting chemicals", "the prenatal programming effects of endocrine-disrupting chemicals", "college24"],
+        ["prenatal programming", "the prenatal programming effects", "college24"],
+        ["metabolic consequences", "the metabolic consequences in adulthood", "college24"],
+        ["eLearning and simulations", "I utilize online simulations, games, virtual labs", "bio"],
+        ["arts and music in science teaching", "integrating arts and music into science lessons", "bio"]
+      ]
+    },
+    "Patrick Cafferty": {
+      "research_areas": ["Neuroscience", "Science Education"],
+      "statement": null,
+      "keywords": [
+        ["Alzheimer's disease", "the biochemistry of proteins underlying Alzheimer's Disease pathology", "bio"],
+        ["nervous system wiring", "the cellular mechanisms responsible for proper wiring of the nervous system", "bio"],
+        ["evolution of myelin", "the evolution of myelin", "bio"],
+        ["human physiology", "introductory biology and human physiology courses", "bio"]
+      ]
+    },
+    "Dave Civitello": {
+      "lab_name": "Civitello Lab",
+      "lab_url": "https://scholarblogs.emory.edu/civitello/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology"],
+      "statement": ["Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments.", "bio"],
+      "keywords": [
+        ["disease outbreaks", "build new theory for disease outbreaks", "bio"],
+        ["parasite transmission", "parasite transmission to new hosts", "bio"],
+        ["within-host parasite reproduction", "parasite reproduction within hosts", "bio"],
+        ["mathematical modeling", "field surveys, experiments, and mathematical modeling", "bio"],
+        ["field surveys", "we combine field surveys, experiments", "bio"],
+        ["aquatic systems", "a general focus on aquatic systems", "bio"],
+        ["conservation and human health", "relevant for conservation and human health", "bio"]
+      ]
+    },
+    "Megan Cole": {
+      "research_areas": ["Science Education"],
+      "statement": ["I am interested in how exposure of introductory students to real research experiences affects their attitudes towards science and critical thinking skills.", "bio"],
+      "keywords": [
+        ["undergraduate research experiences", "exposure of introductory students to real research experiences", "bio"],
+        ["introductory biology labs", "develop modules for the intro bio laboratory courses", "bio"],
+        ["critical thinking", "attitudes towards science and critical thinking skills", "bio"],
+        ["interdisciplinary STEM learning", "integrating scientific learning across disciplines", "bio"]
+      ],
+      "status_notes": [["Dr. Cole is the Director of Undergraduate Laboratories in Biology.", "bio"]]
+    },
+    "Skye Comstra": {
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Science Education"],
+      "statement": ["Dr. Comstra's research focuses on how nuclear organization is established and maintained in the early embryo of Drosophila melanogaster.", "college22"],
+      "keywords": [
+        ["nuclear organization", "how nuclear organization is established and maintained", "college22"],
+        ["early embryo development", "in the early embryo of Drosophila melanogaster", "college22"],
+        ["Drosophila", "early embryo of Drosophila melanogaster", "college22"],
+        ["science literacy", "a basic education in biology and science literacy", "bio"],
+        ["data interpretation", "skills in data interpretation and critical analysis", "bio"],
+        ["science in social context", "consider science within a historical and contemporary social context", "bio"]
+      ]
+    },
+    "Anita Corbett": {
+      "lab_name": "Corbett Lab",
+      "lab_url": "https://faculty.college.emory.edu/sites/corbett/index.html",
+      "research_areas": ["Genetics, Cell, and Developmental Biology"],
+      "statement": ["Research in our laboratory primarily focuses on determining the function of evolutionarily-conserved RNA binding proteins.", "bio"],
+      "keywords": [
+        ["RNA binding proteins", "the function of evolutionarily-conserved RNA binding proteins", "bio"],
+        ["gene expression", "critical roles at many steps in gene expression", "bio"],
+        ["neuronal dysfunction", "one linked to neuronal dysfunction", "bio"],
+        ["muscular dystrophy", "a form of muscular dystrophy", "bio"],
+        ["budding yeast", "the budding yeast, Saccharomyces cerevisiae", "bio"],
+        ["Drosophila", "the fruit fly, Drosophila", "bio"],
+        ["transgenic mice", "and transgenic mice", "bio"],
+        ["RNA-Seq and proteomics", "systems methods (RNA-Seq, proteomics, etc)", "bio"],
+        ["structural biology", "and structural biology", "bio"]
+      ]
+    },
+    "Jaap de Roode": {
+      "personal_url": "https://www.jaapderoode.com/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology"],
+      "statement": ["We study the ecology and evolution of parasites and their hosts", "bio"],
+      "keywords": [
+        ["host-parasite ecology and evolution", "the ecology and evolution of parasites and their hosts", "bio"],
+        ["co-infections", "co-infections of different parasite species", "bio"],
+        ["self-medication in animals", "self-medication in hosts", "bio"],
+        ["host-parasite coevolution", "local coevolution of hosts and parasites", "bio"],
+        ["parasite virulence", "the evolution of parasite virulence", "bio"],
+        ["monarch butterflies", "monarch butterflies and their protozoan parasites", "bio"],
+        ["malaria", "malaria parasites in laboratory mice", "bio"],
+        ["host plants", "host plants can change parasite virulence", "bio"]
+      ]
+    },
+    "Roger Deal": {
+      "research_areas": ["Genetics, Cell, and Developmental Biology"],
+      "statement": ["Our research is driven by a desire to understand the fundamental mechanisms of chromatin-based gene regulation.", "bio"],
+      "keywords": [
+        ["chromatin", "the fundamental mechanisms of chromatin-based gene regulation", "bio"],
+        ["gene regulation", "chromatin-based gene regulation", "bio"],
+        ["cell differentiation", "during cell differentiation and organ formation", "bio"],
+        ["epigenetics", "the fascinating realm of epigenetics and multicellular development", "bio"],
+        ["plant development", "how plants build their bodies", "bio"],
+        ["crop engineering", "crop plant engineering", "bio"],
+        ["cancer", "diseases, such as cancer", "bio"]
+      ],
+      "student_notes": [["Excellent research and training opportunities are available in the lab for undergraduates, graduate students, and postdoctoral researchers.", "bio"]]
+    },
+    "Anita Devineni": {
+      "sources": {"join": "https://devinenilab.org/join-us"},
+      "lab_name": "Devineni Lab",
+      "lab_url": "https://devinenilab.org/",
+      "research_areas": ["Neuroscience", "Genetics, Cell, and Developmental Biology"],
+      "statement": ["Our lab studies how neural circuits transform sensory cues from the world into flexible behavioral responses.", "bio"],
+      "keywords": [
+        ["neural circuits", "how neural circuits transform sensory cues", "bio"],
+        ["taste processing", "investigates taste processing in the fruit fly Drosophila", "bio"],
+        ["Drosophila", "taste processing in the fruit fly Drosophila", "bio"],
+        ["internal states", "How do internal states reconfigure taste processing", "bio"],
+        ["reward", "taste and reward signals", "bio"],
+        ["optogenetics", "from molecular studies to optogenetics", "bio"],
+        ["connectomics", "functional imaging, connectomics", "bio"],
+        ["computational modeling", "behavior, and computational modeling", "bio"],
+        ["chronic overeating", "normal feeding and chronic overeating", "bio"]
+      ],
+      "student_notes": [
+        ["We periodically have openings for new undergraduates.", "join"],
+        ["Undergraduate research in our lab is intense and immersive", "join"]
+      ],
+      "status_notes": [["Update (Sept 2026): We are currently full and are not planning to accept new students in the fall semester.", "join"]]
+    },
+    "Arri Eisen": {
+      "sources": {"ethics": "https://ethics.emory.edu/our-people/faculty/core/eisen-arri.html"},
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Science Education"],
+      "statement": ["Dr. Eisen publishes academic articles in science, science education, and bioethics", "ethics"],
+      "keywords": [
+        ["genetics", "Areas of Expertise Genetics", "ethics"],
+        ["epigenetics", "Genetics Epigenetics", "ethics"],
+        ["genomics and ethics", "Genomics and ethics", "ethics"],
+        ["research ethics", "Research ethics", "ethics"],
+        ["science education", "Science education", "ethics"],
+        ["science and religion", "Science and religion", "ethics"],
+        ["Buddhism and science", "Buddhism and science", "ethics"],
+        ["Emory-Tibet Science Initiative", "a leader of the Emory-Tibet Science Initiative", "ethics"]
+      ],
+      "secondary_appointments": [["a professor of pedagogy in biology and in the Institute for Liberal Arts", "ethics"]]
+    },
+    "Matthew Ellis": {
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Science Education"],
+      "statement": ["His research focuses on using patient-derived stem cells to model and treat cardiovascular disease.", "college26"],
+      "keywords": [
+        ["patient-derived stem cells", "using patient-derived stem cells", "college26"],
+        ["cardiovascular disease", "to model and treat cardiovascular disease", "college26"],
+        ["disease modeling", "stem cells to model and treat cardiovascular disease", "college26"],
+        ["cellular and molecular physiology", "PhD in Cellular & Molecular Physiology", "college26"]
+      ]
+    },
+    "Alexander Escobar": {
+      "research_areas": ["Neuroscience", "Science Education"],
+      "statement": null,
+      "keywords": [
+        ["NMDA receptor", "the agonist binding site of the N-methyl-D-aspartate receptor", "bio"],
+        ["pharmacology", "in the Department of Pharmacology", "bio"],
+        ["flipped classroom", "a course in the flipped style of teaching", "bio"],
+        ["case studies", "we work through case studies", "bio"],
+        ["visual awareness", "the field of visual awareness", "bio"]
+      ]
+    },
+    "Nicole Gerardo": {
+      "sources": {"lab": "https://scholarblogs.emory.edu/gerardolab/"},
+      "lab_name": "Gerardo Lab",
+      "lab_url": "https://scholarblogs.emory.edu/gerardolab/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Genetics, Cell, and Developmental Biology"],
+      "statement": ["We are broadly interested in how hosts and beneficial microbes establish and maintain relationships and how they collaborate to defend against pathogens and parasites.", "bio"],
+      "keywords": [
+        ["host-microbe interactions", "how hosts and beneficial microbes establish and maintain relationships", "bio"],
+        ["insect-microbe systems", "the versatility of insect-microbe systems", "bio"],
+        ["aphids", "the interaction between aphids, beneficial bacteria", "bio"],
+        ["beneficial symbionts", "diverse associations with beneficial symbionts", "bio"],
+        ["fungus-growing ants", "fungus-growing ants and their associated fungal pathogens", "bio"],
+        ["host immunity", "how host immune responses differ", "bio"],
+        ["pathogens and parasites", "defend against pathogens and parasites", "bio"]
+      ]
+    },
+    "David Gorkin": {
+      "lab_name": "Gorkin Laboratory",
+      "lab_url": "https://gorkinlab.org/",
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Computational Biology"],
+      "statement": ["My research uses genomic approaches to understand how this epigenetic machinery works, and what happens when it malfunctions.", "bio"],
+      "keywords": [
+        ["epigenetic machinery", "how this epigenetic machinery works", "bio"],
+        ["epigenomics", "including epigenomics, genome-editing", "bio"],
+        ["genome editing", "epigenomics, genome-editing, single-cell genomics", "bio"],
+        ["single-cell genomics", "single-cell genomics, and computational biology", "bio"],
+        ["computational biology", "and computational biology", "bio"],
+        ["mouse development", "mouse developmental and human cell culture models", "bio"]
+      ]
+    },
+    "Dieter Jaeger": {
+      "lab_name": "Jaeger Lab",
+      "lab_url": "https://scholarblogs.emory.edu/jaegerlab/",
+      "research_areas": ["Neuroscience", "Computational Biology"],
+      "statement": ["We study detailed realistic single-cell models in conjunction with slice and in vivo electrophysiology to examine computational properties of cerebellar and basal ganglia networks.", "bio"],
+      "keywords": [
+        ["neural modeling", "detailed realistic single-cell models", "bio"],
+        ["electrophysiology", "slice and in vivo electrophysiology", "bio"],
+        ["cerebellum", "cerebellar and basal ganglia networks", "bio"],
+        ["basal ganglia", "basal ganglia networks", "bio"],
+        ["computational neuroscience", "computational properties of cerebellar and basal ganglia networks", "bio"]
+      ]
+    },
+    "Katia Koelle": {
+      "lab_name": "Koelle Research Group",
+      "lab_url": "https://scholarblogs.emory.edu/koellelab/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology"],
+      "statement": ["We study the ecological, evolutionary, and within-host dynamics of RNA viruses.", "bio"],
+      "keywords": [
+        ["RNA viruses", "within-host dynamics of RNA viruses", "bio"],
+        ["viral evolution", "the ecological, evolutionary, and within-host dynamics", "bio"],
+        ["within-host dynamics", "within-host dynamics of RNA viruses", "bio"],
+        ["influenza and dengue", "particularly influenza and dengue viruses", "bio"],
+        ["mathematical models", "the development and simulation of mathematical models", "bio"],
+        ["statistical model fitting", "statistically fitting these models to data", "bio"]
+      ]
+    },
+    "Bruce Levin": {
+      "lab_url": "https://www.eclf.net/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Genetics, Cell, and Developmental Biology", "Computational Biology"],
+      "statement": ["We do theoretical and empirical studies of the population biology and evolution of bacteria and their accessory genetic elements and the population dynamics, evolution, and control of infectious disease.", "bio"],
+      "keywords": [
+        ["bacteria and phage", "bacteria and their viruses and accessory genetic elements", "bio"],
+        ["population and evolutionary biology", "the population and evolutionary biology of bacteria", "bio"],
+        ["antibiotic resistance", "antimicrobial chemotherapy and the evolution of resistance", "bio"],
+        ["pharmacodynamics", "the pharmacodynamics and pharmacokinetics of antibiotics", "bio"],
+        ["mathematical modeling", "mathematical and computer simulation modeling", "bio"],
+        ["epidemiology of pathogens", "the ecology and epidemiology of pathogenic bacteria and viruses", "bio"],
+        ["evolution of sex", "like the evolution of sex", "bio"]
+      ]
+    },
+    "Steven L'Hernault": {
+      "lab_name": "L'Hernault Lab",
+      "lab_url": "https://faculty.college.emory.edu/sites/lhernault/",
+      "research_areas": ["Genetics, Cell, and Developmental Biology"],
+      "statement": ["Spermatozoa in all species, including humans, must create a unique cell surface to participate in fertilization.", "bio"],
+      "keywords": [
+        ["spermatogenesis", "sterile because they have defective spermatogenesis", "bio"],
+        ["fertilization", "competent for fertilization", "bio"],
+        ["C. elegans", "Caenorhabditis elegans mutants", "bio"],
+        ["secretory vesicles", "spermatozoa have secretory vesicles", "bio"],
+        ["vesicular trafficking", "required for vesicular trafficking", "bio"],
+        ["sperm-egg interaction", "required for sperm-egg interaction during fertilization", "bio"]
+      ]
+    },
+    "Y. Hin Ling": {
+      "personal_url": "https://yhinling.com/",
+      "research_areas": ["Genetics, Cell, and Developmental Biology"],
+      "statement": ["My lab combines yeast genetics with single-molecule imaging to dissect the live-cell dynamics of the complete transcriptional landscape", "bio"],
+      "keywords": [
+        ["transcription", "the live-cell dynamics of the complete transcriptional landscape", "bio"],
+        ["single-molecule imaging", "yeast genetics with single-molecule imaging", "bio"],
+        ["yeast genetics", "combines yeast genetics", "bio"],
+        ["RNA polymerases", "RNA polymerases I, II, and III", "bio"],
+        ["chromatin", "transcription machinery on chromatin", "bio"],
+        ["gene expression control", "rapid and accurate gene expression control", "bio"]
+      ]
+    },
+    "Robert Liu": {
+      "lab_name": "Computational Neuroethology Laboratory",
+      "lab_url": "https://scholarblogs.emory.edu/liulab/",
+      "research_areas": ["Neuroscience"],
+      "statement": ["Our Computational Neuroethology Laboratory is interested in understanding how behaviorally-relevant sensory signals are encoded by cortical neurons", "bio"],
+      "keywords": [
+        ["computational neuroethology", "Our Computational Neuroethology Laboratory", "bio"],
+        ["neural coding", "sensory signals are encoded by cortical neurons", "bio"],
+        ["communication sounds", "how neurons in the brain are activated by communication sounds", "bio"],
+        ["ultrasonic vocalizations", "ultrasonic communication between animals", "bio"],
+        ["hormones and plasticity", "(e.g. experience, hormones) might lead to plastic changes", "bio"],
+        ["electrophysiology", "electrophysiology in awake mice", "bio"]
+      ]
+    },
+    "Levi Morran": {
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Genetics, Cell, and Developmental Biology"],
+      "statement": ["The primary goal of our research is to identify and characterize factors that either facilitate or constrain adaptive evolution.", "bio"],
+      "keywords": [
+        ["adaptive evolution", "facilitate or constrain adaptive evolution", "bio"],
+        ["experimental evolution", "We utilize experimental evolution coupled with microbiology", "bio"],
+        ["coevolution", "explores both coevolutionary dynamics and mating system evolution", "bio"],
+        ["evolution of sex", "We want to know why sex is so common in nature", "bio"],
+        ["mating system evolution", "coevolutionary dynamics and mating system evolution", "bio"]
+      ]
+    },
+    "Malavika Murugan": {
+      "lab_name": "Murugan Lab",
+      "lab_url": "https://www.muruganlab.com/",
+      "research_areas": ["Neuroscience"],
+      "statement": ["we are interested in elucidating neural mechanisms that support social recognition (the ability to identify conspecifics).", "bio"],
+      "keywords": [
+        ["social behavior", "Social behavior is inherently complex and variable", "bio"],
+        ["social recognition", "neural mechanisms that support social recognition", "bio"],
+        ["rodents", "Rodents, like humans, spend a considerable amount of time engaging in social interactions", "bio"],
+        ["cellular resolution imaging", "Our experimental techniques include cellular resolution imaging", "bio"],
+        ["optogenetics", "electrophysiology, optogenetics", "bio"],
+        ["quantitative behavioral analysis", "quantitative behavioral analysis", "bio"]
+      ]
+    },
+    "Edward Nam": {
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Science Education"],
+      "statement": ["My scientific training is in the field of DNA damage and DNA replication stress responses.", "bio"],
+      "keywords": [
+        ["DNA damage", "in the field of DNA damage", "bio"],
+        ["DNA replication stress", "DNA replication stress responses", "bio"],
+        ["ATR kinase", "Ataxia Telangiectasia Mutated and Rad3-related kinase (ATR)", "bio"],
+        ["planarian regeneration", "the regenerating flatworm S. mediterranea", "bio"],
+        ["cAMP signaling", "cAMP signaling in the social amoeba", "bio"],
+        ["curriculum design", "I am working on curriculum design and pedagogical studies", "bio"]
+      ]
+    },
+    "Ilya Nemenman": {
+      "research_areas": ["Biophysics", "Computational Biology", "Neuroscience", "Population Biology, Ecology, and Evolution"],
+      "statement": ["My group is applying methods of theoretical physics and information theory to understand how biological systems", "bio"],
+      "keywords": [
+        ["theoretical physics", "methods of theoretical physics and information theory", "bio"],
+        ["information theory", "theoretical physics and information theory", "bio"],
+        ["biological information processing", "biological information processing, learning, adaptation", "bio"],
+        ["learning and adaptation", "learning, adaptation, memory, or evolution", "bio"],
+        ["molecular circuits and cellular networks", "molecular circuits, entire cellular networks", "bio"],
+        ["neurons and brains", "single neurons, whole brains", "bio"]
+      ],
+      "secondary_appointments": [["Samuel Candler Dobbs Professor of Physics and Biology", "bio"]]
+    },
+    "Kate O'Toole": {
+      "research_areas": ["Neuroscience", "Science Education"],
+      "statement": ["My own research training has focused on understanding the role of transmembrane proteins in cellular functions", "bio"],
+      "keywords": [
+        ["transmembrane proteins", "the role of transmembrane proteins in cellular functions", "bio"],
+        ["ion channels", "how ion channels mediate neurotransmission", "bio"],
+        ["neurotransmission", "ion channels mediate neurotransmission", "bio"],
+        ["science education", "my ultimate passion has always been science education", "bio"],
+        ["case-based teaching", "creative lessons using case studies based on current research", "bio"],
+        ["student-centered learning", "a student-centered learning environment", "bio"]
+      ]
+    },
+    "Miguel Reyes": {
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Science Education"],
+      "statement": ["My research focuses on how host polyphenism impacts the ability to establish and maintain symbiotic bacteria and respond to environmental stressors.", "bio"],
+      "keywords": [
+        ["polyphenism", "how host polyphenism impacts", "bio"],
+        ["symbiotic bacteria", "establish and maintain symbiotic bacteria", "bio"],
+        ["pea aphid", "the pea aphid (Acyrthosiphon pisum)", "bio"],
+        ["environmental stress", "respond to environmental stressors", "bio"],
+        ["physiological tradeoffs", "physiological tradeoffs between symbiont maintenance and reproductive ability", "bio"]
+      ]
+    },
+    "Leila Rieder": {
+      "lab_name": "Rieder Lab",
+      "lab_url": "https://www.riederlab.org/",
+      "research_areas": ["Genetics, Cell, and Developmental Biology"],
+      "statement": ["we investigate nuclear domain formation and function using the important genetic model system Drosophila melanogaster.", "bio"],
+      "keywords": [
+        ["genome organization", "elegant genome organization", "bio"],
+        ["nuclear domains", "nuclear domain formation and function", "bio"],
+        ["gene regulation", "stunningly efficient gene regulation", "bio"],
+        ["Drosophila", "the important genetic model system Drosophila melanogaster", "bio"],
+        ["genetics, biochemistry, and genomics", "classical genetics, biochemistry, microscopy, and modern genomics", "bio"],
+        ["development", "When are domains initiated during development", "bio"]
+      ]
+    },
+    "Iain Shepherd": {
+      "lab_name": "Shepherd Lab",
+      "lab_url": "https://scholarblogs.emory.edu/shepherdlab/",
+      "research_areas": ["Genetics, Cell, and Developmental Biology", "Neuroscience"],
+      "statement": ["My lab studies the genetic basis of the development of the enteric nervous system (ENS) - the nervous system of the intestine.", "bio"],
+      "keywords": [
+        ["enteric nervous system", "the development of the enteric nervous system (ENS)", "bio"],
+        ["developmental genetics", "the genetic basis of the development", "bio"],
+        ["Hirschsprung's disease", "Hirschsprung's disease is a pediatric ENS condition", "bio"],
+        ["embryology", "genetic, cell biological, and embryological experimental techniques", "bio"]
+      ]
+    },
+    "Hiroshi Shiozaki": {
+      "research_areas": ["Neuroscience", "Population Biology, Ecology, and Evolution"],
+      "statement": ["Our lab investigates neural circuit evolution by comparing courtship across closely related Drosophila species.", "bio"],
+      "keywords": [
+        ["neural circuit evolution", "investigates neural circuit evolution", "bio"],
+        ["courtship behavior", "comparing courtship across closely related Drosophila species", "bio"],
+        ["Drosophila", "closely related Drosophila species", "bio"],
+        ["comparative connectomics", "we integrate comparative connectomics", "bio"],
+        ["in vivo neurophysiology", "comparative connectomics, in vivo neurophysiology", "bio"],
+        ["developmental genetics", "developmental genetics, single-cell genomics", "bio"],
+        ["computational modeling", "quantitative behavior, and computational modeling", "bio"]
+      ]
+    },
+    "Sam Sober": {
+      "lab_name": "Sober Lab",
+      "lab_url": "https://sober-lab.org/",
+      "research_areas": ["Neuroscience"],
+      "statement": ["Work in my lab uses the songbird vocal control system to investigate how the brain controls vocal behavior and learns from experience.", "bio"],
+      "keywords": [
+        ["songbirds", "the songbird vocal control system", "bio"],
+        ["vocal motor control", "how the brain controls vocal behavior", "bio"],
+        ["sensorimotor learning", "modified by sensorimotor experience", "bio"],
+        ["neural plasticity", "sensory feedback, motor production, and neural plasticity", "bio"],
+        ["neuromuscular recordings", "physiological recordings from neurons and muscles", "bio"],
+        ["computational approaches", "behavioral manipulations, and computational approaches", "bio"]
+      ]
+    },
+    "Jitendra Thakur": {
+      "lab_name": "Thakur Lab",
+      "lab_url": "https://www.thakurlab.com/",
+      "research_areas": ["Genetics, Cell, and Developmental Biology"],
+      "statement": ["Our primary focus is to investigate how centromeric chromatin is established and maintained in different mammalian species", "bio"],
+      "keywords": [
+        ["centromeres", "Genetics and epigenetics of centromeres", "bio"],
+        ["chromosome segregation", "to facilitate chromosome segregation", "bio"],
+        ["epigenetics", "specialized epigenetic chromatin assembled on centromeres", "bio"],
+        ["aneuploidy", "Centromere defects lead to aneuploidies", "bio"],
+        ["chromatin domains", "the structural organization of distinct chromatin domains", "bio"],
+        ["cancer", "a hallmark of the majority of cancers", "bio"]
+      ]
+    },
+    "Nic Vega": {
+      "lab_name": "Vega Lab",
+      "lab_url": "https://www.vegalab.org/",
+      "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology"],
+      "statement": ["We are interested in the ecology of the microbes and microbial communities that live with eukaryotic hosts.", "bio"],
+      "keywords": [
+        ["host-associated microbial communities", "host-associated microbial community assembly and dynamics", "bio"],
+        ["microbial population ecology", "to study microbial population ecology", "bio"],
+        ["C. elegans", "the nematode worm C. elegans", "bio"],
+        ["phage", "the contributions of phage to population dynamics", "bio"],
+        ["microbiome and host physiology", "the role of the microbiome in determining physiology and behaviour of the host", "bio"],
+        ["antibiotic resistance", "evolution of antibiotic resistance", "bio"],
+        ["mathematical modeling", "a combination of experiments and modeling", "bio"]
+      ]
+    }
+  }
+}

@@ -39,11 +39,14 @@ ADMIN_ROLES = {
     r"Director of Neuroethics": "Director of Neuroethics",
     r"Program Director": "Program Director",
     r"Department Chair": "Department Chair",
+    r"Chairman": "Department Chair",
     r"Senior Associate Dean": "Senior Associate Dean, Emory College",
     r"Winship Research Professor": "Winship Research Professor",
 }
 SKIP_SECTIONS = {"education", "recent publications", "publications", "sample publications", "office hours",
-                 "portfolio", "teaching", "contact information", "service"}
+                 "portfolio", "teaching", "contact information", "service", "research area",
+                 "graduate program affiliation"}
+HEADINGS = {"h2", "h3", "h4"}
 COURSE_CODE = re.compile(r"^[A-Z]{2,4} \d{3}")
 LINK_LABELS = re.compile(r"^(google scholar( profile)?|personal website|publications|github|lab/group website)$", re.I)
 
@@ -82,7 +85,7 @@ def section_lines(heading) -> list[str]:
     """Lines between a heading and the next one; courses may be <li>s, <br>-separated, or bare text."""
     lines = []
     for sibling in heading.next_siblings:
-        if getattr(sibling, "name", None) in {"h2", "h4"}:
+        if getattr(sibling, "name", None) in HEADINGS:
             break
         text = sibling.get_text("\n") if hasattr(sibling, "get_text") else str(sibling)
         lines += [clean(line) for line in text.split("\n") if clean(line)]
@@ -94,9 +97,9 @@ def sectioned_text(container) -> tuple[list[str], list[str]]:
     for nav in container.select("nav, .breadcrumb"):
         nav.decompose()
     passages, courses, section = [], [], ""
-    for el in container.find_all(["h2", "h4", "p", "li"]):
+    for el in container.find_all([*HEADINGS, "p", "li"]):
         text = clean(el.get_text(" "))
-        if el.name in {"h2", "h4"}:
+        if el.name in HEADINGS:
             section = text.lower().rstrip(":")
             if section == "teaching":
                 courses += [line for line in section_lines(el) if COURSE_CODE.match(line)]
@@ -170,6 +173,39 @@ def parse_nbb_directory(directory_url: str) -> list[dict]:
     return people
 
 
+def parse_biology_directory(directory_url: str) -> list[dict]:
+    """Biology links each card to a bio page whose heading lists the title, then any extra roles."""
+    soup = BeautifulSoup(fetch(directory_url), "html.parser")
+    people = []
+    for card in soup.select("div.card-contact"):
+        if "faculty" not in json.loads(card.get("data-tags", "[]")):
+            continue
+        link = card.select_one(".card__titles a")
+        office = card.select_one(".contact__office")
+        email = card.select_one(".contact__email a")
+        profile_url = urllib.parse.urljoin(directory_url, link["href"])
+        bio = BeautifulSoup(fetch(profile_url), "html.parser")
+        main = bio.select_one("main") or bio.body
+        titles = [clean(s.get_text()) for s in main.select("h1 small")]
+        areas_heading = next((h for h in main.find_all(HEADINGS) if clean(h.get_text()).lower() == "research area"), None)
+        areas = "; ".join(section_lines(areas_heading)) if areas_heading else ""
+        passages, courses = sectioned_text(main)
+        scholar = next((a["href"] for a in main.find_all("a", href=True) if "scholar.google" in a["href"]), None)
+        people.append({
+            "name": clean(card.select_one("h5").get_text()),
+            "role": ", ".join(titles) or (clean(card.select_one("h6").get_text()) if card.select_one("h6") else ""),
+            "admin_roles": titles[1:],
+            "office": clean(office.get_text()) if office else None,
+            "email": clean(email.get_text()) if email else None,
+            "scholar_url": scholar,
+            "profile_url": profile_url,
+            "directory_areas": areas,
+            "directory_passages": passages,
+            "courses": courses,
+        })
+    return people
+
+
 DEPARTMENTS = {
     "cs": {
         "name": "Computer Science",
@@ -180,6 +216,11 @@ DEPARTMENTS = {
         "name": "Neuroscience and Behavioral Biology",
         "directory_url": "https://nbb.emory.edu/people/index.html",
         "parser": parse_nbb_directory,
+    },
+    "biology": {
+        "name": "Biology",
+        "directory_url": "https://biology.emory.edu/people/index.html",
+        "parser": parse_biology_directory,
     },
 }
 
@@ -219,10 +260,10 @@ def build_person(dept: dict, directory: dict, curation: dict, entry: dict, error
         "name": name,
         "department": dept["name"],
         "title": role,
-        "rank": next((r for segment in re.split(r"[;,]", role) for r in RANKS
-                      if segment.strip().startswith(r)), None),
+        # Named chairs ("Samuel C. Dobbs Professor of Biology") are full professors.
+        "rank": next((r for segment in re.split(r"[;,]", role) for r in RANKS if r in segment), None),
         "appointment_type": "teaching" if "Teaching" in role else "tenure_track",
-        "admin_roles": list(dict.fromkeys(v for k, v in ADMIN_ROLES.items() if k in role)),
+        "admin_roles": directory.get("admin_roles") or list(dict.fromkeys(v for k, v in ADMIN_ROLES.items() if k in role)),
         "office": directory["office"],
         "email": directory["email"],
         "directory_url": dept["directory_url"],
@@ -253,12 +294,17 @@ def main() -> None:
     curation_path = DATA_DIR / f"curation/{args.department}_faculty_curation.json"
     output_path = DATA_DIR / f"{args.department}_faculty.json"
     curation = json.loads(curation_path.read_text(encoding="utf-8"))
-    directory = dept["parser"](dept["directory_url"])
+    # People listed on the directory but deliberately left out (e.g. visiting, or recorded under another department).
+    excluded = curation.get("excluded", {})
+    listed = dept["parser"](dept["directory_url"])
+    directory = [p for p in listed if p["name"] not in excluded]
     curated = curation["faculty"]
     names = {p["name"] for p in directory}
     missing, extra = sorted(names - curated.keys()), sorted(curated.keys() - names)
-    if missing or extra:
-        sys.exit(f"Directory and curation disagree. Not curated: {missing}. No longer listed: {extra}.")
+    stale_exclusions = sorted(excluded.keys() - {p["name"] for p in listed})
+    if missing or extra or stale_exclusions:
+        sys.exit(f"Directory and curation disagree. Not curated: {missing}. No longer listed: {extra}. "
+                 f"Excluded but not listed: {stale_exclusions}.")
     errors: list[str] = []
     faculty = sorted((build_person(dept, p, curation, curated[p["name"]], errors) for p in directory),
                      key=lambda f: f["id"])
