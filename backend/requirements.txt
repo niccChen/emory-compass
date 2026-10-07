@@ -16,3 +16,4 @@ sentence-transformers==3.4.1
 langchain-openai==0.2.14
 joblib==1.4.2
 beautifulsoup4==4.13.5
+psycopg[binary]==3.2.3

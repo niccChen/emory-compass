@@ -37,7 +37,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                settings: Settings | None = None, llm=None, now: datetime | None = None) -> SearchResponse:
     now = now if now is not None else get_current_time()
     settings = settings or get_settings()
-    runtime = runtime or load_runtime(str(settings.catalog_path()), str(settings.resolve_path(settings.compass_index_dir)),
+    runtime = runtime or load_runtime(catalog, str(settings.resolve_path(settings.compass_index_dir)),
                                       str(settings.resolve_path(settings.compass_reranker_path)), settings.compass_embedding_model)
     warnings, trace = [], []
     if settings.compass_llm_mode == "required" and not settings.openai_api_key and llm is None:

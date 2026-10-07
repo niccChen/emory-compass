@@ -10,6 +10,7 @@ from app.main import app, get_catalog
 from app.models import OpportunityRecord, SearchFilters, SearchRequest
 from app.services.catalog import CatalogRepository
 from app.services.lifecycle import EMORY_TIMEZONE, get_current_time, get_lifecycle_status, to_catalog_response
+from app.settings import get_settings
 
 
 NOW = datetime(2026, 10, 5, 12, tzinfo=EMORY_TIMEZONE)
@@ -120,7 +121,8 @@ def test_catalog_api_hides_expired_and_retains_stale(lifecycle_client, lifecycle
     assert len(lifecycle_catalog.list_all()) == 4
     assert lifecycle_client.get("/api/health").json() == {
         "status": "ok", "catalog_records": 4, "visible_records": 3,
-        "stale_records": 1, "expired_records": 1, "mode": "source-grounded"}
+        "stale_records": 1, "expired_records": 1, "mode": "source-grounded",
+        "catalog_source": get_settings().compass_catalog_source}
     app.dependency_overrides[get_current_time] = lambda: NOW + timedelta(hours=1)
     assert {r["id"] for r in lifecycle_client.get("/api/catalog").json()} == {"active", "stale"}
 

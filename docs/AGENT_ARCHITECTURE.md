@@ -21,7 +21,7 @@ Segment BM25 uses positive IDF, `log(1 + (N - df + 0.5) / (df + 0.5))`, because 
 
 All sessions search the same persistent index and trained reranker. A session's working set remains separate, using an opaque random ID and a one-hour TTL. Comparisons and aspect filters rerank only that working set. Similar and combination requests use prior titles/descriptions to enrich a new corpus search. The `reuse_context` action preserves the previous ranking. Session state is currently in process memory; use one API worker for this deployment until shared session storage is introduced.
 
-The JSON catalog remains the active catalog source. Supabase schema is prepared for shared published records and personal plans, but is not yet the running catalog repository. `source_passages` can hold original paragraph-level evidence. Changes to catalog content invalidate the index/reranker fingerprint; rebuild assets and restart the server together.
+The JSON catalog remains the API's active catalog source. The same catalog, faculty profiles and sources are loaded into Supabase Postgres (`scripts/load_supabase.py`), which also holds personal plans, but the API does not read from it yet. `source_passages` can hold original paragraph-level evidence. Changes to catalog content invalidate the index/reranker fingerprint; rebuild assets and restart the server together.
 
 ## Preparation and Modes
 

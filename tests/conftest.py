@@ -52,4 +52,5 @@ def runtime(assets, catalog):
 
 @pytest.fixture
 def config():
-    return Settings(_env_file=None, openai_api_key="", compass_llm_mode="off")
+    # Tests run offline against the bundled JSON catalog, never the live database.
+    return Settings(_env_file=None, openai_api_key="", compass_llm_mode="off", compass_catalog_source="json")

@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.agent.pipeline import run_search
 from app.agent.runtime import AssetError
 from app.models import CatalogRecordResponse, RankedRecordResponse, SearchRequest, SearchResponseWithLifecycle
-from app.services.catalog import CatalogRepository, load_catalog
+from app.services.catalog import CatalogRepository, catalog_for
 from app.services.lifecycle import get_current_time, to_catalog_response
 from app.settings import Settings, get_settings
 
@@ -32,16 +32,22 @@ app.add_middleware(
 
 
 def get_catalog(config: Settings = Depends(get_settings)) -> CatalogRepository:
-    return load_catalog(str(config.catalog_path()))
+    try:
+        return catalog_for(config)
+    except Exception as exc:  # missing SUPABASE_DB_URL, network or auth failure
+        raise HTTPException(status_code=503, detail=f"Catalog source '{config.compass_catalog_source}' is unavailable: "
+                            f"{exc}. Set SUPABASE_DB_URL, or COMPASS_CATALOG_SOURCE=json to use the bundled file.") from exc
 
 
 @app.get("/api/health")
-def health(catalog: CatalogRepository = Depends(get_catalog), now: datetime = Depends(get_current_time)) -> dict:
+def health(catalog: CatalogRepository = Depends(get_catalog), now: datetime = Depends(get_current_time),
+           config: Settings = Depends(get_settings)) -> dict:
     records = [to_catalog_response(record, now) for record in catalog.list_all()]
     stale = sum(record.lifecycle_status == "stale" for record in records)
     expired = sum(record.lifecycle_status == "expired" for record in records)
     return {"status": "ok", "catalog_records": len(records), "visible_records": len(records) - expired,
-            "stale_records": stale, "expired_records": expired, "mode": "source-grounded"}
+            "stale_records": stale, "expired_records": expired, "mode": "source-grounded",
+            "catalog_source": config.compass_catalog_source}
 
 
 @app.get("/api/catalog", response_model=list[CatalogRecordResponse])

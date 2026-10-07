@@ -1,6 +1,7 @@
 "use client";
 
-import { AlertTriangle, BookmarkPlus, CalendarDays, Clock, ExternalLink, MapPin, ShieldCheck } from "lucide-react";
+import { useState } from "react";
+import { AlertTriangle, BookmarkCheck, BookmarkPlus, CalendarDays, Clock, ExternalLink, MapPin, ShieldCheck } from "lucide-react";
 import { saveRecord } from "@/lib/saved";
 import type { OpportunityRecord } from "@/lib/types";
 
@@ -12,6 +13,16 @@ const labels: Record<OpportunityRecord["record_type"], string> = {
 };
 
 export function OpportunityCard({ record }: { record: OpportunityRecord }) {
+  const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  async function save() {
+    setSaveState("saving");
+    try {
+      await saveRecord(record);
+      setSaveState("saved");
+    } catch {
+      setSaveState("error");
+    }
+  }
   const date = record.event_start
     ? new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "America/New_York" }).format(new Date(record.event_start))
     : null;
@@ -36,7 +47,9 @@ export function OpportunityCard({ record }: { record: OpportunityRecord }) {
         <blockquote>{record.source_excerpt}</blockquote>
       </details>
       <div className="card-actions">
-        <button onClick={() => saveRecord(record)}><BookmarkPlus size={16} />Save to My Plan</button>
+        <button onClick={() => void save()} disabled={saveState === "saving" || saveState === "saved"}>
+          {saveState === "saved" ? <><BookmarkCheck size={16} />Saved</> : <><BookmarkPlus size={16} />{saveState === "error" ? "Retry save" : "Save to My Plan"}</>}
+        </button>
         {record.lab_url && <a href={record.lab_url} target="_blank" rel="noreferrer">Lab website<ExternalLink size={15} /></a>}
         {record.personal_url && <a href={record.personal_url} target="_blank" rel="noreferrer">Personal website<ExternalLink size={15} /></a>}
         {!record.lab_url && !record.personal_url && <a href={record.profile_url || record.source_url} target="_blank" rel="noreferrer">{record.profile_url ? "Official profile" : "Official source"}<ExternalLink size={15} /></a>}
