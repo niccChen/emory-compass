@@ -1,0 +1,6461 @@
+[
+  {
+    "id": "CS-01",
+    "layer": "entry_point",
+    "kind": "Faculty directory",
+    "name": "CS Faculty Directory",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/people/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-06",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Complete list of 31 core CS faculty with research areas, bios and personal or lab links. The research-faculty page (research/research-faculty.html) lists only a subset. A profile does not establish current recruiting availability.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/people/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-andreas-zufle",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-andreas-zufle",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-davide-fossati",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-davide-fossati",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-joon-seok-kim",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-ken-mandelberg",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-martha-barker",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-michelangelo-grigni",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-michelangelo-grigni",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-paul-townend",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-steven-la-fleur",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-subhasish-das",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-wei-jin",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS-02",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "CS Honors Program",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/undergraduate/honors-program.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Honors research pathway and requirements. Recheck deadlines and eligibility before creating a student-facing record.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/undergraduate/honors-program.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-03",
+    "layer": "entry_point",
+    "kind": "Lab directory",
+    "name": "CS Research Overview and Lab Directory",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/research/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official starting point for CS labs and research areas.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-04",
+    "layer": "entry_point",
+    "kind": "Research area",
+    "name": "Data Mining and Machine Learning",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/research/major-areas/data-mining.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Faculty and research descriptions by topic; not a vacancy list.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/major-areas/data-mining.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-05",
+    "layer": "entry_point",
+    "kind": "Research area",
+    "name": "Natural Language Processing",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/research/major-areas/nlp.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Faculty and research descriptions by topic; not a vacancy list.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/major-areas/nlp.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-06",
+    "layer": "entry_point",
+    "kind": "Research area",
+    "name": "Bio/Health Informatics",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/research/major-areas/bio-health-informatics.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Faculty and research descriptions by topic; not a vacancy list.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/major-areas/bio-health-informatics.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-07",
+    "layer": "entry_point",
+    "kind": "Research area",
+    "name": "Human Computer Interaction",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/research/major-areas/hci.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Faculty and research descriptions by topic; not a vacancy list.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/major-areas/hci.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-08",
+    "layer": "entry_point",
+    "kind": "Research area",
+    "name": "Theory and Systems",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/research/major-areas/theory-systems.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Faculty and research descriptions by topic; not a vacancy list.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/major-areas/theory-systems.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-09",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Intelligent Information Access Lab",
+    "unit": "CS",
+    "url": "https://ir.cs.emory.edu/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Information retrieval and related research.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Listed in CS official lab directory",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eugene-agichtein",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-eugene-agichtein",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-eugene-agichtein",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS-10",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Bromberg Lab",
+    "unit": "CS",
+    "url": "https://bromberglab.org/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Computational biology lab. Homepage postdoc advertisement is dated September 2022; do not treat it as a current opening.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS and Biology are listed on the lab website; also linked by the CS department",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-11",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Assured Information Management and Sharing (AIMS)",
+    "unit": "CS",
+    "url": "https://www.cs.emory.edu/site/aims/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Data management, privacy and trustworthy machine learning.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Listed in CS official lab directory",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-li-xiong",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-li-xiong",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-li-xiong",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS-12",
+    "layer": "entry_point",
+    "kind": "Faculty research",
+    "name": "Dorian Arnold Research Website",
+    "unit": "CS",
+    "url": "https://dorianarnold.github.io/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official CS research site. Reports leave at AMD from July 2026 through August 2027; student supervision availability is not established.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Linked as HPC lab website by CS",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dorian-arnold",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-dorian-arnold",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-dorian-arnold",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-dorian-arnold",
+        "use": "status_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS-13",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Practical Data Mining and Exploration Lab",
+    "unit": "CS",
+    "url": "https://joyceho.github.io/group/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Joyce Ho research group and members.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Listed in CS official lab directory",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-14",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Cognition and Visualization (CAV) Lab",
+    "unit": "CS",
+    "url": "https://cav-lab.github.io/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Cognition, visualization and decision-making research.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Listed in CS official lab directory",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-emily-wall",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-emily-wall",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS-15",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Emory NLP Research Lab",
+    "unit": "CS",
+    "url": "https://emorynlp.org/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "One shared URL, not duplicated across departments.",
+    "also_relevant_to": [
+      "DDS"
+    ],
+    "affiliation_basis": "Listed by both CS and DDS; CS grouping does not establish exclusive affiliation",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/research/index.html ; https://datascience.emory.edu/research/research-labs.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jinho-choi",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-jinho-choi",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS-16",
+    "layer": "entry_point",
+    "kind": "Academic resource",
+    "name": "CS Undergraduate FAQ",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/undergraduate/faqs.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Includes research credit and course prerequisite guidance.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/undergraduate/faqs.html",
+    "used_by": []
+  },
+  {
+    "id": "CS-17",
+    "layer": "entry_point",
+    "kind": "Advising",
+    "name": "CS Advisors and Contacts",
+    "unit": "CS",
+    "url": "https://computerscience.emory.edu/undergraduate/advisors-contacts.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official advising and undergraduate contacts.",
+    "also_relevant_to": [],
+    "affiliation_basis": "CS official departmental page",
+    "affiliation_evidence_url": "https://computerscience.emory.edu/undergraduate/advisors-contacts.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-01",
+    "layer": "entry_point",
+    "kind": "Faculty directory",
+    "name": "DDS Faculty Directory",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/people/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-06",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "26 core faculty (affiliated, visiting and postdoc excluded), each linked to a DDS bio page. Choi is recorded under CS and Arbilly under Biology. Follow individual profiles for research details; a profile does not establish current recruiting availability.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/people/index.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-02",
+    "layer": "entry_point",
+    "kind": "Faculty research",
+    "name": "Data and Decision Sciences Faculty Research",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/research/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Research overview and links to faculty labs. Discovery source, not a list of confirmed openings.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/research/index.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-03",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "Experiential Learning FAQ",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/experiential-learning/faqs-experiential.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Honors, capstones, internships and research fellowship guidance. Useful for eligibility and credit information.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/experiential-learning/faqs-experiential.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-04",
+    "layer": "entry_point",
+    "kind": "Lab directory",
+    "name": "DDS Research Labs",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/research/research-labs.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Includes Diana-Tolbert, Digital Humanities, NLP, Guldi, Legislative Accountability and Theory and Models.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/research/research-labs.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-jo-guldi",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-jo-guldi",
+        "use": "student_note",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-john-w-patty",
+        "use": "keyword",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "DDS-06",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "Internships for Credit",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/experiential-learning/internships.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Credit eligibility and application instructions; page says Fall 2026 application closed.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/experiential-learning/internships.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-07",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "Capstones",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/experiential-learning/capstones.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Project-based learning and capstone participation information.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/experiential-learning/capstones.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-08",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "Honors",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/experiential-learning/honors.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Honors research requirements and application guidance.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/experiential-learning/honors.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-09",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "Undergraduate Research Fellowships",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/experiential-learning/undergraduate-research.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Undergraduate research fellowship pathway and application information.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/experiential-learning/undergraduate-research.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-10",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Department Events",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/news/events.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Check individual event date and eligibility before publishing.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/news/events.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-11",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Student Data Science Events",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/news/student-data-events.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Student-facing event hub; distinguish past and future entries.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/news/student-data-events.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-12",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "Undergraduate Teaching Assistantships",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/networking-engagement/teaching-assistantships.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Teaching assistant opportunities and participation guidance.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/networking-engagement/teaching-assistantships.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-13",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "Careers in Data Science and AI",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/career-pathways/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Department-specific career guidance, not an active job listing.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/career-pathways/index.html",
+    "used_by": []
+  },
+  {
+    "id": "DDS-14",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "Experiential Resources",
+    "unit": "DDS",
+    "url": "https://datascience.emory.edu/undergraduate/networking-engagement/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Department networking and experiential learning resources.",
+    "also_relevant_to": [],
+    "affiliation_basis": "DDS official departmental page",
+    "affiliation_evidence_url": "https://datascience.emory.edu/undergraduate/networking-engagement/index.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-01",
+    "layer": "entry_point",
+    "kind": "Faculty directory",
+    "name": "NBB Faculty and Staff",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/people/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-06",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Faculty with primary NBB appointments (9 active; retired faculty and staff excluded). Each name links to an official bio page with research and courses. Affiliated faculty are on NBB-04 to NBB-07.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-keith-easterling",
+        "use": "appointment",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "NBB-02",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "NBB Research Courses",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/research/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Research course descriptions, prerequisites, credit rules and application dates. Confirm the applicable term before publishing deadlines.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/research/",
+    "used_by": []
+  },
+  {
+    "id": "NBB-03",
+    "layer": "entry_point",
+    "kind": "Research resource",
+    "name": "How to Find a Research Mentor",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/research/find-a-mentor.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official mentor-finding steps and links to research faculty directories. Does not guarantee mentor availability.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/research/find-a-mentor.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-04",
+    "layer": "entry_point",
+    "kind": "Affiliated faculty directory",
+    "name": "NBB Faculty in Biology",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/people/biology.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official NBB-associated faculty listing. Preserve the home department when making records.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; listed as NBB-associated faculty",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-05",
+    "layer": "entry_point",
+    "kind": "Affiliated faculty directory",
+    "name": "NBB Faculty in Psychology",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/people/psychology.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official NBB-associated faculty listing. Preserve the home department when making records.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Psychology; listed as NBB-associated faculty",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/psychology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-06",
+    "layer": "entry_point",
+    "kind": "Affiliated faculty directory",
+    "name": "NBB Faculty in Anthropology",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/people/athropology.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official NBB-associated faculty listing. Preserve the home department when making records.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Anthropology; listed as NBB-associated faculty",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/athropology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-07",
+    "layer": "entry_point",
+    "kind": "Affiliated faculty directory",
+    "name": "NBB Faculty in Other Departments",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/people/other-departments.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official NBB-associated faculty listing. Preserve the home department when making records.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Multiple Emory departments; listed as NBB-associated faculty",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/other-departments.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-08",
+    "layer": "entry_point",
+    "kind": "Academic program",
+    "name": "NBB Honors Program",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/research/honors-program.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Honors research requirements; recheck current cycle dates.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/research/honors-program.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-09",
+    "layer": "entry_point",
+    "kind": "Research resource",
+    "name": "Programs Supporting Undergraduate Research",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/research/programs-that-support-undergraduate-research.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Program and funding discovery links. Verify linked programs separately.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/research/programs-that-support-undergraduate-research.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-10",
+    "layer": "entry_point",
+    "kind": "Research resource",
+    "name": "Post-Baccalaureate and Gap-Year Programs",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/research/post-baccalaureate.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Post-graduation options; do not label as current undergraduate positions.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/research/post-baccalaureate.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-11",
+    "layer": "entry_point",
+    "kind": "Research resource",
+    "name": "NBB Resources and Opportunities",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/about/resources-opportunites.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official opportunities and resource hub.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/about/resources-opportunites.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-12",
+    "layer": "entry_point",
+    "kind": "Advising",
+    "name": "Oxford Continuees and Transfer Students",
+    "unit": "NBB",
+    "url": "https://nbb.emory.edu/academics/oxford-continuees-transfer-students.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "NBB-specific transition and academic planning guidance.",
+    "also_relevant_to": [],
+    "affiliation_basis": "NBB official departmental page",
+    "affiliation_evidence_url": "https://nbb.emory.edu/academics/oxford-continuees-transfer-students.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-13",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Berman Lab",
+    "unit": "NBB",
+    "url": "https://faculty.college.emory.edu/sites/berman/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Computational and quantitative animal behavior. Confirm vacancy statements with the lab.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; PI listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-gordon-berman",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "NBB-14",
+    "layer": "entry_point",
+    "kind": "Lab application guidance",
+    "name": "Berman Lab Positions",
+    "unit": "NBB",
+    "url": "https://faculty.college.emory.edu/sites/berman/lab_positions.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Includes undergraduate contact instructions and quantitative/programming background expectations. Undated; current vacancy availability is not established.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; PI listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-15",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Devineni Lab",
+    "unit": "NBB",
+    "url": "https://devinenilab.org/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Neural circuits and flexible behavior.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; PI listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-anita-devineni",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "NBB-16",
+    "layer": "entry_point",
+    "kind": "Lab application guidance",
+    "name": "Devineni Lab Join Us",
+    "unit": "NBB",
+    "url": "https://devinenilab.org/join-us",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-06",
+    "recheck_interval_days": 7,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Sept 2026 update on page: lab is full and not accepting new students in the fall semester (the page also says openings for undergraduates come up periodically). Keep as a source, not an open undergraduate vacancy. Includes credit and time requirements.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; PI listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-anita-devineni",
+        "use": "status_note",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-anita-devineni",
+        "use": "student_note",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "NBB-17",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Murugan Lab",
+    "unit": "NBB",
+    "url": "https://www.muruganlab.com/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Neural circuits underlying social behavior.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; PI listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-malavika-murugan",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "NBB-19",
+    "layer": "entry_point",
+    "kind": "Lab members",
+    "name": "Sober Lab People",
+    "unit": "NBB",
+    "url": "https://sober-lab.org/people/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Lab members and research background; membership is not vacancy evidence.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; Samuel Sober listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-20",
+    "layer": "entry_point",
+    "kind": "Lab",
+    "name": "Maney Lab",
+    "unit": "NBB",
+    "url": "https://www.maneylab.org/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Research on sex differences and social behavior.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Psychology; Donna Maney listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/psychology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-21",
+    "layer": "entry_point",
+    "kind": "Lab members",
+    "name": "Manns Lab People",
+    "unit": "NBB",
+    "url": "https://faculty.college.emory.edu/sites/manns/people.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Lab team information; not a current recruitment list.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Psychology; Joseph Manns listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/psychology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-22",
+    "layer": "entry_point",
+    "kind": "Faculty research",
+    "name": "Stephan Hamann Faculty Profile",
+    "unit": "NBB",
+    "url": "https://psychology.emory.edu/people/faculty/hamann-stephan.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Memory and emotion research; links to lab website.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Psychology; profile explicitly lists NBB affiliation",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/psychology.html",
+    "used_by": []
+  },
+  {
+    "id": "NBB-23",
+    "layer": "entry_point",
+    "kind": "Faculty research",
+    "name": "Robert Liu Faculty Profile",
+    "unit": "NBB",
+    "url": "https://cmbc.emory.edu/people/bios/liu-robert.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Official CMBC profile and link to Robert Liu lab.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Biology; Robert Liu listed by NBB",
+    "affiliation_evidence_url": "https://nbb.emory.edu/people/biology.html",
+    "used_by": []
+  },
+  {
+    "id": "BIO-01",
+    "layer": "entry_point",
+    "kind": "Faculty directory",
+    "name": "Biology Faculty Directory",
+    "unit": "Biology",
+    "url": "https://biology.emory.edu/people/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-06",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "40 faculty, each linked to an official bio page with research areas and descriptions. Bromberg is recorded under CS; the visiting professor is excluded. A profile does not establish current recruiting availability.",
+    "also_relevant_to": [
+      "NBB"
+    ],
+    "affiliation_basis": "Biology official departmental page",
+    "affiliation_evidence_url": "https://biology.emory.edu/people/index.html",
+    "used_by": []
+  },
+  {
+    "id": "CHEM-01",
+    "layer": "entry_point",
+    "kind": "Faculty directory",
+    "name": "Chemistry People Directory",
+    "unit": "Chemistry",
+    "url": "https://chemistry.emory.edu/people/index.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-06",
+    "recheck_interval_days": 45,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "32 faculty tagged Faculty (emeritus, staff and associated faculty excluded). Each modal gives a tagline, official keywords and a group website. Some group sites state lab status (e.g. Kindt not taking students; Liebeskind lab closed). A profile does not establish current recruiting availability.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Chemistry official departmental page",
+    "affiliation_evidence_url": "https://chemistry.emory.edu/people/index.html",
+    "used_by": [
+      {
+        "faculty_id": "faculty-andres-gonzalez-socorro",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-andres-gonzalez-socorro",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-antonio-brathwaite",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-antonio-brathwaite",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-bill-wuest",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-christine-m-dunham",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-christine-m-dunham",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-daniela-buccella",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-david-g-lynn",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-david-g-lynn",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-dennis-c-liotta",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-dennis-c-liotta",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-doug-mulford",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-doug-mulford",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-fang-liu",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-feng-zhai",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-francesco-evangelista",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-frank-mcdonald",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-frank-mcdonald",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-huw-m-l-davies",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-huw-m-l-davies",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-james-t-kindt",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-james-t-kindt",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-julia-smith",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-julia-smith",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-katherine-m-davis",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-khalid-salaita",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-khalid-salaita",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kyle-f-biegasiewicz",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-lanny-liebeskind",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-lanny-liebeskind",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-laura-ackerman-biegasiewicz",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-letian-dou",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-lili-wang",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-matthew-weinschenk",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-matthew-weinschenk",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-michael-c-heaven",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-mingji-dai",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-monika-raj",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-raphael-f-ribeiro",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-richard-himes",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-richard-himes",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-simon-blakey",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-simon-blakey",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-tracy-mcgill",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-tracy-mcgill",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-vincent-conticello",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-yao-wang",
+        "use": "keyword",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "CPD-01",
+    "layer": "entry_point",
+    "kind": "Career events",
+    "name": "CPD Events Calendar",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/events/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Public career event listings. Open each event detail page before extracting dates, location and registration requirements.",
+    "also_relevant_to": [],
+    "affiliation_basis": "University-wide service; separate from CS, DDS and NBB",
+    "affiliation_evidence_url": "https://cpd.emory.edu/events/",
+    "used_by": []
+  },
+  {
+    "id": "CPD-02",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "CPD Policies and Guidelines",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/policies-guidelines/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 30,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Handshake access and recruiting policies. Public guidance is readable; accessing Handshake listings may require authentication.",
+    "also_relevant_to": [],
+    "affiliation_basis": "University-wide service; separate from CS, DDS and NBB",
+    "affiliation_evidence_url": "https://cpd.emory.edu/policies-guidelines/",
+    "used_by": []
+  },
+  {
+    "id": "URP-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Undergraduate Research Symposia",
+    "unit": "Emory College URP",
+    "url": "https://college.emory.edu/undergraduate-research/research-support/symposia.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "notes": "Research presentation event hub across disciplines. Follow the relevant annual event page and exclude past events from upcoming listings.",
+    "also_relevant_to": [],
+    "affiliation_basis": "University-wide service; separate from CS, DDS and NBB",
+    "affiliation_evidence_url": "https://college.emory.edu/undergraduate-research/research-support/symposia.html",
+    "used_by": []
+  },
+  {
+    "id": "WEB-01f36b76e7",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/sanchez-alejandro.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alejandro-sanchez-becerra",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-alejandro-sanchez-becerra",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-alejandro-sanchez-becerra",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-031425edec",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/frankmcdonaldchemistry/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-frank-mcdonald",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-034350a766",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/civitello/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dave-civitello",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-045143532f",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "https://www.elizabethmpenn.com/",
+    "status": "unreachable",
+    "note": "TLS certificate error; also fails in a browser.",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-maggie-penn",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-085653b14e",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://heaven.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-michael-c-heaven",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-08cdc6e6a3",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://paultownend.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-paul-townend",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-paul-townend",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-paul-townend",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-0ade1c7789",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/montagnes-pablo.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-pablo-montagnes",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-pablo-montagnes",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-pablo-montagnes",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-pablo-montagnes",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-0d98d6547c",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/nemenman-ilya.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-ilya-nemenman",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-ilya-nemenman",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-ilya-nemenman",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-ilya-nemenman",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-0e91725de5",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/di-iorio-jacopo.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jacopo-di-iorio",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-jacopo-di-iorio",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-jacopo-di-iorio",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-0fed66c5a0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://lklein.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-lauren-klein",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-105cbed806",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/mcalister-kevin.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kevin-mcalister",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-kevin-mcalister",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kevin-mcalister",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-119f741a49",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://cs.emory.edu/~lzhao41/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-liang-zhao",
+        "use": "keyword",
+        "count": 9
+      },
+      {
+        "faculty_id": "faculty-liang-zhao",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-liang-zhao",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-123322391c",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://wang.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-lili-wang",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-14398bf256",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.johnwpatty.net/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-john-w-patty",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-146f6ac221",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/ananth-abhishek.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-abhishek-ananth",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-abhishek-ananth",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-abhishek-ananth",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-147a4c8431",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/gong-zhiyun.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-zhiyun-gong",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-zhiyun-gong",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-zhiyun-gong",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-14ed9003c4",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/reyes-miguel.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-miguel-reyes",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-miguel-reyes",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-miguel-reyes",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-16c18b270f",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://yolandarankin.org/about",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yolanda-rankin",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-yolanda-rankin",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-171a4f5643",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~jyang71/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-carl-yang",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-carl-yang",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-carl-yang",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-carl-yang",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-carl-yang",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-17c8f8a02c",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/patty-john-w..html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-john-w-patty",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-john-w-patty",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-john-w-patty",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-john-w-patty",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-188f753028",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/carrubba-clifford.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-clifford-carrubba",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-clifford-carrubba",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-clifford-carrubba",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-clifford-carrubba",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-clifford-carrubba",
+        "use": "status_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1a1a9f3db4",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.eclf.net/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-bruce-levin",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1a4ecb6fcb",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.blakeylab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-simon-blakey",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1a8b213eb0",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/cole-megan.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-megan-cole",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-megan-cole",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-megan-cole",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-megan-cole",
+        "use": "status_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1ca300cf62",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/battaglioli-eric.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eric-battaglioli",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1e95b086f1",
+    "layer": "evidence_page",
+    "kind": "official_page",
+    "url": "https://ethics.emory.edu/our-people/faculty/core/eisen-arri.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-arri-eisen",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-arri-eisen",
+        "use": "keyword",
+        "count": 8
+      },
+      {
+        "faculty_id": "faculty-arri-eisen",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1f30ba5d8f",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/an-weihua.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-weihua-an",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-weihua-an",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-weihua-an",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-weihua-an",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1f852e50eb",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://labz.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-laura-ackerman-biegasiewicz",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-laura-ackerman-biegasiewicz",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-21eb58409c",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~nelsay2/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-nosayba-el-sayed",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-nosayba-el-sayed",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-2249a4f887",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://emilywall.github.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-emily-wall",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-emily-wall",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-emily-wall",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-emily-wall",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-22aa34d59f",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://sober-lab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-sam-sober",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-24014d7d25",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://megangmassa.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-megan-massa",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-megan-massa",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-24544d22b0",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/otoole-kate.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kate-o-toole",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-kate-o-toole",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kate-o-toole",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-261274ffb5",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.t-prioleau.com/research",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-temiloluwa-prioleau",
+        "use": "keyword",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "WEB-26412b939c",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/soni-sandeep.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-sandeep-soni",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-sandeep-soni",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-sandeep-soni",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-27c8837582",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/ling-y-hin.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-y-hin-ling",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-y-hin-ling",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-y-hin-ling",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-29be2dc3c0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://eugeniarho.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eugenia-rho",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-eugenia-rho",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-eugenia-rho",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-eugenia-rho",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-29d996f8cd",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/koelle-katia.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-katia-koelle",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-katia-koelle",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-katia-koelle",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-2a5f125e67",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/roy-deboleena.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-deboleena-roy",
+        "use": "appointment",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-deboleena-roy",
+        "use": "keyword",
+        "count": 8
+      },
+      {
+        "faculty_id": "faculty-deboleena-roy",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-deboleena-roy",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-2aa815d006",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/koellelab/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-katia-koelle",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-2c437e2708",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/gerardolab/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-nicole-gerardo",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-2e4bbcba1d",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/massa-megan.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-megan-massa",
+        "use": "keyword",
+        "count": 8
+      },
+      {
+        "faculty_id": "faculty-megan-massa",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-megan-massa",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-2f3b311940",
+    "layer": "evidence_page",
+    "kind": "news",
+    "url": "https://college.emory.edu/stories/new-faculty-2024/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-josephine-bou-dagher",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-josephine-bou-dagher",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-31c338ff25",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://dishitaturakhia.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dishita-turakhia",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-dishita-turakhia",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-dishita-turakhia",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-34bef2c083",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.zuefle.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-andreas-zufle",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-andreas-zufle",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-andreas-zufle",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-34e39e5323",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.blakeylab.org/research",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-simon-blakey",
+        "use": "keyword",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "WEB-360289629d",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/comstra-skye.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-skye-comstra",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-skye-comstra",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-362d9f8712",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/klein-lauren.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-lauren-klein",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-lauren-klein",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-lauren-klein",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-lauren-klein",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3753ee747d",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/cafferty-patrick.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-patrick-cafferty",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-patrick-cafferty",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3816249650",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "http://wgss.emory.edu/RoyLab/",
+    "status": "not_found",
+    "note": "Lab URL cited elsewhere; now redirects to an Emory 404 page.",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-deboleena-roy",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-38b9d0b18a",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/arbilly-michal.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-michal-arbilly",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-michal-arbilly",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-michal-arbilly",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-38fc9a468d",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/quinn-kevin.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kevin-quinn",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kevin-quinn",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-kevin-quinn",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kevin-quinn",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-399ccf7ae8",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://labz.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-laura-ackerman-biegasiewicz",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3a019af9ec",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/kindtgroup/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-james-t-kindt",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-james-t-kindt",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-james-t-kindt",
+        "use": "status_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3a0fc73dc2",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~wjin30/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-wei-jin",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-wei-jin",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-wei-jin",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-wei-jin",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3a122d9c81",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.daviesresearchgroup.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-huw-m-l-davies",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-huw-m-l-davies",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3a597a9ff4",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.liottaresearch.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dennis-c-liotta",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3b1a8a42da",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/easterling-keith.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-keith-easterling",
+        "use": "keyword",
+        "count": 9
+      },
+      {
+        "faculty_id": "faculty-keith-easterling",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-keith-easterling",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-keith-easterling",
+        "use": "status_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3b93d176f6",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/lhernault-steven.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-steven-l-hernault",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-steven-l-hernault",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-steven-l-hernault",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3c390ae457",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://michalarbilly.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-michal-arbilly",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3d03c511a8",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "https://scholarblogs.emory.edu/davieslab/",
+    "status": "moved",
+    "note": "Old group site; says the group moved to https://www.daviesresearchgroup.com/.",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-huw-m-l-davies",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3efe6033fa",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://letiandougroup.com/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-letian-dou",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-letian-dou",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-428c2a2797",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://dunham.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-christine-m-dunham",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-42ade29722",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://davidahirshberg.bitbucket.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-david-hirshberg",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-42d799ee83",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/levin-bruce.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-bruce-levin",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-bruce-levin",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-bruce-levin",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-467d3fb810",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://flgroup.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-fang-liu",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-fang-liu",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-479e2e41c7",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/de-roode-jaap.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jaap-de-roode",
+        "use": "keyword",
+        "count": 8
+      },
+      {
+        "faculty_id": "faculty-jaap-de-roode",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-jaap-de-roode",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-480da24eee",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://lynn.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-david-g-lynn",
+        "use": "keyword",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "WEB-48f9912aa8",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://buccella.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-daniela-buccella",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-497d444c28",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.alexanderwilliamstolbert.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-4aaa137a70",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://dhlab.quantitative.emory.edu/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-lauren-klein",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-4d6b7990a0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~mic/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-michelangelo-grigni",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-4f77b41298",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/liulab/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-robert-liu",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-50c8ff39d1",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/thakur-jitendra.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jitendra-thakur",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-jitendra-thakur",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-jitendra-thakur",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-52319f5154",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://gorkinlab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-david-gorkin",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-55810875f4",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/civitello-dave.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dave-civitello",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-dave-civitello",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-dave-civitello",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-5664e6aa51",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/jaeger-dieter.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dieter-jaeger",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-dieter-jaeger",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-dieter-jaeger",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-5854bb13cb",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://wuest.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-bill-wuest",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-bill-wuest",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-bill-wuest",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-59c57e48d4",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/guldi-jo.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jo-guldi",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-jo-guldi",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-jo-guldi",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-5abce719e8",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/roesch-leah-anderson.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-leah-anderson-roesch",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-leah-anderson-roesch",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-leah-anderson-roesch",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-5d129e8971",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://cs.emory.edu/~choi/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jinho-choi",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-5f6fc99533",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://kfb.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kyle-f-biegasiewicz",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-6277485fea",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/stashko-allison.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-allison-stashko",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-allison-stashko",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-allison-stashko",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-631a27fa91",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.cs.emory.edu/~kshu5/projects.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kai-shu",
+        "use": "keyword",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "WEB-6320237ec7",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/wyttenbach-bob.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-bob-wyttenbach",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-bob-wyttenbach",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-bob-wyttenbach",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-64b270a1c4",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "https://sites.google.com/view/aiphilosophylab/about",
+    "status": "private",
+    "note": "Lab site requires a Google sign-in.",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-659d81c05f",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://quantum.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yao-wang",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-6752224e69",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~lxiong/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-li-xiong",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-li-xiong",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-li-xiong",
+        "use": "status_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-681a624fce",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.cs.emory.edu/~kwil271/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kristin-williams",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-kristin-williams",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kristin-williams",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-68efdfd436",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/antia-rustom.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-rustom-antia",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-rustom-antia",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-rustom-antia",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-694e0258fc",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/escobar-alexander.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alexander-escobar",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-alexander-escobar",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-6a589f741e",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://ribeiro.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-raphael-f-ribeiro",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-6c6d467351",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.riederlab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-leila-rieder",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-6e23b8a449",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://cs.emory.edu/~akrobe4/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-abbey-julian",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-abbey-julian",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-abbey-julian",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7073cb3031",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/sentz-peter.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-peter-sentz",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-peter-sentz",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-71bfc8f88e",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/eisen-arri.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-arri-eisen",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-71cd48d0e8",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://quantum.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yao-wang",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-yao-wang",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7270aac165",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "http://www.fossati.us/",
+    "status": "unreachable",
+    "note": "Listed on the CS directory; connection timed out on repeated attempts.",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-davide-fossati",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7860cf6793",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://abhiananthecon.github.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-abhishek-ananth",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7a70d78582",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.bromberglab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7beb1ad565",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.jaapderoode.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jaap-de-roode",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7ec06d7642",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://letiandougroup.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-letian-dou",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-80631e6a6c",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://raj.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-monika-raj",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-80d08e4eba",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.pablomontagnes.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-pablo-montagnes",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-810bc60fdc",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/grizzell-alex.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alex-grizzell",
+        "use": "keyword",
+        "count": 10
+      },
+      {
+        "faculty_id": "faculty-alex-grizzell",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-alex-grizzell",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-alex-grizzell",
+        "use": "student_note",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "WEB-822871e02c",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/iannitelli-alexa.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alexa-iannitelli",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-alexa-iannitelli",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-alexa-iannitelli",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-83df04574c",
+    "layer": "evidence_page",
+    "kind": "news",
+    "url": "https://college.emory.edu/stories/new-faculty-2026/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-matthew-ellis",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-matthew-ellis",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-83e3a309ae",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/ellis-matthew.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-matthew-ellis",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-849bbec2b1",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/shiozaki-hiroshi.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-hiroshi-shiozaki",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-hiroshi-shiozaki",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-hiroshi-shiozaki",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-851baa2df5",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.salaitalab.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-khalid-salaita",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-857c56a17a",
+    "layer": "evidence_page",
+    "kind": "news",
+    "url": "https://college.emory.edu/stories/new-faculty-2023/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eric-battaglioli",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-eric-battaglioli",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-859ef0a4fa",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://buccella.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-daniela-buccella",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-daniela-buccella",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-86e538e256",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://emorynlp.org/people/jinho-choi/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jinho-choi",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-jinho-choi",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-jinho-choi",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-88dd8379d9",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/berman-gordon.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-gordon-berman",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-gordon-berman",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-gordon-berman",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-89cab935fb",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.cs.emory.edu/~kshu5/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kai-shu",
+        "use": "keyword",
+        "count": 10
+      },
+      {
+        "faculty_id": "faculty-kai-shu",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kai-shu",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kai-shu",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-89ec356e7d",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://joyceho.github.io/projects/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-joyce-ho",
+        "use": "keyword",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "WEB-8a54635e30",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~vss/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-vaidy-sunderam",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-vaidy-sunderam",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-vaidy-sunderam",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-8af627a3e4",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://hunchung.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-hun-chung",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-8f864b4ea8",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/penn-maggie.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-maggie-penn",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-maggie-penn",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-maggie-penn",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-maggie-penn",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-91142ad7b8",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/beck-chris.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-chris-beck",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-chris-beck",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-chris-beck",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-chris-beck",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-91f65ce85f",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://yolandarankin.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yolanda-rankin",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-yolanda-rankin",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-94105278bf",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/chung-hun.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-hun-chung",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-hun-chung",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-hun-chung",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-977ec3dd9b",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.weihuaan.net/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-weihua-an",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-99651ddb18",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://ah-lab.t-prioleau.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-temiloluwa-prioleau",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-temiloluwa-prioleau",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-temiloluwa-prioleau",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9aa1efa955",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/sober-sam.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-sam-sober",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-sam-sober",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-sam-sober",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9aa4f9d69f",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://davis.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-katherine-m-davis",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-katherine-m-davis",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-katherine-m-davis",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9aed0cfed3",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/rieder-leila.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-leila-rieder",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-leila-rieder",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-leila-rieder",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9af251a65c",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://kfb.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kyle-f-biegasiewicz",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-kyle-f-biegasiewicz",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9bebf4887a",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://faculty.college.emory.edu/sites/lhernault/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-steven-l-hernault",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9cfab76699",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.thakurlab.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jitendra-thakur",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9dbba2385e",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/gerardo-nicole.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-nicole-gerardo",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-nicole-gerardo",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-nicole-gerardo",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9e4f129850",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/gorkin-david.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-david-gorkin",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-david-gorkin",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-david-gorkin",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9e6fcadcae",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/glynn-adam.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-adam-glynn",
+        "use": "appointment",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-adam-glynn",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-adam-glynn",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-adam-glynn",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9f97b2a98e",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/murugan-malavika.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-malavika-murugan",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-malavika-murugan",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-malavika-murugan",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-9ff83a0c4a",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.joonseok.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-joon-seok-kim",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-joon-seok-kim",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-joon-seok-kim",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a144894cca",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/hue-gillian.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-gillian-hue",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-gillian-hue",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-gillian-hue",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a25d0c616e",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/devineni-anita.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-anita-devineni",
+        "use": "keyword",
+        "count": 9
+      },
+      {
+        "faculty_id": "faculty-anita-devineni",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-anita-devineni",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a439509ec6",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~eugene/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eugene-agichtein",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-eugene-agichtein",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a4c9fa64c1",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/liu-robert.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-robert-liu",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-robert-liu",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-robert-liu",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a517c3441a",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.adamnglynn.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-adam-glynn",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a63199c748",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "http://evangelistalab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-francesco-evangelista",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-francesco-evangelista",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-francesco-evangelista",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-francesco-evangelista",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a6d9a1385d",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://dunham.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-christine-m-dunham",
+        "use": "keyword",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "WEB-a77101df93",
+    "layer": "evidence_page",
+    "kind": "official_page",
+    "url": "https://datascience.emory.edu/people/bios/arbilly-michal.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-michal-arbilly",
+        "use": "appointment",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a8d1af6e73",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://nbb.emory.edu/people/bios/slawiak-andrea.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "NBB-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-andrea-roeser-slawiak",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-andrea-roeser-slawiak",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-andrea-roeser-slawiak",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-a93d5632ea",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://heaven.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-michael-c-heaven",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-michael-c-heaven",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-aa0a9a28e7",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "https://nemenmanlab.org/",
+    "status": "unreachable",
+    "note": "Linked from the Biology bio; connection refused.",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-ilya-nemenman",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-abf9986502",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://emory-evgl.github.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-youngjoong-kwon",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-ac774b5834",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.joguldi.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-jo-guldi",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-acb3c4584b",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/deal-roger.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-roger-deal",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-roger-deal",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-roger-deal",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-roger-deal",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-acc50338d3",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.t-prioleau.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-temiloluwa-prioleau",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-afeace257e",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/hadley-craig.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-craig-hadley",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-craig-hadley",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-craig-hadley",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-craig-hadley",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-b3ab5ef0a2",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/bou-dagher-josephine.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-josephine-bou-dagher",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-josephine-bou-dagher",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-b623f582b0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://shengpu-tang.me/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-shengpu-tang",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-shengpu-tang",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-shengpu-tang",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-shengpu-tang",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-b6a4284b2c",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://yolandarankin.org/research",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yolanda-rankin",
+        "use": "keyword",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "WEB-bcf0590e8d",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://sites.google.com/site/sanchezbecerraalejandro/home",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alejandro-sanchez-becerra",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-bd89fa950f",
+    "layer": "evidence_page",
+    "kind": "official_page",
+    "url": "https://scholarblogs.emory.edu/liebeskindlab/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-lanny-liebeskind",
+        "use": "status_note",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "WEB-c2cc33a840",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.liottaresearch.org/projects/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dennis-c-liotta",
+        "use": "keyword",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "WEB-c2cf25f02f",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.salaitalab.com/research",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-khalid-salaita",
+        "use": "keyword",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "WEB-c56b232e07",
+    "layer": "evidence_page",
+    "kind": "news",
+    "url": "https://college.emory.edu/stories/new-faculty-2025/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-martha-barker",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-martha-barker",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-subhasish-das",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-subhasish-das",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-youngjoong-kwon",
+        "use": "keyword",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-c76fea2e2f",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://ali-emami.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-ali-emami",
+        "use": "keyword",
+        "count": 9
+      },
+      {
+        "faculty_id": "faculty-ali-emami",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-ali-emami",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-ali-emami",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-cde4d0ae84",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://raj.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-monika-raj",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-monika-raj",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-cf0be9fe4b",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://wang.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-lili-wang",
+        "use": "keyword",
+        "count": 2
+      },
+      {
+        "faculty_id": "faculty-lili-wang",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d079bc5d4d",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.vegalab.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-nic-vega",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d300a00ac7",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://conticello.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-vincent-conticello",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-vincent-conticello",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-vincent-conticello",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d3430d5001",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://yhinling.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-y-hin-ling",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d4ac5cb2cf",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/nam-edward.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-edward-nam",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-edward-nam",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-edward-nam",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d50a01212f",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/corbett-anita.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-anita-corbett",
+        "use": "keyword",
+        "count": 9
+      },
+      {
+        "faculty_id": "faculty-anita-corbett",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-anita-corbett",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d534a19770",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/vega-nic.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-nic-vega",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-nic-vega",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-nic-vega",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d5c55c7a52",
+    "layer": "evidence_page",
+    "kind": "news",
+    "url": "https://college.emory.edu/stories/new-faculty-2022/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-skye-comstra",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-skye-comstra",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d6f0636c82",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/hirshberg-david.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-david-hirshberg",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-david-hirshberg",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-david-hirshberg",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d78cfa0d34",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://kevinmcalister.org/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-kevin-mcalister",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d8e8b65f6e",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/tolbert-alexander.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "appointment",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-alexander-tolbert",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-da85bd02f3",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/kim-hojin.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-ho-jin-kim",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-ho-jin-kim",
+        "use": "profile_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-db0afafab9",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "https://scholarblogs.emory.edu/antialab/",
+    "status": "retired",
+    "note": "Page says \"This site is no longer available.\"",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-rustom-antia",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-dc813298ec",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "http://www.cs.emory.edu/~nelsay2/research.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-nosayba-el-sayed",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-nosayba-el-sayed",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-dd4b70636c",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://lynn.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-david-g-lynn",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-de61bfa6e0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://sandeepsoni.github.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-sandeep-soni",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-de7f849c0c",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/shepherd-iain.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-iain-shepherd",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-iain-shepherd",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-iain-shepherd",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-def91617df",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/jaegerlab/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-dieter-jaeger",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-df554eb0db",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://cs.emory.edu/~ais/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-joon-seok-kim",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-e1f8a2d1f8",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://flgroup.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-fang-liu",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-e48fc6a9de",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/wasson-allison.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-allison-wasson-nee-cuttner",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-allison-wasson-nee-cuttner",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-allison-wasson-nee-cuttner",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-e7372b8467",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://dai.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-mingji-dai",
+        "use": "keyword",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-mingji-dai",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-mingji-dai",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-edaaa552da",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "http://www.ruoxuanxiong.com/",
+    "status": "not_found",
+    "note": "Personal site linked from the DDS bio returns 404.",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-ruoxuan-xiong",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-ef710f580f",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/abreu-eladio.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eladio-abreu",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-eladio-abreu",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-eladio-abreu",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f04f91edec",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://scholarblogs.emory.edu/shepherdlab/",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-iain-shepherd",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f08ff68403",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://biology.emory.edu/people/bios/faculty/morran-levi.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-levi-morran",
+        "use": "keyword",
+        "count": 5
+      },
+      {
+        "faculty_id": "faculty-levi-morran",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-levi-morran",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f10e39a3b0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://www.allisoncuttner.com/",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-allison-wasson-nee-cuttner",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f2b993971f",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://youngjoongunc.github.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-youngjoong-kwon",
+        "use": "keyword",
+        "count": 7
+      },
+      {
+        "faculty_id": "faculty-youngjoong-kwon",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-youngjoong-kwon",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f6642437c1",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://joyceho.github.io/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-joyce-ho",
+        "use": "keyword",
+        "count": 4
+      },
+      {
+        "faculty_id": "faculty-joyce-ho",
+        "use": "personal_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-joyce-ho",
+        "use": "statement",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-joyce-ho",
+        "use": "student_note",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f7b022ed3b",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://faculty.college.emory.edu/sites/corbett/index.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-anita-corbett",
+        "use": "lab_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-f8d4be9f77",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://zhai.emorychem.science/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-feng-zhai",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-feng-zhai",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-feng-zhai",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-fbaf5039f0",
+    "layer": "evidence_page",
+    "kind": "personal_site",
+    "url": "https://sites.google.com/view/allisonstashko/home",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-allison-stashko",
+        "use": "personal_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-fbbe929b6b",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://ribeiro.emorychem.science/research/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CHEM-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-raphael-f-ribeiro",
+        "use": "keyword",
+        "count": 3
+      },
+      {
+        "faculty_id": "faculty-raphael-f-ribeiro",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-fdcf809cd0",
+    "layer": "evidence_page",
+    "kind": "rejected_link",
+    "url": "https://wormlab.wordpress.com/",
+    "status": "private",
+    "note": "WordPress site is set to private.",
+    "entry_source_ids": [
+      "BIO-01"
+    ],
+    "check_method": "link_checked",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-levi-morran",
+        "use": "rejected_link",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-fdfd7444a2",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://ir.cs.emory.edu/projects.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-eugene-agichtein",
+        "use": "keyword",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "WEB-ff5dd8b0f3",
+    "layer": "evidence_page",
+    "kind": "lab_site",
+    "url": "https://www.bromberglab.org/project/rns/",
+    "status": "ok",
+    "entry_source_ids": [
+      "CS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-yana-bromberg",
+        "use": "keyword",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-ffdb9ca477",
+    "layer": "evidence_page",
+    "kind": "faculty_profile",
+    "url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html",
+    "status": "ok",
+    "entry_source_ids": [
+      "DDS-01"
+    ],
+    "check_method": "quote_script",
+    "last_checked": "2026-10-06",
+    "used_by": [
+      {
+        "faculty_id": "faculty-ruoxuan-xiong",
+        "use": "keyword",
+        "count": 6
+      },
+      {
+        "faculty_id": "faculty-ruoxuan-xiong",
+        "use": "profile_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-ruoxuan-xiong",
+        "use": "statement",
+        "count": 1
+      }
+    ]
+  }
+]

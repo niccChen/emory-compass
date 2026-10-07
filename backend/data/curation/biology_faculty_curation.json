@@ -34,6 +34,7 @@
       ]
     },
     "Rustom Antia": {
+      "dead_links": [{"url": "https://scholarblogs.emory.edu/antialab/", "status": "retired", "note": "Page says \"This site is no longer available.\""}],
       "research_areas": ["Population Biology, Ecology, and Evolution", "Computational Biology"],
       "statement": ["I am interested in developing a quantitative understanding of the dynamics of pathogens and immune responses.", "bio"],
       "keywords": [
@@ -376,6 +377,7 @@
       ]
     },
     "Levi Morran": {
+      "dead_links": [{"url": "https://wormlab.wordpress.com/", "status": "private", "note": "WordPress site is set to private."}],
       "research_areas": ["Population Biology, Ecology, and Evolution", "Genetics, Cell, and Developmental Biology"],
       "statement": ["The primary goal of our research is to identify and characterize factors that either facilitate or constrain adaptive evolution.", "bio"],
       "keywords": [
@@ -413,6 +415,7 @@
       ]
     },
     "Ilya Nemenman": {
+      "dead_links": [{"url": "https://nemenmanlab.org/", "status": "unreachable", "note": "Linked from the Biology bio; connection refused."}],
       "research_areas": ["Biophysics", "Computational Biology", "Neuroscience", "Population Biology, Ecology, and Evolution"],
       "statement": ["My group is applying methods of theoretical physics and information theory to understand how biological systems", "bio"],
       "keywords": [

@@ -10,6 +10,7 @@
     "office": "MSC E422",
     "email": "abigail.julian@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -58,6 +59,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Outstanding Graduate Teaching Associate, Natural Sciences (2023)",
       "Graduate Research Fellow, National Science Foundation (2021-2024)",
@@ -76,6 +78,7 @@
     "office": "WH 215A",
     "email": "ali.emami@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -156,6 +159,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Ali Emami completed his Ph.D. in Computer Science at McGill University (2021). Prior to joining the faculty at Emory in 2025, Dr. Emami held a position at Brock University in Canada. Dr. Emami's research focuses on natural language processing, specifically exploring advanced reasoning capabilities in large language models and innovative benchmarking methods. His work has been published in leading journals and conferences, including ACL, EMNLP, and NAACL. His recent honors include the 2024 Faculty of Mathematics and Sciences Excellence in Teaching Award at Brock University, the EMNLP 2024 Social Impact Paper Award, and the COLING 2025 Best Dataset Paper Award. His research has been supported by grants from the Natural Sciences and Engineering Research Council and the New Frontiers in Research Fund."
     ],
@@ -172,6 +176,7 @@
     "office": "WH 212",
     "email": "azufle@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -247,6 +252,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Databases, Data Mining, Simulation, Efficient Algorithms, Spatial Computing",
       "PhD in Computer Science, Ludwig Maximilian University of Munich, 2013"
@@ -264,6 +270,7 @@
     "office": "MSC N422",
     "email": "j.carlyang@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -339,6 +346,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Graph Data Mining, Applied Machine Learning, Structured Information Systems",
       "Biomedical Informatics, Knowledge Bases, Social Networks, Recommender Systems"
@@ -358,6 +366,7 @@
     "office": "MSC W410",
     "email": "davide.fossati@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
     "lab_url": null,
@@ -422,6 +431,13 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [
+      {
+        "url": "http://www.fossati.us/",
+        "status": "unreachable",
+        "note": "Listed on the CS directory; connection timed out on repeated attempts."
+      }
+    ],
     "directory_passages": [
       "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
       "Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing."
@@ -439,6 +455,7 @@
     "office": null,
     "email": "dishita.turakhia@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "IMMERSEd HCI group",
     "lab_url": null,
@@ -501,6 +518,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My research is at the intersection of Human-Computer Interaction and Learning Sciences, specifically focused on designing systems for learning physical skills, such as motor skills, fabrication skills, and maker skills. using enabling technologies like ubiquitous sensing, AR/VR/XR tools, and generative AI. My research has raised over $2.2 million in funding through grants, including two National Science Foundation ( NSF Career , NSF Small ) grants, three MIT Integrated Learning Initiative ( 1 , 2 , 3 ) grants, a J-WEL Education Innovation grant, and recently, the MIT Generative AI seed grant.",
       "EECS Rising Stars , 2023",
@@ -522,6 +540,7 @@
     "office": "MSC W302-C",
     "email": "dorian.arnold@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -591,6 +610,7 @@
       }
     ],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Operating and Distributed Systems, High-Performance computing, Systems Software, Resilience/Fault-tolerance, HPC Tools"
     ],
@@ -607,6 +627,7 @@
     "office": "MSC W302-K",
     "email": "emily.wall@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Cognition and Visualization (CAV) Lab",
     "lab_url": "https://cav-lab.github.io/",
@@ -669,6 +690,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Information visualization, visual analytics, decision making, human-computer interaction."
     ],
@@ -685,6 +707,7 @@
     "office": "White Hall 218",
     "email": "yagicht@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Emory Intelligent Information Access Lab (IRLab)",
     "lab_url": "https://ir.cs.emory.edu/",
@@ -767,6 +790,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "I lead the Emory Intelligent Information Access Lab (IRLab) . We investigate Search and Recommendation systems, Conversational AI, and online behavior models, and develop data mining and machine learning techniques to enable intelligent access to information. We are particularly interested in applications of these techniques to health, social and behavioral sciences, and e-commerce domains.",
       "Information retrieval and web search, Recommender systems, Conversational AI, Data and Text Mining, Medical Informatics.",
@@ -795,6 +819,7 @@
     "office": null,
     "email": "eugenia.h.rho@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Society + AI & Language (SAIL) research lab",
     "lab_url": null,
@@ -852,6 +877,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -868,6 +894,7 @@
     "office": "Emerson E500A",
     "email": "jinho.choi@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Emory NLP Research Lab",
     "lab_url": "https://emorynlp.org/",
@@ -931,6 +958,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Natural language processing",
       "Machine learning",
@@ -949,6 +977,7 @@
     "office": "WH 214",
     "email": "joonseok.kim@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "AI and Simulation (AIS) Lab",
     "lab_url": "https://cs.emory.edu/~ais/",
@@ -1024,6 +1053,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My research focuses on Data Science, with an emphasis on AI and Simulation to study and solve complex problems related to urban environments, human mobility & dynamics, social networks, and public health."
     ],
@@ -1043,6 +1073,7 @@
     "office": "MSC W302-M",
     "email": "joyce.c.ho@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Practical Data Mining and Exploration Lab",
     "lab_url": null,
@@ -1119,6 +1150,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Machine Learning",
       "Healthcare Informatics",
@@ -1137,6 +1169,7 @@
     "office": "MSC N424",
     "email": "kai.shu@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1237,6 +1270,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "AI for Social Good: dis-/misinformation, privacy, security, healthcare.",
       "Trustworthy AI: interpretability, robustness, fairness.",
@@ -1261,6 +1295,7 @@
     "office": "MSC E424",
     "email": "km@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1295,6 +1330,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Operating Systems, Networking, Graphics",
       "Director Math & Comp Sci Computing Facility"
@@ -1312,6 +1348,7 @@
     "office": "WH 311",
     "email": "kristin.williams@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1374,6 +1411,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Kristin's research studies, designs, and creates approachable ways to program cutting-edge technologies so that anyone could imbue them with their own meanings and ways of life. She is currently focusing on creating a lightweight Internet of Things appropriate for the home. Today’s families use household objects to organize and manage daily life in idiosyncratic ways that resist generalization and differ from family to family. If the Internet of Things (IoT) is to fit with these idiosyncratic arrangements, it will need to be customizable, lightweight, and substantially cheaper (perhaps even <$0.10). To enable this kind of IoT, Kristin uses emerging techniques in backscatter communication to create a battery-free and wireless user interface that incorporates existing possessions into an IoT ecosystem through interactive stickers. Instead of replacing everyday objects in favor of internet-enabled equivalents (e.g., a smart bulb for a lightbulb), Kristin's work allows existing possessions to be upcycled with IoT : like giving an old, favorite teddy bear a friendly, voice interface. As a human computer interaction (HCI) researcher, she enables an Upcycled IoT by both studying how households use everyday objects and building lightweight, customizable technology to integrate with these possessions."
     ],
@@ -1390,6 +1428,7 @@
     "office": "MSC E412",
     "email": "lxiong@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Assured Information Management and Sharing (AIMS) Lab",
     "lab_url": "https://www.cs.emory.edu/site/aims/",
@@ -1460,6 +1499,7 @@
       }
     ],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Research Groups: Data and information management, biomedical informatics",
       "Research: Data privacy and security, data and information management",
@@ -1482,6 +1522,7 @@
     "office": "MSC N424",
     "email": "liang.zhao@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Machine Intelligence for Complex Systems (MICS) Lab",
     "lab_url": null,
@@ -1557,6 +1598,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My research focuses on Data Mining, Machine Learning, and Nonconvex Optimization, with special interests in deep learning on graphs, societal event prediction, interpretable machine learning, spatio-temporal data mining, sparse feature learning, social media mining, and distributed optimization of deep and nonconvex models.",
       "NSF CAREER Award, 2020",
@@ -1577,6 +1619,7 @@
     "office": "W302-F",
     "email": "martha.barker@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1615,6 +1658,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -1629,6 +1673,7 @@
     "office": "MSC W426",
     "email": "mgrigni@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1691,6 +1736,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Theory of Computation, Circuit Complexity, Geometric Algorithms, Approximation Algorithms",
       "Theory of computation: approximate subgraph optimization problems (such as metric traveling salesman), graph decomposition algorithms (spanners and separators), metric approximation, bioinformatic algorithms.",
@@ -1709,6 +1755,7 @@
     "office": "MSC W302-D",
     "email": "nosayba.ae@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1766,6 +1813,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -1780,6 +1828,7 @@
     "office": "WH 216",
     "email": "paul.townend@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Distributed Systems and Services group",
     "lab_url": null,
@@ -1830,6 +1879,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Paul Townend completed his PhD in Computer Science at the University of Leeds, UK (2006). Prior to joining Emory in 2026, Dr. Townend held positions as CTO of a start-up in the data center sector in the UK and as an Associate Professor at Umeå University in Sweden. Paul's research aims to develop intelligent resource management mechanisms and simulations for massive-scale distributed systems, especially through the lens of energy, carbon, and water footprint and its impact on society. His work has been published in journals including Future Generation Computer Systems and IEEE Computer and he has received over $8 million in research grants including from the UK EPSRC, Horizon Europe, and WASP Sweden."
     ],
@@ -1846,6 +1896,7 @@
     "office": "MSC W302-I",
     "email": "shengpu.tang@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Tang's AI Lab",
     "lab_url": null,
@@ -1903,6 +1954,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My research focuses on developing and applying artificial intelligence methods to enhance decision making in healthcare, with a particular emphasis on reinforcement learning. Inspired by specific real-world use cases, my work identifies technical challenges and proposes novel solutions that are broadly relevant to fundamental AI/ML research .",
       "machine learning, reinforcement learning, healthcare informatics, precision medicine, electronic health records"
@@ -1922,6 +1974,7 @@
     "office": "MSC W402",
     "email": "slafleu@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1944,6 +1997,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -1958,6 +2012,7 @@
     "office": "MSC W302-E",
     "email": "subhasish.das@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -2008,6 +2063,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -2022,6 +2078,7 @@
     "office": "MSC W302J",
     "email": "temiloluwa.prioleau@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Augmented Health Lab",
     "lab_url": "https://ah-lab.t-prioleau.com/",
@@ -2098,6 +2155,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My research is in digital and computational health, mobile/wearable technology, and data science/machine learning, with a focus on developing human-centered computing solutions that enable personalized health."
     ],
@@ -2116,6 +2174,7 @@
     "office": "MSC W418",
     "email": "vss@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -2167,6 +2226,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Concurrent and Distributed Heterogeneous Computing Systems",
       "Collaborative Computing Methodologies and Tools",
@@ -2185,6 +2245,7 @@
     "office": "MSC N430",
     "email": "wei.jin@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -2268,6 +2329,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Graph Neural Networks, Graph Machine Learning",
       "Data-Centric AI",
@@ -2290,6 +2352,7 @@
     "office": "Rollins 1001",
     "email": "yana.bromberg@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Bromberg Lab",
     "lab_url": "https://www.bromberglab.org/",
@@ -2377,6 +2440,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "The primary focus of the research in my lab can be summarized two words – molecular function. Where does the molecular functional machinery of life come from? Why and how does it run? Is there a minimum set of the functional gears that represents a viable entity? Biological machinery is a complex system of many molecular interactions, both within and outside a single cell. We believe that the DNA blueprint of this machinery, the understanding of which is currently being improved with increasingly high-throughput techniques, holds many of the answers to our questions. Thus, our long-term goal is to understand how biological functionality is encoded in genomic data, whether by a single gene, a genome, a metagenome, or some combination of these. To this end, the Bromberg Lab develops computational, machine learning, and network-based methods for annotation and analysis of molecular functions.",
       "Specifically, we are developing methods to (1) Correlate genome variation to phenotype, (2) Identify the specifics of sequence-encoded molecular functions, and (3) Elucidate complex microbial community (and host) interactions.",
@@ -2416,6 +2480,7 @@
     "office": "White Hall 312",
     "email": "yrankin@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "DETOUR Lab (Designing Technology with and for Underserved Populations)",
     "lab_url": "https://yolandarankin.org/",
@@ -2484,6 +2549,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -2498,6 +2564,7 @@
     "office": "WH 215",
     "email": "youngjoong.kwon@emory.edu",
     "directory_url": "https://computerscience.emory.edu/people/index.html",
+    "entry_source_id": "CS-01",
     "profile_url": null,
     "lab_name": "Emory Vision and Graphics Lab (EVGL)",
     "lab_url": "https://emory-evgl.github.io/",
@@ -2567,6 +2634,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Computer Vision",
       "Computer Graphics"

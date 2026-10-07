@@ -215,6 +215,7 @@
       "secondary_appointments": [["Professor | Data & Decision Sciences & Political Science", "bio"]]
     },
     "Maggie Penn": {
+      "dead_links": [{"url": "https://www.elizabethmpenn.com/", "status": "unreachable", "note": "TLS certificate error; also fails in a browser."}],
       "research_areas": ["Social Science Applications"],
       "statement": ["Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions.", "bio"],
       "keywords": [
@@ -283,6 +284,7 @@
       ]
     },
     "Alexander Tolbert": {
+      "dead_links": [{"url": "https://sites.google.com/view/aiphilosophylab/about", "status": "private", "note": "Lab site requires a Google sign-in."}],
       "personal_url": "https://www.alexanderwilliamstolbert.com/",
       "lab_name": "Diana-Tolbert AI & Philosophy Lab",
       "research_areas": ["Humanities & Data"],
@@ -311,6 +313,7 @@
       ]
     },
     "Ruoxuan Xiong": {
+      "dead_links": [{"url": "http://www.ruoxuanxiong.com/", "status": "not_found", "note": "Personal site linked from the DDS bio returns 404."}],
       "research_areas": ["Statistical & Computational Methods"],
       "statement": ["Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.", "bio"],
       "keywords": [

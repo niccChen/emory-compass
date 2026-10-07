@@ -10,6 +10,7 @@
     "office": "Atwood 304",
     "email": "andres.gonzalez.socorro@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -55,6 +56,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"helping students develop a passion for chemistry\"",
       "laboratory methods, curriculum design, mentoring, structural biochemistry"
@@ -74,6 +76,7 @@
     "office": "Atwood 210",
     "email": "antonio.brathwaite@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -119,6 +122,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"committed to student engagement and success\"",
       "advising, spectroscopy, mentoring, undergraduate research"
@@ -138,6 +142,7 @@
     "office": "Atwood 557",
     "email": "william.wuest@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Wuest Lab",
     "lab_url": "https://wuest.emorychem.science/",
@@ -189,6 +194,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"slaying superbugs one antibiotic at a time\"",
       "total synthesis, chemical biology, antibiotic development"
@@ -206,6 +212,7 @@
     "office": "Atwood 455",
     "email": "christine.m.dunham@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Dunham Lab",
     "lab_url": "https://dunham.emorychem.science/",
@@ -256,6 +263,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"deciphering mechanistic insights of novel pathways that promote antibiotic tolerance\"",
       "macromolecular complex structure/function"
@@ -273,6 +281,7 @@
     "office": "Atwood 508",
     "email": "daniela.buccella@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Buccella Research Group",
     "lab_url": "https://buccella.emorychem.science/",
@@ -324,6 +333,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"shining new light on metals and reactive species in biology\"",
       "bioinorganic chemistry, chemical biology, molecular imaging"
@@ -341,6 +351,7 @@
     "office": "Emerson E407",
     "email": "dlynn2@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Lynn Lab",
     "lab_url": "https://lynn.emorychem.science/",
@@ -397,6 +408,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"design and construction of dynamic chemical networks\"",
       "systems chemistry, synthetic biology, biophysical chemistry"
@@ -414,6 +426,7 @@
     "office": "Emerson E305",
     "email": "dliotta@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Liotta Research Group",
     "lab_url": "https://www.liottaresearch.org/",
@@ -470,6 +483,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"discovering new drugs to address unmet medical needs\"",
       "HIV/AIDS, medicinal, synthetic organic, catalysis, drug discovery"
@@ -487,6 +501,7 @@
     "office": "Atwood 306",
     "email": "douglas.mulford@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -531,6 +546,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"teaching with a pyrotechnic flair\"",
       "curriculum design, pedagogical innovation, demos, outreach"
@@ -548,6 +564,7 @@
     "office": "Emerson E523",
     "email": "fang.liu@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Liu Group",
     "lab_url": "https://flgroup.emorychem.science/",
@@ -604,6 +621,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"small molecules, big data\"",
       "quantum chemistry, solvent effects, machine learning, excited states"
@@ -621,6 +639,7 @@
     "office": "Emerson E209",
     "email": "feng.zhai@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Zhai Group",
     "lab_url": "https://zhai.emorychem.science/",
@@ -684,6 +703,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"passion into reaction mechanisms\"",
       "organometallic chemistry, catalysis, sustainability, mechanism, synthesis, reaction intermediates"
@@ -701,6 +721,7 @@
     "office": "Emerson E519",
     "email": "fevange@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Evangelista Lab",
     "lab_url": "http://evangelistalab.org/",
@@ -751,6 +772,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"we simulate the quantum world\"",
       "electronic structure theory, strongly correlated electrons, excited states"
@@ -768,6 +790,7 @@
     "office": "Atwood 608",
     "email": "fmcdona@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Frank E. McDonald's Lab",
     "lab_url": "https://scholarblogs.emory.edu/frankmcdonaldchemistry/",
@@ -812,6 +835,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"novel transformations enable unique strategies for chemical synthesis”",
       "chemical synthesis, catalysis, natural products, medicinal chemistry"
@@ -829,6 +853,7 @@
     "office": "Atwood 440",
     "email": "hmdavie@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Davies Research Group",
     "lab_url": "https://www.daviesresearchgroup.com/",
@@ -873,6 +898,13 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [
+      {
+        "url": "https://scholarblogs.emory.edu/davieslab/",
+        "status": "moved",
+        "note": "Old group site; says the group moved to https://www.daviesresearchgroup.com/."
+      }
+    ],
     "directory_passages": [
       "\"we aim to make organic molecules faster, cleaner, cheaper\"",
       "C-H functionalization, asymmetric catalysis, drug discovery"
@@ -890,6 +922,7 @@
     "office": "Emerson E521",
     "email": "jkindt@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Kindt Research Group",
     "lab_url": "https://scholarblogs.emory.edu/kindtgroup/",
@@ -952,6 +985,7 @@
       }
     ],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"predicting how molecular structure determines super-molecular aggregation\"",
       "self-assembly, surfactants, molecular dynamics, nucleation, lipids, proteins"
@@ -969,6 +1003,7 @@
     "office": "Atwood 310",
     "email": "julia.smith@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1007,6 +1042,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"Macromolecules in the lab: initiating learning, propagating scientists\"",
       "polymer chemistry, laboratory methods, curriculum design"
@@ -1024,6 +1060,7 @@
     "office": "Emerson E403",
     "email": "katherine.davis@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Davis Lab",
     "lab_url": "https://davis.emorychem.science/",
@@ -1075,6 +1112,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"making metalloenzyme movies\"",
       "metalloenzyme dynamics, biophysical methods, structural biology, x-ray spectroscopy"
@@ -1092,6 +1130,7 @@
     "office": "Atwood 410",
     "email": "k.salaita@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Salaita Lab",
     "lab_url": "https://www.salaitalab.com/",
@@ -1160,6 +1199,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"where materials chemistry and nanotechnology meet biology\"",
       "nanoscience, chemical biology, materials, imaging, biophysical"
@@ -1177,6 +1217,7 @@
     "office": "Atwood 555",
     "email": "kyle.francis.biegasiewicz@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Biegasiewicz Group",
     "lab_url": "https://kfb.emorychem.science/",
@@ -1222,6 +1263,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"turning enzymes into biocatalysts\"",
       "biocatalysis, chemoenzymatic reaction discovery, chemical biology"
@@ -1239,6 +1281,7 @@
     "office": "Atwood 725",
     "email": "chemll1@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1288,6 +1331,7 @@
       }
     ],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"we make tools for molecular manipulation used in drug design\"",
       "molecular synthetic science, catalysis"
@@ -1305,6 +1349,7 @@
     "office": "Atwood 554",
     "email": "laura.ackerman@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "LABz @ Emory",
     "lab_url": "https://labz.emorychem.science/",
@@ -1356,6 +1401,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"sustainable solutions through high-throughput discovery\"",
       "reaction discovery technology, sustainable catalysis, high-throughput experimentation, synergistic catalysis"
@@ -1373,6 +1419,7 @@
     "office": "Atwood 430",
     "email": "letian.dou@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Letian Dou Group",
     "lab_url": "https://letiandougroup.com/",
@@ -1431,6 +1478,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"designing materials for a sustainable future\"",
       "materials chemistry, energy and sustainability, optoelectronics, photonics"
@@ -1448,6 +1496,7 @@
     "office": "Atwood 457",
     "email": "lili.wang@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Wang Group (Light into Quantum and Energy)",
     "lab_url": "https://wang.emorychem.science/",
@@ -1511,6 +1560,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"light into quantum and energy\"",
       "functional materials, photophysics, ultrafast spectroscopy, renewable energy, quantum information science"
@@ -1530,6 +1580,7 @@
     "office": "Atwood 206",
     "email": "mweinsc@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1563,6 +1614,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"the Bob Dylan of chemistry\"",
       "Chemistry Unbound, organic chemistry"
@@ -1580,6 +1632,7 @@
     "office": "Atwood 230",
     "email": "mheaven@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Heaven Lab",
     "lab_url": "https://heaven.emorychem.science/",
@@ -1636,6 +1689,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"what are these electrons doing?\"",
       "chemical bonding, transient intermediates, electronic structure"
@@ -1655,6 +1709,7 @@
     "office": "Atwood 456",
     "email": "mingji.dai@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Dai Research Group",
     "lab_url": "https://dai.emorychem.science/",
@@ -1711,6 +1766,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"making synthesis beautiful and useful\"",
       "total synthesis, synthetic methodology, drug discovery, catalysis, chemical biology"
@@ -1728,6 +1784,7 @@
     "office": "Atwood 506",
     "email": "monika.raj@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Raj Group",
     "lab_url": "https://raj.emorychem.science/",
@@ -1791,6 +1848,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "“Organic Chemistry Tools for Understanding Biology”",
       "peptide mimics, cyclic peptides, protein-protein interactions, bioconjugation, tagging posttranslational modifications"
@@ -1808,6 +1866,7 @@
     "office": "Emerson E520",
     "email": "raphael.ribeiro@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Ribeiro Group",
     "lab_url": "https://ribeiro.emorychem.science/",
@@ -1870,6 +1929,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"solving matter mysteries\""
     ],
@@ -1886,6 +1946,7 @@
     "office": "Atwood 308",
     "email": "richard.allen.himes@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -1931,6 +1992,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"my favorite things: synthesizing molecules and new chemists\"",
       "problem solving, enthusiasm for learning, undergrad research training, drug development, science entrepreneurship"
@@ -1950,6 +2012,7 @@
     "office": "Atwood 630",
     "email": "sblakey@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Blakey Lab",
     "lab_url": "https://www.blakeylab.org/",
@@ -2012,6 +2075,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"inventing reactions and revolutionizing synthetic strategy\"",
       "organic synthesis, catalysis, organometallic, reaction development"
@@ -2031,6 +2095,7 @@
     "office": "Atwood 208",
     "email": "tmorkin@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": null,
     "lab_url": null,
@@ -2075,6 +2140,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "“designing chemistry education for the modern world”",
       "chemistry education, curriculum development, pedagogical change, mentoring"
@@ -2092,6 +2158,7 @@
     "office": "Emerson E203",
     "email": "vcontic@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Conticello Lab",
     "lab_url": "https://conticello.emorychem.science/",
@@ -2148,6 +2215,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"bettering nature's macromolecular machines\"",
       "self-assembly, peptides, proteins, nanomaterials, Cryo-EM"
@@ -2165,6 +2233,7 @@
     "office": "Emerson E524",
     "email": "yao.wang@emory.edu",
     "directory_url": "https://chemistry.emory.edu/people/index.html",
+    "entry_source_id": "CHEM-01",
     "profile_url": null,
     "lab_name": "Quantum Many-Body Theory Group",
     "lab_url": "https://quantum.emorychem.science/",
@@ -2221,6 +2290,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "\"in quantum we trust\"",
       "quantum materials, nonequilibrium dynamics, advanced and pump-probe spectroscopies, quantum simulations and computing, quantum many-body algorithms"

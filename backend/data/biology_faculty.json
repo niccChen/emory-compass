@@ -10,6 +10,7 @@
     "office": "Rollins 1103",
     "email": "alexander.escobar@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/escobar-alexander.html",
     "lab_name": null,
     "lab_url": null,
@@ -57,6 +58,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "After receiving my Ph.D., I completed my post-doctoral studies at Emory University in the Department of Pharmacology, with Dr. Raymond Dingledine. We worked to identify the agonist binding site of the N-methyl-D-aspartate receptor by constructing receptor chimeras. Chimeras were characterized pharmacologically through transient expression studies in Xenopus laevis oocytes.",
       "The focus of my teaching is student engagement. The form this takes has changed throughout the years and although I still ask my students to think about questions I ask in class, I am moving more and more into using the technological tools we educators have at our disposal. I am currently developing a course in the flipped style of teaching that has students accessing lectures online and outside of class. In class, we work through case studies and other forms of thinking exercises that ask students to use their critical thinking skills.",
@@ -78,6 +80,7 @@
     "office": "Rollins 1021",
     "email": "acorbe2@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/corbett-anita.html",
     "lab_name": "Corbett Lab",
     "lab_url": "https://faculty.college.emory.edu/sites/corbett/index.html",
@@ -152,6 +155,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Research in our laboratory primarily focuses on determining the function of evolutionarily-conserved RNA binding proteins. These RNA binding proteins play critical roles at many steps in gene expression. Interestingly, mutations in genes that encode ubiquitously expressed RNA binding proteins often lead to tissue-specific diseases. We study two such RNA binding proteins, one linked to neuronal dysfunction and one associated with a form of muscular dystrophy.",
       "Our approach to science is highly collaborative allowing us to use a large number of experimental approaches and systems to address important biological questions. We use several genetic model systems including the budding yeast, Saccharomyces cerevisiae, the fruit fly, Drosophila, and transgenic mice.",
@@ -171,6 +175,7 @@
     "office": "Rollins 1107",
     "email": "anita.devineni@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/devineni-anita.html",
     "lab_name": "Devineni Lab",
     "lab_url": "https://devinenilab.org/",
@@ -263,6 +268,7 @@
       }
     ],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Our lab studies how neural circuits transform sensory cues from the world into flexible behavioral responses. The taste system is an ideal model to address this question: we use our sense of taste to decide what to eat, and our responses to food are profoundly modulated by internal signals such as hunger, experience, and reward. Our lab investigates taste processing in the fruit fly Drosophila because it offers genetic tools to study neural circuits at single-cell resolution, enabling us to achieve a mechanistic understanding of circuit function. We combine a broad range of approaches, from molecular studies to optogenetics, functional imaging, connectomics, behavior, and computational modeling. Specific questions we are investigating include: 1) How do flies integrate taste, hunger, and experience to guide their behavior? 2) How does the brain encode taste stimuli and transform sensory responses into motor signals? 3) How do internal states reconfigure taste processing in the brain? 4) How are taste and reward signals integrated during normal feeding and chronic overeating?"
     ],
@@ -279,6 +285,7 @@
     "office": "Rollins 1101",
     "email": "arri.eisen@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/eisen-arri.html",
     "lab_name": null,
     "lab_url": null,
@@ -354,6 +361,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -368,6 +376,7 @@
     "office": "Rollins 1109",
     "email": "blevin@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/levin-bruce.html",
     "lab_name": null,
     "lab_url": "https://www.eclf.net/",
@@ -432,6 +441,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Our research includes mathematical and computer simulation modeling and in vitro and laboratory animal experiments on the population and evolutionary biology of bacteria and their viruses and accessory genetic elements. In addition to investigations addressing precious academic ecological and evolutionary questions, like the evolution of sex, self-killing toxins and cannibalism in bacteria, our research also includes the application of population dynamic and evolutionary theory and experiments to health-related problems.",
       "Among the latter are studies of the ecology and epidemiology of pathogenic bacteria and viruses, antimicrobial chemotherapy and the evolution of resistance, the pharmacodynamics and pharmacokinetics of antibiotics and the within-host population and evolutionary dynamics of bacterial infections and their treatment with antibiotics.",
@@ -452,6 +462,7 @@
     "office": "Rollins 1105",
     "email": "christopher.beck@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/beck-chris.html",
     "lab_name": null,
     "lab_url": null,
@@ -515,6 +526,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Over the last several decades, our knowledge of biological systems has increased exponentially. Congruent with that, the expectations of what our students should know also seem to have increased. Introductory biology textbooks now have broken the 1000-page barrier. Texts in the sub-disciplines I teach (ecology and organismal biology) are comparable in their scope. During my time teaching at Emory, I have come to realize that we shouldn't be expected to teach the expanse of our disciplines (or sub-disciplines, for that matter) to our students. Instead, we should empower our students with the skills that they need to confront the questions presented to them by our disciplines. In other words, we should not attempt to teach students science, but teach them to be scientists. If we teach them to be scientists, they will learn the science along the way.",
       "I am interested in scientific studies of laboratory teaching. In particular, I am working on how aspects of course-based undergraduate research experiences (CUREs) influence student outcomes. We are investigating the importance of student autonomy in framing research questions on student self-efficacy and science identity, and whether these relations vary among students, institutions, and course levels. To this end, in collaboration with Dr. Nicole Gerardo at Emory and Dr. Larry Blumer at Morehouse College, we have developed a national-level CURE exploring the microbiome of the bean beetle Callosobruchus maculatus .",
@@ -533,6 +545,7 @@
     "office": "Rollins 1011",
     "email": "david.james.civitello@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/civitello-dave.html",
     "lab_name": "Civitello Lab",
     "lab_url": "https://scholarblogs.emory.edu/civitello/",
@@ -596,6 +609,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Why do epidemics grow large in some places but not others? Our research strives to explain and predict the enormous variation in disease outbreaks we see in the natural world. We examine how environmental and physiological factors drive two key processes that influence disease outbreaks, parasite transmission to new hosts and parasite reproduction within hosts. These traits are highly dynamic, and depend on characteristics of abiotic environment, community ecological context, and traits of the hosts themselves. Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments. To achieve this, we combine field surveys, experiments, and mathematical modeling to improve predictions and control of disease outbreaks with a general focus on aquatic systems that are also relevant for conservation and human health.",
       "Why do epidemics grow large in some places but not others? Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments. We combine field surveys, experiments, and mathematical modeling to improve predictions and control of disease outbreaks that are relevant for biodiversity conservation and human health."
@@ -613,6 +627,7 @@
     "office": "Rollins 1009",
     "email": "david.gorkin@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/gorkin-david.html",
     "lab_name": "Gorkin Laboratory",
     "lab_url": "https://gorkinlab.org/",
@@ -670,6 +685,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "What are the specific regulatory sequences and target genes influenced by components of the epigenetic machinery, and in what cell types/contexts?",
       "How are components of the epigenetic machinery recruited to specific regions of the genome (e.g. regulatory sequences) in specific cellular contexts?",
@@ -690,6 +706,7 @@
     "office": "Rollins 2129",
     "email": "djaeger@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/jaeger-dieter.html",
     "lab_name": "Jaeger Lab",
     "lab_url": "https://scholarblogs.emory.edu/jaegerlab/",
@@ -741,6 +758,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "We study detailed realistic single-cell models in conjunction with slice and in vivo electrophysiology to examine computational properties of cerebellar and basal ganglia networks."
     ],
@@ -757,6 +775,7 @@
     "office": "Rollins 2125",
     "email": "eanam@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/nam-edward.html",
     "lab_name": null,
     "lab_url": null,
@@ -814,6 +833,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "I am deeply curious about working with each individual to experience mastery in my courses. We will engage actively and through various forms of group learning to develop proficiency in critical thinking and analytical skills. It is one of my goals for first-year lecture students to practice describing and interpreting real data and to actively connect and apply course content. Overall, I strive for each student to leave the course more confident in their knowledge and abilities.",
       "My scientific training is in the field of DNA damage and DNA replication stress responses. We focused on Ataxia Telangiectasia Mutated and Rad3-related kinase (ATR) in mammalian cells, yeast, and most recently the regenerating flatworm S. mediterranea. I have also published in the areas of cAMP signaling in the social amoeba D. discoideum and hormone signaling in the plant model organism A. thaliana. Currently, I am working on curriculum design and pedagogical studies."
@@ -831,6 +851,7 @@
     "office": "Rollins 2013",
     "email": "eladio.b.abreu@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/abreu-eladio.html",
     "lab_name": null,
     "lab_url": null,
@@ -882,6 +903,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "The central theme of my teaching philosophy has been one of “engagement”. Learning is accomplished best when one is actively participating in the lesson and material. My aim is to teach scientific concepts in an engaging manner that captivates my students. My lectures are designed to encourage students to ponder these concepts outside of my classroom. When possible, I try to use new technology and pedagogy to enhance my class.",
       "As a scientist, I try to incorporate my own research into lectures to expose my students to real-world applications of their course material. Prior to joining the Biology Department faculty, I held a position at Emory University as Fellowships in Research and Science Training (FIRST) postdoctoral fellow. During my postdoc, I split time between research at the Winship Cancer Center and teaching at the Atlanta University Center (AUC).",
@@ -900,6 +922,7 @@
     "office": "Rollins 1019",
     "email": "eric.john.battaglioli@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/battaglioli-eric.html",
     "lab_name": null,
     "lab_url": null,
@@ -957,6 +980,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -971,6 +995,7 @@
     "office": "Rollins 2107",
     "email": "gordon.berman@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/berman-gordon.html",
     "lab_name": "Berman Lab",
     "lab_url": "https://faculty.college.emory.edu/sites/berman/",
@@ -1034,6 +1059,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Our lab uses theoretical, computational, and data-driven approaches to gain quantitative insight into entire repertoires of animal behaviors, aiming to make connections to the neurobiology, genetics, and evolutionary histories and that underlie them. In particular, we are interested in not just the precise physical and physiological mechanisms behind the performance of a single behavior or motion.",
       "Instead, we primarily focus on the intricate interactions that underlie the temporal ordering, control, and evolution of an organism’s movements, attempting to unearth general organizing principles that apply across species.",
@@ -1053,6 +1079,7 @@
     "office": "Rollins 1119",
     "email": null,
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/shiozaki-hiroshi.html",
     "lab_name": null,
     "lab_url": null,
@@ -1116,6 +1143,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Animal behaviors are remarkably diverse across species, yet how neural circuits evolve to generate this diversity remains poorly understood. Our lab investigates neural circuit evolution by comparing courtship across closely related Drosophila species.",
       "Our research addresses three broad questions: How do evolutionary changes in synaptic connectivity alter neural circuit activity and behavioral output? How do neural circuits preserve essential behaviors while allowing others to evolve? And how do species-specific circuits arise through changes in developmental programs?",
@@ -1135,6 +1163,7 @@
     "office": "Rollins 1131",
     "email": "iain.shepherd@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/shepherd-iain.html",
     "lab_name": "Shepherd Lab",
     "lab_url": "https://scholarblogs.emory.edu/shepherdlab/",
@@ -1180,6 +1209,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My lab studies the genetic basis of the development of the enteric nervous system (ENS) - the nervous system of the intestine. We use genetic, cell biological, and embryological experimental techniques in our studies. These studies are clinically important. Hirschsprung's disease is a pediatric ENS condition that affects 1 in 5000 live births, the cause of which is only partly understood."
     ],
@@ -1198,6 +1228,7 @@
     "office": "Math & Science Center N240",
     "email": "ilya.nemenman@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/nemenman-ilya.html",
     "lab_name": null,
     "lab_url": null,
@@ -1263,6 +1294,13 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [
+      {
+        "url": "https://nemenmanlab.org/",
+        "status": "unreachable",
+        "note": "Linked from the Biology bio; connection refused."
+      }
+    ],
     "directory_passages": [
       "My group is applying methods of theoretical physics and information theory to understand how biological systems, such as molecular circuits, entire cellular networks, single neurons, whole brains, and entire populations learn from their surrounding environment and respond to it (we call such phenomena biological information processing, learning, adaptation, memory, or evolution depending on the context). Put simply, often problems solved by such different biological systems are, essentially, the same, while the solution mechanisms are context-dependent. Focusing on the problems, instead of the solutions, reveals general principles underlying biological organization and allows transfer of knowledge across different biological domains. Dr. Nemenman is a past chair of the Division of Biological Physics of the American Physics Society.",
       "My group is applying methods of theoretical physics and information theory to understand how biological systems, such as molecular circuits, entire cellular networks, single neurons, whole brains, and entire populations learn from their surrounding environment and respond to it."
@@ -1280,6 +1318,7 @@
     "office": "Rollins 1113",
     "email": "jacobus.deroode@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/de-roode-jaap.html",
     "lab_name": null,
     "lab_url": null,
@@ -1349,6 +1388,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "We study the ecology and evolution of parasites and their hosts, and are interested in co-infections of different parasite species, self-medication in hosts, and local coevolution of hosts and parasites. One of our main interests is the evolution of parasite virulence (i.e. parasite-induced reductions of host fitness). Intuitively, because parasites depend on their hosts for their survival, they should be harmless to their hosts, yet is well known that most parasites cause harm.",
       "We experimentally test the evolutionary theories that virulence can evolve as a by-product of natural selection optimizing between-host parasite transmission, and that within-host competition between parasite genotypes can select for more harmful parasites. Although some of our work focuses on malaria parasites in laboratory mice, most of our work involves monarch butterflies and their protozoan parasites. Monarchs occur worldwide in populations that differ in the larval host plants that they consume, and host plants can change parasite virulence.",
@@ -1368,6 +1408,7 @@
     "office": "Rollins 1013",
     "email": "jitendra.thakur@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/thakur-jitendra.html",
     "lab_name": "Thakur Lab",
     "lab_url": "https://www.thakurlab.com/",
@@ -1424,6 +1465,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Genetics and epigenetics of centromeres Centromeres, referred to as the black hole of our genome, are chromosomal regions that attach to spindle fibers to facilitate chromosome segregation. Centromere defects lead to aneuploidies that are a common cause of miscarriages and a hallmark of the majority of cancers. We have a longstanding interest in understanding how centromeres are specified. Despite their indispensable role in chromosome segregation, centromeric sequences between closely related species are not conserved.",
       "In the absence of conserved DNA elements, what determines centromere sites on a chromosome, remains unknown. The key to understanding centromere specification lies in the specialized epigenetic chromatin assembled on centromeres. Our primary focus is to investigate how centromeric chromatin is established and maintained in different mammalian species using genomics, genetics, cell biology, and occasionally evolutionary biology-based approaches.",
@@ -1444,6 +1486,7 @@
     "office": "Rollins 1031",
     "email": "josephine.bou.dagher@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/bou-dagher-josephine.html",
     "lab_name": null,
     "lab_url": null,
@@ -1495,6 +1538,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "To me, learning is like assembling a jigsaw puzzle. As an educator, my role is to provide the pieces, framework, and supportive environment for students to explore and connect their knowledge into a cohesive masterpiece. I encourage my students to take breaks when they reach a dead end, view their ideas from different perspectives, and collaborate with peers for fresh insights. Teaching is about fostering critical thinking, curiosity, and personal growth.",
       "I am committed to creating an inclusive and engaging learning environment where every student feels valued and empowered. I utilize online simulations, games, virtual labs, educational videos, and animations to facilitate interactive learning both inside and outside the classroom. These eLearning platforms not only capture students' interest but also enrich the learning experience, offering diverse ways to tackle complex, inquiry-based topics. Additionally, integrating arts and music into science lessons helps me build rapport with students and fosters critical skills such as teamwork, leadership, and communication in an enjoyable manner.",
@@ -1513,6 +1557,7 @@
     "office": "Rollins 2009",
     "email": "kate.k.otoole@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/otoole-kate.html",
     "lab_name": null,
     "lab_url": null,
@@ -1570,6 +1615,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "The biological world is amazing and learning about it should be interesting, and fun, and accessible to everyone. As an undergraduate biology lecturer, I strive to establish a student-centered learning environment in order to reach people with different learning preferences and different kinds of minds. To serve this goal I am constantly developing creative lessons using case studies based on current research and inquiry driven activities to guide students through their discovery of new content. Assessments are designed to engage students in critical thinking and foster the written and verbal scientific communication skills that are essential in a successful citizen scientist. My own research training has focused on understanding the role of transmembrane proteins in cellular functions, in particular, how ion channels mediate neurotransmission in normal and disease states of the adult nervous system. But my ultimate passion has always been science education. After completing my Ph.D., I pursued a nontraditional postdoctoral fellowship at Tufts University in Boston, MA that allowed me to develop my skills as a researcher, a mentor, and an educator. Science doesn’t just happen in the classroom or in the laboratory. I want my students to be able to transfer the knowledge and skills that are learned to the rest of their daily lives and future careers. My strong research background facilitates my teaching style which uses authentic inquiry to focus on skills along with an understanding of biological processes."
     ],
@@ -1586,6 +1632,7 @@
     "office": "Rollins 1015",
     "email": "katia.koelle@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/koelle-katia.html",
     "lab_name": "Koelle Research Group",
     "lab_url": "https://scholarblogs.emory.edu/koellelab/",
@@ -1643,6 +1690,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "The Koelle group studies the ecological, evolutionary, and within-host dynamics of RNA viruses affecting humans using quantitative approaches. These quantitative approaches include the development and simulation of mathematical models, as well as statistically fitting these models to data. Our research program spans four topics of inquiry:",
       "Understanding the interplay between viral evolution and the epidemiological spread of viral infectious diseases. Research on this topic focuses on understanding patterns of antigenic and genetic evolution of partially-immunizing viruses such as influenza, where disease spread impacts herd immunity levels, which in turn drive selection pressures on viral evolution.",
@@ -1664,6 +1712,7 @@
     "office": "Rollins 2025",
     "email": "leila.rieder@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/rieder-leila.html",
     "lab_name": "Rieder Lab",
     "lab_url": "https://www.riederlab.org/",
@@ -1720,6 +1769,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "The nucleus is a crowded environment, yet a healthy cell accomplishes stunningly efficient gene regulation, in part due to elegant genome organization. One strategy the cell employs to orchestrate gene regulation is the formation of specialized domains within the nucleus, which concentrate genes and regulatory proteins to facilitate otherwise rare interactions. Using a combination of classical genetics, biochemistry, microscopy, and modern genomics, we investigate nuclear domain formation and function using the important genetic model system Drosophila melanogaster.",
       "Our research focuses on major questions, including: What are key signals that organize domains? When are domains initiated during development and how are they maintained? How did domains evolve and how are they flexible? While nuclear domains represent one level of genome organization, the efficient formation of these domains is critical for widespread gene regulation, development, and organism survival."
@@ -1737,6 +1787,7 @@
     "office": "Rollins 1029",
     "email": "levi.morran@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/morran-levi.html",
     "lab_name": null,
     "lab_url": null,
@@ -1788,6 +1839,13 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [
+      {
+        "url": "https://wormlab.wordpress.com/",
+        "status": "private",
+        "note": "WordPress site is set to private."
+      }
+    ],
     "directory_passages": [
       "The primary goal of our research is to identify and characterize factors that either facilitate or constrain adaptive evolution. We seek to determine the influence of such factors on the genetic architecture and evolutionary trajectories of populations. We utilize experimental evolution coupled with microbiology as a means to test evolutionary theory, which allows us to study the adaptive process in real-time at the phenotypic, genotypic, and genomic levels.",
       "We study sex and coevolution. We want to know why sex is so common in nature and how interactions between species alter the course of evolution.",
@@ -1806,6 +1864,7 @@
     "office": "Rollins 2101",
     "email": "malavika.murugan@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/murugan-malavika.html",
     "lab_name": "Murugan Lab",
     "lab_url": "https://www.muruganlab.com/",
@@ -1862,6 +1921,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Rodents, like humans, spend a considerable amount of time engaging in social interactions. Social behavior is inherently complex and variable, and is driven by an extraordinarily intricate network of brain circuits - which poses experimental and analytical challenges. Combining modern neural dissection techniques, novel behavioral paradigms and analytical methods our lab is well poised to overcome these challenges.",
       "We propose to take advantage of and further develop these tools to understand how the brain represents social sensory information and how this information is transformed to enable appropriate social behaviors. In particular, we are interested in elucidating neural mechanisms that support social recognition (the ability to identify conspecifics).",
@@ -1882,6 +1942,7 @@
     "office": "Rollins 1029",
     "email": "matthew.william.austen.ellis@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/ellis-matthew.html",
     "lab_name": null,
     "lab_url": null,
@@ -1927,6 +1988,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [],
     "last_verified_at": "2026-10-06"
   },
@@ -1941,6 +2003,7 @@
     "office": "1462 Bldg. Room 104",
     "email": "megan.f.cole@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/cole-megan.html",
     "lab_name": null,
     "lab_url": null,
@@ -1991,6 +2054,7 @@
       }
     ],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Dr. Cole is the Director of Undergraduate Laboratories in Biology. I am interested in how exposure of introductory students to real research experiences affects their attitudes towards science and critical thinking skills. My own scientific career was shaped by several early college experiences in the excitement, uncertainty, and challenges of doing real research. I believe students need to experience actually taking part in scientific studies early on in their college education, when they are still navigating key career decisions, in order to balance their perceptions of science they develop through knowledge acquisition alone. At Emory, I work to develop modules for the intro bio laboratory courses that will allow students to experience doing research in cutting-edge fields across biology. I am also interested in integrating scientific learning across disciplines as current science often involves bridging disparate research areas or techniques. As such, I aim to bring in connecting components of other STEM fields into the intro bioresearch labs when possible. In order to prepare students for the interdisciplinary and collaborative nature of research and medicine now practiced I am also interested in using the intro bio labs as a venue to foster the practice and use of collaboration and communication skills. I am also passionate about the learning and practice of pedagogical skills in young educators. Although these skills are often not formally taught along scientific career paths, I believe that teaching and communication skills are vital components of scientific training. I am thus excited to work with Emory graduate students, postdocs and undergrads on their pedagogical development while instructors or teaching assistants for the intro bio labs."
     ],
@@ -2007,6 +2071,7 @@
     "office": "Rollins 2127",
     "email": "michal.arbilly@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/arbilly-michal.html",
     "lab_name": null,
     "lab_url": null,
@@ -2065,6 +2130,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "I am interested in the evolution of behavior and cognition, and especially in the evolution of learning and decision-making processes in social animals. Living in a group exerts a wide range of selective pressures that shape cognitive abilities. The focus of my research is how sociality promotes the evolution of complex cognitive abilities, and how it may limit them. I study these questions using computer models – a powerful tool for looking into the complexities of cognitive processes, social dynamics, and the interaction between them. I teach courses on related topics using evolution of behavior as means to develop critical scientific thinking and to acquire skills in mathematical modeling."
     ],
@@ -2081,6 +2147,7 @@
     "office": "Rollins 2031",
     "email": "miguel.l.reyes@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/reyes-miguel.html",
     "lab_name": null,
     "lab_url": null,
@@ -2132,6 +2199,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My research focuses on how host polyphenism impacts the ability to establish and maintain symbiotic bacteria and respond to environmental stressors. The model system I utilize in my research, the pea aphid (Acyrthosiphon pisum), exhibits environmental-induced polyphenism as a response to stress, and provides a unique opportunity to study physiological tradeoffs between symbiont maintenance and reproductive ability.",
       "Apart from research, I am passionate about teaching, and I enjoy teaching distinct types of courses including Foundations of Biology, Ecology, Evolution and Physiology. My aim is to provide lectures that are interactive, engaging, and where students can acquire the skills and knowledge for a career in the sciences."
@@ -2149,6 +2217,7 @@
     "office": "Rollins 2019",
     "email": "nicole.marie.vega@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/vega-nic.html",
     "lab_name": "Vega Lab",
     "lab_url": "https://www.vegalab.org/",
@@ -2212,6 +2281,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "We are interested in the ecology of the microbes and microbial communities that live with eukaryotic hosts. In our lab, we use a combination of experiments and modeling to study microbial population ecology and to examine the inherent heterogeneity in these systems. We use the nematode worm C. elegans as a tractable model system to study problems in host-associated microbial community assembly and dynamics; the rapid life cycle and ease of use of this organism allows us to conduct highly powered studies of variation within isogenic host populations.",
       "In particular, we are interested in the factors determining stability and resilience of microbial communities in the host, including the contributions of phage to population dynamics in microbiotal communities; the role of the microbiome in determining physiology and behaviour of the host; evolution of antibiotic resistance in host-associated microbial consortia; and heterogeneity in antibiotic response within microbial populations."
@@ -2231,6 +2301,7 @@
     "office": "Rollins 1111",
     "email": "nicole.gerardo@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/gerardo-nicole.html",
     "lab_name": "Gerardo Lab",
     "lab_url": "https://scholarblogs.emory.edu/gerardolab/",
@@ -2294,6 +2365,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Most organisms are host to microbes. Some of these microbes are pathogenic, leading to disease, while others are beneficial, helping their hosts acquire nutrients and defend themselves. We are broadly interested in how hosts and beneficial microbes establish and maintain relationships and how they collaborate to defend against pathogens and parasites. To address these topics, we utilize the versatility of insect-microbe systems in which both the host insects and their associated microbes can be maintained in the laboratory.",
       "Our focal systems currently include the interaction between aphids, beneficial bacteria and a range of aphid pathogens, including bacteria and fungi. We also work with several true bugs systems with diverse associations with beneficial symbionts, and with fungus-growing ants and their associated fungal pathogens.",
@@ -2314,6 +2386,7 @@
     "office": "Rollins 2011",
     "email": "patrick.w.cafferty@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/cafferty-patrick.html",
     "lab_name": null,
     "lab_url": null,
@@ -2355,6 +2428,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My interest in biology began during my childhood when growing up in a rural community, I avidly bird-watched and examined creatures in the inter-tidal zones of the Atlantic Ocean.; As I learned more about biology, I became fascinated by the broad scope of the study of life from the molecular interactions within cells to the complex behavioral patterns exhibited by members of a community.; During my graduate and post-doctoral training, I had the privilege to investigate the biochemistry of proteins underlying Alzheimer’s Disease pathology, the cellular mechanisms responsible for proper wiring of the nervous system, and the evolution of myelin, an insulating material required for fast communication in vertebrate neurons.; These experiences helped solidify my love of biology and, as a lecturer of biology, I am excited to share my passion with students taking introductory biology and human physiology courses.",
       "My specific interest in human physiology originates from my athletics background.; Since my youth, I have competed in a variety of events including cycling races and triathlons.; Over the years, I have worked with excellent coaches who provided assistance, encouragement, and helped to plan my training.; I approach classroom teaching with the qualities of these coaches in mind and I aim to guide my students through problems using active learning methods.; The ultimate goal for my classes is to make learning biology interesting, engaging, and fun."
@@ -2372,6 +2446,7 @@
     "office": "Rollins 2131",
     "email": "robert.liu@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/liu-robert.html",
     "lab_name": "Computational Neuroethology Laboratory",
     "lab_url": "https://scholarblogs.emory.edu/liulab/",
@@ -2428,6 +2503,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Our Computational Neuroethology Laboratory is interested in understanding how behaviorally-relevant sensory signals are encoded by cortical neurons, and what factors (e.g. experience, hormones) might lead to plastic changes in that code. We investigate this in the mouse, where ultrasonic communication between animals provides a natural behavioral context for these studies, and transgenic methods offer future possibilities for mechanistic dissection of coding mechanisms.",
       "Our experimental approaches include electrophysiology in awake mice, hormonal manipulations, immunohistochemistry, and behavioral analysis. We also employ computational methods to analyze the information-processing capabilities of neurons.",
@@ -2446,6 +2522,7 @@
     "office": "Rollins 2017",
     "email": "roger.deal@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/deal-roger.html",
     "lab_name": null,
     "lab_url": null,
@@ -2514,6 +2591,7 @@
     ],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "What are the fundamental mechanisms by which chromatin is used to regulate gene transcription and silencing?",
       "How do sequence-specific transcription factors and chromatin-based mechanisms cooperate genome-wide to produce the specific gene expression profile that underlies a given specialized cell type?",
@@ -2535,6 +2613,7 @@
     "office": "Rollins 1017",
     "email": "rustom.antia@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/antia-rustom.html",
     "lab_name": null,
     "lab_url": null,
@@ -2586,6 +2665,13 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [
+      {
+        "url": "https://scholarblogs.emory.edu/antialab/",
+        "status": "retired",
+        "note": "Page says \"This site is no longer available.\""
+      }
+    ],
     "directory_passages": [
       "The work of my group involves the use of mathematical models and computer simulations. We like nothing better than to validate models by confronting them with experimental data --- we try to make testable predictions, and in collaboration with experimentalists conduct the relevant experiments. We work in close collaboration with experimental immunologists, in particular the group of Dr. Rafi Ahmed at Emory.",
       "I am interested in developing a quantitative understanding of the dynamics of pathogens and immune responses."
@@ -2606,6 +2692,7 @@
     "office": "Rollins 2103",
     "email": "samuel.j.sober@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/sober-sam.html",
     "lab_name": "Sober Lab",
     "lab_url": "https://sober-lab.org/",
@@ -2662,6 +2749,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Successfully producing complex behavior requires that neurons in the brain produce a pattern of muscular activation that in turn results in the desired behavioral output. My research on singing behavior in finches investigates the relationship between these very different levels of description - neural activity, muscular activation, and task performance - by using a range of techniques to describe how neural circuits drive vocal output and are modified by sensorimotor experience.",
       "This work combines physiological recordings from neurons and muscles, behavioral manipulations, and computational approaches to describe the interplay between sensory feedback, motor production, and neural plasticity.",
@@ -2680,6 +2768,7 @@
     "office": "Rollins 2027",
     "email": "skye.comstra@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/comstra-skye.html",
     "lab_name": null,
     "lab_url": null,
@@ -2737,6 +2826,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "I believe a basic education in biology and science literacy is critical for all students, regardless of their undergraduate concentration. I see my primary role as guiding students to contextualize and critically analyze information. I aim to provide them with skills that will serve them beyond the classroom and will allow them to use available resources to teach themselves new concepts, to evaluate claims, and to scientifically approach problems. In pursuit of this objective, my specific goals are that students develop skills in data interpretation and critical analysis, are empowered with a sense of ownership and autonomy, and consider science within a historical and contemporary social context."
     ],
@@ -2755,6 +2845,7 @@
     "office": "Rollins 2001C",
     "email": "bioslh@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/lhernault-steven.html",
     "lab_name": "L'Hernault Lab",
     "lab_url": "https://faculty.college.emory.edu/sites/lhernault/",
@@ -2811,6 +2902,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Spermatozoa in all species, including humans, must create a unique cell surface to participate in fertilization. We have assembled a large collection of Caenorhabditis elegans mutants that are sterile because they have defective spermatogenesis. Like all animals, C. elegans spermatozoa have secretory vesicles (MOs) that fuse with and make the cell surface competent for fertilization. Currently, we study several SPE and FER genes required for MO function and/or cell surface assembly.",
       "The SPE-39 protein is required for MO biogenesis and it defines a new animal-specific protein family required for vesicular trafficking, as we showed for both C. elegans and cultured human cells. The SPE-5 protein encodes a vacuolar-ATPase subunit that participates in acidification of MO secretory vesicles. SPE-5 mutant sperm have MO biogenesis and secretory defects so they cannot fertilize eggs. FER-14 and SPE-42 are transmembrane proteins required for sperm-egg interaction during fertilization; the SPE-42 gene has a mammalian homolog, of unknown function, expressed in testes.",
@@ -2830,6 +2922,7 @@
     "office": "Rollins 2029",
     "email": "hin.ling@emory.edu",
     "directory_url": "https://biology.emory.edu/people/index.html",
+    "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/ling-y-hin.html",
     "lab_name": null,
     "lab_url": null,
@@ -2886,6 +2979,7 @@
     "student_notes": [],
     "status_notes": [],
     "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "Cells actively regulate gene expression to support cellular processes and respond to changing physiological conditions and environmental cues. These regulatory decisions unfold in seconds to minutes, driven by the coordinated action of transcription machinery on chromatin. My lab combines yeast genetics with single-molecule imaging to dissect the live-cell dynamics of the complete transcriptional landscape, including RNA polymerases I, II, and III, transcription regulators, chromatin, and RNA. By tracking their interactions and spatial organization in real time, we aim to uncover the kinetic rules and molecular logic that shape transcription and RNA processing. Our goal is to define the fundamental principles of rapid and accurate gene expression control, and to reveal how these processes are perturbed in disease, with broad implications for developmental programs and stress responses.",
       "We explore how cells regulate gene expression with speed and precision across space and time. Our work is driven by a central question: how do individual biomolecules find one another, interact, and coordinate complex tasks inside a living cell? By combining genetics, cell biology, and biophysics, we study life at its most fundamental level, one molecule at a time."

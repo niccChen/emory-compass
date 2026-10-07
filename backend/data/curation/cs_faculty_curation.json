@@ -143,6 +143,7 @@
       "student_notes": [["I am recruiting PhD students with research experience in machine learning and natural language processing.", "home"]]
     },
     "Davide Fossati": {
+      "dead_links": [{"url": "http://www.fossati.us/", "status": "unreachable", "note": "Listed on the CS directory; connection timed out on repeated attempts."}],
       "lab_name": "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
       "research_areas": ["Human-Computer Interaction", "Data Mining & Machine Learning", "Theory & Systems"],
       "statement": ["Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing.", "dir"],

@@ -115,6 +115,7 @@
       ]
     },
     "Huw M.L. Davies": {
+      "dead_links": [{"url": "https://scholarblogs.emory.edu/davieslab/", "status": "moved", "note": "Old group site; says the group moved to https://www.daviesresearchgroup.com/."}],
       "sources": {"lab": "https://www.daviesresearchgroup.com/"},
       "lab_name": "Davies Research Group",
       "lab_url": "https://www.daviesresearchgroup.com/",

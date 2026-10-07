@@ -284,26 +284,31 @@ def parse_chemistry_directory(directory_url: str) -> list[dict]:
 DEPARTMENTS = {
     "cs": {
         "name": "Computer Science",
+        "registry_id": "CS-01",
         "directory_url": "https://computerscience.emory.edu/people/index.html",
         "parser": parse_cs_directory,
     },
     "nbb": {
         "name": "Neuroscience and Behavioral Biology",
+        "registry_id": "NBB-01",
         "directory_url": "https://nbb.emory.edu/people/index.html",
         "parser": parse_nbb_directory,
     },
     "biology": {
         "name": "Biology",
+        "registry_id": "BIO-01",
         "directory_url": "https://biology.emory.edu/people/index.html",
         "parser": parse_biology_directory,
     },
     "dds": {
         "name": "Data and Decision Sciences",
+        "registry_id": "DDS-01",
         "directory_url": "https://datascience.emory.edu/people/index.html",
         "parser": parse_dds_directory,
     },
     "chemistry": {
         "name": "Chemistry",
+        "registry_id": "CHEM-01",
         "directory_url": "https://chemistry.emory.edu/people/index.html",
         "parser": parse_chemistry_directory,
     },
@@ -352,6 +357,8 @@ def build_person(dept: dict, directory: dict, curation: dict, entry: dict, error
         "office": directory["office"],
         "email": directory["email"],
         "directory_url": dept["directory_url"],
+        # SOURCE_REGISTRY.csv row for the entry page this person was found from.
+        "entry_source_id": dept["registry_id"],
         "profile_url": directory["profile_url"],
         "lab_name": entry.get("lab_name"),
         "lab_url": entry.get("lab_url"),
@@ -366,6 +373,8 @@ def build_person(dept: dict, directory: dict, curation: dict, entry: dict, error
         "student_notes": [resolve(t, k, f"{name} student note") for t, k in entry.get("student_notes", [])],
         "status_notes": [resolve(t, k, f"{name} status note") for t, k in entry.get("status_notes", [])],
         "courses": directory["courses"],
+        # Links checked and rejected (dead, private, moved), so re-checks need not search again.
+        "dead_links": entry.get("dead_links", []),
         "directory_passages": directory["directory_passages"],
         "last_verified_at": curation["verified_on"],
     }
