@@ -1,0 +1,36 @@
+name: Source link checks
+
+on:
+  schedule:
+    - cron: '23 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-link-checks
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install database client
+        run: pip install 'psycopg[binary]==3.2.3' 'python-dotenv==1.0.1'
+      - name: Check due sources and save results to Supabase
+        env:
+          COMPASS_LINK_CHECK_DB_URL: ${{ secrets.COMPASS_LINK_CHECK_DB_URL }}
+        run: python scripts/check_links.py --output "${{ runner.temp }}/source-link-report.json"
+      - name: Save backup review report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-link-report
+          path: ${{ runner.temp }}/source-link-report.json
+          retention-days: 30
