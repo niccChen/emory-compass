@@ -4,18 +4,14 @@ import Link from "next/link";
 import type { Session } from "@supabase/supabase-js";
 import { supabase } from "@/lib/supabase";
 
-/** Account status on My Plan: a link to /login when signed out, the Emory email and sign-out when signed in. */
+/** Account note on My Plan: a link to /login when signed out, a short confirmation when signed in. */
 export function AccountPanel({ session }: { session: Session | null }) {
   if (!supabase) {
     return <div className="plan-note">Demo mode stores items in this browser. Configure Supabase to sign in and sync across devices.</div>;
   }
   if (session) {
-    return (
-      <div className="plan-note">
-        Signed in as <strong>{session.user.email}</strong>. Your plan is saved to your account.{" "}
-        <button className="link-button" onClick={() => void supabase!.auth.signOut()}>Sign out</button>
-      </div>
-    );
+    // The top bar already shows the email and Sign out.
+    return <div className="plan-note">Your plan is saved to your account.</div>;
   }
   return (
     <div className="plan-note">

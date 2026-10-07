@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BookOpenText, Compass, MessageCircle, Route } from "lucide-react";
 import type { ReactNode } from "react";
+import { AuthButton } from "@/components/AuthButton";
 
 const nav = [
   { href: "/explore", label: "Explore", icon: BookOpenText },
@@ -21,7 +22,10 @@ export function AppShell({ children }: { children: ReactNode }) {
             <Link href={href} key={href}><Icon size={16} />{label}</Link>
           ))}
         </nav>
-        <span className="demo-pill">Source-grounded beta</span>
+        <div className="topbar-actions">
+          <span className="demo-pill">Source-grounded beta</span>
+          <AuthButton />
+        </div>
       </header>
       <main>{children}</main>
     </div>
