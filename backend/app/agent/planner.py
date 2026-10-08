@@ -12,15 +12,39 @@ ASPECT_MARKERS = ("also includes", "also include", "also has", "mentions", "hand
 SIMILAR_MARKERS = ("similar opportunities", "similar to this", "similar to that", "related to this",
                    "similar professor", "similar faculty", "类似")
 COMBINATION_MARKERS = ("combine", "combination", "plus", "together with", "if i add", "结合")
-DEPARTMENTS = {"computer science": ("computer science", "cs", "计算机"),
-               "biology": ("biology", "bio", "生物"), "psychology": ("psychology", "psych", "心理")}
+DEPARTMENTS = {
+    "computer science": ("computer science", "cs", "计算机科学", "计算机"),
+    "data and decision sciences": ("data and decision sciences", "data & decision sciences", "dds", "数据与决策科学"),
+    "neuroscience and behavioral biology": ("neuroscience and behavioral biology", "neuroscience & behavioral biology", "nbb", "神经科学与行为生物学"),
+    "biology": ("biology", "bio", "生物学", "生物"),
+    "chemistry": ("chemistry", "chem", "化学"),
+    "psychology": ("psychology", "psych", "心理学", "心理"),
+}
+
+
+def canonical_department(value: str) -> str:
+    value = " ".join(value.casefold().split())
+    return next((name for name, aliases in DEPARTMENTS.items() if value in aliases), value)
+
+
+def department_mentions(query: str) -> list[str]:
+    text = " ".join(query.casefold().split())
+    matches = []
+    for name, aliases in DEPARTMENTS.items():
+        for alias in aliases:
+            pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+            matches.extend((m.start(), m.end(), name) for m in re.finditer(pattern, text))
+    # The Biology inside the full NBB name is not a second department.
+    accepted = []
+    for start, end, name in sorted(matches, key=lambda m: -(m[1] - m[0])):
+        if not any(start < other_end and end > other_start for other_start, other_end, _ in accepted):
+            accepted.append((start, end, name))
+    return list(dict.fromkeys(name for _, _, name in sorted(accepted)))
 
 
 def extract_filters(query: str) -> SearchFilters:
     text = query.lower()
-    departments = [name for name, aliases in DEPARTMENTS.items() if any(
-        bool(re.search(rf"\b{re.escape(alias)}\b", text)) if alias.isascii() else alias in text
-        for alias in aliases)]
+    departments = department_mentions(query)
     types = []
     if any(m in text for m in ("career event", "career fair", "networking", "info session", "职业活动")):
         types = ["career_event"]
