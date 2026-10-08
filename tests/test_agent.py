@@ -180,3 +180,36 @@ def test_api_missing_assets_gives_actionable_503(tmp_path, config):
             assert "prepare_assets" in response.json()["detail"]
     finally:
         app.dependency_overrides.clear()
+
+
+@pytest.mark.parametrize("query,department", [
+    ("Find DDS professors working on machine learning", "Data and Decision Sciences"),
+    ("Find Data & Decision Sciences professors", "Data and Decision Sciences"),
+    ("Find NBB professors studying neuroscience", "Neuroscience and Behavioral Biology"),
+    ("Find Neuroscience and Behavioral Biology professors", "Neuroscience and Behavioral Biology"),
+    ("Find Biology professors", "Biology"),
+    ("Find Chem professors", "Chemistry"),
+    ("Find CS professors", "Computer Science"),
+])
+def test_department_queries_do_not_leak_to_other_departments(query, department, catalog, runtime, config):
+    response = run_search(SearchRequest(query=query, top_k=5), catalog, runtime, config)
+    assert response.results
+    assert response.plan.filters.departments == [department.lower()]
+    assert all(r.record.department == department for r in response.results)
+
+
+def test_department_names_do_not_overlap_or_match_word_fragments():
+    from app.agent.planner import extract_filters
+    assert extract_filters("NBB and Biology professors").departments == ["neuroscience and behavioral biology", "biology"]
+    assert extract_filters("Neuroscience and Behavioral Biology professors").departments == ["neuroscience and behavioral biology"]
+    assert extract_filters("Find biochemistry and robotics professors").departments == []
+    assert extract_filters("找化学系教授").departments == ["chemistry"]
+
+
+def test_department_aliases_in_structured_filters(catalog):
+    from app.agent.retrieval import filter_records
+    from app.models import SearchFilters
+    for alias, expected in [("DDS", "Data and Decision Sciences"), ("NBB", "Neuroscience and Behavioral Biology"), ("Biology", "Biology")]:
+        results = filter_records(catalog.list_all(), SearchFilters(departments=[alias]))
+        assert results
+        assert all(record.department == expected for record in results)

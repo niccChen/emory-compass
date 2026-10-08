@@ -2,6 +2,7 @@ import re
 from datetime import datetime, timezone
 
 from app.models import OpportunityRecord, SearchFilters
+from app.agent.planner import canonical_department
 from app.services.lifecycle import get_current_time, get_lifecycle_status
 
 
@@ -27,7 +28,7 @@ def filter_records(records: list[OpportunityRecord], filters: SearchFilters,
         if filters.record_types and record.record_type not in filters.record_types:
             continue
         if filters.departments and not any(
-            value.lower() in (record.department or "").lower() for value in filters.departments
+            canonical_department(value) == canonical_department(record.department or "") for value in filters.departments
         ):
             continue
         if filters.upcoming_only and record.record_type in {"academic_event", "career_event"}:
