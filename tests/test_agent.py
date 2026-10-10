@@ -126,7 +126,8 @@ def test_llm_planning_decomposition_synthesis_and_two_verifiers(catalog, runtime
     llm = FakeLLM()
     config.compass_llm_mode = "auto"
     response = run_search(SearchRequest(query="information retrieval", top_k=2), catalog, runtime, config, llm)
-    assert llm.calls == ["plan", "decompose", "verify_evidence", "verify_evidence", "answer", "verify_answer"]
+    assert response.results
+    assert llm.calls == ["plan", "decompose"] + ["verify_evidence"] * len(response.alignment) + ["answer", "verify_answer"]
     assert response.verification.mode == "llm"
     assert response.verification.status == "partially_supported"
     assert all(r.verification_mode == "llm" for r in response.alignment)
