@@ -10,6 +10,7 @@ from app.agent.evidence import answer_evidence, build_requirement_chart, decompo
 from app.agent.llm_tools import LLMTools
 from app.agent.planner import classify_turn, enrich_query_with_context
 from app.agent.retrieval import filter_records
+from app.agent.relevance import relevant_records
 from app.agent.runtime import AgentRuntime, AssetError, load_runtime
 from app.agent.verification import enforce_source_checks, verify_answer_heuristic, verify_evidence_heuristic
 from app.models import SearchRequest, SearchResponse, StageTrace
@@ -87,6 +88,14 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         candidates = filter_records([r.record for r in previous], plan.filters, now)
         trace.append(StageTrace(stage="recall", mode="working_set", detail=f"Reused {len(candidates)} previous records; no fresh corpus retrieval."))
 
+    # Gate the user's topic, not profile interests or appended previous titles.
+    # Similarity-only requests intentionally use the referenced profile as topic.
+    relevance_query = request.query
+    if plan.intent == "similar_opportunity_search" and previous:
+        relevance_query = previous[0].record.summary
+    before_gate = len(candidates)
+    candidates = relevant_records(relevance_query, candidates, plan.filters, runtime.reranker.encoder)
+
     if plan.action == "reuse_context":
         ids = {r.id for r in candidates}
         results = [r for r in previous if r.record.id in ids][:top_k]
@@ -94,7 +103,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     else:
         results = runtime.reranker.rank(effective_query, candidates, top_k)
         rank_mode = "learned_linear"
-    trace.append(StageTrace(stage="rerank", mode=rank_mode, detail=f"dense_score + bm25_score + field_lexical_score; results={len(results)}"))
+    trace.append(StageTrace(stage="rerank", mode=rank_mode, detail=f"dense_score + bm25_score + field_lexical_score; relevant={len(candidates)}/{before_gate}; results={len(results)}"))
     chart = build_requirement_chart(requirements, results)
     alignment_modes = set()
     verified_chart = []
