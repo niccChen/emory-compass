@@ -23,6 +23,19 @@ ALIASES = {"nlp": "natural language processing", "ml": "machine learning",
            "ai": "artificial intelligence", "cv": "computer vision"}
 
 
+def lexical_text(text):
+    """Normalize optimization terminology without treating bare 'optimal' as evidence.
+
+    Keep the object in optimal-allocation/control phrases so a specific request
+    still needs its other terms. This normalization affects lexical coverage only.
+    """
+    text = text.casefold()
+    text = re.sub(r"\boptim(?:iz|is)(?:ation|ations|e|es|ed|ing)\b", "optimization", text)
+    text = re.sub(r"\boptimal(?=\s+(?:allocation|control|transport|scheduling)\b)",
+                  "optimization", text)
+    return text
+
+
 def topic_query(query, filters):
     text = " ".join(query.casefold().split())
     # Remove only departments that were actually interpreted as hard filters.
@@ -49,16 +62,18 @@ def relevant_records(query, records, filters, encoder):
                        " ".join(r.source_passages)]) for r in records]
     vectors = normalized_matrix(encoder, [topic, *texts])
     similarities = vectors[1:] @ vectors[0]
-    terms = set(topic.split())
+    lexical_topic = lexical_text(topic)
+    terms = set(lexical_topic.split())
     kept = []
     for record, text, similarity in zip(records, texts, similarities, strict=True):
         for alias, expansion in ALIASES.items():
             text = re.sub(r"\b" + alias + r"\b", expansion, text, flags=re.I)
-        content = set(re.findall(r"[^\W_]+", text.casefold()))
+        text = lexical_text(text)
+        content = set(re.findall(r"[^\W_]+", text))
         coverage = len(terms & content) / len(terms)
         # A multi-topic request can have useful partial matches, but one shared
         # word in a two-word topic (e.g. quantum archaeology) is insufficient.
-        tokens = topic.split()
+        tokens = lexical_topic.split()
         normalized_text = " ".join(re.findall(r"[^\W_]+", text.casefold()))
         phrase_match = any(" ".join(tokens[i:i + 2]) in normalized_text
                            for i in range(len(tokens) - 1))
