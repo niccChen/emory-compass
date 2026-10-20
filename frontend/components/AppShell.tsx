@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { BookOpenText, Compass, MessageCircle, Route } from "lucide-react";
+import { ArrowUpRight, Compass, MessageCircle, Route, Search } from "lucide-react";
 import type { ReactNode } from "react";
 import { AuthButton } from "@/components/AuthButton";
 
 const nav = [
-  { href: "/explore", label: "Explore", icon: BookOpenText },
+  { href: "/explore", label: "Explore", icon: Search },
   { href: "/ask", label: "Ask Compass", icon: MessageCircle },
   { href: "/plan", label: "My Plan", icon: Route },
 ];
@@ -12,23 +12,15 @@ const nav = [
 export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div className="site-shell">
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <div className="university-bar"><span>A STUDENT-BUILT GUIDE TO EMORY</span><a href="https://www.emory.edu/" target="_blank" rel="noreferrer">Visit Emory.edu <ArrowUpRight size={12} /></a></div>
       <header className="topbar">
-        <Link className="brand" href="/">
-          <span className="brand-mark"><Compass size={22} /></span>
-          <span>Emory Compass</span>
-        </Link>
-        <nav aria-label="Primary navigation">
-          {nav.map(({ href, label, icon: Icon }) => (
-            <Link href={href} key={href}><Icon size={16} />{label}</Link>
-          ))}
-        </nav>
-        <div className="topbar-actions">
-          <span className="demo-pill">Source-grounded beta</span>
-          <AuthButton />
-        </div>
+        <Link className="brand" href="/" aria-label="Emory Compass home"><span className="brand-mark"><Compass size={32} strokeWidth={1.3} /></span><span className="brand-wordmark">Emory <strong>Compass</strong><small>ACADEMIC &amp; CAREER EXPLORATION</small></span></Link>
+        <nav aria-label="Primary navigation">{nav.map(({ href, label, icon: Icon }) => <Link href={href} key={href}><Icon size={16} />{label}</Link>)}</nav>
+        <div className="topbar-actions"><AuthButton /></div>
       </header>
-      <main>{children}</main>
+      <main id="main-content">{children}</main>
+      <footer className="compass-footer"><Link href="/" className="footer-brand"><Compass size={22} />Emory Compass</Link><p>An independent student project, not an official Emory University service.<br />Always confirm details on the original source.</p><span>STAY CURIOUS. GO FURTHER.</span></footer>
     </div>
   );
 }
-
