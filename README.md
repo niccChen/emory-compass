@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/emory-compass-banner.svg" alt="Emory Compass — explore academic and career resources, ask a source-grounded chatbot, and plan your next step." width="100%">
+  <img src="docs/assets/emory-compass-homepage.png" alt="Emory Compass homepage with resource navigation and the Compass chatbot." width="100%">
 </p>
 
 <div align="center">
@@ -26,15 +26,11 @@ Emory resources live across department sites, faculty pages, event calendars, an
 
 ## Navigate the opportunities
 
-<img src="docs/assets/explore.png" alt="Actual Explore interface showing category filters, research profiles, verification dates, source evidence, and links." width="100%">
-
 **Start with an interest—not a list of tabs.** Explore gives students a searchable catalog with categories for research, academic events, career events, and internship resources. Faculty cards connect research interests with department information and original profile or lab links.
 
 Every record carries its source and verification date. Past events are hidden; resources that need another review remain visible with a freshness notice. The catalog is curated and partial, not a complete inventory of everything available at Emory.
 
 ## Ask Compass: a chatbot for finding your next step
-
-<img src="docs/assets/ask-compass.png" alt="Actual Ask Compass chatbot interface with example questions, a natural-language question box, and a search action." width="100%">
 
 **Ask in your own words, then keep the conversation going.** The chatbot retrieves from the same catalog that powers Explore, relates your requirements to supporting passages, and builds an answer with source links.
 
