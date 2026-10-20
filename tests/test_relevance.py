@@ -73,3 +73,27 @@ def test_resume_request_preserves_resource(catalog):
     query = "Help me write a resume"
     results = relevant_records(query, catalog.list_all(), extract_filters(query), UnrelatedEncoder())
     assert any("resume" in r.title.lower() for r in results)
+
+
+@pytest.mark.parametrize("evidence", ["optimal allocation of vaccines", "optimal control of systems",
+                                        "optimisation algorithms", "optimizing resource use"])
+def test_optimization_terms_preserve_applied_matches(catalog, evidence):
+    r = catalog.list_all()[0].model_copy(update=dict(title='Research profile', summary='', tags=[],
+        source_excerpt=evidence, source_passages=[]))
+    assert relevant_records('optimization', [r], SearchFilters(), UnrelatedEncoder()) == [r]
+
+
+@pytest.mark.parametrize("evidence", ["optimal student experience", "operations management",
+                                        "machine learning", "suboptimal allocation"])
+def test_optimization_does_not_match_generic_nearby_topics(catalog, evidence):
+    r = catalog.list_all()[0].model_copy(update=dict(title='Research profile', summary='', tags=[],
+        source_excerpt=evidence, source_passages=[]))
+    assert not relevant_records('optimization', [r], SearchFilters(), UnrelatedEncoder())
+
+
+def test_optimization_keeps_specific_topic_and_department_constraints(catalog):
+    from app.agent.retrieval import filter_records
+    r = catalog.list_all()[0].model_copy(update=dict(title='Research profile', summary='', tags=[],
+        department='Computer Science', source_excerpt='optimal allocation of vaccines', source_passages=[]))
+    assert not relevant_records('quantum optimization', [r], SearchFilters(), UnrelatedEncoder())
+    assert not filter_records([r], extract_filters('Find DDS professors working on optimization'))
