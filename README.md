@@ -44,11 +44,13 @@ Every record carries its source and verification date. Past events are hidden; r
 
 A follow-up can refine or compare the current working set instead of starting again. Similar-search and combination requests can use prior results to shape a new search. Responses expose supporting passages, evidence-check status, and a stage trace so the retrieval and answer can be inspected.
 
+The Ask workspace keeps the conversation visible and offers **Compare selected**, **Find similar**, and **Refine results** actions. Select 2–4 result cards for a source-linked comparison, or select one to find related professors. See [workspace and OpenAI setup](docs/SEARCH_WORKSPACE.md).
+
 The chatbot searches the **stored catalog**, not the live web. With `OPENAI_API_KEY` configured, LLM stages handle planning, synthesis, and semantic evidence review. Without a key, the default auto mode visibly falls back to heuristic stages. Both paths retain the shared FAISS index and learned reranker.
 
 ## Turn discovery into a plan
 
-A useful result should not disappear when the conversation ends. **My Plan** keeps saved results alongside personal notes, deadlines, external internship links, and progress states such as *interested*, *preparing*, *contacted*, and *applied*.
+A useful result should not disappear when the conversation ends. **My Plan** keeps saved results alongside personal notes, deadlines, and progress states such as *interested*, *preparing*, *contacted*, and *applied*. Database tables for external internship links and tasks are prepared; their user interfaces remain planned work.
 
 With Supabase configured, signed-in students can keep their plans across sessions. Without Supabase configuration, the application offers a browser-local demo fallback.
 

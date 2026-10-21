@@ -151,6 +151,49 @@ class SearchRequest(BaseModel):
     session_id: str = ""
     top_k: int = Field(default=5, ge=1, le=20)
     profile_interests: list[str] = Field(default_factory=list)
+    action: Literal["auto", "new_search", "compare", "similar", "refine"] = "auto"
+    selected_record_ids: list[str] = Field(default_factory=list, max_length=4)
+    name_choices: dict[str, str] = Field(default_factory=dict, max_length=8)
+
+
+class NameCandidate(BaseModel):
+    record_id: str
+    title: str
+    department: str | None = None
+    source_url: HttpUrl
+
+
+class NameResolution(BaseModel):
+    mention_id: str
+    input_text: str
+    status: Literal["exact", "corrected", "confirmed", "ambiguous", "not_found"]
+    matched_record_id: str | None = None
+    matched_name: str | None = None
+    candidates: list[NameCandidate] = Field(default_factory=list)
+
+
+class ComparisonValue(BaseModel):
+    record_id: str
+    text: str
+    source_url: HttpUrl | None = None
+
+
+class ComparisonRow(BaseModel):
+    label: str
+    values: list[ComparisonValue]
+
+
+class RecordComparison(BaseModel):
+    record_ids: list[str]
+    rows: list[ComparisonRow]
+    shared_topics: list[str] = Field(default_factory=list)
+    differences: list[str] = Field(default_factory=list)
+
+
+class SuggestedSearch(BaseModel):
+    label: str
+    query: str
+    explanation: str
 
 
 class SearchResponse(BaseModel):
@@ -165,6 +208,11 @@ class SearchResponse(BaseModel):
     alignment: list[EvidenceMatch] = Field(default_factory=list)
     trace: list[StageTrace] = Field(default_factory=list)
     effective_query: str = ""
+    comparison: RecordComparison | None = None
+    name_resolutions: list[NameResolution] = Field(default_factory=list)
+    needs_clarification: bool = False
+    name_resolution_query: str = ""
+    suggested_searches: list[SuggestedSearch] = Field(default_factory=list)
 
 
 class RankedRecordResponse(RankedRecord):

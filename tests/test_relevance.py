@@ -53,7 +53,8 @@ def test_no_match_stops_generation_and_does_not_pollute_session(catalog, runtime
                           catalog, runtime, config)
     assert not response.results and not response.evidence and not response.alignment
     assert response.verification.status == "unsupported"
-    assert "No matching catalog records" in response.answer
+    assert "direct match in the current catalog" in response.answer
+    assert "doesn’t mean" in response.answer
     next_response = run_search(SearchRequest(query="Compare the top two", session_id=response.session_id),
                                catalog, runtime, config)
     assert next_response.plan.action == "retrieve_new"

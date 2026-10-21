@@ -3,10 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, useRef, useState, type FormEvent } from "react";
-import { ArrowUp, ArrowUpRight, CheckCheck, LoaderCircle, RotateCcw } from "lucide-react";
+import { ArrowUp, ArrowUpRight, CheckCheck, GitCompareArrows, LoaderCircle, RotateCcw } from "lucide-react";
 import { searchCompass } from "@/lib/api";
 import type { SearchResponse } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
+import { getWorkingResults, saveConversation } from "@/lib/compass-conversation";
+import { NameResolutionPanel } from "@/components/NameResolutionPanel";
+import { SearchDetails, SearchNotes, SearchRecovery } from "@/components/SearchGuidance";
+import type { SearchAction } from "@/lib/types";
 
 const prompts = [
   { label: "Find a research mentor", query: "Find Emory faculty working on artificial intelligence and natural language processing." },
@@ -32,22 +36,32 @@ export function HomeChat() {
   const [error, setError] = useState("");
   const input = useRef<HTMLTextAreaElement>(null);
 
-  async function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const question = query.trim();
+  function handoff(compare = false) {
+    if (!turns.length && !query) return;
+    const results = getWorkingResults(turns);
+    saveConversation({ sessionId, turns, draft: query, results, selectedIds: compare ? results.slice(0, 2).map(({ record }) => record.id) : [] });
+  }
+
+  async function send(question: string, nameChoices?: Record<string, string>, displayQuestion?: string, action: SearchAction = "auto") {
+    question = question.trim();
     if (!question || loading) return;
     setLoading(true);
     setError("");
     try {
-      const response = await searchCompass(question, sessionId);
+      const response = await searchCompass(question, sessionId, { name_choices: nameChoices, action });
       setSessionId(response.session_id);
-      setTurns((previous) => [...previous, { query: question, response }]);
-      setQuery("");
+      setTurns((previous) => [...previous, { query: displayQuestion || question, response }]);
+      if (!nameChoices) setQuery((draft) => draft.trim() === question ? "" : draft);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Unable to reach Compass. Please try again.");
     } finally {
       setLoading(false);
     }
+  }
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    void send(query);
   }
 
   return (
@@ -64,13 +78,17 @@ export function HomeChat() {
           {turns.map(({ query: question, response }, index) => <article className="home-chat-turn" key={index}>
             <p className="user-bubble">{question}</p>
             <span className="chat-label">COMPASS</span>
+            <NameResolutionPanel response={response} disabled={loading || index !== turns.length - 1} onChoose={(mentionId, recordId, name, original) => void send(response.name_resolution_query || question, { [mentionId]: recordId }, `Use ${name} for “${original}”`)} />
             <CitedAnswer response={response} />
-            <div className={`verification-row verification-${response.verification.status}`}><CheckCheck size={16} /><strong>{response.verification.status.replaceAll("_", " ")}</strong><span>{response.verification.mode} check</span></div>
-            <p className="chat-verification-reason">{response.verification.reason}</p>
-            {response.warnings.length > 0 && <div className="agent-notices">{response.warnings.map((warning) => <p key={warning}>{warning}</p>)}</div>}
+            {!response.needs_clarification && response.evidence.length > 0 && <><div className={`verification-row verification-${response.verification.status}`}><CheckCheck size={16} /><strong>{response.verification.status.replaceAll("_", " ")}</strong><span>{response.verification.mode} check</span></div>
+            <p className="chat-verification-reason">{response.verification.reason}</p></>}
+            <SearchNotes response={response} />
+            <SearchRecovery response={response} disabled={loading || index !== turns.length - 1} onSearch={(question) => void send(question, undefined, undefined, "new_search")} />
             <div className="chat-source-list">{response.evidence.filter((evidence, number, all) => all.findIndex((item) => item.source_url === evidence.source_url) === number).map((evidence) => <a key={evidence.source_url} href={evidence.source_url} target="_blank" rel="noreferrer">{evidence.source_name}<ArrowUpRight size={12} /></a>)}</div>
             {response.results.length > 0 && <details className="chat-result-details"><summary>Explore and save {response.results.length} results</summary>{response.results.map((result) => <OpportunityCard key={result.record.id} record={result.record} />)}</details>}
-            <details className="chat-result-details"><summary>Evidence alignment &amp; agent process</summary>{response.alignment.map((item, number) => <div key={number}><strong>{item.requirement_text}</strong><blockquote>{item.evidence}</blockquote><a href={item.source_url} target="_blank" rel="noreferrer">Original source</a></div>)}<ol>{response.trace.map((stage) => <li key={stage.stage}><strong>{stage.stage}</strong>: {stage.detail}</li>)}</ol></details>
+            {index === turns.length - 1 && response.results.length >= 2 && <Link className="home-compare-link" href="/ask" onClick={() => handoff(true)}><GitCompareArrows size={16} />Compare these results<ArrowUpRight size={14} /></Link>}
+            {response.alignment.length > 0 && <details className="chat-result-details"><summary>Supporting evidence</summary>{response.alignment.map((item, number) => <div key={number}><strong>{item.requirement_text}</strong><blockquote>{item.evidence}</blockquote><a href={item.source_url} target="_blank" rel="noreferrer">Original source</a></div>)}</details>}
+            {!response.needs_clarification && <SearchDetails response={response} />}
           </article>)}
           {loading && <p className="chat-loading" role="status"><LoaderCircle size={16} /> Searching sources and checking the evidence...</p>}
           {error && <div className="error-box" role="alert">{error}<br />Check that the Compass backend is running, then try again.</div>}
@@ -79,7 +97,7 @@ export function HomeChat() {
       <form onSubmit={submit} className="home-chat-form">
         <label className="sr-only" htmlFor="home-question">Your question for Compass</label>
         <div className="home-chat-input"><textarea id="home-question" ref={input} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={turns.length ? "Ask a follow-up question..." : "I'm interested in research on..."} rows={2} maxLength={4000} /><button type="submit" disabled={loading || !query.trim()} aria-label="Send question">{loading ? <LoaderCircle size={19} className="spin" /> : <ArrowUp size={21} />}</button></div>
-        <div className="chat-input-note"><span><CheckCheck size={13} /> Answers with source evidence</span><Link href="/ask">Full workspace <ArrowUpRight size={12} /></Link></div>
+        <div className="chat-input-note"><span><CheckCheck size={13} /> Answers with source evidence</span><Link href="/ask" onClick={() => handoff()}>Full workspace <ArrowUpRight size={12} /></Link></div>
       </form>
     </section>
   );

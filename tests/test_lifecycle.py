@@ -155,7 +155,7 @@ def test_search_api_returns_lifecycle_and_followup_rechecks_expiration(lifecycle
 
     monkeypatch.setattr(runtime.index, "search", unexpected)
     app.dependency_overrides[get_current_time] = lambda: NOW + timedelta(hours=1)
-    followup = lifecycle_client.post("/api/search", json={"query": "Compare the top two", "session_id": result["session_id"]})
+    followup = lifecycle_client.post("/api/search", json={"query": "Show those results", "session_id": result["session_id"]})
     assert followup.status_code == 200
     assert followup.json()["results"] == []
     assert followup.json()["evidence"] == []

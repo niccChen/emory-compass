@@ -33,6 +33,38 @@ export type RankedRecord = {
   features: Record<string, number>;
 };
 
+export type SearchAction = "auto" | "new_search" | "compare" | "similar" | "refine";
+
+export type SearchOptions = {
+  action?: SearchAction;
+  selected_record_ids?: string[];
+  name_choices?: Record<string, string>;
+};
+
+export type NameResolution = {
+  mention_id: string;
+  input_text: string;
+  status: "exact" | "corrected" | "confirmed" | "ambiguous" | "not_found";
+  matched_record_id: string | null;
+  matched_name: string | null;
+  candidates: Array<{ record_id: string; title: string; department: string | null; source_url: string }>;
+};
+
+export type Comparison = {
+  record_ids: string[];
+  rows: Array<{ label: string; values: Array<{ record_id: string; text: string; source_url: string | null }> }>;
+  shared_topics: string[];
+  differences: string[];
+};
+
+export type AiStatus = {
+  provider: "openai";
+  model: string;
+  mode: string;
+  key_configured: boolean;
+  status: "disabled" | "not_configured" | "configured";
+};
+
 export type SearchResponse = {
   session_id: string;
   plan: { intent: string; action: string; reason: string };
@@ -64,6 +96,11 @@ export type SearchResponse = {
   }>;
   trace: Array<{ stage: string; mode: string; detail: string }>;
   effective_query: string;
+  comparison?: Comparison | null;
+  name_resolutions?: NameResolution[];
+  needs_clarification?: boolean;
+  name_resolution_query?: string;
+  suggested_searches?: Array<{ label: string; query: string; explanation: string }>;
 };
 
 export type SavedItem = {
