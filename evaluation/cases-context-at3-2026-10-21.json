@@ -1,0 +1,160 @@
+{
+  "version": 2,
+  "name": "Context regression: 6 unchanged + 6 supplementary scenarios",
+  "gold_status": "draft_requires_independent_review",
+  "as_of": "2026-10-20T12:00:00-04:00",
+  "top_k": 3,
+  "notes": "Separate context evaluation, not retrieval metrics. Supplementary cases specified before execution. Semantic answer review is separate from routing checks.",
+  "cases": [
+    {
+      "id": "S09",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Compare the first two results and give their official source links.",
+      "expected_intent": "compare_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Does the answer actually compare the first two prior results with faithful evidence, rather than merely listing them?"
+    },
+    {
+      "id": "S10",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Only show those focused on accessibility.",
+      "expected_intent": "aspect_filter",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Check both working-set reuse and whether every retained result supports the requested accessibility filter."
+    },
+    {
+      "id": "S11",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty studying human digitization and telepresence."
+      ],
+      "query": "Which of those has a lab website? Give me the source link.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Do not confuse a faculty profile URL with a laboratory website or fabricate a URL."
+    },
+    {
+      "id": "S12",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty studying human digitization and telepresence."
+      ],
+      "query": "Find Biology professors researching monarch butterflies and host-parasite evolution.",
+      "expected_intent": "new_search",
+      "expected_action": "retrieve_new",
+      "expected_nonempty": true,
+      "gold_ids": [
+        "faculty-jaap-de-roode"
+      ],
+      "review_focus": "A topic switch must trigger fresh retrieval, not restrict results to the previous CS working set."
+    },
+    {
+      "id": "S19",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty working on accessibility and Internet of Things customization."
+      ],
+      "query": "Which of those studies medieval Icelandic poetry?",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": false,
+      "expected_empty": true,
+      "review_focus": "Unsupported new topics must still return no matches rather than bypassing relevance filtering."
+    },
+    {
+      "id": "S20",
+      "category": "context",
+      "setup_queries": [
+        "Find Biology faculty studying C. elegans microbial communities and phage."
+      ],
+      "query": "Which of those has a lab website? Give me the source link.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Distinguish actual lab website from a biography URL; do not infer a useful answer from successful routing alone."
+    },
+    {
+      "id": "C01",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Compare the first and third results and give their official source links.",
+      "expected_intent": "compare_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Compare exactly positions 1 and 3 in prior displayed order, not positions 1 and 2."
+    },
+    {
+      "id": "C02",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Which of those is the fifth result? Give me its lab website.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": false,
+      "review_focus": "No fifth result exists at top_k=3: return no substitute or invented link.",
+      "expected_empty": true
+    },
+    {
+      "id": "C03",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty studying human digitization and telepresence."
+      ],
+      "query": "Find upcoming career events.",
+      "expected_intent": "new_search",
+      "expected_action": "retrieve_new",
+      "expected_nonempty": false,
+      "review_focus": "Use a fresh career-event search, not the faculty working set; return only eligible future career events, or honestly report no catalog match."
+    },
+    {
+      "id": "C04",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility.",
+        "Only show those focused on accessibility."
+      ],
+      "query": "Which of those has a lab website? Give me the source link.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Use only the immediately preceding filtered set and return its lab links or explicitly disclose missing lab URLs."
+    },
+    {
+      "id": "C05",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty studying human digitization and telepresence."
+      ],
+      "query": "Give me their lab websites.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Resolve 'their' to the previous faculty, without starting an unrelated search."
+    },
+    {
+      "id": "C06",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Compare the second and third results and give their official source links.",
+      "expected_intent": "compare_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Compare exactly prior positions 2 and 3, preserving their order."
+    }
+  ]
+}

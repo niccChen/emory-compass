@@ -46,7 +46,12 @@ def extract_filters(query: str) -> SearchFilters:
     text = query.lower()
     departments = department_mentions(query)
     types = []
-    if any(m in text for m in ("career event", "career fair", "networking", "info session", "职业活动")):
+    registration_help = ("handshake" in text
+                         and any(m in text for m in ("how do", "how can", "how to", "where do", "where can"))
+                         and any(m in text for m in ("register", "rsvp", "sign up")))
+    if registration_help:
+        types = ["career_resource"]
+    elif any(m in text for m in ("career event", "career fair", "networking", "info session", "职业活动")):
         types = ["career_event"]
     elif any(m in text for m in ("seminar", "colloquium", "academic event", "讲座")):
         types = ["academic_event"]
@@ -85,3 +90,47 @@ def enrich_query_with_context(query: str, plan: TurnPlan, ranked: list[RankedRec
         lead = ranked[0].record
         return f"{query}\n\nReference: {lead.id} {lead.title}. {lead.summary}"
     return query
+
+
+def resolve_references(query: str, ranked: list[RankedRecord]) -> list[RankedRecord]:
+    """Resolve explicit positions in the displayed prior order, never by relevance."""
+    text = query.casefold()
+    counts = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
+    match = re.search(r"\b(?:first|top)\s+(\d+|one|two|three|four|five)\b", text)
+    if match:
+        value = match.group(1)
+        count = int(value) if value.isdigit() else counts[value]
+        return ranked[:count]
+    ordinals = {"first": 0, "second": 1, "third": 2, "fourth": 3, "fifth": 4}
+    positions = [ordinals[word] for word in re.findall(r"\b(first|second|third|fourth|fifth)\b", text)]
+    if positions:
+        return [ranked[i] for i in sorted(set(positions)) if i < len(ranked)]
+    return ranked
+
+
+def search_query_for_plan(query: str, plan: TurnPlan) -> str:
+    """Separate faculty-search instructions from the topic used for ranking.
+
+    This rewrites the query only; it never scores or removes candidates.
+    Keep the original request when it is pure browsing with no remaining topic.
+    """
+    faculty_query = plan.filters.record_types == ["faculty"] or (
+        not plan.filters.record_types and bool(plan.filters.departments))
+    if not faculty_query and plan.intent != "aspect_filter":
+        return query
+    text = query
+    for department in plan.filters.departments:
+        aliases = DEPARTMENTS.get(canonical_department(department), (department,))
+        for alias in sorted(aliases, key=len, reverse=True):
+            pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+            text = re.sub(pattern, " ", text, flags=re.IGNORECASE)
+    prefix = re.compile(r"^\s*(?:find|show|list|who|which|only|me|those|these|of|the|in|"
+                        r"faculty|professors?|researchers?|researching|studying|studies|study|"
+                        r"working|works|focused|focuses|focusing|on)\b\s*", re.IGNORECASE)
+    while True:
+        rewritten = prefix.sub("", text)
+        if rewritten == text:
+            break
+        text = rewritten
+    text = text.strip(" .?!")
+    return text or query

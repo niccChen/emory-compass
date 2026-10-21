@@ -89,6 +89,14 @@ class LLMTools:
         output = self._invoke(AnswerOutput,
             "Answer from the supplied evidence only. Use exact [record_id source](URL) citations from the "
             "evidence for factual assertions. For comparisons explain similarities and differences with citations. "
+            "The evidence is ordered by the resolved prior result order for comparisons and follow-ups. "
+            "Do not reinterpret 'first two' by sorting this evidence. Compare only the supplied subjects. "
+            "Catalog destination URLs are structured link metadata, not fetched page contents. For a lab "
+            "website request return the supplied lab_url destination as a plain URL and cite its source; "
+            "if absent say the catalog has no lab URL, not that no lab exists. Do not substitute a profile URL. "
+            "Catalog summaries are not verbatim quotations. Do not wrap derived summaries in quote marks. "
+            "Candidates are ranked suggestions, not guaranteed matches. State partial or missing support "
+            "rather than claiming every candidate satisfies the request. "
             "For each requested condition disclose missing support. Ranking scores do not prove qualification. "
             "Do not describe a heuristic alignment judgment as a verified fact.",
             {"query": query, "intent": plan.intent, "today": str(date.today()),

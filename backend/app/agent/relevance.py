@@ -9,7 +9,7 @@ from app.agent.retrieval import STOPWORDS
 # of the reranker's min/max-normalized features and illustrative training labels.
 MIN_SEMANTIC_SIMILARITY = 0.50
 MIN_TERM_COVERAGE = 0.60
-GENERIC = STOPWORDS | set("""who what any some all about interested interest interests
+GENERIC = STOPWORDS | set("""who what where how through any some all about interested interest interests
 professor professors faculty researcher researchers research researching researches
 study studying studies working works work focusing focuses focused focus on
 lab labs laboratory laboratories opportunity opportunities record records
@@ -21,9 +21,13 @@ one ones also includes include has have handles covers mentions
 help write us my their our your it they does do that its s""".split())
 ALIASES = {"nlp": "natural language processing", "ml": "machine learning",
            "ai": "artificial intelligence", "cv": "computer vision"}
+CONTEXT_GENERIC = set("""only just please first second third result results
+which those these them me more details information official source sources
+link links url urls website websites webpage webpages homepage homepages
+page pages contact email address addresses""".split())
 
 
-def topic_query(query, filters):
+def _topic_text(query, filters):
     text = " ".join(query.casefold().split())
     # Remove only departments that were actually interpreted as hard filters.
     aliases = [alias for name in filters.departments
@@ -32,17 +36,32 @@ def topic_query(query, filters):
         text = re.sub(r"\b" + re.escape(alias) + r"\b", " ", text)
     for alias, expansion in ALIASES.items():
         text = re.sub(r"\b" + alias + r"\b", expansion, text)
-    return " ".join(t for t in re.findall(r"[^\W_]+", text) if t not in GENERIC)
+    return text
 
 
-def relevant_records(query, records, filters, encoder):
+def topic_query(query, filters, *, contextual=False):
+    text = _topic_text(query, filters)
+    # Navigation and referential language is not a new research requirement.
+    # Keep it in fresh searches, where e.g. "website" may be the actual topic.
+    ignored = GENERIC | CONTEXT_GENERIC if contextual else GENERIC
+    return " ".join(t for t in re.findall(r"[^\W_]+", text) if t not in ignored)
+
+
+def topic_clauses(query, filters, *, contextual=False):
+    ignored = GENERIC | CONTEXT_GENERIC if contextual else GENERIC
+    # Remove department names before splitting (e.g. Data and Decision Sciences).
+    parts = re.split(r"\b(?:and|or)\b|[,;]", _topic_text(query, filters))
+    return [terms for part in parts if (terms := set(re.findall(r"[^\W_]+", part)) - ignored)]
+
+
+def relevant_records(query, records, filters, encoder, *, contextual=False):
     """Return eligible candidates before top-k, so rejected hits cannot fill slots.
 
     Pure department/type browsing has no residual topic and needs no extra gate.
     Semantic matching permits paraphrases; term coverage permits specific names
     and technical phrases without requiring a high whole-profile similarity.
     """
-    topic = topic_query(query, filters)
+    topic = topic_query(query, filters, contextual=contextual)
     if not topic or not records:
         return records
     texts = [" ".join([r.title, r.summary, " ".join(r.tags), r.source_excerpt,
@@ -50,6 +69,7 @@ def relevant_records(query, records, filters, encoder):
     vectors = normalized_matrix(encoder, [topic, *texts])
     similarities = vectors[1:] @ vectors[0]
     terms = set(topic.split())
+    clauses = topic_clauses(query, filters, contextual=contextual)
     kept = []
     for record, text, similarity in zip(records, texts, similarities, strict=True):
         for alias, expansion in ALIASES.items():
@@ -63,6 +83,9 @@ def relevant_records(query, records, filters, encoder):
         phrase_match = any(" ".join(tokens[i:i + 2]) in normalized_text
                            for i in range(len(tokens) - 1))
         partial_topic = len(terms) >= 3 and coverage >= 0.5 and phrase_match
-        if coverage >= MIN_TERM_COVERAGE or partial_topic or similarity >= MIN_SEMANTIC_SIMILARITY:
+        # Discovery may retain a match to one explicitly named topic, even if
+        # that topic has fewer words. It does not establish all requirements.
+        clause_match = len(clauses) > 1 and any(clause <= content for clause in clauses)
+        if coverage >= MIN_TERM_COVERAGE or partial_topic or clause_match or similarity >= MIN_SEMANTIC_SIMILARITY:
             kept.append(record)
     return kept

@@ -1,0 +1,146 @@
+WEBSITE-REVIEWED RETRIEVAL EVALUATION -- 2026-10-21
+
+Scope and preservation
+----------------------
+The original cases.json (12 cases), cases-expanded.json (24 cases), their labels,
+the legacy runner, and all pre-existing evaluation results remain unchanged.
+No backend agent implementation was edited for this evaluation. The new run uses
+the same 24 cases, 141-record catalog, existing embedding model, FAISS index,
+learned reranker and restored relevance filter. All setup/final ranked ID lists
+match the preceding restored-filter run. Gold expansion, not a model change,
+explains the different recall interpretation.
+
+New run: evaluation/runs/official-gold-retrieval-2026-10-21-01/
+Use retrieval/retrieval-report.md and retrieval/retrieval-results.json within it.
+The top-level report.md is the unchanged legacy runner's draft-reference report;
+do not use its reference_recall_at_k as the website-reviewed Recall@5.
+
+Gold and evidence
+-----------------
+Gold file: evaluation/gold-official-2026-10-21-v1.json
+Manual review notes: evaluation/reviewed-faculty-2026-10-21.txt
+Source archive: evaluation/runs/official-source-archive-2026-10-21/
+
+The audit screens every frozen record by type and primary department. It reviews
+all 31 CS, 38 Biology and 24 DDS faculty against the listed primary pages, plus
+the two career resources and five event records. Chemistry/NBB faculty are
+structurally excluded from these explicitly department-constrained questions;
+their research was not judged. There are 102 unique archived source URLs:
+101 returned HTTP 200 and one historical event URL returned 404. HTTP success
+is not itself evidence adequacy: the Ali Emami personal site had almost no
+extractable text, so the official directory biography and a lab project page
+were used instead. The CS directory supplement retains modal biographies that
+the first extraction omitted. Each text snapshot has a SHA-256 checksum.
+
+Labels were assigned by Codex after reading sources. This is AI-assisted review,
+not independent human annotation. The gold file was generated before the new
+run, but previous outputs were already known: this is not blinded evaluation.
+These are development cases previously used to debug the agent, not held-out
+queries. Some topics also overlap the illustrative reranker training data.
+
+Completeness means every in-scope frozen candidate has been assessed against
+this enumerated evidence pool. It does NOT mean every publication on the web
+has been inspected, every cross-appointed faculty member is included, or that
+absence of evidence proves a person has never worked on a topic. Additional
+primary evidence can justify a later gold version. Do not describe these scores
+as exhaustive open-web recall or independently validated benchmark results.
+
+Relevance decisions
+-------------------
+All named constraints must be supported. A biography, project, or an attributed
+research publication can establish relevance. Historical research counts unless
+the question explicitly asks about current availability. A conference venue name
+or a keyword appearing only in someone else's bibliography does not suffice.
+Generic HCI is not automatically accessibility; generic NLP or single-turn QA
+is not automatically conversational AI. Partial matches receive binary label 0.
+The gold JSON records a judgment for each question/catalog-record pair, with
+per-record source links and explanatory notes; it is not inferred from scores.
+
+Important expanded gold sets:
+S15 differential privacy/private ML: Li Xiong, Kai Shu, Carl Yang, Joyce Ho.
+S16 information retrieval/web search: Eugene Agichtein, Carl Yang, Li Xiong.
+S17 NLP/conversational AI: Jinho Choi, Eugene Agichtein, Eugenia Rho, Joyce Ho.
+S18 HCI/accessibility: Kristin Williams, Eugenia Rho, Dishita Turakhia.
+
+Examples of evidence behind additions:
+Carl Yang's faculty-hosted list includes DPAR, document retrieval and web-search
+activity modeling. Li Xiong's AIMS publication list includes personalized web
+search privacy. Joyce Ho coauthored DPFact and a conversational movie-preference
+paper; the primary abstracts establish differential privacy and dialogue-based
+sentiment analysis, respectively. Rho's site describes accessibility-related
+neurodivergent-user projects. Turakhia's HCI workshop explicitly includes design
+for accessibility. These judgments are recorded even when the agent misses them.
+
+Primary abstract links:
+https://arxiv.org/abs/1908.09888
+https://aclanthology.org/2021.naacl-main.246/
+Faculty/lab sources and hashes are in the gold JSON.
+
+Metric definitions
+------------------
+For question q, G(q) is its gold set and R5(q) its first five ranked records.
+Hit@1(q) = 1 if the first result belongs to G(q), otherwise 0.
+Hit@5(q) = 1 if R5(q) intersects G(q), otherwise 0.
+Recall@5(q) = |R5(q) intersect G(q)| / |G(q)|.
+Precision@5(q) = |R5(q) intersect G(q)| / 5.
+Average each metric across the 14 original independent retrieval questions.
+Duplicates consume slots but earn relevance credit only once. Missing slots
+count as nonrelevant. A failed search with known nonempty gold receives zeros.
+Do not pool all relevant records into a micro recall denominator.
+
+Cases with empty gold are separate; Recall@5 has no defined denominator there.
+S07/S22 are catalog-time negatives: the indexed events are expired as of the
+original 2026-10-20 12:00 America/New_York timestamp. The live seminar page does
+list newer events, including October 23, not represented in the snapshot. An
+empty indexed result is NOT evidence that Emory has no upcoming events.
+S08 remains unresolved because current recruiting plus no-experience eligibility
+is not established. It is not counted as a verified empty-gold success.
+
+Context retrieval is reported separately from the 14-question main table.
+S09 targets the first two actual setup results, irrespective of their topical
+quality. S10 intersects reviewed accessibility matches with the actual setup set.
+S11/S20 require a verified lab link for each setup candidate; unreviewed candidates
+make that context result unresolved rather than silently irrelevant. In this run
+the setup candidates are all covered. S12 is a fresh Biology search after a CS
+turn. S19 has empty gold within its prior working set. No answer-generation,
+hallucination, routing or semantic-verification metric is added to this report.
+
+Results and interpretation
+--------------------------
+Main retrieval (14 questions):
+Hit@1       11/14 = 78.57%
+Hit@5       14/14 = 100.00%
+Recall@5    macro = 89.88%
+Precision@5 19/70 = 27.14%
+
+There are 24 gold question-record pairs across these 14 questions. Because many
+questions only have one relevant catalog entry, even retrieving every gold item
+would yield only 24/70 = 34.29% under the fixed-five precision definition. This
+does not authorize changing the denominator. Precision@5 is not the proportion
+of correct items among only the items actually returned.
+
+Remaining errors:
+S03, S04 and S13 put a partial match before the fully relevant candidate.
+S15 misses Carl Yang and Joyce Ho.
+S16 misses Carl Yang and Li Xiong.
+S17 misses Joyce Ho.
+S10's accessibility follow-up drops Rho and Turakhia despite their presence in
+the setup working set. This is now visible as a retrieval recall failure.
+
+Four scoped empty-gold cases return empty correctly. S08 is unresolved.
+All 24 scenarios execute successfully. This is not a claim of zero hallucination.
+29 targeted evaluation tests passed. The full application test suite was not
+rerun during this metrics-only change.
+
+Reproduction (from repository root)
+----------------------------------
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 .venv/bin/python scripts/evaluate_agent.py run --suite evaluation/cases-expanded.json --catalog evaluation/runs/restored-filter-agent-fixes-2026-10-20-01/catalog.json --llm-mode off --output evaluation/runs/CHOOSE-A-NEW-RUN-NAME
+.venv/bin/python scripts/evaluate_retrieval.py evaluation/runs/CHOOSE-A-NEW-RUN-NAME evaluation/gold-official-2026-10-21-v1.json --output evaluation/runs/CHOOSE-A-NEW-RUN-NAME/retrieval
+PYTHONPATH=backend .venv/bin/python -m pytest -q tests/test_retrieval_metrics.py tests/test_evaluate_agent.py tests/test_source_audit.py
+
+Rebuilding gold from the archived review (choose a new output filename):
+.venv/bin/python scripts/build_reviewed_gold.py evaluation/runs/restored-filter-agent-fixes-2026-10-20-01/catalog.json evaluation/cases-expanded.json evaluation/reviewed-faculty-2026-10-21.txt evaluation/runs/official-source-archive-2026-10-21 /tmp/rebuilt-gold.json
+
+All run/scorer output directories are create-only. Existing outputs are refused.
+Preservation verification compared 76 pre-existing evaluation/backend/runner
+file hashes before and after this task: zero changed. No commit or push performed.

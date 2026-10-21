@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 
 from app.agent.pipeline import run_search
-from app.agent.relevance import relevant_records, topic_query
+from app.agent.relevance import relevant_records, topic_query, topic_clauses
 from app.agent.planner import extract_filters
 from app.models import SearchFilters, SearchRequest
 
@@ -73,3 +73,83 @@ def test_resume_request_preserves_resource(catalog):
     query = "Help me write a resume"
     results = relevant_records(query, catalog.list_all(), extract_filters(query), UnrelatedEncoder())
     assert any("resume" in r.title.lower() for r in results)
+
+
+@pytest.mark.parametrize("query,expected", [
+    ("Only show those focused on accessibility.", "accessibility"),
+    ("Which of those has a lab website? Give me the source link.", ""),
+    ("Which of those studies medieval Icelandic poetry?", "medieval icelandic poetry"),
+    ("Only show those studying quantum archaeology and give their official links.", "quantum archaeology"),
+])
+def test_context_topic_removes_navigation_not_research_constraints(query, expected):
+    assert topic_query(query, extract_filters(query), contextual=True) == expected
+
+
+def test_context_stopwords_do_not_change_fresh_search():
+    query = "Find research about website accessibility"
+    assert topic_query(query, extract_filters(query)) == "website accessibility"
+
+
+@pytest.mark.parametrize("query", [
+    "Compare the first two results and give their official source links.",
+    "Which of those has a lab website? Give me the source link.",
+])
+def test_navigation_followups_keep_nonempty_working_set(query, catalog, runtime, config, monkeypatch):
+    first = run_search(SearchRequest(query="Find CS professors", top_k=2), catalog, runtime, config)
+    assert len(first.results) == 2
+    runtime.reranker.encoder = UnrelatedEncoder()
+
+    def unexpected(*args, **kwargs):
+        pytest.fail("Navigation follow-ups must not search the global index.")
+
+    monkeypatch.setattr(runtime.index, "search", unexpected)
+    response = run_search(SearchRequest(query=query, session_id=first.session_id), catalog, runtime, config)
+    assert {r.record.id for r in response.results} == {r.record.id for r in first.results}
+    assert response.evidence
+    assert response.trace[1].mode == "working_set"
+
+
+def test_aspect_followup_keeps_match_but_rejects_unrelated_records(catalog, runtime, config, monkeypatch):
+    records = catalog.get_many(["faculty-kristin-williams", "faculty-youngjoong-kwon"])
+    monkeypatch.setattr(runtime.index, "search", lambda *args: [(r, 1.0) for r in records])
+    first = run_search(SearchRequest(query="Find CS professors", top_k=2), catalog, runtime, config)
+    assert len(first.results) == 2
+    runtime.reranker.encoder = UnrelatedEncoder()
+    response = run_search(SearchRequest(query="Only show those focused on accessibility.",
+                                       session_id=first.session_id), catalog, runtime, config)
+    assert [r.record.id for r in response.results] == ["faculty-kristin-williams"]
+    assert response.trace[1].mode == "working_set"
+
+
+def test_llm_planned_navigation_uses_same_context_gate(catalog, runtime, config):
+    from app.agent.planner import classify_turn
+    first = run_search(SearchRequest(query="Find CS professors", top_k=2), catalog, runtime, config)
+
+    class PlannerOnly:
+        def plan(self, query, previous_titles):
+            return classify_turn(query, bool(previous_titles))
+
+    config.compass_llm_mode = "auto"
+    response = run_search(SearchRequest(query="Which of those has a lab website? Give me the source link.",
+                                       session_id=first.session_id), catalog, runtime, config, PlannerOnly())
+    assert response.trace[0].mode == "llm"
+    assert {r.record.id for r in response.results} == {r.record.id for r in first.results}
+
+
+def test_short_explicit_topic_is_not_drowned_out(catalog):
+    query = "Find CS faculty researching human-computer interaction and accessibility."
+    records = catalog.get_many(["faculty-kristin-williams", "faculty-youngjoong-kwon"])
+    assert [r.id for r in relevant_records(query, records, extract_filters(query), UnrelatedEncoder())] == ["faculty-kristin-williams"]
+
+
+def test_department_conjunction_does_not_become_topic_clause():
+    query = "Find Data and Decision Sciences faculty studying language change and network science"
+    assert topic_clauses(query, extract_filters(query)) == [{"language", "change"}, {"network", "science"}]
+
+
+def test_handshake_registration_guide_is_not_an_event_listing(catalog, runtime, config):
+    query = "Where do I register for career events through Handshake?"
+    assert extract_filters(query).record_types == ["career_resource"]
+    assert extract_filters("Upcoming career events on Handshake").record_types == ["career_event"]
+    response = run_search(SearchRequest(query=query), catalog, runtime, config)
+    assert "resource-handshake-events" in {r.record.id for r in response.results}

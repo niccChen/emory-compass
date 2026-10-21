@@ -8,7 +8,7 @@ from threading import RLock
 from app.agent.answering import grounded_answer
 from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence
 from app.agent.llm_tools import LLMTools
-from app.agent.planner import classify_turn, enrich_query_with_context
+from app.agent.planner import classify_turn, enrich_query_with_context, resolve_references, search_query_for_plan
 from app.agent.retrieval import filter_records
 from app.agent.relevance import relevant_records
 from app.agent.runtime import AgentRuntime, AssetError, load_runtime
@@ -69,7 +69,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                              lambda: classify_turn(request.query, bool(previous)))
     if not previous and plan.action != "retrieve_new":
         plan = plan.model_copy(update={"action": "retrieve_new", "intent": "new_search"})
-    effective_query = enrich_query_with_context(request.query, plan, previous)
+    effective_query = enrich_query_with_context(search_query_for_plan(request.query, plan), plan, previous)
     if request.profile_interests and plan.action == "retrieve_new":
         effective_query += "\nProfile interests: " + "; ".join(request.profile_interests)
     requirements, decomposition_mode = invoke("decomposition", lambda: llm.decompose(request.query),
@@ -85,25 +85,38 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         candidates = eligible[:recall_k]
         trace.append(StageTrace(stage="recall", mode="faiss", detail=f"IndexFlatIP; requested={recall_k}; ranked={len(ranked)}; eligible={len(eligible)}; kept={len(candidates)}"))
     else:
-        candidates = filter_records([r.record for r in previous], plan.filters, now)
+        # Resolve positional references before sorting or applying constraints.
+        referenced = resolve_references(request.query, previous)
+        candidates = filter_records([r.record for r in referenced], plan.filters, now)
         trace.append(StageTrace(stage="recall", mode="working_set", detail=f"Reused {len(candidates)} previous records; no fresh corpus retrieval."))
 
-    # Gate the user's topic, not profile interests or appended previous titles.
-    # Similarity-only requests intentionally use the referenced profile as topic.
-    relevance_query = request.query
-    if plan.intent == "similar_opportunity_search" and previous:
-        relevance_query = previous[0].record.summary
     before_gate = len(candidates)
-    candidates = relevant_records(relevance_query, candidates, plan.filters, runtime.reranker.encoder)
+    contextual = plan.action != "retrieve_new"
+    if contextual and plan.intent == "compare_previous_results":
+        # The selected subjects are the comparison's referents, not a new
+        # research search. Preserve them even if their specialties differ.
+        gate_mode = "comparison_referents"
+    else:
+        # Do not let appended profile interests or previous titles make an
+        # unsupported new topic appear relevant.
+        relevance_query = search_query_for_plan(request.query, plan)
+        if plan.intent == "similar_opportunity_search" and previous:
+            relevance_query = previous[0].record.summary
+        candidates = relevant_records(relevance_query, candidates, plan.filters,
+                                      runtime.reranker.encoder, contextual=contextual)
+        gate_mode = "context_topic" if contextual else "search_topic"
 
-    if plan.action == "reuse_context":
+    preserve_referents = plan.action != "retrieve_new" and plan.intent in {
+        "compare_previous_results", "follow_up_on_previous_results"}
+    if plan.action == "reuse_context" or preserve_referents:
         ids = {r.id for r in candidates}
         results = [r for r in previous if r.record.id in ids][:top_k]
-        rank_mode = "reuse_context"
+        rank_mode = "preserve_referents" if preserve_referents else "reuse_context"
     else:
         results = runtime.reranker.rank(effective_query, candidates, top_k)
         rank_mode = "learned_linear"
-    trace.append(StageTrace(stage="rerank", mode=rank_mode, detail=f"dense_score + bm25_score + field_lexical_score; relevant={len(candidates)}/{before_gate}; results={len(results)}"))
+    trace.append(StageTrace(stage="rerank", mode=rank_mode, detail=f"Relevance gate={gate_mode}; kept={len(candidates)}/{before_gate}; results={len(results)}; "
+                            + ("preserved prior order and scores" if preserve_referents else "dense_score + bm25_score + field_lexical_score")))
     chart = build_requirement_chart(requirements, results)
     alignment_modes = set()
     verified_chart = []
@@ -115,7 +128,8 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                               "verification_reason": decision.reason, "verification_mode": mode}))
     trace.append(StageTrace(stage="align", mode="bm25+" + "/".join(sorted(alignment_modes or {"heuristic"})),
                             detail=f"{len(requirements)} requirements; {len(verified_chart)} passage matches."))
-    evidence = answer_evidence(gather_evidence(request.query, results))
+    evidence = answer_evidence(gather_evidence(request.query, results,
+                              comparison=plan.intent == "compare_previous_results"))
     # Alignment rows sent to the generator must refer to the same evidence used by the final verifier.
     evidence_keys = {(s.record_id, s.source) for s in evidence}
     answer_chart = [r for r in verified_chart if (r.record_id, r.source) in evidence_keys]

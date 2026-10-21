@@ -1,0 +1,95 @@
+# Manual AI source review. Format: faculty ID suffix | observed research (paraphrase).
+# This is NOT a claim that a person's unlisted work does not exist.
+abbey-julian | MRI distortion correction, optimization, programming pedagogy; no full tested topic combination documented.
+ali-emami | Official directory: NLP, LLM reasoning and benchmarking. Health QA collaboration supports natural-language queries, but does not explicitly establish conversational interaction; partial S17.
+andreas-zufle | Databases, spatial data mining, simulation and efficient algorithms; not the tested specific CS topic combinations.
+carl-yang | DPAR and secure graph generation explicitly use differential privacy; document retrieval and web-search activity modeling establish both S16 topics. Full S15 and S16.
+davide-fossati | Official biography: NLP and intelligent tutoring/educational technology. Tutoring alone does not establish dialogue-based conversational AI; partial S17.
+dishita-turakhia | HCI and learning systems. CHI 2022 workshop description explicitly studies designing for accessibility; full S18. AR learning tools do not establish human digitization/telepresence.
+dorian-arnold | Distributed/operating systems, HPC reliability and middleware; education interest is not evidence of the requested accessibility research.
+emily-wall | HCI, visualization, cognition and decision-making bias. Reviewed homepage and publication listing do not explicitly establish accessibility research; partial S18.
+eugene-agichtein | Official directory and IRLab explicitly cover web search, information retrieval, NLP and conversational AI; full S16 and S17.
+eugenia-rho | HCI/NLP with conversational AI publications and neurodivergent-user accessibility projects; full S17 and S18. No IoT customization established.
+jinho-choi | NLP lab biography explicitly describes conversational AI and Emora Chat; full S17.
+joon-seok-kim | Geospatial simulation, mobility and urban/public-health data science; no full tested CS topic combination documented.
+joyce-ho | DPFact coauthor: differentially private collaborative tensor learning; conversational recommendation paper models sentiment in dialogue. Full S15 and S17.
+kai-shu | Differentially private topic-mining paper and trustworthy ML research; full S15. General NLP/LLM safety does not alone establish conversational AI.
+ken-mandelberg | Operating systems, networking and graphics; no specific human-digitization/telepresence evidence.
+kristin-williams | HCI, customizable accessible IoT, cognitive disabilities and web accessibility; full S02 and S18.
+li-xiong | AIMS privacy-enhancing ML and differential privacy. Publication on anonymizing profiles for personalized web search directly concerns search; full S15 and S16.
+liang-zhao | Graph learning, societal event prediction, nonconvex optimization and research QA; no explicit full differential-privacy or conversational/web-search combination established in reviewed sources.
+martha-barker | Computer architecture; no full tested CS topic combination documented.
+michelangelo-grigni | Theory, approximation and geometric algorithms; no full tested CS topic combination documented.
+nosayba-el-sayed | Datacenter reliability, predictive provisioning and cache partitioning; no full tested CS topic combination documented.
+paul-townend | Distributed/cloud systems and energy-efficient resource management; no full tested CS topic combination documented.
+shengpu-tang | Healthcare AI, reinforcement learning and time series; no full tested CS topic combination documented.
+steven-la-fleur | Official directory identifies theory/systems and undergraduate program administration; no positive evidence for the tested research combinations.
+subhasish-das | Machine learning, predictive analytics and time-series forecasting; no full tested CS topic combination documented.
+temiloluwa-prioleau | Human-centered mobile health; LLM interpretation of free-form health-data questions. Neither explicit dialogue interaction nor accessibility research established; partial S17/S18, not a full match.
+vaidy-sunderam | Distributed/HPC systems; AIMS lists differential-private aggregate monitoring, but no privacy-preserving ML method attributed to him is established here; partial S15.
+wei-jin | Graph ML and privacy-preserving EHR project; explicit differential-privacy method not established in reviewed sources; partial S15.
+yana-bromberg | Genomic/molecular-function modeling and biological networks; no full tested CS topic combination documented.
+yolanda-rankin | HCI, participatory design and underserved communities; broader inclusion is not explicit evidence of accessibility-specific research; partial S18.
+youngjoong-kwon | Personal research statement explicitly combines human digitization, 3D reconstruction, AR/VR and telepresence; full S01/S24. Homepage links Emory Vision and Graphics Lab.
+alexander-escobar | NMDA receptor pharmacology, visual awareness and biology teaching; not cerebellum/basal-ganglia modeling.
+anita-corbett | RNA-binding proteins and gene expression in yeast, flies and mice; not the tested organism/topic combinations.
+anita-devineni | Taste circuits in Drosophila, behavioral and computational modeling; not cerebellum/basal-ganglia modeling.
+arri-eisen | Genetics, science education, research ethics and Buddhism/science; not the tested Biology topic combinations.
+bruce-levin | Bacterial/viral population dynamics, antibiotics and microbial evolution; phage-related but C. elegans community research not established, partial S13. Biography explicitly links Levin Lab.
+chris-beck | Biology education and bean-beetle microbiomes; not monarchs or C. elegans/phage.
+dave-civitello | Parasite transmission and reproduction, principally aquatic systems; not monarch butterflies, partial S04.
+david-gorkin | Epigenetic regulation and mammalian development; not the tested Biology topic combinations.
+dieter-jaeger | Computer simulation and electrophysiology of cerebellar and basal-ganglia networks; full S14.
+edward-nam | DNA damage/replication-stress signaling and biology pedagogy; not the tested Biology topic combinations.
+eladio-abreu | Protein trafficking, telomerase, epigenetic silencing and pedagogy; not the tested Biology topic combinations.
+eric-battaglioli | Official new-faculty biography: microbiome, gnotobiotic animal models and bacterial genome manipulation; no C. elegans/phage conjunction.
+gordon-berman | Quantitative animal behavior, insect control, rodent vocalizations and fly genetics; not the specific tested neural structures.
+hiroshi-shiozaki | Neural-circuit evolution in Drosophila courtship; not cerebellum and basal ganglia.
+iain-shepherd | Genetic development of the enteric nervous system; not the specified brain structures.
+ilya-nemenman | Theoretical physics and information processing across biological scales; no explicit full tested Biology combination.
+jaap-de-roode | Biography explicitly studies monarch butterflies and host-parasite coevolution; full S04/S12.
+jitendra-thakur | Centromere genetics, chromatin and RNA organization; not the tested Biology topic combinations.
+josephine-bou-dagher | Official new-faculty biography: prenatal endocrine-disrupting chemicals and adult metabolism; not the tested Biology topic combinations.
+kate-o-toole | Ion channels, neurotransmission and science pedagogy; no cerebellum/basal-ganglia modeling conjunction.
+katia-koelle | Human RNA-virus dynamics including influenza and dengue; not monarchs or C. elegans/phage.
+leila-rieder | Nuclear organization and gene regulation in Drosophila; not the tested Biology topic combinations.
+levi-morran | Experimental evolution, mating systems and coevolution; no explicit C. elegans microbial-community/phage conjunction on reviewed biography.
+malavika-murugan | Neural mechanisms of rodent social recognition; no explicit cerebellum/basal-ganglia modeling conjunction.
+matthew-ellis | Official new-faculty biography: patient-derived stem cells and cardiovascular disease; not the tested Biology topic combinations.
+megan-cole | Undergraduate laboratory education and pedagogy; not the tested Biology topic combinations.
+michal-arbilly | Evolution of learning and decision-making in social animals, using computational models; not the tested Biology topic combinations.
+miguel-reyes | Pea aphid polyphenism and bacterial symbiosis; not monarchs or C. elegans/phage.
+nic-vega | Official biography explicitly joins C. elegans, host-associated microbial communities and phage population dynamics; full S13. Biography explicitly links Vega Lab.
+nicole-gerardo | Aphid/true-bug/ant microbial symbiosis, immunity and parasites; monarch-specific research not established, partial S04.
+patrick-cafferty | Neuroscience background and physiology education; no specified brain-structure/modeling conjunction.
+robert-liu | Mouse auditory cortical coding and communication; no cerebellum/basal-ganglia conjunction.
+roger-deal | Epigenetic regulation, chromatin and cell identity in plant and animal models; not the tested Biology topic combinations.
+rustom-antia | Mathematical pathogen/immune-response dynamics; no monarch-specific research established.
+sam-sober | Songbird vocal motor control and learning; no cerebellum/basal-ganglia conjunction.
+skye-comstra | Official new-faculty biography: nuclear organization in early Drosophila embryos; not the tested Biology topic combinations.
+steven-l-hernault | C. elegans spermatogenesis and germ-line genetics, not microbial-community/phage ecology; partial organism match to S13.
+y-hin-ling | Single-molecule transcription dynamics, yeast genetics and chromatin; not the tested Biology topic combinations.
+abhishek-ananth | Econometrics, networks and industrial organization; no language-change research established.
+adam-glynn | Causal inference and political survey design; no language-change research established.
+alejandro-sanchez-becerra | Econometrics, causal ML and program evaluation; no language-change research established.
+alexander-tolbert | Philosophy of science/AI and causal inference; no language-change research established.
+allison-stashko | Political economy and institutions; no language-change research established.
+allison-wasson-nee-cuttner | Governance, distributive politics and elites; no language-change research established.
+clifford-carrubba | Comparative legislative/judicial politics and game theory; not language change, partial broad social-science match.
+craig-hadley | Anthropology, food insecurity and population health; no computational language-change research established.
+david-hirshberg | Causal inference and semiparametric statistics; no language-change research established.
+ho-jin-kim | Infant perception/cognition; no computational language-change research established.
+hun-chung | Political philosophy, game theory and social choice; no language-change research established.
+jacopo-di-iorio | Functional data analysis, unsupervised learning and statistics education; no language-change research established.
+jo-guldi | Computational history of land, water and governance; no explicit language-change research established.
+john-w-patty | Mathematical models of political institutions; no language-change research established.
+kevin-mcalister | Political methodology, Bayesian statistics and legislative behavior; no language-change research established.
+kevin-quinn | Empirical legal studies and statistical methodology; no language-change research established.
+lauren-klein | Digital humanities, data justice and quantitative literary studies; no explicit language-change research established.
+maggie-penn | Social choice and formal political theory; no language-change research established.
+pablo-montagnes | Formal political theory and political economy; no language-change research established.
+peter-sentz | Model-order reduction and scientific ML for differential equations; no language-change research established.
+ruoxuan-xiong | Econometrics, causal inference, experimental design and factor models; no language-change research established.
+sandeep-soni | Biography explicitly describes computational social science and thesis on network influence in language change; full S03.
+weihua-an | Network analysis and causal inference for social/health questions; no language-change research established.
+zhiyun-gong | Extreme values, actuarial science and stochastic processes; no language-change research established.

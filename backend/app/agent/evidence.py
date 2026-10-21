@@ -58,10 +58,27 @@ def build_requirement_chart(requirements: list[QueryRequirement], results: list[
     return chart
 
 
-def gather_evidence(query: str, results: list[RankedRecord], snippets_per_record: int = 2) -> list[EvidenceSnippet]:
+def gather_evidence(query: str, results: list[RankedRecord], snippets_per_record: int = 2,
+                    *, comparison: bool = False) -> list[EvidenceSnippet]:
     snippets = []
     for result in results:
         record = result.record
+        field = navigation_field(query)
+        if comparison:
+            snippets.append(EvidenceSnippet(
+                record_id=record.id, title=record.title, source_name=record.source_name,
+                source_url=record.source_url,
+                source_excerpt=f"Catalog summary: {record.summary}\nCatalog research tags: {'; '.join(record.tags)}",
+                source="comparison_profile", matched_fields=["summary", "tags"],
+                relevance_score=result.score, last_verified_at=record.last_verified_at,
+            ))
+        if field and (url := getattr(record, field)):
+            snippets.append(EvidenceSnippet(
+                record_id=record.id, title=record.title, source_name=record.source_name,
+                source_url=record.source_url, source_excerpt=f"Catalog {field} for {record.title}: {url}",
+                source=field, link_url=url, matched_fields=[field], relevance_score=result.score,
+                last_verified_at=record.last_verified_at,
+            ))
         for source, text, score in rank_candidate_segments(query, record)[:snippets_per_record]:
             snippets.append(EvidenceSnippet(
                 record_id=record.id, title=record.title, source_name=record.source_name,
@@ -69,16 +86,31 @@ def gather_evidence(query: str, results: list[RankedRecord], snippets_per_record
                 matched_fields=[source], relevance_score=result.score, segment_score=score,
                 last_verified_at=record.last_verified_at,
             ))
-    return sorted(snippets, key=lambda item: (item.relevance_score, item.segment_score), reverse=True)
+    return snippets
+
+
+def navigation_field(query: str) -> str | None:
+    text = query.casefold()
+    if re.search(r"\b(lab|laboratory)\s+(?:websites?|pages?|urls?|links?)\b", text):
+        return "lab_url"
+    if any(word in text for word in ("register", "registration", "rsvp", "sign up")):
+        return "registration_url"
+    return None
 
 
 def answer_evidence(snippets: list[EvidenceSnippet]) -> list[EvidenceSnippet]:
-    # The generator and verifier receive exactly the same bounded evidence.
-    return [s.model_copy(update={"source_excerpt": s.source_excerpt[:800]}) for s in snippets[:8]]
+    # One snippet per candidate first: a prolific profile must not crowd out
+    # the other person in a comparison. Keep the same bounded set for verification.
+    first, remaining, seen = [], [], set()
+    for snippet in snippets:
+        (remaining if snippet.record_id in seen else first).append(snippet)
+        seen.add(snippet.record_id)
+    return [s.model_copy(update={"source_excerpt": s.source_excerpt[:800]}) for s in (first + remaining)[:8]]
 
 
 def build_rag_context(snippets: list[EvidenceSnippet]) -> str:
     return "\n\n---\n\n".join(
         f"Citation: [{s.citation}]({s.source_url})\nTitle: {s.title}\nSource: {s.source}\n"
-        f"Last checked: {s.last_verified_at}\nEvidence: {s.source_excerpt}" for s in snippets
+        f"Last checked: {s.last_verified_at}\nCatalog destination URL: {s.link_url or 'not supplied'}\n"
+        f"Evidence: {s.source_excerpt}" for s in snippets
     )

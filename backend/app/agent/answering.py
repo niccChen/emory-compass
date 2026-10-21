@@ -1,19 +1,68 @@
+from app.agent.evidence import navigation_field
 from app.models import EvidenceSnippet, RankedRecord, TurnPlan
+
+
+def citation(snippet: EvidenceSnippet) -> str:
+    return f"[{snippet.citation}]({snippet.source_url})"
+
+
+def compare_evidence(results: list[RankedRecord], evidence: list[EvidenceSnippet]) -> str:
+    profiles = [(result, next((s for s in evidence if s.record_id == result.record.id
+                             and s.source == "comparison_profile"), None)) for result in results]
+    profiles = [(result, snippet) for result, snippet in profiles if snippet]
+    if len(profiles) < 2:
+        return "I do not have two referenced profiles with evidence to compare. Please select two results."
+    lines = ["Comparison of the selected previous results, in their original order. This compares catalog descriptions, not confirmed openings:"]
+    for index, (result, snippet) in enumerate(profiles, 1):
+        lines.append(f"- {index}. {result.record.title}: {snippet.source_excerpt} {citation(snippet)}")
+    # Only contrast exact catalog tags present in the bounded evidence, not
+    # assumed specialties or unsupported claims that one person is 'better'.
+    tag_sets = [{tag.casefold() for tag in result.record.tags if tag in snippet.source_excerpt}
+                for result, snippet in profiles]
+    shared = set.intersection(*tag_sets)
+    if shared:
+        lines.append("Shared catalog research tags: " + "; ".join(sorted(shared)) + ". "
+                     + " ".join(citation(s) for _, s in profiles))
+    else:
+        lines.append("The supplied descriptions have no identical research tags; that does not mean their research has no overlap.")
+    contrasts = []
+    for index, (result, snippet) in enumerate(profiles):
+        others = set().union(*(tags for i, tags in enumerate(tag_sets) if i != index))
+        distinct = sorted(tag_sets[index] - others)
+        if distinct:
+            contrasts.append(f"{result.record.title}'s catalog lists {'; '.join(distinct[:4])} {citation(snippet)}")
+    if contrasts:
+        lines.append("Difference in the supplied descriptions: " + "; whereas ".join(contrasts) + ". These are catalog-label differences, not claims of exclusive expertise.")
+    lines.append("The evidence does not establish which person is recruiting or is a better fit for an unstated goal.")
+    return "\n\n".join(lines)
 
 
 def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evidence: list[EvidenceSnippet]) -> str:
     if not results:
         return "No matching catalog records were retrieved. Try a broader request or check the official sources."
+    if plan.intent == "compare_previous_results":
+        return compare_evidence(results, evidence)
+    field = navigation_field(query)
+    if field == "lab_url":
+        lines = ["Lab links recorded for the selected previous results (not live-checked in this response):"]
+        for result in results:
+            link = next((s for s in evidence if s.record_id == result.record.id and s.source == field), None)
+            if link and link.link_url:
+                lines.append(f"- {result.record.title}: {link.link_url} . Source: {citation(link)}")
+            else:
+                lines.append(f"- {result.record.title}: no lab website URL is available in the supplied catalog evidence. This does not mean no lab exists.")
+        return "\n\n".join(lines)
     intro = {
-        "compare_previous_results": "Comparison of the retrieved evidence:",
-        "aspect_filter": "Evidence for the requested aspect:",
+        "aspect_filter": "Previous candidates ranked for the requested aspect; these are not all confirmed matches:",
         "follow_up_on_previous_results": "Evidence from your previous results:",
         "combination_exploration": "Evidence for the combined request:",
-    }.get(plan.intent, "Retrieved source excerpts:")
+    }.get(plan.intent, "Ranked catalog candidates, not confirmed matches to every requested condition:")
     lines = [intro]
     for result in results:
         snippet = next((s for s in evidence if s.record_id == result.record.id), None)
         if snippet:
-            lines.append(f'- {snippet.title}: "{snippet.source_excerpt}" [{snippet.citation}]({snippet.source_url})')
-    lines.append("These excerpts do not establish unmentioned eligibility or recruiting availability. Confirm current details at the source.")
+            lines.append(f'- {snippet.title} (catalog {snippet.source}): {snippet.source_excerpt} {citation(snippet)}')
+        else:
+            lines.append(f"- {result.record.title}: omitted from the bounded evidence context; no supported description is available here.")
+    lines.append("These catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.")
     return "\n\n".join(lines)

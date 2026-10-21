@@ -1,0 +1,75 @@
+CURRENT RETRIEVAL EVALUATION: HIT@1, HIT@3, RECALL@3, PRECISION@3
+
+Configuration
+-------------
+evaluation/cases-expanded-at3.json is exactly cases-expanded.json with top_k
+changed from 5 to 3. No question, setup query, expectation, date, or case order
+has changed. The original cases.json, cases-expanded.json, website-reviewed
+gold, catalog, models, and previous result directories remain unchanged.
+
+The agent is rerun with top_k=3 for all 30 calls across the 24 scenarios,
+including setup turns. It therefore uses a 12-candidate coarse recall budget
+instead of 20, and context working sets can be smaller. This is a new run,
+not a change of labels on old @5 results. No production ranking change was
+made for this cutoff migration.
+
+Metrics (macro-averaged over 14 independent retrieval cases)
+-----------------------------------------------------------
+Hit@1: whether the first result is in the gold set.
+Hit@3: whether at least one of the first three results is in the gold set.
+Recall@3: relevant unique IDs in the first three / FULL gold-set size.
+Precision@3 (project convention): relevant unique IDs in the first three /
+actual number of returned positions, capped at three. Average per-query scores.
+Empty returns with nonempty gold score zero. The displayed name is Precision@3,
+but this denominator differs from standard fixed-denominator Precision@3 and
+must be disclosed in report/slide footnotes.
+
+Gold is never shortened to three. A four-record gold set has maximum Recall@3
+of 75%. Unfilled positions do not count in the precision denominator;
+duplicate IDs consume positions but cannot earn credit twice. Known-empty
+gold cases are checked separately, and unresolved
+cases are not silently counted as successes. Context scores are separate
+because their gold can depend on the actual preceding working set.
+
+Results
+-------
+Run: evaluation/runs/official-gold-at3-2026-10-21-01
+Mode: off (real cached embeddings/FAISS/learned reranker; no paid LLM calls).
+14 independent retrieval cases:
+  Hit@1       100.00%
+  Hit@3       100.00%
+  Recall@3     85.71%
+  Precision@3  88.10% (actual returned-count denominator)
+All 24 scenarios completed. Four known-empty cases return empty; S08 remains
+unresolved. Five nonempty context cases are scored separately in the report.
+
+The previous @5 main results were 100%, 100%, 89.88%, 27.14%. The original
+fixed-denominator @3 precision was 40.48%. That report is preserved under
+retrieval/. The new 88.10% uses the exact same responses with a different
+denominator, not an improved agent. Seventeen relevant query-record pairs are
+returned at cutoff 3, versus nineteen at cutoff 5. The old fixed-denominator
+ceiling of 52.38% does not apply to the returned-count definition.
+
+Slide footnote:
+Precision@3 divides relevant results by the number actually returned (up to 3),
+then averages across queries; empty returns with nonempty gold score zero.
+
+This remains a development evaluation on reused cases with AI-reviewed
+primary-source labels, not independent human annotation or a held-out test.
+Gold completeness is bounded to the frozen catalog and reviewed source pool.
+
+Reproduce (choose unused output directory names)
+------------------------------------------------
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 .venv/bin/python scripts/evaluate_agent.py run --suite evaluation/cases-expanded-at3.json --catalog evaluation/runs/restored-filter-agent-fixes-2026-10-20-01/catalog.json --llm-mode off --output evaluation/runs/at3-new
+
+.venv/bin/python scripts/evaluate_retrieval.py evaluation/runs/at3-new evaluation/gold-official-2026-10-21-v1.json --reference-suite evaluation/cases-expanded.json --precision-denominator returned --output evaluation/runs/at3-new/retrieval-returned-precision
+
+Use retrieval-returned-precision/retrieval-report.md and its companion JSON
+for the current four official-gold metrics. The runner's top-level report.md still uses
+the original draft reference labels and is not the authoritative gold score.
+
+The scorer requires the original suite's verified hash for a cutoff variant
+and accepts only a top_k difference. Changing other suite fields is rejected.
+Old @5 runs can still be scored without --reference-suite and with the default
+--precision-denominator fixed; their numerical scores and per-case judgments
+remain reproducible. Historical report directories have not been overwritten.

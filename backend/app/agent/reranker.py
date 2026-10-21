@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 
 import joblib
@@ -41,12 +42,33 @@ def lexical_match(query: str, text: str) -> float:
     return 0.7 * overlap + 0.3 * phrase_score
 
 
+def candidate_bm25_scores(query: str, records: list[OpportunityRecord]) -> np.ndarray:
+    """Keep ordinary Okapi features; repair pools with no positive query IDF.
+
+    In a two-record pool, unique terms have IDF zero and shared terms may
+    have negative IDF. Min/max scaling then turns a worse match into 1.0.
+    Use Lucene's positive IDF convention only in this degenerate regime,
+    leaving the existing learned model's ordinary features unchanged.
+    """
+    if not records:
+        return np.empty(0, dtype=np.float32)
+    corpus = [tokenize(r.searchable_text) or [""] for r in records]
+    bm25 = BM25Okapi(corpus)
+    tokens = tokenize(query)
+    matched = set(tokens) & bm25.idf.keys()
+    if matched and not any(bm25.idf[term] > 0 for term in matched):
+        for term in matched:
+            df = sum(term in frequencies for frequencies in bm25.doc_freqs)
+            bm25.idf[term] = math.log1p((len(corpus) - df + 0.5) / (df + 0.5))
+    return bm25.get_scores(tokens)
+
+
 def feature_matrix(query: str, records: list[OpportunityRecord], encoder: Encoder) -> np.ndarray:
     if not records:
         return np.empty((0, len(FEATURE_NAMES)), dtype=np.float32)
     vectors = normalized_matrix(encoder, [query, *[r.searchable_text for r in records]])
     dense = np.clip(vectors[1:] @ vectors[0], -1.0, 1.0)
-    bm25 = BM25Okapi([tokenize(r.searchable_text) or [""] for r in records]).get_scores(tokenize(query))
+    bm25 = candidate_bm25_scores(query, records)
     lexical = []
     for record in records:
         fields = {"title": record.title, "summary": record.summary,

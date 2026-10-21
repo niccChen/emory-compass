@@ -121,6 +121,7 @@ class EvidenceSnippet(BaseModel):
     last_verified_at: date
     source: str = "source_excerpt"
     segment_score: float = 0.0
+    link_url: HttpUrl | None = None
 
     @property
     def citation(self) -> str:

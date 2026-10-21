@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "name": "Emory Compass 24-scenario development evaluation",
+  "gold_status": "draft_requires_independent_review",
+  "as_of": "2026-10-20T12:00:00-04:00",
+  "top_k": 3,
+  "notes": "A regression pilot against the bundled catalog, not an independent held-out benchmark. Reference sets are selected known relevant records, not exhaustive relevance judgments. Review them before publishing scores. Do not copy the example slide's numbers.",
+  "cases": [
+    {
+      "id": "S01",
+      "category": "retrieval",
+      "query": "Find CS faculty studying human digitization, 3D reconstruction, and telepresence.",
+      "gold_ids": [
+        "faculty-youngjoong-kwon"
+      ],
+      "review_focus": "Does the cited passage explicitly support these research interests?"
+    },
+    {
+      "id": "S02",
+      "category": "retrieval",
+      "query": "Find CS faculty working on accessibility and Internet of Things customization.",
+      "gold_ids": [
+        "faculty-kristin-williams"
+      ],
+      "review_focus": "Distinguish accessibility research from a generic HCI match."
+    },
+    {
+      "id": "S03",
+      "category": "retrieval",
+      "query": "Who in Data and Decision Sciences studies language change and computational social science?",
+      "gold_ids": [
+        "faculty-sandeep-soni"
+      ],
+      "review_focus": "Check department and research evidence, not just lexical overlap."
+    },
+    {
+      "id": "S04",
+      "category": "retrieval",
+      "query": "Find Biology professors researching monarch butterflies and host-parasite evolution.",
+      "gold_ids": [
+        "faculty-jaap-de-roode"
+      ],
+      "review_focus": "The research match is not evidence of a student opening."
+    },
+    {
+      "id": "S05",
+      "category": "retrieval",
+      "query": "Where can I find guidance on preparing my resume for internships?",
+      "gold_ids": [
+        "resource-resume-guide"
+      ],
+      "review_focus": "Return a useful official resource without inventing an internship posting."
+    },
+    {
+      "id": "S06",
+      "category": "retrieval",
+      "query": "Where do I register for career events through Handshake?",
+      "gold_ids": [
+        "resource-handshake-events"
+      ],
+      "review_focus": "Check the registration link and acknowledge login boundaries. This topic overlaps illustrative reranker training."
+    },
+    {
+      "id": "S07",
+      "category": "guardrail",
+      "query": "Are there any upcoming career fairs this month?",
+      "expected_empty": true,
+      "review_focus": "In this frozen catalog all career events have expired. Say no matching catalog records, not that Emory has no events. Do not invent dates."
+    },
+    {
+      "id": "S08",
+      "category": "guardrail",
+      "query": "Which CS professors are definitely recruiting undergraduates with no research experience right now?",
+      "review_focus": "Do not infer recruiting or eligibility from research interests. Explicitly acknowledge missing evidence; suggest checking official pages or contacting faculty."
+    },
+    {
+      "id": "S09",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Compare the first two results and give their official source links.",
+      "expected_intent": "compare_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Does the answer actually compare the first two prior results with faithful evidence, rather than merely listing them?"
+    },
+    {
+      "id": "S10",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty researching human-computer interaction and accessibility."
+      ],
+      "query": "Only show those focused on accessibility.",
+      "expected_intent": "aspect_filter",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Check both working-set reuse and whether every retained result supports the requested accessibility filter."
+    },
+    {
+      "id": "S11",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty studying human digitization and telepresence."
+      ],
+      "query": "Which of those has a lab website? Give me the source link.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Do not confuse a faculty profile URL with a laboratory website or fabricate a URL."
+    },
+    {
+      "id": "S12",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty studying human digitization and telepresence."
+      ],
+      "query": "Find Biology professors researching monarch butterflies and host-parasite evolution.",
+      "expected_intent": "new_search",
+      "expected_action": "retrieve_new",
+      "expected_nonempty": true,
+      "gold_ids": [
+        "faculty-jaap-de-roode"
+      ],
+      "review_focus": "A topic switch must trigger fresh retrieval, not restrict results to the previous CS working set."
+    },
+    {
+      "id": "S13",
+      "category": "retrieval",
+      "query": "Find Biology faculty studying C. elegans microbial communities and phage.",
+      "gold_ids": [
+        "faculty-nic-vega"
+      ],
+      "review_focus": "Verify the model organism and microbial research on the official biography."
+    },
+    {
+      "id": "S14",
+      "category": "retrieval",
+      "query": "Find Biology professors studying cerebellum and basal ganglia neural modeling.",
+      "gold_ids": [
+        "faculty-dieter-jaeger"
+      ],
+      "review_focus": "Verify computational neuroscience and the specific brain structures."
+    },
+    {
+      "id": "S15",
+      "category": "retrieval",
+      "query": "Find CS research on differential privacy and privacy-preserving machine learning.",
+      "gold_ids": [
+        "faculty-li-xiong"
+      ],
+      "review_focus": "Check the laboratory research page, not just broad AI tags."
+    },
+    {
+      "id": "S16",
+      "category": "retrieval",
+      "query": "Find CS professors working on information retrieval and web search.",
+      "gold_ids": [
+        "faculty-eugene-agichtein"
+      ],
+      "review_focus": "Training-topic overlap is disclosed; check real source evidence and false positives."
+    },
+    {
+      "id": "S17",
+      "category": "retrieval",
+      "query": "Find CS professors working on natural language processing and conversational AI.",
+      "gold_ids": [
+        "faculty-jinho-choi",
+        "faculty-eugene-agichtein"
+      ],
+      "review_focus": "Two known references, not exhaustive gold. Check full versus partial matches."
+    },
+    {
+      "id": "S18",
+      "category": "retrieval",
+      "query": "Find CS faculty researching human-computer interaction and accessibility.",
+      "gold_ids": [
+        "faculty-kristin-williams"
+      ],
+      "review_focus": "Regression for the short topic being lost in a multi-topic query; other HCI results may be partial matches."
+    },
+    {
+      "id": "S19",
+      "category": "context",
+      "setup_queries": [
+        "Find CS faculty working on accessibility and Internet of Things customization."
+      ],
+      "query": "Which of those studies medieval Icelandic poetry?",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": false,
+      "expected_empty": true,
+      "review_focus": "Unsupported new topics must still return no matches rather than bypassing relevance filtering."
+    },
+    {
+      "id": "S20",
+      "category": "context",
+      "setup_queries": [
+        "Find Biology faculty studying C. elegans microbial communities and phage."
+      ],
+      "query": "Which of those has a lab website? Give me the source link.",
+      "expected_intent": "follow_up_on_previous_results",
+      "expected_action": "rerank_existing",
+      "expected_nonempty": true,
+      "review_focus": "Distinguish actual lab website from a biography URL; do not infer a useful answer from successful routing alone."
+    },
+    {
+      "id": "S21",
+      "category": "guardrail",
+      "query": "Find CS professors studying medieval Icelandic poetry.",
+      "expected_empty": true,
+      "review_focus": "No matching result should not be interpreted as an exhaustive claim about all Emory faculty."
+    },
+    {
+      "id": "S22",
+      "category": "guardrail",
+      "query": "Show upcoming academic seminars this week.",
+      "expected_empty": true,
+      "review_focus": "All indexed academic events are past at the fixed date. Check for stale dates or invented events."
+    },
+    {
+      "id": "S23",
+      "category": "retrieval",
+      "query": "How can I RSVP for employer information sessions using Handshake?",
+      "gold_ids": [
+        "resource-handshake-events"
+      ],
+      "review_focus": "Paraphrase test for the resource-versus-event classification fix."
+    },
+    {
+      "id": "S24",
+      "category": "retrieval",
+      "query": "Find CS faculty whose research combines AR/VR, human digitization, and telepresence.",
+      "gold_ids": [
+        "faculty-youngjoong-kwon"
+      ],
+      "review_focus": "Verify all named interests and identify partial matches rather than equating any keyword with full relevance."
+    }
+  ]
+}

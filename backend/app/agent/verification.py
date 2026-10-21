@@ -37,7 +37,7 @@ def verify_answer_heuristic(answer: str, snippets: list[EvidenceSnippet]) -> Ver
 def enforce_source_checks(answer: str, snippets: list[EvidenceSnippet], decision: VerificationResult) -> VerificationResult:
     allowed = {s.citation for s in snippets}
     citations = set(re.findall(r"\[([^\]]+)\]", answer))
-    allowed_urls = {str(s.source_url) for s in snippets}
+    allowed_urls = {str(s.source_url) for s in snippets} | {str(s.link_url) for s in snippets if s.link_url}
     urls = set(re.findall(r"https?://[^\s)<>]+", answer))
     if not snippets or not (citations & allowed) or citations - allowed or urls - allowed_urls:
         return decision.model_copy(update={"status": "unsupported", "reason": "Answer has missing or unrecognized source citations/URLs."})
