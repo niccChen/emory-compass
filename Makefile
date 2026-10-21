@@ -1,4 +1,4 @@
-.PHONY: api frontend test check faculty sources assets migrate load publish
+.PHONY: api frontend test check check-openai faculty sources assets migrate load publish
 
 PY := .venv/bin/python
 # Load .env (SUPABASE_DB_URL etc.) into each recipe that talks to Supabase.
@@ -16,6 +16,10 @@ test:
 check: test
 	cd frontend && npm run typecheck
 	cd frontend && npm run build
+
+# Makes one small billable request; does not print the API key or change the catalog.
+check-openai:
+	PYTHONPATH=backend $(PY) scripts/check_openai.py
 
 # Rebuild one department from its live directory + curation file, then update seed_catalog.json.
 # Usage: make faculty DEPT=cs   (cs, nbb, biology, chemistry, dds)

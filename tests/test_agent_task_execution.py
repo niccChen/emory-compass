@@ -7,6 +7,7 @@ from app.agent.verification import enforce_source_checks
 from app.models import RankedRecord, SearchRequest, VerificationResult
 
 
+@pytest.mark.xfail(strict=True, reason="Historical no-filter experiment; superseded by the explicitly restored relevance gate. Kept for provenance, not an active product requirement.")
 def test_no_extra_relevance_gate_is_called(catalog, runtime, config, monkeypatch):
     import app.agent.relevance as legacy
 

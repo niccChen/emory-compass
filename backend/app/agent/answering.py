@@ -39,7 +39,12 @@ def compare_evidence(results: list[RankedRecord], evidence: list[EvidenceSnippet
 
 def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evidence: list[EvidenceSnippet]) -> str:
     if not results:
-        return "No matching catalog records were retrieved. Try a broader request or check the official sources."
+        if plan.action != "retrieve_new":
+            return ("No matching catalog records were retrieved. I couldn’t find a direct match within these results for that request. "
+                    "Your previous results are still available. You can try another condition or search a broader topic.")
+        return ("No matching catalog records were retrieved. I couldn’t find a direct match in the current catalog. "
+                "Compass covers a curated selection of Emory resources, so this doesn’t mean the research or opportunity doesn’t exist. "
+                "Try a broader topic below, or explore the catalog.")
     if plan.intent == "compare_previous_results":
         return compare_evidence(results, evidence)
     field = navigation_field(query)

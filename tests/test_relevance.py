@@ -53,7 +53,8 @@ def test_no_match_stops_generation_and_does_not_pollute_session(catalog, runtime
                           catalog, runtime, config)
     assert not response.results and not response.evidence and not response.alignment
     assert response.verification.status == "unsupported"
-    assert "No matching catalog records" in response.answer
+    assert "direct match in the current catalog" in response.answer
+    assert "doesn’t mean" in response.answer
     next_response = run_search(SearchRequest(query="Compare the top two", session_id=response.session_id),
                                catalog, runtime, config)
     assert next_response.plan.action == "retrieve_new"
@@ -153,3 +154,27 @@ def test_handshake_registration_guide_is_not_an_event_listing(catalog, runtime, 
     assert extract_filters("Upcoming career events on Handshake").record_types == ["career_event"]
     response = run_search(SearchRequest(query=query), catalog, runtime, config)
     assert "resource-handshake-events" in {r.record.id for r in response.results}
+
+
+@pytest.mark.parametrize("evidence", ["optimal allocation of vaccines", "optimal control of systems",
+                                        "optimisation algorithms", "optimizing resource use"])
+def test_optimization_terms_preserve_applied_matches(catalog, evidence):
+    r = catalog.list_all()[0].model_copy(update=dict(title='Research profile', summary='', tags=[],
+        source_excerpt=evidence, source_passages=[]))
+    assert relevant_records('optimization', [r], SearchFilters(), UnrelatedEncoder()) == [r]
+
+
+@pytest.mark.parametrize("evidence", ["optimal student experience", "operations management",
+                                        "machine learning", "suboptimal allocation"])
+def test_optimization_does_not_match_generic_nearby_topics(catalog, evidence):
+    r = catalog.list_all()[0].model_copy(update=dict(title='Research profile', summary='', tags=[],
+        source_excerpt=evidence, source_passages=[]))
+    assert not relevant_records('optimization', [r], SearchFilters(), UnrelatedEncoder())
+
+
+def test_optimization_keeps_specific_topic_and_department_constraints(catalog):
+    from app.agent.retrieval import filter_records
+    r = catalog.list_all()[0].model_copy(update=dict(title='Research profile', summary='', tags=[],
+        department='Computer Science', source_excerpt='optimal allocation of vaccines', source_passages=[]))
+    assert not relevant_records('quantum optimization', [r], SearchFilters(), UnrelatedEncoder())
+    assert not filter_records([r], extract_filters('Find DDS professors working on optimization'))

@@ -1,0 +1,65 @@
+MERGE VALIDATION - 2026-10-21
+
+Inputs
+Local recovery commit: 0f45372 (CHANGE)
+Remote main: 3c2591d (six commits beyond previous local main 7dab057)
+Safety branch: codex/merge-agent-evaluation
+
+Integration decisions
+- Keep incoming name resolution, explicit comparison/refine/similar actions,
+  exclusions, structured comparison tables, active comparison context, empty
+  refinement recovery, search suggestions, UI changes and batch LLM verification.
+- Keep local positional resolution, source-backed lab destinations, honest
+  summary/candidate wording, context-aware relevance filtering, short-topic
+  matching, segment scoring and degenerate-pool BM25 repair.
+- Combine optimization vocabulary normalization with local topical clauses.
+- Feed the comparison table and narrative from the same selected profiles;
+  first/third and second/third references must not revert to the first two.
+- Keep original evaluation cases, gold, scoring scripts and historical outputs.
+
+Validation
+Backend: 238 passed, 1 skipped, 1 expected failure.
+The expected failure is the retained historical no-filter experiment test.
+Its assertion conflicts with the user's later decision to restore the filter.
+Marked strict xfail with that reason; assertions were not weakened. Active
+restored-filter tests pass. This does not change evaluation gold or standards.
+Two unrelated duplicate '* 2.py' files excluded from test discovery.
+
+Added four integration tests: positional selections populate comparison UI,
+including all first three results, and lab navigation after explicit selection.
+The context scorer tests now use a compact original-response fixture rather
+than depending on ignored run files that would be absent on a clean clone.
+
+Frontend: typecheck passed in an isolated copy after next typegen. Initial
+in-place typecheck hit pre-existing duplicate .next/types/* 2/4/5.ts definitions
+and a sandbox write restriction on tsbuildinfo. No user duplicate files deleted.
+No browser interaction or live OpenAI calls were performed for this merge.
+
+Unchanged scenarios and frozen catalog rerun in heuristic mode (top_k=3):
+14 independent retrieval cases, same official gold:
+  Hit@1:       100.00%
+  Hit@3:       100.00%
+  Recall@3:     85.71%
+  Precision@3:  88.10%
+Precision uses the existing project convention: actual returned count capped
+at three, macro averaged, not standard fixed-denominator Precision@3.
+Four known-empty cases remain correct; S08 eligibility remains unresolved.
+
+12 multi-turn context cases: 11/12 routing + task checks, unchanged.
+All final result IDs match the pre-merge context run. Changed answer text was
+inspected: comparison-table explanations and scoped no-match/recovery wording.
+The same C05 failure remains: 'Give me their lab websites.' is classified as
+a new search. This merge does not claim to fix that separate known bug.
+
+New outputs (historical runs remain untouched)
+evaluation/runs/merged-agent-at3-2026-10-21-01/
+evaluation/runs/merged-agent-at3-2026-10-21-01/retrieval-returned-precision/
+evaluation/runs/merged-context-at3-2026-10-21-01/
+evaluation/runs/merged-context-at3-2026-10-21-01/context-checks.json
+
+Raw run directories follow the existing gitignore policy and remain local.
+An additional pre-merge archive is at:
+/private/tmp/emory-compass-evaluation-before-merge-20261021.tar.gz
+That temporary archive is a recovery copy, not a long-term published artifact.
+
+No GitHub push performed as part of this merge.

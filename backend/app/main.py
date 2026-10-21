@@ -57,6 +57,15 @@ def catalog_records(include_expired: bool = False, catalog: CatalogRepository = 
     return [record for record in records if include_expired or record.lifecycle_status != "expired"]
 
 
+@app.get("/api/ai/status")
+def ai_status(config: Settings = Depends(get_settings)) -> dict:
+    """Configuration only; never claims a configured key has been authenticated."""
+    status = "disabled" if config.compass_llm_mode == "off" else (
+        "configured" if config.openai_api_key.strip() else "not_configured")
+    return {"provider": "openai", "model": config.openai_model, "mode": config.compass_llm_mode,
+            "key_configured": bool(config.openai_api_key.strip()), "status": status}
+
+
 @app.post("/api/search", response_model=SearchResponseWithLifecycle)
 def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_catalog),
            config: Settings = Depends(get_settings), now: datetime = Depends(get_current_time)) -> SearchResponseWithLifecycle:
@@ -67,3 +76,5 @@ def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_cata
         return SearchResponseWithLifecycle(**response.model_dump(exclude={"results"}), results=results)
     except AssetError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc

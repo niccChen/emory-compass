@@ -1,115 +1,173 @@
-# Emory Academic & Career Compass
+<p align="center">
+  <img src="docs/assets/emory-compass-homepage.png" alt="Emory Compass homepage with resource navigation and the Compass chatbot." width="100%">
+</p>
 
-Emory Compass is a source-grounded discovery and planning application for Emory students. It brings selected faculty research profiles, academic events, career events, and internship resources into one searchable catalog, then lets students save useful results and manage their next steps.
+<div align="center">
 
-## Current Features
+**Navigate Emory’s academic and career opportunities—with a chatbot that keeps the sources in view.**
 
-- Source-backed faculty, event, and career-resource catalog
-- Heuristic and structured LLM turn planning with multi-turn working-set reuse
-- Shared persistent FAISS IndexFlatIP index over normalized sentence embeddings
-- Coarse recall of max(4k, 12) filter-eligible candidates, followed by a trained three-feature linear reranker
-- Requirement-to-passage alignment using segment BM25 and heuristic or LLM evidence checks
-- Evidence-bounded answer generation and a separate answer verification stage
-- Explore, Ask Compass, and My Plan interfaces
-- Read-time catalog lifecycle: past events are hidden; faculty and career resources remain visible with a re-verification notice after 45 days
-- Browser-local My Plan fallback for demos
-- Supabase Postgres schema and loader for sources, faculty research profiles, the catalog, and students' saved items, external internships and tasks
-- FastAPI backend and Next.js frontend
+![Next.js](https://img.shields.io/badge/Next.js-interface-10294f?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-backend-547b6a?style=flat-square&logo=fastapi&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-semantic_search-a08c4c?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-personal_plans-547b6a?style=flat-square&logo=supabase&logoColor=white)
 
-The seed catalog is deliberately small. It proves the workflow without claiming complete coverage of Emory opportunities. The included relevance labels are developer-authored examples for bootstrapping training, not an evaluation set. The learned model needs larger reviewed Emory training data and held-out evaluation before quality claims can be made.
+[Explore the product](#one-compass-three-ways-forward) · [Meet the chatbot](#ask-compass-a-chatbot-for-finding-your-next-step) · [Run locally](#run-locally) · [How it works](#from-question-to-evidence) · [Developer guide](docs/DATA_GUIDE.md)
 
-## Architecture
+</div>
 
-```text
-Official Emory sources
-        |
-        v
-Curated catalog -> shared persistent FAISS index
-        |
-        v
-Plan + requirements -> coarse recall -> learned rerank
-        -> passage alignment -> grounded answer -> verification
-        |
-        v
-Explore / Ask Compass / My Plan
+## One compass, three ways forward
+
+Emory resources live across department sites, faculty pages, event calendars, and career programs. **Emory Compass brings a curated selection into one place** so students can navigate opportunities, ask questions in natural language, and keep track of what to do next.
+
+| **01 · Explore** | **02 · Ask Compass** | **03 · My Plan** |
+|---|---|---|
+| Browse and search faculty research, academic events, career events, and internship resources. | Use the chatbot to describe an interest, refine a search, compare results, and inspect supporting passages. | Save useful people and resources; track a status, personal deadline, and next action. |
+| Topic search and resource-type filters | Context-aware follow-ups and linked evidence | Notes and a reusable personal workspace |
+
+## Navigate the opportunities
+
+**Start with an interest—not a list of tabs.** Explore gives students a searchable catalog with categories for research, academic events, career events, and internship resources. Faculty cards connect research interests with department information and original profile or lab links.
+
+Every record carries its source and verification date. Past events are hidden; resources that need another review remain visible with a freshness notice. The catalog is curated and partial, not a complete inventory of everything available at Emory.
+
+## Ask Compass: a chatbot for finding your next step
+
+**Ask in your own words, then keep the conversation going.** The chatbot retrieves from the same catalog that powers Explore, relates your requirements to supporting passages, and builds an answer with source links.
+
+### Example prompts to try
+
+> Find Computer Science professors working on natural language processing.
+
+> Where should I look for internships through Emory?
+
+> Compare these results by research area.
+
+A follow-up can refine or compare the current working set instead of starting again. Similar-search and combination requests can use prior results to shape a new search. Responses expose supporting passages, evidence-check status, and a stage trace so the retrieval and answer can be inspected.
+
+The Ask workspace keeps the conversation visible and offers **Compare selected**, **Find similar**, and **Refine results** actions. Select 2–4 result cards for a source-linked comparison, or select one to find related professors. See [workspace and OpenAI setup](docs/SEARCH_WORKSPACE.md).
+
+The chatbot searches the **stored catalog**, not the live web. With `OPENAI_API_KEY` configured, LLM stages handle planning, synthesis, and semantic evidence review. Without a key, the default auto mode visibly falls back to heuristic stages. Both paths retain the shared FAISS index and learned reranker.
+
+## Turn discovery into a plan
+
+A useful result should not disappear when the conversation ends. **My Plan** keeps saved results alongside personal notes, deadlines, and progress states such as *interested*, *preparing*, *contacted*, and *applied*. Database tables for external internship links and tasks are prepared; their user interfaces remain planned work.
+
+With Supabase configured, signed-in students can keep their plans across sessions. Without Supabase configuration, the application offers a browser-local demo fallback.
+
+## From question to evidence
+
+```mermaid
+flowchart LR
+    A[Student question] --> B[Plan and identify requirements]
+    B --> C[Search the curated catalog]
+    C --> D[Recall and rerank]
+    D --> E[Align source passages]
+    E --> F[Generate a grounded answer]
+    F --> G[Check evidence and citations]
+    G --> H[Read sources / ask a follow-up / save a result]
 ```
 
-## Quick Start
+| Layer | What it does |
+|---|---|
+| **Next.js + React + TypeScript** | Explore, Ask Compass, My Plan, and account interfaces |
+| **FastAPI + Python** | Catalog, search, session state, and lifecycle-aware responses |
+| **FAISS + sentence embeddings** | Shared persistent semantic-retrieval index |
+| **Learned reranker** | Combines dense, BM25, and field-lexical relevance features |
+| **Evidence alignment and review** | Relates requirements to passages; checks answers and citation URLs |
+| **Supabase Postgres** | Published catalog data and per-student saved plans |
 
-Requirements: Python 3.10+, Node.js 20.9+ and npm. Full instructions, including how to update the dataset, are in the **[Data and Setup Guide](docs/DATA_GUIDE.md)**.
+Retrieval currently uses illustrative training labels. See the [agent architecture guide](docs/AGENT_ARCHITECTURE.md) for evaluation limitations and detailed stage behavior.
+
+## Run locally
+
+Use **Python 3.10+**, **Node.js 20.9+**, and npm.
 
 ```bash
+git clone https://github.com/niccChen/emory-compass.git
+cd emory-compass
 cp .env.example .env
 python3 -m venv .venv
 .venv/bin/pip install -r backend/requirements.txt
-cd frontend && npm install && cd ..
+cd frontend
+npm install
+cd ..
 ```
 
-Connect to the shared Supabase project ([guide §2](docs/DATA_GUIDE.md#2-one-time-setup)):
+### Start with the bundled catalog
 
-- `.env`: `SUPABASE_DB_URL` (Session pooler connection string; ask an admin for the password, never commit it). Without it, set `COMPASS_CATALOG_SOURCE=json` to run offline from `backend/data/seed_catalog.json`.
-- `frontend/.env.local`: `NEXT_PUBLIC_API_BASE_URL=http://localhost:8000`, `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (public values from the dashboard's **Connect** dialog). Without them My Plan runs in browser-only demo mode.
+In the root `.env`, set:
 
-Build the search index once (downloads the embedding model on first run), then start the API and the frontend in two terminals:
+```dotenv
+COMPASS_CATALOG_SOURCE=json
+COMPASS_LLM_MODE=auto
+# Optional: enables the LLM stages.
+OPENAI_API_KEY=
+```
+
+Create `frontend/.env.local`:
+
+```dotenv
+NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
+```
+
+Build the retrieval assets once. The first run downloads the embedding model; rebuild after changing the catalog or training labels.
 
 ```bash
 make assets
-make api        # http://localhost:8000 (API docs at /docs)
+```
+
+Then use two terminals:
+
+```bash
+make api        # http://localhost:8000
+```
+
+```bash
 make frontend   # http://localhost:3000
 ```
 
-The default encoder is `sentence-transformers/all-mpnet-base-v2` (768 dimensions). The shared files are `index.faiss`, `metadata.parquet`, and `manifest.json`; the reranker is a `StandardScaler` + `LogisticRegression` pipeline (`liblinear`, `C=4.0`). Rebuild assets (`make assets`) and restart the API when the catalog, embedding model or labels change. Assets are generated locally and excluded from Git. No keyword-only search is substituted if an index or model is missing.
+Open **`http://localhost:3000`**. Navigate to `/explore`, `/ask`, or `/plan`. API documentation is at `http://localhost:8000/docs`; `/api/health` reports the catalog source and lifecycle counts.
 
-Set `OPENAI_API_KEY` in `.env` to enable structured LLM planning, requirement decomposition, evidence review, generation and semantic answer review. `COMPASS_LLM_MODE=auto` uses visible heuristic fallbacks when the key is missing or a call fails. `required` fails explicitly instead of substituting a heuristic; `off` explicitly selects heuristics. All three modes retain FAISS recall and learned reranking. An AI review is not a correctness guarantee.
+<details>
+<summary><strong>Connect Supabase and student accounts</strong></summary>
 
-### Updating data
+For a shared catalog, set `COMPASS_CATALOG_SOURCE=postgres` and `SUPABASE_DB_URL` in the root `.env`. For signed-in plans, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` to `frontend/.env.local`.
+
+The database URL is secret; frontend Supabase values are public configuration protected by row-level security. Follow the [Data and Setup Guide](docs/DATA_GUIDE.md#2-one-time-setup) for schema, catalog loading, and access setup.
+
+</details>
+
+<details>
+<summary><strong>Choose the chatbot execution mode</strong></summary>
+
+| Mode | Behavior |
+|---|---|
+| `auto` | Uses LLM stages when configured; failed or unavailable stages fall back visibly to heuristics |
+| `required` | Requires a key and successful LLM stages; failures return an error |
+| `off` | Explicit heuristic planning, synthesis, and verification with the same FAISS retrieval and reranking |
+
+All modes need prepared search assets. Missing or mismatched artifacts produce a setup error rather than silently switching to keyword-only search.
+
+</details>
+
+## Develop and verify
 
 ```bash
-make faculty DEPT=cs   # rebuild one department (cs, nbb, biology, chemistry, dds) after editing its curation file
-make publish           # regenerate sources, run tests, load Supabase, rebuild the search index
+make check      # backend tests, frontend typecheck, and production build
 ```
 
-Then restart the API. See [guide §4–§6](docs/DATA_GUIDE.md#4-update-the-dataset) for editing faculty, events and resources, and for adding a department.
+For catalog updates, maintenance, and database publishing, start with the [Data and Setup Guide](docs/DATA_GUIDE.md). The original technical overview is preserved in [Implementation and Maintenance Notes](docs/IMPLEMENTATION_NOTES.md).
 
-## Verification
+| Guide | Use it for |
+|---|---|
+| [Data and Setup Guide](docs/DATA_GUIDE.md) | Local setup, catalog curation, Supabase, publishing, and troubleshooting |
+| [Agent Architecture](docs/AGENT_ARCHITECTURE.md) | Retrieval, evidence alignment, session reuse, and verification modes |
+| [Implementation Notes](docs/IMPLEMENTATION_NOTES.md) | Configuration, lifecycle rules, data policy, and maintenance commands |
+| [Project Proposal](docs/PROJECT_PROPOSAL.md) | Product goals and original scope |
+| [Source Registry](docs/SOURCE_REGISTRY.csv) | Official source entry points and review cadence |
 
-```bash
-make check   # backend tests, frontend typecheck and build
-```
+---
 
-## Data Policy
+**An independent student-built project for academic and career exploration.**
 
-- The product stores public Emory records with an official source URL, source excerpt, and verification date.
-- It does not infer whether a professor is recruiting.
-- It does not scrape authenticated Handshake listings.
-- Students can save external Handshake or internship links to their own plan.
-- A missing or stale source is surfaced instead of being presented as verified fact.
-
-Catalog lifecycle uses `America/New_York`. Events are active until their timezone-aware `event_end`, then expired. Faculty and `career_resource` records (including long-term programs) are active through 45 calendar days after `last_verified_at`, then stale. Only a human source review should update that date. Status is computed on each request, never stored in seed data or the search index.
-
-`GET /api/catalog` returns `lifecycle_status` and hides expired events by default; `?include_expired=true` includes them for inspection. `GET /api/health` reports total, visible, stale and expired counts. Search and follow-ups also filter expired records, and search result cards receive the same lifecycle field. Explore keeps stale records visible with “Needs re-verification” and the original verification date. My Plan's personal progress statuses are separate from catalog lifecycle.
-
-## Data and Database
-
-Catalog data is collected offline; the agent only searches the stored catalog and never fetches websites at query time. The repo is the source of truth and Supabase holds a published copy:
-
-- `docs/SOURCE_REGISTRY.csv`: hand-maintained entry points, re-check intervals and caveats.
-- `backend/data/curation/<dept>_faculty_curation.json`: hand-curated links, research areas, keywords and notes. Every keyword carries a verbatim quote and source URL, and `scripts/build_faculty.py` re-checks each quote against the live page.
-- `backend/data/seed_catalog.json`: every searchable record (faculty generated per department; events and resources written by hand).
-- `backend/data/sources.json`: generated by `scripts/build_sources.py`; every page the data cites, traced to its registry entry point, including rejected dead or private links.
-
-Faculty coverage: all 31 core CS faculty, the 9 active primary-appointment NBB faculty, 38 of 40 listed Biology faculty, the 32 primary-appointment Chemistry faculty, and 24 of 26 core DDS faculty (exclusions and reasons are in the curation files). Lab links are standalone lab sites only; otherwise the personal homepage is used. Every faculty record also has a `profile_url`: the official bio page, or for CS and Chemistry the directory with a `#:~:text=` fragment that scrolls to the name. Faculty-written notes about students or leave are stored separately and never presented as recruiting status.
-
-The schema is in `supabase/migrations/`. Sources, departments, faculty, keywords, notes and the catalog are publicly readable; profiles, saved items, external opportunities and tasks are private to each signed-in user (row-level security). `scripts/load_supabase.py` loads everything in one transaction, is safe to re-run, and unpublishes (rather than deletes) records that disappear, so students' saved items survive refreshes.
-
-The API reads published records from Supabase by default (`COMPASS_CATALOG_SOURCE=postgres`); `/api/health` reports the active source, and an unreachable database returns a 503 that says how to fix it. Tests always use the JSON file; `COMPASS_TEST_POSTGRES=1 pytest tests/test_catalog_source.py` checks that Postgres and JSON hold identical records.
-
-Students sign in at `/login` with an `@emory.edu` email and a password. A database trigger rejects other domains for any client. Email confirmation is off, so no email is sent and the app checks the domain, not ownership of the inbox; turn confirmation back on with custom SMTP before a real launch.
-
-## Documentation
-
-- [Project proposal](docs/PROJECT_PROPOSAL.md)
-- [Agent architecture and operating guide](docs/AGENT_ARCHITECTURE.md)
-- [Data and setup guide](docs/DATA_GUIDE.md)
-- [Delivery plan](docs/DELIVERY_PLAN.md)
-- [Supabase migrations](supabase/migrations/)
+Emory Compass is not an official Emory University service. Open the original source to confirm opportunities, eligibility, deadlines, and availability.

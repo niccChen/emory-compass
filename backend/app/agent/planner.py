@@ -9,8 +9,8 @@ COMPARE_MARKERS = ("compare", "top two", "difference", "stronger match", "strong
                    "which is better", "比较", "区别")
 ASPECT_MARKERS = ("also includes", "also include", "also has", "mentions", "handles", "focuses on",
                   "covers", "only", "只看", "只要")
-SIMILAR_MARKERS = ("similar opportunities", "similar to this", "similar to that", "related to this",
-                   "similar professor", "similar faculty", "类似")
+SIMILAR_MARKERS = ("similar opportunities", "similar to ", "related to this",
+                   "similar professor", "similar faculty", "find similar", "more like", "类似")
 COMBINATION_MARKERS = ("combine", "combination", "plus", "together with", "if i add", "结合")
 DEPARTMENTS = {
     "computer science": ("computer science", "cs", "计算机科学", "计算机"),
@@ -81,15 +81,22 @@ def classify_turn(query: str, has_context: bool) -> TurnPlan:
                     query_text=query, filters=extract_filters(query))
 
 
-def enrich_query_with_context(query: str, plan: TurnPlan, ranked: list[RankedRecord]) -> str:
+def enrich_query_with_context(query: str, plan: TurnPlan, ranked: list[RankedRecord], last_query: str = "") -> str:
     if not ranked:
         return query
     if plan.intent == "combination_exploration":
-        return query + "\n\nPrior results for context: " + "; ".join(r.record.title for r in ranked[:2])
+        context = f"\nOriginal search: {last_query}" if last_query else ""
+        return query + context + "\n\nPrior results for context: " + "; ".join(r.record.title for r in ranked[:2])
     if plan.intent == "similar_opportunity_search":
         lead = ranked[0].record
-        return f"{query}\n\nReference: {lead.id} {lead.title}. {lead.summary}"
+        return f"{query}\n\nReference: {lead.title}. {lead.summary} Topics: {'; '.join(lead.tags)}"
+    if plan.action != "retrieve_new" and last_query:
+        return f"{query}\n\nOriginal search: {last_query}"
     return query
+
+
+def has_positional_reference(query: str) -> bool:
+    return bool(re.search(r"\b(?:first|second|third|fourth|fifth|top\s+(?:\d+|one|two|three|four|five))\b", query, re.I))
 
 
 def resolve_references(query: str, ranked: list[RankedRecord]) -> list[RankedRecord]:

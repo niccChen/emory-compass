@@ -11,7 +11,7 @@ ORIGINAL_IDS, evaluate, make_suite = module.ORIGINAL_IDS, module.evaluate, modul
 
 
 def original_results():
-    data = json.loads((ROOT / "evaluation/runs/official-gold-at3-2026-10-21-01/results.json").read_text())
+    data = json.loads((ROOT / "tests/fixtures/context-original-results.json").read_text())
     data["cases"] = [c for c in data["cases"] if c["case"]["id"] in ORIGINAL_IDS]
     return data
 

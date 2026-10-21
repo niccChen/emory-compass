@@ -15,7 +15,12 @@ class SentenceEncoder:
         from sentence_transformers import SentenceTransformer
 
         self.model_name = model_name
-        self.model = SentenceTransformer(model_name)
+        # A prepared installation must keep working without a model-host request.
+        # Download only when the model is not already available in the local cache.
+        try:
+            self.model = SentenceTransformer(model_name, local_files_only=True)
+        except OSError:
+            self.model = SentenceTransformer(model_name)
 
     def encode(self, texts: list[str]) -> np.ndarray:
         return np.asarray(self.model.encode(

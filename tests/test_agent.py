@@ -154,7 +154,8 @@ def test_sdk_structured_output_invocation_uses_domain_prompt(config, monkeypatch
     class FakeChat:
         def __init__(self, **kwargs):
             assert kwargs["model"] == "gpt-4o-mini"
-        def with_structured_output(self, schema):
+        def with_structured_output(self, schema, **kwargs):
+            assert kwargs == {"method": "json_schema", "strict": True}
             self.schema = schema
             return self
         def invoke(self, messages):

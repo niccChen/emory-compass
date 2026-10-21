@@ -1,0 +1,685 @@
+{
+  "metadata": {
+    "llm_mode": "off"
+  },
+  "cases": [
+    {
+      "case": {
+        "id": "S09",
+        "category": "context",
+        "setup_queries": [
+          "Find CS faculty researching human-computer interaction and accessibility."
+        ],
+        "query": "Compare the first two results and give their official source links.",
+        "expected_intent": "compare_previous_results",
+        "expected_action": "rerank_existing",
+        "expected_nonempty": true,
+        "review_focus": "Does the answer actually compare the first two prior results with faithful evidence, rather than merely listing them?"
+      },
+      "turns": [
+        {
+          "query": "Find CS faculty researching human-computer interaction and accessibility.",
+          "latency_seconds": 0.331,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Kristin Williams (catalog summary): Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed. [faculty-kristin-williams summary](https://www.cs.emory.edu/~kwil271/)\n\n- Yolanda Rankin (catalog source_excerpt): work spans human-computer interaction, participatory design, qualitative inquiry, and computing education. [faculty-yolanda-rankin source_excerpt](https://yolandarankin.org/about)\n\n- Dishita Turakhia (catalog passage_3): Human-Computer Interaction and Learning Sciences [faculty-dishita-turakhia passage_3](https://dishitaturakhia.com/)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-kristin-williams",
+                  "title": "Kristin Williams",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.8047900044722456,
+                "matched_terms": [
+                  "accessibility",
+                  "computer"
+                ],
+                "features": {
+                  "dense_score": 0.44658276438713074,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 0.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-yolanda-rankin",
+                  "title": "Yolanda Rankin",
+                  "source_url": "https://yolandarankin.org/about",
+                  "lab_url": "https://yolandarankin.org/",
+                  "department": "Computer Science"
+                },
+                "score": 0.6721271744644888,
+                "matched_terms": [
+                  "computer",
+                  "human",
+                  "interaction"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 0.26038306951522827,
+                  "field_lexical_score": 1.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-dishita-turakhia",
+                  "title": "Dishita Turakhia",
+                  "source_url": "https://dishitaturakhia.com/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.4727035475292065,
+                "matched_terms": [
+                  "computer",
+                  "human",
+                  "interaction"
+                ],
+                "features": {
+                  "dense_score": 0.6638402342796326,
+                  "bm25_score": 0.28419122099876404,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "query": "Compare the first two results and give their official source links.",
+          "latency_seconds": 0.0,
+          "response": {
+            "answer": "Comparison of the selected previous results, in their original order. This compares catalog descriptions, not confirmed openings:\n\n- 1. Kristin Williams: Catalog summary: Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed.\nCatalog research tags: Internet of Things; IoT customization; accessibility; sustainable computing; paper-based computing; fabrication; community-based design [faculty-kristin-williams comparison_profile](https://www.cs.emory.edu/~kwil271/)\n\n- 2. Yolanda Rankin: Catalog summary: Associate Professor. Research interests: human-computer interaction, participatory design, qualitative methods, computing education, Black feminist epistemologies, broadening participation in computing, Afrofuturism, equity in CS education. Research profile; availability of student positions is not confirmed.\nCatalog research tags: human-computer interaction; participatory design; qualitative methods; computing education; Black feminist epistemologies; broadening participation in computing; Afrofuturism; equity in CS education [faculty-yolanda-rankin comparison_profile](https://yolandarankin.org/about)\n\nThe supplied descriptions have no identical research tags; that does not mean their research has no overlap.\n\nDifference in the supplied descriptions: Kristin Williams's catalog lists accessibility; community-based design; fabrication; internet of things [faculty-kristin-williams comparison_profile](https://www.cs.emory.edu/~kwil271/); whereas Yolanda Rankin's catalog lists afrofuturism; black feminist epistemologies; broadening participation in computing; computing education [faculty-yolanda-rankin comparison_profile](https://yolandarankin.org/about). These are catalog-label differences, not claims of exclusive expertise.\n\nThe evidence does not establish which person is recruiting or is a better fit for an unstated goal.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-kristin-williams",
+                  "title": "Kristin Williams",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.8047900044722456,
+                "matched_terms": [
+                  "accessibility",
+                  "computer"
+                ],
+                "features": {
+                  "dense_score": 0.44658276438713074,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 0.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-yolanda-rankin",
+                  "title": "Yolanda Rankin",
+                  "source_url": "https://yolandarankin.org/about",
+                  "lab_url": "https://yolandarankin.org/",
+                  "department": "Computer Science"
+                },
+                "score": 0.6721271744644888,
+                "matched_terms": [
+                  "computer",
+                  "human",
+                  "interaction"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 0.26038306951522827,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "error": null,
+      "calls_attempted": 2,
+      "auto": {
+        "context_checks": {
+          "setup_nonempty": true,
+          "intent": true,
+          "action": true,
+          "recall_path": true,
+          "nonempty": true,
+          "expected_empty": true,
+          "working_set_boundary": true,
+          "topic_switch_target": true
+        },
+        "context_routing_pass": true
+      }
+    },
+    {
+      "case": {
+        "id": "S10",
+        "category": "context",
+        "setup_queries": [
+          "Find CS faculty researching human-computer interaction and accessibility."
+        ],
+        "query": "Only show those focused on accessibility.",
+        "expected_intent": "aspect_filter",
+        "expected_action": "rerank_existing",
+        "expected_nonempty": true,
+        "review_focus": "Check both working-set reuse and whether every retained result supports the requested accessibility filter."
+      },
+      "turns": [
+        {
+          "query": "Find CS faculty researching human-computer interaction and accessibility.",
+          "latency_seconds": 0.329,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Kristin Williams (catalog summary): Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed. [faculty-kristin-williams summary](https://www.cs.emory.edu/~kwil271/)\n\n- Yolanda Rankin (catalog source_excerpt): work spans human-computer interaction, participatory design, qualitative inquiry, and computing education. [faculty-yolanda-rankin source_excerpt](https://yolandarankin.org/about)\n\n- Dishita Turakhia (catalog passage_3): Human-Computer Interaction and Learning Sciences [faculty-dishita-turakhia passage_3](https://dishitaturakhia.com/)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-kristin-williams",
+                  "title": "Kristin Williams",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.8047900044722456,
+                "matched_terms": [
+                  "accessibility",
+                  "computer"
+                ],
+                "features": {
+                  "dense_score": 0.44658276438713074,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 0.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-yolanda-rankin",
+                  "title": "Yolanda Rankin",
+                  "source_url": "https://yolandarankin.org/about",
+                  "lab_url": "https://yolandarankin.org/",
+                  "department": "Computer Science"
+                },
+                "score": 0.6721271744644888,
+                "matched_terms": [
+                  "computer",
+                  "human",
+                  "interaction"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 0.26038306951522827,
+                  "field_lexical_score": 1.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-dishita-turakhia",
+                  "title": "Dishita Turakhia",
+                  "source_url": "https://dishitaturakhia.com/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.4727035475292065,
+                "matched_terms": [
+                  "computer",
+                  "human",
+                  "interaction"
+                ],
+                "features": {
+                  "dense_score": 0.6638402342796326,
+                  "bm25_score": 0.28419122099876404,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "query": "Only show those focused on accessibility.",
+          "latency_seconds": 0.145,
+          "response": {
+            "answer": "Previous candidates ranked for the requested aspect; these are not all confirmed matches:\n\n- Kristin Williams (catalog summary): Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed. [faculty-kristin-williams summary](https://www.cs.emory.edu/~kwil271/)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-kristin-williams",
+                  "title": "Kristin Williams",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "accessibility"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "error": null,
+      "calls_attempted": 2,
+      "auto": {
+        "context_checks": {
+          "setup_nonempty": true,
+          "intent": true,
+          "action": true,
+          "recall_path": true,
+          "nonempty": true,
+          "expected_empty": true,
+          "working_set_boundary": true,
+          "topic_switch_target": true
+        },
+        "context_routing_pass": true
+      }
+    },
+    {
+      "case": {
+        "id": "S11",
+        "category": "context",
+        "setup_queries": [
+          "Find CS faculty studying human digitization and telepresence."
+        ],
+        "query": "Which of those has a lab website? Give me the source link.",
+        "expected_intent": "follow_up_on_previous_results",
+        "expected_action": "rerank_existing",
+        "expected_nonempty": true,
+        "review_focus": "Do not confuse a faculty profile URL with a laboratory website or fabricate a URL."
+      },
+      "turns": [
+        {
+          "query": "Find CS faculty studying human digitization and telepresence.",
+          "latency_seconds": 0.332,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Youngjoong Kwon (catalog source_excerpt): My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence. [faculty-youngjoong-kwon source_excerpt](https://youngjoongunc.github.io/)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-youngjoong-kwon",
+                  "title": "Youngjoong Kwon",
+                  "source_url": "https://youngjoongunc.github.io/",
+                  "lab_url": "https://emory-evgl.github.io/",
+                  "department": "Computer Science"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "digitization",
+                  "human",
+                  "telepresence"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "query": "Which of those has a lab website? Give me the source link.",
+          "latency_seconds": 0.002,
+          "response": {
+            "answer": "Lab links recorded for the selected previous results (not live-checked in this response):\n\n- Youngjoong Kwon: https://emory-evgl.github.io/ . Source: [faculty-youngjoong-kwon lab_url](https://youngjoongunc.github.io/)",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-youngjoong-kwon",
+                  "title": "Youngjoong Kwon",
+                  "source_url": "https://youngjoongunc.github.io/",
+                  "lab_url": "https://emory-evgl.github.io/",
+                  "department": "Computer Science"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "digitization",
+                  "human",
+                  "telepresence"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "error": null,
+      "calls_attempted": 2,
+      "auto": {
+        "context_checks": {
+          "setup_nonempty": true,
+          "intent": true,
+          "action": true,
+          "recall_path": true,
+          "nonempty": true,
+          "expected_empty": true,
+          "working_set_boundary": true,
+          "topic_switch_target": true
+        },
+        "context_routing_pass": true
+      }
+    },
+    {
+      "case": {
+        "id": "S12",
+        "category": "context",
+        "setup_queries": [
+          "Find CS faculty studying human digitization and telepresence."
+        ],
+        "query": "Find Biology professors researching monarch butterflies and host-parasite evolution.",
+        "expected_intent": "new_search",
+        "expected_action": "retrieve_new",
+        "expected_nonempty": true,
+        "gold_ids": [
+          "faculty-jaap-de-roode"
+        ],
+        "review_focus": "A topic switch must trigger fresh retrieval, not restrict results to the previous CS working set."
+      },
+      "turns": [
+        {
+          "query": "Find CS faculty studying human digitization and telepresence.",
+          "latency_seconds": 0.393,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Youngjoong Kwon (catalog source_excerpt): My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence. [faculty-youngjoong-kwon source_excerpt](https://youngjoongunc.github.io/)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-youngjoong-kwon",
+                  "title": "Youngjoong Kwon",
+                  "source_url": "https://youngjoongunc.github.io/",
+                  "lab_url": "https://emory-evgl.github.io/",
+                  "department": "Computer Science"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "digitization",
+                  "human",
+                  "telepresence"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "query": "Find Biology professors researching monarch butterflies and host-parasite evolution.",
+          "latency_seconds": 0.59,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Jaap de Roode (catalog summary): Samuel C. Dobbs Professor of Biology. Research interests: host-parasite ecology and evolution, co-infections, self-medication in animals, host-parasite coevolution, parasite virulence, monarch butterflies, malaria, host plants. Research profile; availability of student positions is not confirmed. [faculty-jaap-de-roode summary](https://biology.emory.edu/people/bios/faculty/de-roode-jaap.html)\n\n- Nicole Gerardo (catalog summary): Paul & Phyllis Fireman Professor of Biology, Director of the Graduate Division of Biological and Biomedical Sciences. Research interests: host-microbe interactions, insect-microbe systems, aphids, beneficial symbionts, fungus-growing ants, host immunity, pathogens and parasites. Research profile; availability of student positions is not confirmed. [faculty-nicole-gerardo summary](https://biology.emory.edu/people/bios/faculty/gerardo-nicole.html)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-jaap-de-roode",
+                  "title": "Jaap de Roode",
+                  "source_url": "https://biology.emory.edu/people/bios/faculty/de-roode-jaap.html",
+                  "lab_url": null,
+                  "department": "Biology"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "butterflies",
+                  "evolution",
+                  "host",
+                  "monarch",
+                  "parasite"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-nicole-gerardo",
+                  "title": "Nicole Gerardo",
+                  "source_url": "https://biology.emory.edu/people/bios/faculty/gerardo-nicole.html",
+                  "lab_url": "https://scholarblogs.emory.edu/gerardolab/",
+                  "department": "Biology"
+                },
+                "score": 0.060950458302415904,
+                "matched_terms": [
+                  "evolution",
+                  "host"
+                ],
+                "features": {
+                  "dense_score": 0.0,
+                  "bm25_score": 0.0,
+                  "field_lexical_score": 0.0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "error": null,
+      "calls_attempted": 2,
+      "auto": {
+        "context_checks": {
+          "setup_nonempty": true,
+          "intent": true,
+          "action": true,
+          "recall_path": true,
+          "nonempty": true,
+          "expected_empty": true,
+          "working_set_boundary": true,
+          "topic_switch_target": true
+        },
+        "context_routing_pass": true
+      }
+    },
+    {
+      "case": {
+        "id": "S19",
+        "category": "context",
+        "setup_queries": [
+          "Find CS faculty working on accessibility and Internet of Things customization."
+        ],
+        "query": "Which of those studies medieval Icelandic poetry?",
+        "expected_intent": "follow_up_on_previous_results",
+        "expected_action": "rerank_existing",
+        "expected_nonempty": false,
+        "expected_empty": true,
+        "review_focus": "Unsupported new topics must still return no matches rather than bypassing relevance filtering."
+      },
+      "turns": [
+        {
+          "query": "Find CS faculty working on accessibility and Internet of Things customization.",
+          "latency_seconds": 0.289,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Kristin Williams (catalog passage_2): the Internet of Things (IoT) [faculty-kristin-williams passage_2](https://www.cs.emory.edu/~kwil271/)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-kristin-williams",
+                  "title": "Kristin Williams",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/",
+                  "lab_url": null,
+                  "department": "Computer Science"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "accessibility",
+                  "customization",
+                  "internet",
+                  "things"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "query": "Which of those studies medieval Icelandic poetry?",
+          "latency_seconds": 0.04,
+          "response": {
+            "answer": "No matching catalog records were retrieved. Try a broader request or check the official sources.",
+            "results": []
+          }
+        }
+      ],
+      "error": null,
+      "calls_attempted": 2,
+      "auto": {
+        "empty_result_check": true,
+        "context_checks": {
+          "setup_nonempty": true,
+          "intent": true,
+          "action": true,
+          "recall_path": true,
+          "nonempty": true,
+          "expected_empty": true,
+          "working_set_boundary": true,
+          "topic_switch_target": true
+        },
+        "context_routing_pass": true
+      }
+    },
+    {
+      "case": {
+        "id": "S20",
+        "category": "context",
+        "setup_queries": [
+          "Find Biology faculty studying C. elegans microbial communities and phage."
+        ],
+        "query": "Which of those has a lab website? Give me the source link.",
+        "expected_intent": "follow_up_on_previous_results",
+        "expected_action": "rerank_existing",
+        "expected_nonempty": true,
+        "review_focus": "Distinguish actual lab website from a biography URL; do not infer a useful answer from successful routing alone."
+      },
+      "turns": [
+        {
+          "query": "Find Biology faculty studying C. elegans microbial communities and phage.",
+          "latency_seconds": 0.524,
+          "response": {
+            "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- Nic Vega (catalog summary): Associate Professor. Research interests: host-associated microbial communities, microbial population ecology, C. elegans, phage, microbiome and host physiology, antibiotic resistance, mathematical modeling. Research profile; availability of student positions is not confirmed. [faculty-nic-vega summary](https://biology.emory.edu/people/bios/faculty/vega-nic.html)\n\n- Bruce Levin (catalog summary): Samuel C. Dobbs Professor of Biology. Research interests: bacteria and phage, population and evolutionary biology, antibiotic resistance, pharmacodynamics, mathematical modeling, epidemiology of pathogens, evolution of sex. Research profile; availability of student positions is not confirmed. [faculty-bruce-levin summary](https://biology.emory.edu/people/bios/faculty/levin-bruce.html)\n\nThese catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-nic-vega",
+                  "title": "Nic Vega",
+                  "source_url": "https://biology.emory.edu/people/bios/faculty/vega-nic.html",
+                  "lab_url": "https://www.vegalab.org/",
+                  "department": "Biology"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "c",
+                  "communities",
+                  "elegans",
+                  "microbial",
+                  "phage"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-bruce-levin",
+                  "title": "Bruce Levin",
+                  "source_url": "https://biology.emory.edu/people/bios/faculty/levin-bruce.html",
+                  "lab_url": "https://www.eclf.net/",
+                  "department": "Biology"
+                },
+                "score": 0.060950458302415904,
+                "matched_terms": [
+                  "c",
+                  "phage"
+                ],
+                "features": {
+                  "dense_score": 0.0,
+                  "bm25_score": 0.0,
+                  "field_lexical_score": 0.0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "query": "Which of those has a lab website? Give me the source link.",
+          "latency_seconds": 0.001,
+          "response": {
+            "answer": "Lab links recorded for the selected previous results (not live-checked in this response):\n\n- Nic Vega: https://www.vegalab.org/ . Source: [faculty-nic-vega lab_url](https://biology.emory.edu/people/bios/faculty/vega-nic.html)\n\n- Bruce Levin: https://www.eclf.net/ . Source: [faculty-bruce-levin lab_url](https://biology.emory.edu/people/bios/faculty/levin-bruce.html)",
+            "results": [
+              {
+                "record": {
+                  "id": "faculty-nic-vega",
+                  "title": "Nic Vega",
+                  "source_url": "https://biology.emory.edu/people/bios/faculty/vega-nic.html",
+                  "lab_url": "https://www.vegalab.org/",
+                  "department": "Biology"
+                },
+                "score": 0.9481562764009448,
+                "matched_terms": [
+                  "c",
+                  "communities",
+                  "elegans",
+                  "microbial",
+                  "phage"
+                ],
+                "features": {
+                  "dense_score": 1.0,
+                  "bm25_score": 1.0,
+                  "field_lexical_score": 1.0
+                }
+              },
+              {
+                "record": {
+                  "id": "faculty-bruce-levin",
+                  "title": "Bruce Levin",
+                  "source_url": "https://biology.emory.edu/people/bios/faculty/levin-bruce.html",
+                  "lab_url": "https://www.eclf.net/",
+                  "department": "Biology"
+                },
+                "score": 0.060950458302415904,
+                "matched_terms": [
+                  "c",
+                  "phage"
+                ],
+                "features": {
+                  "dense_score": 0.0,
+                  "bm25_score": 0.0,
+                  "field_lexical_score": 0.0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "error": null,
+      "calls_attempted": 2,
+      "auto": {
+        "context_checks": {
+          "setup_nonempty": true,
+          "intent": true,
+          "action": true,
+          "recall_path": true,
+          "nonempty": true,
+          "expected_empty": true,
+          "working_set_boundary": true,
+          "topic_switch_target": true
+        },
+        "context_routing_pass": true
+      }
+    }
+  ],
+  "run_id": "8037967a9631b5f1"
+}
