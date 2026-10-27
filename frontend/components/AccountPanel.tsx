@@ -2,11 +2,11 @@
 
 import Link from "next/link";
 import type { Session } from "@supabase/supabase-js";
-import { supabase } from "@/lib/supabase";
+import { supabaseConfigured } from "@/lib/supabase";
 
 /** Account note on My Plan: a link to /login when signed out, a short confirmation when signed in. */
 export function AccountPanel({ session }: { session: Session | null }) {
-  if (!supabase) {
+  if (!supabaseConfigured) {
     return <div className="plan-note">Demo mode stores items in this browser. Configure Supabase to sign in and sync across devices.</div>;
   }
   if (session) {

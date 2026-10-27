@@ -1,0 +1,135 @@
+const { test, beforeEach } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const ts = require('typescript');
+const { randomUUID } = require('node:crypto');
+global.crypto ||= { randomUUID };
+let user = null, tables = {}, cache = {};
+class Store {
+  constructor() { this.rows = new Map(); }
+  getItem(k) { return this.rows.get(k) ?? null; }
+  setItem(k, v) { this.rows.set(k, String(v)); }
+  removeItem(k) { this.rows.delete(k); }
+}
+const client = {
+  auth: { getSession: async () => ({ data: { session: user ? { user: { id: user } } : null } }) },
+  from(table) {
+    let action = 'select', body, filters = [], options = {}, single = false;
+    const query = {
+      select() { return query; }, order() { return query; },
+      eq(k,v) { filters.push([k,v]); return query; },
+      single() { single = true; return query; },
+      insert(v) { action = 'insert'; body = v; return query; },
+      upsert(v,o={}) { action = 'upsert'; body = v; options = o; return query; },
+      update(v) { action = 'update'; body = v; return query; },
+      delete() { action = 'delete'; return query; },
+      then(resolve,reject) {
+        try {
+          const rows = tables[table] ||= [];
+          const match = r => r.user_id === user && filters.every(([k,v]) => r[k] === v);
+          if (action === 'insert' || action === 'upsert') for (const input of Array.isArray(body) ? body : [body]) {
+            assert.equal(input.user_id, user);
+            const keys = (options.onConflict || 'id').split(',');
+            const old = rows.find(r => keys.every(k => r[k] === input[k]));
+            if (old && !options.ignoreDuplicates) Object.assign(old,input);
+            if (!old) rows.push({ id: randomUUID(), notes: '', status: 'interested', ...input });
+          }
+          if (action === 'update') rows.filter(match).forEach(r => Object.assign(r,body));
+          if (action === 'delete') tables[table] = rows.filter(r => !match(r));
+          const data = rows.filter(match).map(r => table === 'saved_items' ? { ...r, catalog_records: { title: 'Catalog professor', record_type: 'faculty', source_url: 'https://example.edu/profile' } } : r);
+          return Promise.resolve({ data: single ? data[0] : data, error: null }).then(resolve,reject);
+        } catch (err) { return Promise.reject(err).then(resolve,reject); }
+      },
+    };
+    return query;
+  },
+};
+function load(name) {
+  if (name === '@/lib/supabase') return { supabase: client };
+  if (cache[name]) return cache[name].exports;
+  const filename = path.join(__dirname,'..',name.replace('@/', '')+'.ts');
+  const source = ts.transpileModule(fs.readFileSync(filename,'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const module = { exports: {} }; cache[name] = module;
+  new Function('require','module','exports',source)(load,module,module.exports);
+  return module.exports;
+}
+beforeEach(() => {
+  user = null; tables = {}; cache = {};
+  global.localStorage = new Store(); global.sessionStorage = new Store();
+  global.window = { localStorage: global.localStorage };
+});
+const input = { title: 'QA internship', organization: 'QA organization', url: 'https://example.edu/opportunity', deadline: '2026-11-10', notes: 'Prepare resume' };
+
+test('guest external opportunities and tasks survive reload, edits and removal',async () => {
+  let saved = load('@/lib/saved'), tasks = load('@/lib/tasks');
+  await saved.addExternalOpportunity(input);
+  const item = (await saved.loadSavedItems())[0];
+  await tasks.addTask(item,'Prepare resume','2026-11-05');
+  const task = (await tasks.loadTasks())[0];
+  await tasks.updateTask(task.id,{ completed:true, dueDate:'2026-11-06' });
+  await saved.updateSavedItem(item.id,{ status:'applied', notes:'Applied', personalDeadline:'' },item.itemType);
+  cache = {}; saved = load('@/lib/saved'); tasks = load('@/lib/tasks');
+  assert.equal((await saved.loadSavedItems())[0].status,'applied');
+  assert.equal((await tasks.loadTasks())[0].completed,true);
+  assert.equal((await tasks.loadTasks())[0].dueDate,'2026-11-06');
+  await saved.removeSavedItem(item.id,item.itemType);
+  assert.deepEqual(await saved.loadSavedItems(),[]);
+  assert.deepEqual(await tasks.loadTasks(),[]);
+});
+
+test('reject unsafe URLs and blank tasks without writing data',async () => {
+  const saved = load('@/lib/saved'), tasks = load('@/lib/tasks');
+  for (const url of ['javascript:alert(1)','https://user:secret@example.edu/']) await assert.rejects(saved.addExternalOpportunity({ ...input,url }));
+  await assert.rejects(tasks.addTask({ id:'x' },'   ',''));
+  assert.deepEqual(await saved.loadSavedItems(),[]);
+});
+
+test('sign-in imports catalog items, external opportunities and tasks with correct parent IDs',async () => {
+  const saved = load('@/lib/saved'), tasks = load('@/lib/tasks');
+  await saved.saveRecord({ id:'faculty-qa',record_type:'faculty',title:'QA professor',source_url:'https://example.edu/profile' });
+  await saved.addExternalOpportunity(input);
+  const local = await saved.loadSavedItems();
+  for (const item of local) await tasks.addTask(item,'QA task','2026-11-01');
+  user = 'user-a';
+  assert.equal(await saved.importLocalItems(),2);
+  const cloud = await saved.loadSavedItems();
+  assert.equal(cloud.length,2);
+  for (const task of await tasks.loadTasks()) assert.ok(cloud.some(item => item.id === task.itemId));
+  assert.equal(await saved.importLocalItems(),0);
+  const external = cloud.find(i => i.itemType === 'external_internship');
+  await saved.updateSavedItem(external.id,{ status:'applied',personalDeadline:'2026-11-12' },external.itemType);
+  assert.equal(tables.external_opportunities[0].deadline,'2026-11-12');
+  assert.equal(tables.external_opportunities[0].status,'applied');
+  user = 'user-b';
+  assert.deepEqual(await saved.loadSavedItems(),[]);
+  assert.deepEqual(await tasks.loadTasks(),[]);
+});
+
+test('conversation snapshots persist and archive reversibly; account history is separate',async () => {
+  const history = load('@/lib/conversation-history');
+  const snapshot = { sessionId:'old-server-session',turns:[],draft:'QA research',selectedIds:[],results:[] };
+  const guestId = randomUUID();
+  await history.writeHistory(null,guestId,snapshot);
+  assert.deepEqual(await history.readHistory(null,guestId),snapshot);
+  await history.archiveHistory(null,guestId,true);
+  assert.equal((await history.listHistory(null))[0].archived,true);
+  await history.archiveHistory(null,guestId,false);
+  assert.equal((await history.listHistory(null))[0].archived,false);
+  user = 'user-a'; const id = randomUUID();
+  await history.writeHistory(user,id,snapshot);
+  assert.equal((await history.listHistory(user)).length,1);
+  user = 'user-b';
+  assert.deepEqual(await history.listHistory(user),[]);
+  assert.equal((await history.listHistory(null))[0].id,guestId);
+});
+
+test('homepage handoff is one-time and belongs to the same account', () => {
+  const conversations = load('@/lib/compass-conversation');
+  const snapshot = { sessionId:'qa',turns:[],draft:'QA handoff',selectedIds:[],results:[] };
+  conversations.saveConversationHandoff('user-a',snapshot);
+  assert.equal(conversations.loadConversationHandoff('user-b'),null);
+  assert.equal(conversations.loadConversationHandoff(null),null);
+  assert.deepEqual(conversations.loadConversationHandoff('user-a'),snapshot);
+  assert.equal(conversations.loadConversationHandoff('user-a'),null);
+});

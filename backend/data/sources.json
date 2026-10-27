@@ -1478,6 +1478,80 @@
     "used_by": []
   },
   {
+    "id": "ECON-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Econometrics Seminars",
+    "unit": "Economics",
+    "url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-27",
+    "recheck_interval_days": 7,
+    "check_scope": "Fall 2026 speaker dates, explicit start/end times and locations checked on official page",
+    "notes": "Selected seminars only; titles TBA and student attendance eligibility not stated. Eastern times interpreted in America/New_York.",
+    "also_relevant_to": [
+      "Mathematics"
+    ],
+    "affiliation_basis": "Official Emory Economics department page",
+    "affiliation_evidence_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "used_by": []
+  },
+  {
+    "id": "CPD-03",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "Emory CPD Handshake Guide",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Existing catalog source registered; retains previous review date",
+    "notes": "Registry traceability only; not a new source verification in this change.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory page",
+    "affiliation_evidence_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+    "used_by": []
+  },
+  {
+    "id": "CPD-04",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "Emory CPD Resume Guide",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Existing catalog source registered; retains previous review date",
+    "notes": "Registry traceability only; not a new source verification in this change.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory page",
+    "affiliation_evidence_url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
+    "used_by": []
+  },
+  {
+    "id": "PBEE-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Emory PBEE Fall 2026 Seminar Schedule",
+    "unit": "PBEE",
+    "url": "https://biomed.emory.edu/PROGRAM_SITES/PBEE/news-events/seminars/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Existing catalog source registered; retains previous review date",
+    "notes": "Registry traceability only; not a new source verification in this change.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory page",
+    "affiliation_evidence_url": "https://biomed.emory.edu/PROGRAM_SITES/PBEE/news-events/seminars/",
+    "used_by": []
+  },
+  {
     "id": "WEB-01f36b76e7",
     "layer": "evidence_page",
     "kind": "faculty_profile",
@@ -6454,6 +6528,82 @@
       {
         "faculty_id": "faculty-ruoxuan-xiong",
         "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-8a8b09177d",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/10/06/coffee-chats-teach-for-america/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-05",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-teach-for-america-2026-10-06",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-09d600b53f",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/?shared_category=fairs-interviews-info-sessions",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-09-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-link-group-2026",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-205b04a212",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/10/28/cpd-workshop-resumes-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-27",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-event-cpd-788033e3e2cb4008",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-af48f7aa8d",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/10/28/teach-for-america-ignite-info-session/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-27",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-event-cpd-8dca2826e486d9a0",
+        "use": "catalog_evidence",
         "count": 1
       }
     ]

@@ -29,3 +29,10 @@ def test_evidence_pages_trace_to_registry_entry_points():
     for page in (s for s in sources if s["layer"] == "evidence_page"):
         assert page["entry_source_ids"] and set(page["entry_source_ids"]) <= entry_ids
         assert page["used_by"]
+
+
+def test_event_and_resource_source_pages_are_registered_for_publication():
+    sources = json.loads((ROOT / "backend/data/sources.json").read_text())
+    known = {build_sources.normalize_url(source["url"]) for source in sources}
+    catalog = json.loads((ROOT / "backend/data/seed_catalog.json").read_text())
+    assert all(build_sources.normalize_url(record["source_url"]) in known for record in catalog)

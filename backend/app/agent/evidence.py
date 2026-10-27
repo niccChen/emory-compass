@@ -64,6 +64,17 @@ def gather_evidence(query: str, results: list[RankedRecord], snippets_per_record
     for result in results:
         record = result.record
         field = navigation_field(query)
+        # Keep fields displayed on the card available to the generator/verifier.
+        # Query-ranked prose alone can omit the department, tags or even summary.
+        metadata = (f"Department: {record.department or 'Not listed'}. "
+                    f"Listed topics: {'; '.join(record.tags) or 'Not listed'}. ")
+        snippets.append(EvidenceSnippet(
+            record_id=record.id, title=record.title, source_name=record.source_name,
+            source_url=record.source_url, source="catalog_profile",
+            source_excerpt=metadata[:500] + "\nCatalog summary: " + record.summary[:280],
+            matched_fields=["department", "tags", "summary"], relevance_score=result.score,
+            last_verified_at=record.last_verified_at,
+        ))
         if comparison:
             snippets.append(EvidenceSnippet(
                 record_id=record.id, title=record.title, source_name=record.source_name,
@@ -105,7 +116,11 @@ def answer_evidence(snippets: list[EvidenceSnippet]) -> list[EvidenceSnippet]:
     for snippet in snippets:
         (remaining if snippet.record_id in seen else first).append(snippet)
         seen.add(snippet.record_id)
-    return [s.model_copy(update={"source_excerpt": s.source_excerpt[:800]}) for s in (first + remaining)[:8]]
+    # Destination evidence takes priority for every subject, even at top_k=5.
+    links = [s for s in remaining if s.link_url]
+    other = [s for s in remaining if not s.link_url]
+    budget = max(8, len(first) + len(links))
+    return [s.model_copy(update={"source_excerpt": s.source_excerpt[:800]}) for s in (first + links + other)[:budget]]
 
 
 def build_rag_context(snippets: list[EvidenceSnippet]) -> str:

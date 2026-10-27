@@ -96,16 +96,20 @@ def resolve_names(query: str, records: list[OpportunityRecord]) -> list[Mention]
             first_edits, last_edits = distance(tokens[i], first), distance(tokens[i + 1], last)
             max_last = 2 if min(len(tokens[i + 1]), len(last)) >= 7 else 1
             if (first_edits <= 1 and last_edits <= max_last
-                    and (first_edits == 0 or last_edits == 0 or min(len(first), len(last)) >= 5)
+                    and (first_edits == 0 or last_edits == 0
+                         or (min(len(first), len(last)) >= 4 and max(len(first), len(last)) >= 5
+                             and min(len(tokens[i]), len(tokens[i + 1])) >= 3))
                     and first_edits + last_edits <= 2):
                 score = (first_edits + last_edits) / max(len(first) + len(last), len(tokens[i]) + len(tokens[i + 1]))
-                scored.append((score, first_edits + last_edits, record))
+                scored.append((score, first_edits + last_edits, record, first_edits == last_edits == 1))
         scored.sort(key=lambda row: (row[0], row[2].id))
         if not scored:
             continue
         best = scored[0][0]
         close = [row for row in scored if row[0] <= best + .06]
-        confident = len(close) == 1 and best <= .17
+        # Two independent single-letter errors in a sufficiently long full name
+        # (Jnho Cho -> Jinho Choi) still need a unique catalog candidate.
+        confident = len(close) == 1 and (best <= .17 or (scored[0][3] and best <= .23))
         accepted.append((i, i + 2, "corrected" if confident else "ambiguous",
                          [scored[0][2]] if confident else [row[2] for row in close[:5]]))
         occupied.update({i, i + 1})

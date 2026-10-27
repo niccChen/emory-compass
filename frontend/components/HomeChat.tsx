@@ -2,12 +2,13 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Fragment, useRef, useState, type FormEvent } from "react";
+import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUp, ArrowUpRight, CheckCheck, GitCompareArrows, LoaderCircle, RotateCcw } from "lucide-react";
 import { searchCompass } from "@/lib/api";
 import type { SearchResponse } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
-import { getWorkingResults, saveConversation } from "@/lib/compass-conversation";
+import { getWorkingResults, saveConversation, saveConversationHandoff } from "@/lib/compass-conversation";
+import { supabase } from "@/lib/supabase";
 import { NameResolutionPanel } from "@/components/NameResolutionPanel";
 import { SearchDetails, SearchNotes, SearchRecovery } from "@/components/SearchGuidance";
 import type { SearchAction } from "@/lib/types";
@@ -35,27 +36,45 @@ export function HomeChat() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const input = useRef<HTMLTextAreaElement>(null);
+  const [owner, setOwner] = useState<string | null>(null);
+  const ownerEpoch = useRef(0);
+  useEffect(() => {
+    let previous: string | null | undefined;
+    const listener = supabase?.auth.onAuthStateChange((_event, session) => {
+      const user = session?.user.id || null;
+      if (previous !== undefined && previous !== user) {
+        ownerEpoch.current++; setTurns([]); setSessionId(""); setQuery(""); setError(""); setLoading(false);
+      }
+      previous = user; setOwner(user);
+    });
+    return () => listener?.data.subscription.unsubscribe();
+  }, []);
 
   function handoff(compare = false) {
     if (!turns.length && !query) return;
     const results = getWorkingResults(turns);
-    saveConversation({ sessionId, turns, draft: query, results, selectedIds: compare ? results.slice(0, 2).map(({ record }) => record.id) : [] });
+    const snapshot = { sessionId, turns, draft: query, results, selectedIds: compare ? results.slice(0, 2).map(({ record }) => record.id) : [] };
+    if (!owner) saveConversation(snapshot);
+    saveConversationHandoff(owner, snapshot);
   }
 
   async function send(question: string, nameChoices?: Record<string, string>, displayQuestion?: string, action: SearchAction = "auto") {
     question = question.trim();
     if (!question || loading) return;
     setLoading(true);
+    const epoch = ownerEpoch.current;
     setError("");
     try {
       const response = await searchCompass(question, sessionId, { name_choices: nameChoices, action });
+      if (epoch !== ownerEpoch.current) return;
       setSessionId(response.session_id);
       setTurns((previous) => [...previous, { query: displayQuestion || question, response }]);
       if (!nameChoices) setQuery((draft) => draft.trim() === question ? "" : draft);
     } catch (reason) {
+      if (epoch !== ownerEpoch.current) return;
       setError(reason instanceof Error ? reason.message : "Unable to reach Compass. Please try again.");
     } finally {
-      setLoading(false);
+      if (epoch === ownerEpoch.current) setLoading(false);
     }
   }
 

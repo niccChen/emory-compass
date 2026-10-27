@@ -65,7 +65,15 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
     lines = [intro]
     for result in results:
         snippet = next((s for s in evidence if s.record_id == result.record.id), None)
-        if snippet:
+        if snippet and snippet.source == "catalog_profile":
+            # Present structured evidence as readable results, without exposing
+            # internal field names or a mechanically cut-off summary.
+            department = result.record.department or "Department not listed"
+            description = snippet.source_excerpt.split("\nCatalog summary: ", 1)[-1]
+            if description and description[-1] not in ".!?":
+                description = description.rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+            lines.append(f"- **{result.record.title}** ({department}): {description} {citation(snippet)}")
+        elif snippet:
             lines.append(f'- {snippet.title} (catalog {snippet.source}): {snippet.source_excerpt} {citation(snippet)}')
         else:
             lines.append(f"- {result.record.title}: omitted from the bounded evidence context; no supported description is available here.")

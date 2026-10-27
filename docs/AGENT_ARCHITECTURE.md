@@ -2,6 +2,10 @@
 
 The application exposes one Agent search pipeline. Explore is a catalog browser, not a separate experimental retrieval mode.
 
+Catalog compatibility hashes sort by record ID and normalize event instants to UTC, so equivalent JSON and Postgres catalogs share assets. The manifest also stores a separate order-sensitive metadata hash: reordering metadata cannot silently associate FAISS vectors with the wrong people. Rebuild assets once after this update; older manifests without the metadata hash are rejected.
+
+Saved conversations restore only public catalog IDs through `POST /api/search/restore`. Record descriptions and URLs are reloaded from the current catalog; expired or removed records cannot be injected through a stored snapshot. Private conversation JSON stays in the browser or in the signed-in user's Supabase rows.
+
 | Stage | Implementation | Behavior |
 | --- | --- | --- |
 | Plan | `planner.py`, `llm_tools.py` | Classifies new search, follow-up, comparison, aspect filter, similar search and combination exploration; decomposes requests into independent requirements. Supports heuristic and structured LLM modes. |
@@ -18,6 +22,8 @@ Record title, summary and source passages use field weights 0.15, 0.30 and 0.55.
 Segment BM25 uses positive IDF, `log(1 + (N - df + 0.5) / (df + 0.5))`, because a short faculty profile may contain only three segments. Without this boundary adjustment, matching prose can receive negative scores and lose to an unrelated title with score zero. Ties prefer original source passages. The candidate-level BM25 feature retains its original normalization and scoring configuration.
 
 ## State and Shared Data
+
+Hard department filters are grounded in the student's requested search scope after planning; inferred departments, research-topic mentions and student affiliation do not silently narrow a fresh search. Referential link requests such as `Give me their lab websites` retain previous or selected subjects even when model planning disagrees. See [scope and context fixes](SCOPE_AND_CONTEXT_FIXES.md) for the current regression results.
 
 All sessions search the same persistent index and trained reranker. A session's working set remains separate, using an opaque random ID and a one-hour TTL. Explicit comparisons use 2–4 selected records in selection order, without a fresh recall or relevance gate. Their source-linked matrix shows catalog fields, shared topic labels and distinct listed topics; absence of a tag does not establish absence of expertise. Comparisons and empty refinements preserve the prior working set. Aspect filters operate within it. Similar search can use one selected reference, excludes that reference from its results, and searches beyond the working set. The `reuse_context` action preserves the previous ranking. Session state is currently in process memory; use one API worker for this deployment until shared session storage is introduced.
 

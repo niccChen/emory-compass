@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from datetime import timezone
 from pathlib import Path
 
 import faiss
@@ -11,9 +12,21 @@ from app.agent.embeddings import Encoder, normalized_matrix
 from app.models import OpportunityRecord
 
 
-def catalog_fingerprint(records: list[OpportunityRecord]) -> str:
-    payload = [record.model_dump(mode="json") for record in records]
+def ordered_fingerprint(records: list[OpportunityRecord]) -> str:
+    payload = []
+    for record in records:
+        row = record.model_dump(mode="json")
+        # Postgres normalizes timestamptz to UTC; identical instants in a JSON
+        # source may use the local Eastern offset. This is not a content change.
+        for field in ("event_start", "event_end"):
+            if value := getattr(record, field):
+                row[field] = value.astimezone(timezone.utc).isoformat()
+        payload.append(row)
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
+
+
+def catalog_fingerprint(records: list[OpportunityRecord]) -> str:
+    return ordered_fingerprint(sorted(records, key=lambda record: record.id))
 
 
 def build_persistent_index(records: list[OpportunityRecord], root: Path, encoder: Encoder) -> dict:
@@ -30,6 +43,7 @@ def build_persistent_index(records: list[OpportunityRecord], root: Path, encoder
     manifest = {
         "embedding_model": encoder.model_name, "record_count": len(records),
         "dimension": matrix.shape[1], "catalog_fingerprint": catalog_fingerprint(records),
+        "metadata_fingerprint": ordered_fingerprint(records),
     }
     (root / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return manifest
@@ -49,6 +63,7 @@ class PersistentIndex:
         if (self.index.d != self.manifest["dimension"] or
                 self.index.ntotal != len(self.records) or
                 self.index.ntotal != self.manifest["record_count"] or
+                ordered_fingerprint(self.records) != self.manifest.get("metadata_fingerprint") or
                 catalog_fingerprint(self.records) != self.manifest["catalog_fingerprint"]):
             raise ValueError("Index, metadata and manifest are inconsistent; rebuild assets.")
 

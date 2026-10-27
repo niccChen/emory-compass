@@ -140,6 +140,24 @@ def main() -> None:
         sources.append({**entry, "used_by": summarize(uses.get(key, []))})
     for key, page in sorted(pages.items(), key=lambda kv: kv[1]["id"]):
         sources.append({**page, "used_by": summarize(uses[key])})
+    # Reviewed events/resources also cite detail pages, not just registry hubs.
+    known = {normalize_url(source["url"]): source for source in sources}
+    for record in json.loads((ROOT / "backend/data/seed_catalog.json").read_text(encoding="utf-8")):
+        if record["record_type"] == "faculty":
+            continue
+        key = normalize_url(record["source_url"])
+        if key in known:
+            continue
+        parents = [entry for root, entry in entries.items() if key.startswith(root + "/")]
+        if not parents:
+            raise SystemExit(f"{record['id']}: register the official source before publishing this catalog page.")
+        parent = max(parents, key=lambda entry: len(entry["url"]))
+        source = {"id": evidence_id(record["source_url"]), "layer": "evidence_page", "kind": record["record_type"],
+                  "url": record["source_url"], "status": "ok", "check_method": "quote_browser",
+                  "last_checked": record["last_verified_at"], "entry_source_ids": [parent["id"]],
+                  "used_by": [{"record_id": record["id"], "use": "catalog_evidence", "count": 1}]}
+        known[key] = source
+        sources.append(source)
     OUTPUT_PATH.write_text(json.dumps(sources, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     evidence = [s for s in sources if s["layer"] == "evidence_page"]
     print(f"Wrote {len(sources)} sources to {OUTPUT_PATH.relative_to(ROOT)}: {len(entries)} entry points, "

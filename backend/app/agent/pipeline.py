@@ -7,9 +7,9 @@ from threading import RLock
 
 from app.agent.answering import grounded_answer
 from app.agent.comparison import build_comparison, comparison_answer, comparison_evidence
-from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence
+from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence, navigation_field
 from app.agent.llm_tools import LLMTools
-from app.agent.planner import classify_turn, enrich_query_with_context, has_positional_reference, resolve_references, search_query_for_plan
+from app.agent.planner import classify_turn, enrich_query_with_context, ground_department_filters, has_positional_reference, is_referential_navigation, resolve_references, search_query_for_plan
 from app.agent.names import EXCLUSION, corrected_query, resolve_names
 from app.agent.retrieval import excluded_faculty, filter_records, mentioned_faculty, query_without_exclusions
 from app.agent.relevance import relevant_records
@@ -46,6 +46,21 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     choices = dict(request.name_choices)
     # A plain-name reply can also answer the agent's clarification question.
     if pending and not choices and request.action == "auto":
+        unknown = [row for row in pending["resolutions"] if row.status == "not_found"]
+        reply = resolve_names(request.query, filter_records(catalog.list_all(), SearchFilters(), now))
+        if (len(unknown) == 1 and len(reply) == 1 and reply[0].resolution.matched_name
+                and request.query.strip() == reply[0].resolution.input_text):
+            # Replace just the unresolved slot, retaining the other professor,
+            # original compare intent, and any already confirmed choices.
+            original = pending["request"]["query"]
+            slot = next(m for m in resolve_names(original, filter_records(catalog.list_all(), SearchFilters(), now))
+                        if m.resolution.mention_id == unknown[0].mention_id)
+            query = original[:slot.start] + reply[0].resolution.matched_name + original[slot.end:]
+            request = SearchRequest(**{**pending["request"], "query": query, "session_id": sid})
+            # Confirmed ambiguous slots keep their original mention IDs because
+            # replacement changes text length, not the number/order of names.
+            choices = dict(pending["choices"])
+            pending = {**pending, "request": request.model_dump(exclude={"name_choices"})}
         matches = [(row.mention_id, option.record_id) for row in pending["resolutions"]
                    if row.status == "ambiguous" for option in row.candidates
                    if option.title.casefold() == request.query.strip().casefold()]
@@ -170,6 +185,15 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
             plan_mode = "heuristic" if plan_mode == "heuristic" else "llm+intent_guard"
     if not previous and plan.action != "retrieve_new":
         plan = plan.model_copy(update={"action": "retrieve_new", "intent": "new_search"})
+    if (request.action == "auto" and previous and is_referential_navigation(request.query)
+            and heuristic_plan.intent == "follow_up_on_previous_results"
+            and (plan.intent != "follow_up_on_previous_results" or plan.action != "rerank_existing"
+                 or plan.query_text != request.query or plan.filters != heuristic_plan.filters)):
+        plan = plan.model_copy(update={"intent": "follow_up_on_previous_results", "action": "rerank_existing",
+                                       "reason": "Keep previous people for this referential link request.",
+                                       "query_text": request.query, "filters": heuristic_plan.filters})
+        plan_mode += "+context_guard"
+    plan = ground_department_filters(request.query, plan)
     semantic_query = search_query_for_plan(plan.query_text.strip() or request.query, plan)
     reference = None
     context_results = active_previous
@@ -294,12 +318,21 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     answer_chart = [r.model_copy(update={"evidence": evidence_by_key[(r.record_id, r.source)].source_excerpt})
                     for r in verified_chart if (r.record_id, r.source) in evidence_by_key]
     if evidence:
-        answer, answer_mode = invoke("generation", lambda: llm.answer(request.query, plan, evidence, answer_chart),
-                                     lambda: comparison_answer(comparison, results, evidence) if comparison
-                                     else grounded_answer(request.query, plan, results, evidence))
+        fallback = lambda: comparison_answer(comparison, results, evidence) if comparison else grounded_answer(request.query, plan, results, evidence)
+        if navigation_field(request.query) == "lab_url" and not comparison:
+            answer, answer_mode = fallback(), "catalog_links"
+        else:
+            answer, answer_mode = invoke("generation", lambda: llm.answer(request.query, plan, evidence, answer_chart), fallback)
         decision, verify_mode = invoke("answer verification", lambda: llm.verify_answer(request.query, answer, evidence),
                                         lambda: verify_answer_heuristic(answer, evidence))
         verification = enforce_source_checks(answer, evidence, decision.model_copy(update={"mode": verify_mode}))
+        if verification.status == "unsupported" and answer_mode == "llm":
+            trace.append(StageTrace(stage="verify", mode=f"draft_{verify_mode}", detail=verification.reason))
+            warnings.append("AI draft did not pass the evidence check; showing catalog evidence instead.")
+            answer = fallback()
+            answer_mode = "catalog_evidence"
+            verification = enforce_source_checks(answer, evidence, verify_answer_heuristic(answer, evidence))
+            verify_mode = "heuristic"
     else:
         answer = grounded_answer(request.query, plan, [], [])
         verification = verify_answer_heuristic(answer, [])

@@ -4,8 +4,14 @@ from datetime import datetime
 
 from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel, Field
 
 from app.agent.pipeline import run_search
+from app.agent.pipeline import _sessions, _session_lock
+from app.agent.retrieval import filter_records
+from app.models import RankedRecord, SearchFilters
+import time
+import uuid
 from app.agent.runtime import AssetError
 from app.models import CatalogRecordResponse, RankedRecordResponse, SearchRequest, SearchResponseWithLifecycle
 from app.services.catalog import CatalogRepository, catalog_for
@@ -78,3 +84,33 @@ def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_cata
         raise HTTPException(status_code=503, detail=str(exc)) from exc
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+class RestoreSearch(BaseModel):
+    record_ids: list[str] = Field(default_factory=list, max_length=20)
+    compared_ids: list[str] = Field(default_factory=list, max_length=4)
+    last_query: str = Field(default="", max_length=4000)
+    clarification_query: str = Field(default="", max_length=4000)
+
+
+@app.post("/api/search/restore")
+def restore_search(request: RestoreSearch, catalog: CatalogRepository = Depends(get_catalog),
+                   config: Settings = Depends(get_settings), now: datetime = Depends(get_current_time)):
+    # Client snapshots supply IDs only. Rehydrate current public catalog records,
+    # never trust stored descriptions, URLs, scores or private account data.
+    records = {r.id: r for r in filter_records(catalog.list_all(), SearchFilters(), now)}
+    ids = list(dict.fromkeys(request.record_ids))
+    ranked = [RankedRecord(record=records[rid], score=0) for rid in ids if rid in records]
+    available = {r.record.id for r in ranked}
+    sid = str(uuid.uuid4())
+    with _session_lock:
+        _sessions[sid] = {"ranked": ranked, "last_query": request.last_query,
+                          "active_compared_ids": [rid for rid in request.compared_ids if rid in available],
+                          "updated_at": time.time()}
+    if request.clarification_query:
+        from app.agent.names import resolve_names
+        if any(m.resolution.status in {"ambiguous", "not_found"}
+               for m in resolve_names(request.clarification_query, list(records.values()))):
+            run_search(SearchRequest(query=request.clarification_query, session_id=sid), catalog, settings=config, now=now)
+    return {"session_id": sid, "record_ids": [r.record.id for r in ranked],
+            "unavailable_ids": [rid for rid in ids if rid not in available]}

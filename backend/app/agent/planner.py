@@ -42,9 +42,84 @@ def department_mentions(query: str) -> list[str]:
     return list(dict.fromkeys(name for _, _, name in sorted(accepted)))
 
 
+def explicit_departments(query: str) -> list[str]:
+    """Department restrictions need user wording that identifies a search scope.
+
+    A research topic (cell biology) or the student's major is not a request to
+    exclude professors in other departments.
+    """
+    text = " ".join(query.casefold().split())
+    mentioned = department_mentions(query)
+    if not mentioned:
+        return []
+    aliases = sorted({alias for name in mentioned for alias in DEPARTMENTS[name]}, key=len, reverse=True)
+    alias_pattern = "(?:" + "|".join(re.escape(alias) for alias in aliases) + ")"
+    remainder = text
+    for alias in aliases:
+        pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+        remainder = re.sub(pattern, " ", remainder)
+    browse_words = {"find", "show", "list", "browse", "me", "all", "the", "emory", "in", "from", "within",
+                    "and", "or", "research", "faculty", "professor", "professors", "researcher", "researchers",
+                    "department", "departments", "dept"}
+    pure_browse = not (set(re.findall(r"[^\W_]+", remainder)) - browse_words)
+    result = []
+    topic_prefix = r"\b(?:cell|molecular|computational|evolutionary|developmental|synthetic|systems|organic|inorganic|physical|analytical|medicinal|cognitive|social)\s+$"
+    conjunction = r"\s*(?:and|or|,|&|和|与|、)\s*"
+    for name in mentioned:
+        for alias in sorted(DEPARTMENTS[name], key=len, reverse=True):
+            pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+            for match in re.finditer(pattern, text):
+                before, after = text[:match.start()], text[match.end():]
+                department_label = bool(re.search(r"\b(?:department|dept)\s+(?:of\s+)?$", before)
+                                        or re.match(r"\s*(?:departments?\b|dept\b|系|学院)", after))
+                staff_after = bool(re.match(rf"(?:{conjunction}{alias_pattern})*\s+(?:research\s+)?(?:faculty|professors?|researchers?)\b", after))
+                staff_before = bool(re.search(rf"\b(?:who|faculty|professors?|researchers?)\s+(?:in|from|within)\s+(?:the\s+)?(?:{alias_pattern}{conjunction})*$", before))
+                if department_label or (not re.search(topic_prefix, before) and (pure_browse or staff_after or staff_before)):
+                    result.append(name)
+                    break
+            if name in result:
+                break
+    return result
+
+
+def ground_department_filters(query: str, plan: TurnPlan) -> TurnPlan:
+    """Enforce scope after planning, including when an LLM ignores its prompt."""
+    departments = explicit_departments(query)
+    text = plan.query_text
+    mentioned = set(department_mentions(query))
+    for inferred in plan.filters.departments:
+        name = canonical_department(inferred)
+        if name in mentioned:
+            continue  # Preserve actual topic wording, such as "cell biology".
+        for alias in sorted(DEPARTMENTS.get(name, (inferred,)), key=len, reverse=True):
+            pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+            text = re.sub(pattern, " ", text, flags=re.I)
+    text = re.sub(r"\b(?:and|or)\s+(?=(?:faculty|professors?|researchers?)\b)", "", text, flags=re.I)
+    return plan.model_copy(update={"filters": plan.filters.model_copy(update={"departments": departments}),
+                                   "query_text": " ".join(text.split())})
+
+
+def is_referential_navigation(query: str) -> bool:
+    """A request for links to prior people, rather than a new faculty search."""
+    text = query.casefold()
+    reference = re.search(r"\b(?:their|them|these|those|his|her|its|first|second|third|fourth|fifth|top\s+(?:two|three|\d+))\b", text)
+    if not reference or not re.search(r"\b(?:websites?|webpages?|homepages?|urls?|links?|profiles?|pages?)\b", text):
+        return False
+    # In "Find ML professors and their lab websites", "their" refers to the
+    # newly requested professors, not necessarily the previous result set.
+    prefix = text[:reference.start()]
+    if re.search(r"\b(?:find|show|list|recommend|search|give|get)\b", prefix):
+        allowed = {"find", "show", "list", "recommend", "search", "give", "get", "me", "the", "a", "for", "of", "and",
+                   "lab", "labs", "laboratory", "websites", "website", "links", "link", "urls", "url",
+                   "official", "profiles", "profile", "pages", "page", "previous", "selected", "results"}
+        if set(re.findall(r"[a-z]+", prefix)) - allowed:
+            return False
+    return True
+
+
 def extract_filters(query: str) -> SearchFilters:
     text = query.lower()
-    departments = department_mentions(query)
+    departments = explicit_departments(query)
     types = []
     registration_help = ("handshake" in text
                          and any(m in text for m in ("how do", "how can", "how to", "where do", "where can"))
@@ -65,8 +140,9 @@ def extract_filters(query: str) -> SearchFilters:
 
 def classify_turn(query: str, has_context: bool) -> TurnPlan:
     text = " ".join(query.lower().split())
+    navigation = is_referential_navigation(query)
     choices = [
-        (COMPARE_MARKERS, "compare_previous_results", "rerank_existing", "Compare the current working set."),
+        (tuple(marker for marker in COMPARE_MARKERS if marker != "top two" or not navigation), "compare_previous_results", "rerank_existing", "Compare the current working set."),
         (SIMILAR_MARKERS, "similar_opportunity_search", "retrieve_new", "Search beyond the working set using its lead result."),
         (COMBINATION_MARKERS, "combination_exploration", "retrieve_new", "Search a combined request with previous results as context."),
         (ASPECT_MARKERS, "aspect_filter", "rerank_existing", "Filter the working set by the requested aspect."),
@@ -77,6 +153,10 @@ def classify_turn(query: str, has_context: bool) -> TurnPlan:
             if any(marker in text for marker in markers):
                 return TurnPlan(intent=intent, action=action, reason=reason,
                                 query_text=query, filters=extract_filters(query))
+        if navigation:
+            return TurnPlan(intent="follow_up_on_previous_results", action="rerank_existing",
+                            reason="Return links for the referenced previous results.", query_text=query,
+                            filters=extract_filters(query))
     return TurnPlan(intent="new_search", action="retrieve_new", reason="Start a new catalog search.",
                     query_text=query, filters=extract_filters(query))
 

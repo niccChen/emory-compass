@@ -112,4 +112,7 @@ export type SavedItem = {
   status: "interested" | "preparing" | "contacted" | "applied" | "attended" | "completed";
   personalDeadline?: string;
   notes?: string;
+  organization?: string;
 };
+
+export type PlanTask = { id: string; itemId: string; title: string; dueDate?: string; completed: boolean };

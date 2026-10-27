@@ -28,7 +28,7 @@ Structured output follows the [official OpenAI documentation](https://developers
 1. Open `/ask` and search for `Eugene Agichtein and Jinho Choi` or a research interest.
 2. Select 2–4 current result cards and choose **Compare selected**. The table shows department, research summary, listed topics and source details. Shared tags and distinct listed tags are catalog comparisons, not claims of exclusive expertise or recruiting availability.
 3. Select one card and choose **Find similar**, or use **Refine results** with another criterion. Typed follow-ups also remain available.
-4. Earlier questions and answers remain visible. The browser tab retains a bounded conversation on refresh. **New conversation** resets the workspace explicitly.
+4. Earlier questions and answers remain visible. The browser tab retains a bounded conversation on refresh. **New conversation** saves the previous conversation and starts a separate workspace. Conversation history supports reopening and reversible archiving; guest history stays in this browser and signed-in history uses private Supabase rows. Reopening a conversation restores current catalog IDs through `/api/search/restore`, so follow-ups work after an API restart.
 
 The homepage offers a handoff to the full workspace with its conversation. Current selection is validated by the backend; foreign IDs and expired sessions receive actionable errors. A comparison retains the original result set, and an empty refinement keeps the previous results available. Server sessions expire after one hour and disappear when the API restarts. Browser history does not recreate expired server sessions; rerun a search to continue.
 
@@ -50,7 +50,7 @@ The illustrative-reranker warning and detailed stage messages remain available i
 
 ## Verification
 
-`make check` runs backend tests, frontend type checking and the production build. Tests cover typo corrections, independent resolution of multiple people, ambiguous candidates, typed clarification, partial choices, unknown second names, stale/foreign choices, selection boundaries, named retrieval, comparisons, contextual follow-ups, batched model responses, strict output/refusal handling and safe configuration status. They use offline model doubles. `make check-openai` separately checks live OpenAI access; it does not certify search accuracy. Reviewed held-out queries and a live workflow evaluation are still needed.
+`make check` runs backend tests, frontend storage tests, frontend type checking and the production build. Tests cover typo corrections, independent resolution of multiple people, ambiguous candidates, typed clarification, partial choices, unknown second names, stale/foreign choices, selection boundaries, named retrieval, comparisons, contextual follow-ups, batched model responses, strict output/refusal handling and safe configuration status. They use offline model doubles. `make check-openai` separately checks live OpenAI access; it does not certify search accuracy. Reviewed held-out queries and a live workflow evaluation are still needed.
 
 ## Features awaiting product decisions
 
@@ -58,12 +58,10 @@ These are proposals, not part of this change:
 
 | Feature | Current state | Suggested priority |
 | --- | --- | --- |
-| Add external internship links and per-opportunity tasks | Original scope; tables exist, UI is pending | High |
 | Admin review and publication page | Original scope; currently manual JSON review plus scripts | High |
 | Reviewed search/comparison evaluation set | Original validation plan; current labels are illustrative | High |
 | Personal interests and recommendation preferences | Schema and search parameter exist; no profile editor | Medium |
 | Deadline sorting, calendar export and reminders | Dates exist; no calendar/reminder flow | Medium |
-| Save comparisons and resume conversations across devices | Current history is local to a browser tab, server context is temporary | Medium |
 | Source-grounded professor outreach drafts | Optional new feature, editable drafts only | Low |
 
-Maintenance/release work also remains: add current events (the five seed events have all ended as of October 21, 2026), verify Supabase auth and persistence in the live environment, run usability/accessibility checks, configure verified email before public registration, and deploy with appropriate API access and usage limits. Cloud saves, statuses, notes, deadlines, lifecycle filtering and daily link-check configuration already exist.
+Maintenance/release work also remains: maintain current events (four reviewed future events were added October 27, 2026), broaden live Supabase persistence coverage across devices, run usability/accessibility checks, configure verified email before public registration, and deploy with appropriate API access and usage limits. Cloud saves, statuses, notes, deadlines, lifecycle filtering and daily link-check configuration already exist.

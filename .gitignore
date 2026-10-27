@@ -1,5 +1,8 @@
 .env
 .env.local
+.env.*
+!.env.example
+docs/WORKLOG_*.md
 .venv/
 .venv312/
 backend/data/index/

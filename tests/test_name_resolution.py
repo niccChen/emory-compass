@@ -11,7 +11,8 @@ def search(query, catalog, runtime, config, **kwargs):
     return run_search(SearchRequest(query=query, **kwargs), catalog, runtime, config)
 
 
-@pytest.mark.parametrize("name", ["Jinho D. Cho", "Jihno Choi", "Jinho Choii", "Jinho Choj", "jinho d. cho"])
+@pytest.mark.parametrize("name", ["Jinho D. Cho", "Jihno Choi", "Jinho Choii", "Jinho Choj", "jinho d. cho",
+                                  "Jnho D. Cho", "Jnho Choi", "Jihno Cho"])
 def test_typo_keeps_both_professors_and_explains_correction(name, catalog, runtime, config):
     result = search(f"Find Eugene Agichtein and {name}", catalog, runtime, config)
     assert [r.record.id for r in result.results] == ["faculty-eugene-agichtein", "faculty-jinho-choi"]
@@ -114,6 +115,20 @@ def test_unknown_second_person_is_not_silently_dropped(catalog, runtime, config)
     result = search("Find Eugene Agichtein and John Nobody", catalog, runtime, config)
     assert result.needs_clarification
     assert next(row for row in result.name_resolutions if row.status == "not_found").input_text == "John Nobody"
+
+
+def test_unknown_name_reply_restores_original_comparison(catalog, runtime, config):
+    first = search("Compare Eugene Agichtein and John Nobody", catalog, runtime, config)
+    result = search("Jinho D. Cho", catalog, runtime, config, session_id=first.session_id)
+    assert result.comparison is not None
+    assert [r.record.title for r in result.results] == ["Eugene Agichtein", "Jinho Choi"]
+
+
+def test_two_error_near_tie_does_not_choose_a_person(catalog):
+    base = catalog.list_all()[0]
+    records = [base.model_copy(update={"id": "a", "title": "Jinho Choi"}),
+               base.model_copy(update={"id": "b", "title": "Jinho Chow"})]
+    assert resolve_names("Find Jnho Cho", records)[0].resolution.status == "ambiguous"
 
 
 def test_new_search_cancels_old_clarification(catalog, runtime, config):

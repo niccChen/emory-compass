@@ -1,11 +1,24 @@
 import type { RankedRecord, SearchAction, SearchResponse } from "@/lib/types";
 
-export const MAX_CONVERSATION_TURNS = 12;
+export const MAX_CONVERSATION_TURNS = 60;
 const STORAGE_KEY = "compass.ask.conversation.v1";
 const MAX_STORAGE_CHARACTERS = 1_500_000;
 
 export type ConversationTurn = { query: string; response: SearchResponse; action?: SearchAction };
 export type Conversation = { sessionId: string; turns: ConversationTurn[]; draft: string; selectedIds: string[]; results?: RankedRecord[] };
+
+export function saveConversationHandoff(owner: string | null, snapshot: Conversation): void {
+  try { sessionStorage.setItem("compass.ask.handoff.v1", JSON.stringify({ owner, snapshot })); } catch { /* Current page stays usable. */ }
+}
+
+export function loadConversationHandoff(owner: string | null): Conversation | null {
+  try {
+    const data = JSON.parse(sessionStorage.getItem("compass.ask.handoff.v1") || "null");
+    if (!data || data.owner !== owner || !Array.isArray(data.snapshot?.turns)) return null;
+    sessionStorage.removeItem("compass.ask.handoff.v1");
+    return data.snapshot;
+  } catch { return null; }
+}
 
 export function getWorkingResults(turns: ConversationTurn[]): RankedRecord[] {
   return turns.reduce<RankedRecord[]>((previous, turn) => {

@@ -27,3 +27,13 @@ export async function searchCompass(query: string, sessionId: string, options: S
   }
   return response.json();
 }
+
+export async function restoreSearch(recordIds: string[], comparedIds: string[], lastQuery: string, clarificationQuery = ""): Promise<string> {
+  const response = await fetch(`${API_BASE}/api/search/restore`, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ record_ids: recordIds, compared_ids: comparedIds, last_query: lastQuery, clarification_query: clarificationQuery }),
+    signal: AbortSignal.timeout(15_000),
+  });
+  if (!response.ok) throw new Error("Could not restore search context. Your conversation is still saved; try again.");
+  return (await response.json()).session_id;
+}
