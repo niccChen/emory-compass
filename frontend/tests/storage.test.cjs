@@ -5,7 +5,7 @@ const path = require('node:path');
 const ts = require('typescript');
 const { randomUUID } = require('node:crypto');
 global.crypto ||= { randomUUID };
-let user = null, tables = {}, cache = {};
+let user = null, tables = {}, cache = {}, userMetadata = {};
 class Store {
   constructor() { this.rows = new Map(); }
   getItem(k) { return this.rows.get(k) ?? null; }
@@ -13,13 +13,14 @@ class Store {
   removeItem(k) { this.rows.delete(k); }
 }
 const client = {
-  auth: { getSession: async () => ({ data: { session: user ? { user: { id: user } } : null } }) },
+  auth: { getSession: async () => ({ data: { session: user ? { user: { id: user, user_metadata: userMetadata[user] || {} } } : null } }) },
   from(table) {
     let action = 'select', body, filters = [], options = {}, single = false;
     const query = {
       select() { return query; }, order() { return query; },
       eq(k,v) { filters.push([k,v]); return query; },
       single() { single = true; return query; },
+      maybeSingle() { single = true; return query; },
       insert(v) { action = 'insert'; body = v; return query; },
       upsert(v,o={}) { action = 'upsert'; body = v; options = o; return query; },
       update(v) { action = 'update'; body = v; return query; },
@@ -27,9 +28,10 @@ const client = {
       then(resolve,reject) {
         try {
           const rows = tables[table] ||= [];
-          const match = r => r.user_id === user && filters.every(([k,v]) => r[k] === v);
+          const ownerKey = table === 'profiles' ? 'id' : 'user_id';
+          const match = r => r[ownerKey] === user && filters.every(([k,v]) => r[k] === v);
           if (action === 'insert' || action === 'upsert') for (const input of Array.isArray(body) ? body : [body]) {
-            assert.equal(input.user_id, user);
+            assert.equal(input[ownerKey], user);
             const keys = (options.onConflict || 'id').split(',');
             const old = rows.find(r => keys.every(k => r[k] === input[k]));
             if (old && !options.ignoreDuplicates) Object.assign(old,input);
@@ -55,7 +57,7 @@ function load(name) {
   return module.exports;
 }
 beforeEach(() => {
-  user = null; tables = {}; cache = {};
+  user = null; tables = {}; cache = {}; userMetadata = {};
   global.localStorage = new Store(); global.sessionStorage = new Store();
   global.window = { localStorage: global.localStorage };
 });
@@ -132,4 +134,75 @@ test('homepage handoff is one-time and belongs to the same account', () => {
   assert.equal(conversations.loadConversationHandoff(null),null);
   assert.deepEqual(conversations.loadConversationHandoff('user-a'),snapshot);
   assert.equal(conversations.loadConversationHandoff('user-a'),null);
+});
+
+test('profiles persist separately for guests and each signed-in student', async () => {
+  let profiles = load('@/lib/profile');
+  const guest = { ...profiles.emptyProfile, display_name: ' Guest ', major: 'Computer Science',
+    graduation_year: 2028, research_interests: ['NLP', 'NLP', ' '], career_interests: ['Research'] };
+  await profiles.saveStudentProfile(guest, null);
+  cache = {}; profiles = load('@/lib/profile');
+  assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Guest');
+  assert.deepEqual((await profiles.loadStudentProfile(null)).research_interests, ['NLP']);
+  user = 'user-a';
+  assert.deepEqual(await profiles.loadStudentProfile(user), profiles.emptyProfile);
+  await profiles.saveStudentProfile({ ...guest, display_name: 'Student A' }, user);
+  assert.equal((await profiles.loadStudentProfile(user)).display_name, 'Student A');
+  user = 'user-b';
+  assert.deepEqual(await profiles.loadStudentProfile(user), profiles.emptyProfile);
+  await assert.rejects(profiles.saveStudentProfile(guest, 'user-a'), /account changed/);
+  await assert.rejects(profiles.loadStudentProfile(null), /account changed/);
+  await profiles.saveStudentProfile({ ...profiles.emptyProfile, display_name: 'Student B' }, user);
+  user = 'user-a';
+  assert.equal((await profiles.loadStudentProfile(user)).display_name, 'Student A');
+  user = null;
+  assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Guest');
+});
+
+test('invalid profile edits never overwrite a saved profile', async () => {
+  const profiles = load('@/lib/profile');
+  await profiles.saveStudentProfile({ ...profiles.emptyProfile, display_name: 'Keep me' }, null);
+  for (const patch of [{ graduation_year: 1999 }, { graduation_year: 2028.5 },
+    { display_name: 'x'.repeat(81) }, { research_interests: Array(13).fill('a') }]) {
+    await assert.rejects(profiles.saveStudentProfile({ ...profiles.emptyProfile, ...patch }, null));
+  }
+  assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Keep me');
+});
+
+test('registration requires a name, major, and graduation year; undecided students are supported', () => {
+  const profiles = load('@/lib/profile');
+  const basics = { ...profiles.emptyProfile, display_name: ' Student ', major: ' Undecided ', graduation_year: 2029 };
+  assert.equal(profiles.hasBasicProfile(profiles.emptyProfile), false);
+  assert.equal(profiles.requireBasicProfile(basics).display_name, 'Student');
+  assert.equal(profiles.requireBasicProfile(basics).major, 'Undecided');
+  assert.equal(profiles.hasBasicProfile(profiles.requireBasicProfile(basics)), true);
+  for (const patch of [{ display_name: ' ' }, { major: '' }, { graduation_year: null }, { graduation_year: 2029.5 }]) {
+    assert.throws(() => profiles.requireBasicProfile({ ...basics, ...patch }));
+  }
+});
+
+test('signup details reach the profile after confirmation and never overwrite later edits', async () => {
+  const profiles = load('@/lib/profile');
+  user = 'new-student';
+  userMetadata[user] = { compass_profile: { display_name: 'Registered Student', major: 'Biology', graduation_year: 2029 } };
+  tables.profiles = [{ id: user, display_name: null, major: null, graduation_year: null, research_interests: [], career_interests: [] }];
+  const restored = await profiles.loadStudentProfile(user);
+  assert.equal(restored.display_name, 'Registered Student');
+  assert.equal(restored.major, 'Biology');
+  assert.equal(tables.profiles[0].graduation_year, 2029);
+  await profiles.saveStudentProfile({ ...restored, display_name: 'Preferred Name', major: 'Computer Science' }, user);
+  assert.equal((await profiles.loadStudentProfile(user)).display_name, 'Preferred Name');
+  assert.equal((await profiles.loadStudentProfile(user)).major, 'Computer Science');
+  user = 'other-student';
+  assert.deepEqual(await profiles.loadStudentProfile(user), profiles.emptyProfile);
+});
+
+test('signup restoration fills only missing basics and ignores malformed metadata', () => {
+  const profiles = load('@/lib/profile');
+  const partial = { ...profiles.emptyProfile, display_name: 'My chosen name', research_interests: ['NLP'] };
+  const merged = profiles.mergeRegistrationProfile(partial, { compass_profile: { display_name: 'Old Name', major: 'Undecided', graduation_year: 2028 } });
+  assert.equal(merged.display_name, 'My chosen name');
+  assert.equal(merged.major, 'Undecided');
+  assert.deepEqual(merged.research_interests, ['NLP']);
+  assert.deepEqual(profiles.mergeRegistrationProfile(partial, { compass_profile: { display_name: ['wrong type'], graduation_year: -1 } }), partial);
 });

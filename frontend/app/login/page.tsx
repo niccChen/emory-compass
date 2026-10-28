@@ -2,7 +2,12 @@
 
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { ArrowRight, Bookmark, Check, Compass, GraduationCap, ListTodo, LockKeyhole } from "lucide-react";
 import { supabase } from "@/lib/supabase";
+import { emptyProfile, requireBasicProfile } from "@/lib/profile";
+import { MajorSelect } from "@/components/MajorSelect";
+import styles from "./login.module.css";
 
 // Mirrors the database rule in supabase/migrations/20261007000000_emory_email_only.sql.
 const EMORY_EMAIL = /^[^@\s]+@emory\.edu$/i;
@@ -15,10 +20,15 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [notice, setNotice] = useState("");
+  const [name, setName] = useState("");
+  const [major, setMajor] = useState("");
+  const [year, setYear] = useState("");
 
-  async function submit(event: FormEvent) {
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setError("");
+    setError(""); setNotice("");
+    const form = new FormData(event.currentTarget);
     if (!EMORY_EMAIL.test(email.trim())) {
       setError("Use your @emory.edu email address.");
       return;
@@ -32,36 +42,51 @@ export default function LoginPage() {
       return;
     }
     setBusy(true);
-    const credentials = { email: email.trim().toLowerCase(), password };
-    const { error: authError } = mode === "sign-in"
-      ? await supabase.auth.signInWithPassword(credentials)
-      : await supabase.auth.signUp(credentials);
-    setBusy(false);
-    if (authError) {
-      // The database rejects non-Emory signups; Supabase reports that as a generic database error.
-      const rejected = /emory\.edu|Database error saving new user/i.test(authError.message);
-      setError(rejected ? "Only @emory.edu email addresses can use Emory Compass." : authError.message);
-      return;
-    }
-    router.push("/plan");
+    try {
+      const credentials = { email: email.trim().toLowerCase(), password };
+      const profile = mode === "sign-up" ? requireBasicProfile({ ...emptyProfile,
+        display_name: name, major, graduation_year: form.get("graduationYear") ? Number(form.get("graduationYear")) : null }) : null;
+      const { data, error: authError } = profile
+        ? await supabase.auth.signUp({ ...credentials, options: { data: { compass_profile: {
+          display_name: profile.display_name, major: profile.major, graduation_year: profile.graduation_year,
+        } } } })
+        : await supabase.auth.signInWithPassword(credentials);
+      if (authError) throw authError;
+      if (mode === "sign-up" && !data.session) {
+        setNotice("Check your Emory inbox to confirm your email, then sign in. Your registration details will be restored when you first open My Space.");
+        setPassword(""); setMode("sign-in"); return;
+      }
+      if (!data.session) throw new Error("Sign-in did not complete. Please try again.");
+      router.push("/plan");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Could not connect. Please try again.");
+    } finally { setBusy(false); }
   }
 
   return (
-    <div className="content-page login-page">
-      <header className="page-heading">
-        <p className="eyebrow">Emory students only</p>
-        <h1>{mode === "sign-in" ? "Sign in" : "Create an account"}</h1>
-        <p>Use your @emory.edu email to keep My Plan across devices.</p>
-      </header>
-      <form className="login-form" onSubmit={submit}>
-        <label>Emory email<input type="email" required autoComplete="email" placeholder="netid@emory.edu" value={email} onChange={(event) => setEmail(event.target.value)} /></label>
-        <label>Password<input type="password" required autoComplete={mode === "sign-in" ? "current-password" : "new-password"} value={password} onChange={(event) => setPassword(event.target.value)} /></label>
-        {error && <p className="form-error" role="alert">{error}</p>}
-        <button type="submit" disabled={busy}>{busy ? "Please wait…" : mode === "sign-in" ? "Sign in" : "Create account"}</button>
-        <button type="button" className="link-button" onClick={() => { setMode(mode === "sign-in" ? "sign-up" : "sign-in"); setError(""); }}>
-          {mode === "sign-in" ? "New here? Create an account" : "Already have an account? Sign in"}
-        </button>
-      </form>
+    <div className={styles.page}>
+      <aside className={styles.story}><span className={styles.kicker}><Compass size={18} />YOUR NEXT CHAPTER</span><h2>A little direction.<br /><em>A world of possibility.</em></h2><p>Give your academic and career plans a place to grow.</p><ul><li><Bookmark size={18} /><span>Keep opportunities worth exploring.</span></li><li><ListTodo size={18} /><span>Turn a good idea into a next step.</span></li><li><GraduationCap size={18} /><span>Build a workspace that feels like you.</span></li></ul><Link href="/explore">Take a look around<ArrowRight size={15} /></Link><Compass size={210} strokeWidth={.5} className={styles.decor} aria-hidden="true" /></aside>
+      <section className={styles.card} aria-labelledby="account-title">
+        <div className={styles.modeSwitch} aria-label="Account action"><button type="button" aria-pressed={mode === "sign-in"} disabled={busy} onClick={() => { setMode("sign-in"); setError(""); setNotice(""); }}>Sign in</button><button type="button" aria-pressed={mode === "sign-up"} disabled={busy} onClick={() => { setMode("sign-up"); setError(""); setNotice(""); }}>Create account</button></div>
+        <header className={styles.heading}><p className={styles.kicker}>YOUR PERSONAL COMPASS</p><h1 id="account-title">{mode === "sign-in" ? "Welcome back." : "Make yourself at home."}</h1><p>{mode === "sign-in" ? "Sign in to pick up where you left off in My Space." : "Start with a few details. Your opportunities and next steps will all live here."}</p></header>
+        {notice && <div className={styles.notice} role="status"><Check size={17} /><p>{notice}</p></div>}
+        <form className={styles.form} onSubmit={submit}>
+          <fieldset disabled={busy}>
+            {mode === "sign-up" && <div className={styles.basics}><h3>A little about you</h3><p>These three details are required. You can update them in My Space.</p><div className={styles.formGrid}>
+              <label className={styles.fullWidth}>Your name<input required maxLength={80} autoComplete="name" placeholder="The name you’d like us to use" value={name} onChange={e => setName(e.target.value)} /></label>
+              <label>Undergraduate major<MajorSelect required value={major} onChange={setMajor} /></label>
+              <label>Expected graduation year<input required name="graduationYear" type="number" min="2000" max="2100" step="1" placeholder="e.g. 2028" value={year} onChange={e => setYear(e.target.value)} /></label>
+            </div></div>}
+            <div className={styles.credentials}>{mode === "sign-up" && <h3>Your sign-in details</h3>}
+              <label>Emory email<input type="email" required autoComplete="email" placeholder="netid@emory.edu" value={email} onChange={event => setEmail(event.target.value)} /></label>
+              <label>Password<input type="password" required minLength={mode === "sign-up" ? MIN_PASSWORD : undefined} autoComplete={mode === "sign-in" ? "current-password" : "new-password"} value={password} onChange={event => setPassword(event.target.value)} aria-describedby={mode === "sign-up" ? "password-hint" : undefined} />{mode === "sign-up" && <span id="password-hint" className={styles.hint}>Use at least 8 characters.</span>}</label>
+            </div>
+            {error && <p className={styles.error} role="alert">{error}</p>}
+            <button className={styles.submit} type="submit">{busy ? "Please wait…" : mode === "sign-in" ? "Sign in to My Space" : "Create my account"}<ArrowRight size={16} /></button>
+          </fieldset>
+        </form>
+        <p className={styles.privacy}><LockKeyhole size={13} />Your profile and personal plan are private to your account.</p>
+      </section>
     </div>
   );
 }

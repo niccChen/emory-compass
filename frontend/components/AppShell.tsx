@@ -6,7 +6,7 @@ import { AuthButton } from "@/components/AuthButton";
 const nav = [
   { href: "/explore", label: "Explore", icon: Search },
   { href: "/ask", label: "Ask Compass", icon: MessageCircle },
-  { href: "/plan", label: "My Plan", icon: Route },
+  { href: "/plan", label: "My Space", icon: Route },
 ];
 
 export function AppShell({ children }: { children: ReactNode }) {

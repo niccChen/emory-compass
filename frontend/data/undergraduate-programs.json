@@ -1,0 +1,863 @@
+{
+  "catalogYear": "2026–2027",
+  "verifiedAt": "2026-10-27",
+  "sources": [
+    "https://college.catalog.emory.edu/dept/prog/all",
+    "https://goizueta.emory.edu/undergraduate-business-degree/curriculum",
+    "https://www.nursing.emory.edu/degrees-programs/nursing/traditional-bachelor-science-nursing"
+  ],
+  "programs": [
+    {
+      "name": "African American Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/aas"
+      ]
+    },
+    {
+      "name": "African Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/af"
+      ]
+    },
+    {
+      "name": "American Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/americanstudies"
+      ]
+    },
+    {
+      "name": "Ancient Mediterranean Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/ancmed"
+      ]
+    },
+    {
+      "name": "Anthropology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/anth"
+      ]
+    },
+    {
+      "name": "Anthropology and Human Biology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/anthhuman"
+      ]
+    },
+    {
+      "name": "Applied Mathematics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/appliedmathbs"
+      ]
+    },
+    {
+      "name": "Applied Mathematics and Statistics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/appliedmathstats"
+      ]
+    },
+    {
+      "name": "Arabic",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/arabic"
+      ]
+    },
+    {
+      "name": "Art History",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/arthist"
+      ]
+    },
+    {
+      "name": "BBA + Quantitative Science (Second Major)",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/bbaqs"
+      ]
+    },
+    {
+      "name": "Biology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/bioba",
+        "https://college.catalog.emory.edu/dept/prog/baad/biobs"
+      ]
+    },
+    {
+      "name": "Biophysics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/biophysicsbs"
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/chemistryba",
+        "https://college.catalog.emory.edu/dept/prog/baad/chemistrybs"
+      ]
+    },
+    {
+      "name": "Chinese Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/chinesestudies"
+      ]
+    },
+    {
+      "name": "Classical Civilization",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/classicalciv"
+      ]
+    },
+    {
+      "name": "Classics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/classics"
+      ]
+    },
+    {
+      "name": "Classics and English",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/classicseng"
+      ]
+    },
+    {
+      "name": "Classics and History",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/classicshist"
+      ]
+    },
+    {
+      "name": "Classics and Philosophy",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/classicsphil"
+      ]
+    },
+    {
+      "name": "Comparative Literature",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/complit"
+      ]
+    },
+    {
+      "name": "Computer Science",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/compsciba",
+        "https://college.catalog.emory.edu/dept/prog/baad/compscibs"
+      ]
+    },
+    {
+      "name": "Dance and Movement Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/dance"
+      ]
+    },
+    {
+      "name": "Data Science",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/baad/datascience"
+      ]
+    },
+    {
+      "name": "East Asian Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/eastasian"
+      ]
+    },
+    {
+      "name": "East Asian Languages and Cultures",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/eastasianlangcult"
+      ]
+    },
+    {
+      "name": "Economics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/economics"
+      ]
+    },
+    {
+      "name": "Economics and Computer Science",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/econcs"
+      ]
+    },
+    {
+      "name": "Economics and Human Health",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/econhh"
+      ]
+    },
+    {
+      "name": "Economics and Mathematics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/econmath"
+      ]
+    },
+    {
+      "name": "Engineering Sciences",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/engineering"
+      ]
+    },
+    {
+      "name": "English",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/english"
+      ]
+    },
+    {
+      "name": "English and Creative Writing",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/engcreative"
+      ]
+    },
+    {
+      "name": "English and History",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/enghist"
+      ]
+    },
+    {
+      "name": "Environmental Sciences",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/envsba",
+        "https://college.catalog.emory.edu/dept/prog/bachelor/envsbs"
+      ]
+    },
+    {
+      "name": "Film and Media",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/filmmedia"
+      ]
+    },
+    {
+      "name": "French Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/frenchstudies"
+      ]
+    },
+    {
+      "name": "German Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/germanstudies"
+      ]
+    },
+    {
+      "name": "Global Portuguese Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/globalportuguese"
+      ]
+    },
+    {
+      "name": "Greek",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/greek"
+      ]
+    },
+    {
+      "name": "History",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/history"
+      ]
+    },
+    {
+      "name": "History and Art History",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/historyarthist"
+      ]
+    },
+    {
+      "name": "Human Health",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/humanhealth"
+      ]
+    },
+    {
+      "name": "Integrated Visual Arts (Co-Major)",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/integratedvisualarts"
+      ]
+    },
+    {
+      "name": "Interdisciplinary Studies in Society and Culture",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/issc"
+      ]
+    },
+    {
+      "name": "International Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/intlstudies"
+      ]
+    },
+    {
+      "name": "Italian Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/italianstudies"
+      ]
+    },
+    {
+      "name": "Japanese",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/japanese"
+      ]
+    },
+    {
+      "name": "Jewish Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/jewishstudies"
+      ]
+    },
+    {
+      "name": "Latin",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/latin"
+      ]
+    },
+    {
+      "name": "Latin American and Caribbean Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/latinamerican"
+      ]
+    },
+    {
+      "name": "Linguistics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelor/linguisitics"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/mathba",
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/mathns"
+      ]
+    },
+    {
+      "name": "Mathematics and Computer Science",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/mathcs"
+      ]
+    },
+    {
+      "name": "Mathematics and Political Science",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/mathps"
+      ]
+    },
+    {
+      "name": "Media Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/mediastudies"
+      ]
+    },
+    {
+      "name": "Middle Eastern and South Asian Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/mesas"
+      ]
+    },
+    {
+      "name": "Music",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/music"
+      ]
+    },
+    {
+      "name": "Neuroscience and Behavioral Biology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/nbb"
+      ]
+    },
+    {
+      "name": "Philosophy",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/phil"
+      ]
+    },
+    {
+      "name": "Philosophy and Religion",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/philrel"
+      ]
+    },
+    {
+      "name": "Philosophy, Politics, Law",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/ppl"
+      ]
+    },
+    {
+      "name": "Physics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/physicsba",
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/physicsbs"
+      ]
+    },
+    {
+      "name": "Physics and Astronomy",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/physastrba",
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/physastrbs"
+      ]
+    },
+    {
+      "name": "Physics for Life Sciences",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/physicslife"
+      ]
+    },
+    {
+      "name": "Playwriting",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/playwriting"
+      ]
+    },
+    {
+      "name": "Political Science",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/polsci"
+      ]
+    },
+    {
+      "name": "Psychology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA",
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/psycba",
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/psycbs"
+      ]
+    },
+    {
+      "name": "Psychology and Linguistics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/psycling"
+      ]
+    },
+    {
+      "name": "Public Policy Analysis",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BS"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/ppa"
+      ]
+    },
+    {
+      "name": "Religion",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/religion"
+      ]
+    },
+    {
+      "name": "Religion and Anthropology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/relanth"
+      ]
+    },
+    {
+      "name": "Religion and Classical Civilization",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/relclassical"
+      ]
+    },
+    {
+      "name": "Religion and History",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/relhist"
+      ]
+    },
+    {
+      "name": "Religion and Sociology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/relsoc"
+      ]
+    },
+    {
+      "name": "Russian and East European Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/rees"
+      ]
+    },
+    {
+      "name": "Sociology",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/soc"
+      ]
+    },
+    {
+      "name": "Spanish",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/spanish"
+      ]
+    },
+    {
+      "name": "Spanish and Linguistics",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/spanling"
+      ]
+    },
+    {
+      "name": "Spanish and Portuguese",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/spanport"
+      ]
+    },
+    {
+      "name": "Theater Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/theater"
+      ]
+    },
+    {
+      "name": "Women's, Gender and Sexuality Studies",
+      "school": "Emory College of Arts and Sciences",
+      "degrees": [
+        "BA"
+      ],
+      "sourceUrls": [
+        "https://college.catalog.emory.edu/dept/prog/bachelormz/wgss"
+      ]
+    },
+    {
+      "name": "Business Administration",
+      "school": "Goizueta Business School",
+      "degrees": [
+        "BBA"
+      ],
+      "sourceUrls": [
+        "https://goizueta.emory.edu/undergraduate-business-degree/curriculum"
+      ]
+    },
+    {
+      "name": "Nursing",
+      "school": "Nell Hodgson Woodruff School of Nursing",
+      "degrees": [
+        "BSN"
+      ],
+      "sourceUrls": [
+        "https://www.nursing.emory.edu/degrees-programs/nursing/traditional-bachelor-science-nursing"
+      ]
+    }
+  ]
+}
