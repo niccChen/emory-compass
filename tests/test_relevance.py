@@ -133,7 +133,7 @@ def test_llm_planned_navigation_uses_same_context_gate(catalog, runtime, config)
     config.compass_llm_mode = "auto"
     response = run_search(SearchRequest(query="Which of those has a lab website? Also tell me whether student openings are confirmed.",
                                        session_id=first.session_id), catalog, runtime, config, PlannerOnly())
-    assert response.trace[0].mode == "llm"
+    assert response.trace[0].mode == "llm+fact_context_guard"
     assert {r.record.id for r in response.results} == {r.record.id for r in first.results}
 
 

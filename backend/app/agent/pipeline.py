@@ -9,7 +9,7 @@ from app.agent.answering import grounded_answer, lab_links
 from app.agent.comparison import build_comparison, comparison_answer, comparison_evidence
 from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence, navigation_field, simple_catalog_request
 from app.agent.llm_tools import LLMTools
-from app.agent.planner import classify_turn, enrich_query_with_context, ground_department_filters, has_positional_reference, is_referential_navigation, resolve_references, search_query_for_plan
+from app.agent.planner import classify_turn, enrich_query_with_context, ground_department_filters, has_positional_reference, is_referential_navigation, is_referential_fact_request, resolve_references, search_query_for_plan
 from app.agent.names import EXCLUSION, corrected_query, resolve_names
 from app.agent.retrieval import excluded_faculty, filter_records, mentioned_faculty, query_without_exclusions
 from app.agent.relevance import relevant_records
@@ -207,6 +207,13 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                                        "reason": "Keep previous people for this referential link request.",
                                        "query_text": request.query, "filters": heuristic_plan.filters})
         plan_mode += "+context_guard"
+    fact_follow_up = (request.action == "auto" and previous and not resolutions
+                      and is_referential_fact_request(request.query))
+    if fact_follow_up:
+        plan = plan.model_copy(update={"intent":"follow_up_on_previous_results", "action":"rerank_existing",
+                                       "query_text":request.query, "filters":SearchFilters(),
+                                       "reason":"Check requested facts about prior subjects without requiring missing facts for retrieval."})
+        plan_mode += "+fact_context_guard"
     plan = ground_department_filters(request.query, plan)
     semantic_query = search_query_for_plan(plan.query_text.strip() or request.query, plan)
     reference = None
@@ -283,11 +290,11 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     before_gate = len(candidates)
     contextual = plan.action != "retrieve_new"
     navigation_referents = (contextual and plan.intent == "follow_up_on_previous_results"
-                           and navigation_field(request.query) == "lab_url" and is_referential_navigation(request.query))
+                           and navigation_field(request.query) == "lab_url" and (link_only or is_referential_navigation(request.query)))
     gate_mode = "comparison_referents" if is_comparison else "named_records" if named_candidates else "context_topic" if contextual else "search_topic"
-    if navigation_referents:
+    if navigation_referents or fact_follow_up:
         gate_mode = "navigation_referents"
-    if not is_comparison and not named_candidates and not navigation_referents:
+    if not is_comparison and not named_candidates and not navigation_referents and not fact_follow_up:
         candidates = relevant_records(relevance_query, candidates, plan.filters, runtime.reranker.encoder,
                                       contextual=contextual)
 
@@ -354,8 +361,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
             decision, verify_mode = invoke("answer verification", lambda: llm.verify_answer(request.query, answer, evidence),
                                             lambda: verify_answer_heuristic(answer, evidence))
         verification = enforce_source_checks(answer, evidence, decision.model_copy(update={"mode": verify_mode}))
-        if comparison:
-            verification = enforce_comparison_claims(answer, evidence, verification)
+        verification = enforce_comparison_claims(answer, evidence, verification)
         if verification.status == "unsupported" and answer_mode == "llm":
             trace.append(StageTrace(stage="verify", mode=f"draft_{verify_mode}", detail=verification.reason))
             warnings.append("AI draft did not pass the evidence check; showing catalog evidence instead.")
@@ -367,6 +373,11 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
             verify_mode = "heuristic"
     else:
         answer = grounded_answer(request.query, plan, [], [])
+        if getattr(llm, '_connection_failed', False):
+            from app.agent.evidence import wants_chinese_prose
+            answer = ("语义搜索服务暂时无法连接，当前无法完成检索。请稍后重试；这不表示目录中没有匹配内容。"
+                      if wants_chinese_prose(request.query) else
+                      "The semantic search service could not be reached. Please retry; this does not establish that the catalog has no matches.")
         verification = verify_answer_heuristic(answer, [])
         answer_mode = verify_mode = "heuristic"
     trace.append(StageTrace(stage="synthesise", mode=answer_mode, detail=f"Answer from {len(evidence)} bounded evidence snippets."))

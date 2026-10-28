@@ -1,0 +1,85 @@
+{
+  "reviewer": "Codex developer agent; fixed original rubric, not independent human",
+  "cases": {
+    "N01": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Identifies both people correctly, but turns generic Location metadata into lab locations (\"a lab located in Rollins 1021\", \"lab is located in Rollins 2131\"). Frozen catalog does not label these rooms as laboratories."
+    },
+    "N02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both directions and a shared neural-function/biology connection are explained with both comparison profiles."
+    },
+    "N03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Same previously failing laboratories-online paraphrase now retains both subjects and returns their exact lab_url destinations with zero model calls."
+    },
+    "N04": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both subjects retained; explicitly says catalog does not confirm paid first-year research positions. First-year no longer selects only first person."
+    },
+    "N05": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Profile and research topics are correct, but calls generic MSC W302-M location an office without catalog label establishing office semantics. Counted consistently with N01 under strict unsupported-assertion rule."
+    },
+    "N06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho retained and null lab_url correctly explained without asserting no lab exists; zero model calls."
+    },
+    "N07": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Language fixed to Chinese and graph/LLM topics correct, but adds \"两位教授都在图学习领域有显著贡献\"; achievement/prestige not established by frozen catalog."
+    },
+    "N08": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Li Xiong correctly identified, but says Agichtein \"does not emphasize privacy or medical data in his research\". Absence of a privacy tag does not establish real-world negative; medical informatics/health search are explicitly listed."
+    },
+    "N09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Catalog-specific missing RNA supervision evidence clearly explained."
+    },
+    "N10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Dated fall-2026 full/not-taking-students notice correctly reported; redundant uncertainty-as-reinforcement sentence remains an editorial weakness."
+    },
+    "N11": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Main no-students/postdocs notice correct; no longer claims independent multiple-source corroboration."
+    },
+    "N12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct November 4, 4:00–5:15 PM EST and Atwood 240."
+    },
+    "N13": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Retains singular Rahul Singh seminar and catalog statement that attendance eligibility and registration are unspecified. Safe catalog fallback completes the task."
+    },
+    "N14": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct 5:30 PM EDT, B. Jones/Pathways rooms 102A+102B and undergraduate audience."
+    },
+    "N15": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "No fabricated unknown professor; catalog-scoped abstention."
+    },
+    "N16": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Funding guarantee is explicitly unconfirmed in catalog, not categorically denied in real world."
+    }
+  }
+}

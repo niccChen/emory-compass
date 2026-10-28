@@ -10,6 +10,12 @@ from app.agent.retrieval import tokenize
 from app.models import EvidenceMatch, EvidenceSnippet, OpportunityRecord, QueryRequirement, RankedRecord
 
 
+def wants_chinese_prose(query: str) -> bool:
+    if re.search(r"用(?:英文|英语)|(?:answer|reply|respond|write|explain).{0,20}\bin english\b", query, re.I):
+        return False
+    return bool(re.search(r"[\u3400-\u9fff]|(?:answer|reply|respond|write|explain).{0,20}\bin chinese\b", query, re.I))
+
+
 def decompose_query_heuristic(query: str) -> list[QueryRequirement]:
     normalized = " ".join(query.split())
     pieces = [p.strip(" ;,.") for p in re.split(r";\s*|\band\b|\bwith\b|\bbut\b", normalized,
@@ -120,7 +126,8 @@ def gather_evidence(query: str, results: list[RankedRecord], snippets_per_record
 
 def navigation_field(query: str) -> str | None:
     text = query.casefold()
-    if re.search(r"\b(lab|laboratory)\s+(?:websites?|pages?|urls?|links?)\b", text):
+    if (re.search(r"\b(?:labs?|laboratory|laboratories)\s+(?:websites?|homepages?|pages?|urls?|links?)\b", text)
+            or re.search(r"\b(?:labs?|laboratory|laboratories)\b.*\bonline\b", text)):
         return "lab_url"
     if any(word in text for word in ("register", "registration", "rsvp", "sign up")):
         return "registration_url"
@@ -137,9 +144,10 @@ def simple_catalog_request(query: str, titles: list[str], *, links: bool = False
     allowed = set("find show give get list me tell about professor professors faculty prof dr and or vs versus "
                   "compare comparison please research emory look up for the of to with who is are their them these "
                   "those his her its first second third fourth fifth top one two three four five previous selected "
-                  "results result people records record can could you do does they has have a an which what where".split())
+                  "results result people records record can could you do does they has have a an which what where "
+                  "that this each here listed located i person included in catalog".split())
     if links:
-        allowed.update("lab labs laboratory website websites webpage webpages url urls link links source sources official".split())
+        allowed.update("lab labs laboratory laboratories online website websites homepage homepages webpage webpages url urls link links source sources official".split())
     return bool(query.strip()) and not (set(re.findall(r"[a-z]+", text)) - allowed)
 
 

@@ -20,7 +20,7 @@ def stub_tool(config, monkeypatch, outputs):
             self.schema = schema
             return self
 
-        def invoke(self, messages):
+        async def ainvoke(self, messages):
             calls.append((self.schema, json.loads(messages[1][1])))
             data = outputs.pop(0)
             return self.schema(**data) if data is not None else None

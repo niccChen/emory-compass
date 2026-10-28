@@ -2,7 +2,7 @@
 
 `/plan` is the existing personal planner, now labeled **My Space** in the main navigation. Sign-in still redirects here. No new database migration is required; the account path uses the existing `profiles`, `saved_items`, `external_opportunities`, and `tasks` tables and their ownership policies.
 
-- **Overview:** saved opportunities, pending/completed tasks, and deadlines in the next seven calendar days (today through today + 6). Overdue deadlines remain visible, separately labeled. Finished opportunities and completed tasks do not contribute pending deadlines.
+- **Overview:** saved opportunities and pending/completed tasks. **Due in 7 days** counts pending task/personal deadlines from today through today + 6. **On the horizon** shows the earliest four pending deadlines across all dates, including overdue and dates beyond seven days. Overdue deadlines are labeled. Finished opportunities and completed tasks do not contribute pending deadlines.
 - **My tasks:** tasks from all saved opportunities, ordered by deadline. Add, edit, complete/reopen, and delete tasks. Each task belongs to an existing saved opportunity.
 - **Saved opportunities:** search by title, organization, or notes; filter by resource type and status; sort by deadline or title. Manage status, personal deadline, notes, and per-opportunity tasks. Save an external link or remove an opportunity and its tasks.
 - **My profile:** signed-in students provide their name, major/program (including Undecided), and expected graduation year. Research and career interests are optional personal profile notes and are not applied as search constraints. Browser-only guest profiles remain optional.

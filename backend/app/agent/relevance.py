@@ -49,6 +49,9 @@ def _topic_text(query, filters):
         text = re.sub(r"\b" + re.escape(alias) + r"\b", " ", text)
     for alias, expansion in ALIASES.items():
         text = re.sub(r"\b" + alias + r"\b", expansion, text)
+    if filters.record_types and set(filters.record_types) <= {"academic_event", "career_event"}:
+        # Questions about an event's fields are not extra event-topic constraints.
+        text = re.sub(r"\b(?:scheduled|date|time|start|starts|end|ends|begin|begins|room|place|intended|audience)\b", " ", text)
     return text
 
 
@@ -78,7 +81,9 @@ def relevant_records(query, records, filters, encoder, *, contextual=False):
     if not topic or not records:
         return records
     texts = [" ".join([r.title, r.summary, " ".join(r.tags), r.source_excerpt,
-                       " ".join(r.source_passages)]) for r in records]
+                       " ".join(r.source_passages),
+                       " ".join(value.strftime("%B %d %Y") for value in (r.event_start, r.event_end) if value),
+                       r.location or "", " ".join(r.audience)]) for r in records]
     vectors = normalized_matrix(encoder, [topic, *texts])
     similarities = vectors[1:] @ vectors[0]
     clauses = topic_clauses(query, filters, contextual=contextual)

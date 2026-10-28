@@ -95,26 +95,53 @@ def ground_department_filters(query: str, plan: TurnPlan) -> TurnPlan:
             pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
             text = re.sub(pattern, " ", text, flags=re.I)
     text = re.sub(r"\b(?:and|or)\s+(?=(?:faculty|professors?|researchers?)\b)", "", text, flags=re.I)
-    return plan.model_copy(update={"filters": plan.filters.model_copy(update={"departments": departments}),
+    record_types = plan.filters.record_types
+    if (re.search(r"\bworkshops?\b|工作坊", query, re.I)
+            and not re.search(r"\b(?:faculty|professors?|mentors?|researchers?)\b|教授|老师", query, re.I)):
+        # A workshop is an event, but the model must not arbitrarily exclude
+        # career workshops by inventing an academic-only type constraint.
+        if re.search(r"\b(?:career|cpd|resume|résumé|internship)\b|职业|简历", query, re.I):
+            record_types = ['career_event']
+        elif re.search(r"\bacademic\b|学术", query, re.I):
+            record_types = ['academic_event']
+        else:
+            record_types = ['academic_event','career_event']
+    return plan.model_copy(update={"filters": plan.filters.model_copy(update={"departments": departments,"record_types":record_types}),
                                    "query_text": " ".join(text.split())})
 
 
 def is_referential_navigation(query: str) -> bool:
     """A request for links to prior people, rather than a new faculty search."""
     text = query.casefold()
-    reference = re.search(r"\b(?:their|them|these|those|his|her|its|first|second|third|fourth|fifth|top\s+(?:two|three|\d+))\b", text)
-    if not reference or not re.search(r"\b(?:websites?|webpages?|homepages?|urls?|links?|profiles?|pages?)\b", text):
+    reference = re.search(r"\b(?:their|them|these|those|his|her|its|that\s+(?:professor|person|researcher)|this\s+(?:professor|person|researcher)|first|second|third|fourth|fifth|top\s+(?:two|three|\d+))\b", text)
+    online_lab = re.search(r"\b(?:labs?|laboratory|laboratories)\b.*\bonline\b", text)
+    if not reference or not (re.search(r"\b(?:websites?|webpages?|homepages?|urls?|links?|profiles?|pages?)\b", text) or online_lab):
         return False
     # In "Find ML professors and their lab websites", "their" refers to the
     # newly requested professors, not necessarily the previous result set.
     prefix = text[:reference.start()]
     if re.search(r"\b(?:find|show|list|recommend|search|give|get)\b", prefix):
         allowed = {"find", "show", "list", "recommend", "search", "give", "get", "me", "the", "a", "for", "of", "and",
-                   "lab", "labs", "laboratory", "websites", "website", "links", "link", "urls", "url",
+                   "lab", "labs", "laboratory", "laboratories", "online", "where", "can", "could", "i", "each", "websites", "website", "links", "link", "urls", "url",
                    "official", "profiles", "profile", "pages", "page", "previous", "selected", "results"}
         if set(re.findall(r"[a-z]+", prefix)) - allowed:
             return False
     return True
+
+
+def is_referential_fact_request(query: str) -> bool:
+    """Ask about known subjects' facts; missing metadata must not erase them.
+
+    Explicit new searches and filters still apply their own relevance rules.
+    """
+    text = query.casefold()
+    if re.search(r"\b(?:only|filter|exclude|instead|switch|compare|difference)\b", text):
+        return False
+    if re.match(r"\s*(?:find|search|recommend|show|list)\b", text):
+        return False
+    reference = re.search(r"\b(?:their|them|those|these|the\s+two|that\s+(?:professor|researcher|talk|seminar|event)|this\s+(?:professor|talk|seminar|event))\b", text)
+    fact = re.search(r"\b(?:funding|funded|paid|positions?|openings?|recruiting|accepting|guarantees?|promises?|eligible|eligibility|attend|registering|registration|deadlines?|websites?|urls?)\b", text)
+    return bool(reference and fact)
 
 
 def extract_filters(query: str) -> SearchFilters:
@@ -149,6 +176,10 @@ def classify_turn(query: str, has_context: bool) -> TurnPlan:
         (FOLLOW_UP_MARKERS, "follow_up_on_previous_results", "rerank_existing", "The question refers to earlier results."),
     ]
     if has_context:
+        if (navigation and not any(marker in text for marker in COMPARE_MARKERS)) or is_referential_fact_request(query):
+            return TurnPlan(intent="follow_up_on_previous_results", action="rerank_existing",
+                            reason="Answer a fact or link question about the referenced subjects.",
+                            query_text=query, filters=SearchFilters())
         for markers, intent, action, reason in choices:
             if any(marker in text for marker in markers):
                 return TurnPlan(intent=intent, action=action, reason=reason,
@@ -176,12 +207,14 @@ def enrich_query_with_context(query: str, plan: TurnPlan, ranked: list[RankedRec
 
 
 def has_positional_reference(query: str) -> bool:
+    query = re.sub(r"\b(?:first|second|third|fourth|fifth)[-\s]+year\b", "student", query, flags=re.I)
     return bool(re.search(r"\b(?:first|second|third|fourth|fifth|top\s+(?:\d+|one|two|three|four|five))\b", query, re.I))
 
 
 def resolve_references(query: str, ranked: list[RankedRecord]) -> list[RankedRecord]:
     """Resolve explicit positions in the displayed prior order, never by relevance."""
     text = query.casefold()
+    text = re.sub(r"\b(?:first|second|third|fourth|fifth)[-\s]+year\b", "student", text)
     counts = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
     match = re.search(r"\b(?:first|top)\s+(\d+|one|two|three|four|five)\b", text)
     if match:
@@ -192,6 +225,8 @@ def resolve_references(query: str, ranked: list[RankedRecord]) -> list[RankedRec
     positions = [ordinals[word] for word in re.findall(r"\b(first|second|third|fourth|fifth)\b", text)]
     if positions:
         return [ranked[i] for i in sorted(set(positions)) if i < len(ranked)]
+    if is_referential_fact_request(query) and re.search(r"\b(?:that|this)\s+(?:professor|researcher|talk|seminar|event)\b", text):
+        return ranked[:1]
     return ranked
 
 

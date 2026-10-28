@@ -1,13 +1,18 @@
 from __future__ import annotations
 
+import asyncio
 import json
+import time
 import re
+
+import httpx
 from typing import Literal
 
 from langchain_openai import ChatOpenAI
+from openai import APIError
 from pydantic import BaseModel, Field
 
-from app.agent.evidence import build_rag_context
+from app.agent.evidence import build_rag_context, wants_chinese_prose
 from app.models import EvidenceMatch, EvidenceSnippet, QueryRequirement, SearchFilters, TurnPlan, VerificationResult
 from app.settings import Settings
 from app.services.lifecycle import get_current_time
@@ -62,16 +67,46 @@ SYSTEM_CONTEXT = (
 
 class LLMTools:
     def __init__(self, settings: Settings):
-        self.model = ChatOpenAI(model=settings.openai_model, api_key=settings.openai_api_key,
-                                temperature=0, timeout=settings.compass_llm_timeout, max_retries=1)
+        self._model_options = dict(model=settings.openai_model, api_key=settings.openai_api_key,
+                                   temperature=0, timeout=settings.compass_llm_timeout, max_retries=0)
+        self._stage_timeout = settings.compass_llm_timeout
+        self._request_timeout = settings.compass_llm_request_timeout
+        self._deadline = None
         self._planned_query = None
         self._planned_requirements = []
+        self._connection_failed = False
+
+    async def _ainvoke(self, schema, instruction, payload):
+        # Each synchronous pipeline stage owns its loop and async transport.
+        # Closing it here also cancels sockets on timeout; no orphan worker thread.
+        async with httpx.AsyncClient() as client:
+            model = ChatOpenAI(**self._model_options, http_async_client=client)
+            return await model.with_structured_output(schema, method="json_schema", strict=True).ainvoke([
+                ("system", SYSTEM_CONTEXT + instruction),
+                ("user", json.dumps(payload, ensure_ascii=False)),
+            ])
 
     def _invoke(self, schema: type[BaseModel], instruction: str, payload: dict):
-        output = self.model.with_structured_output(schema, method="json_schema", strict=True).invoke([
-            ("system", SYSTEM_CONTEXT + instruction),
-            ("user", json.dumps(payload, ensure_ascii=False)),
-        ])
+        if self._connection_failed:
+            raise ConnectionError("Remote model unavailable for the rest of this request; retry on the next question.")
+        now = time.monotonic()
+        if self._deadline is None:
+            self._deadline = now + self._request_timeout
+        remaining = self._deadline - now
+        if remaining <= 0:
+            self._connection_failed = True
+            raise TimeoutError("Model request time budget exhausted; using catalog fallback.")
+
+        async def bounded():
+            return await asyncio.wait_for(self._ainvoke(schema, instruction, payload),
+                                          timeout=min(self._stage_timeout, remaining))
+        try:
+            output = asyncio.run(bounded())
+        except (APIError, TimeoutError):
+            # No repeated waits after a timeout, outage, quota or authentication error.
+            # A fresh tool on the next question gets a fresh deadline and attempt.
+            self._connection_failed = True
+            raise
         if not isinstance(output, schema):
             raise ValueError("OpenAI returned no valid structured response (possibly a refusal).")
         return output
@@ -150,6 +185,7 @@ class LLMTools:
 
     def answer(self, query: str, plan: TurnPlan, snippets: list[EvidenceSnippet], chart: list[EvidenceMatch]) -> str:
         handles = {f"E{i+1}": snippet for i, snippet in enumerate(snippets)}
+        chinese = wants_chinese_prose(query)
         output = self._invoke(AnswerOutput,
             "Answer from the supplied evidence only. Return one to six concise paragraphs, usually no more "
             "than 45 words each. Put the evidence handles (E1, E2, ...) supporting EACH paragraph in its citations "
@@ -176,7 +212,14 @@ class LLMTools:
             "has confirmed ...': missing catalog evidence says nothing about what professors have said elsewhere. "
             "Do not rank the breadth, quality or theoretical/practical nature of expertise. For example write "
             "'Agichtein lists information retrieval; Choi lists NLP', never 'Agichtein has broader expertise'. "
-            "Different list lengths do not establish broader or narrower expertise.",
+            "Different list lengths do not establish broader or narrower expertise. Repeated excerpts or fields "
+            "from the same record/URL are ONE source, not multiple-source corroboration. Do not claim independent "
+            "confirmation based on duplicate snippets. Do not add praise such as significant contributions or "
+            "leading researcher unless explicitly established. A faculty Location field is only a listed location, "
+            "not necessarily an office or laboratory. Missing listed topics do not establish that a person does "
+            "not study or emphasize them; describe listed interests rather than inventing negative expertise claims. "
+            + ("Write ALL explanatory prose and limitations in Chinese; preserve proper names and technical terms."
+               if chinese else "Write explanatory prose in the language of the student's original question."),
             {"query": query, "intent": plan.intent, "today": str(get_current_time().date()),
              "evidence": [{"id": key, "title": s.title, "source": s.source, "text": s.source_excerpt}
                           for key, s in handles.items()],
@@ -191,7 +234,7 @@ class LLMTools:
                 raise ValueError("Generated paragraph has empty or unknown evidence references.")
             # Models sometimes repeat their selected handles after a sentence.
             # Remove citation-only suffixes, while preserving e.g. 'enzyme E1'.
-            suffix = re.search(r"(?<=[.!?])\s+(E\d+(?:\s*[,;]\s*E\d+)*)\s*$", text)
+            suffix = re.search(r"(?<=[.!?。！？])\s+(?:Evidence:\s*)?(E\d+(?:\s*[,;]\s*E\d+)*)\.?\s*$", text, re.I)
             if suffix:
                 if not set(re.findall(r"E\d+", suffix.group(1))) <= set(refs):
                     raise ValueError("Unknown inline evidence references.")
@@ -201,6 +244,10 @@ class LLMTools:
                 name = next(iter(people.values()))
                 text = re.sub(r"(^|[.!?]\s+)(?:His|Her|his|her)\s+(work|research|expertise|interests|focus|lab|group)\b",
                               lambda m: f"{m[1]}{name}'s {m[2]}", text)
+            # Catalog evidence does not establish personal pronouns. Reject the
+            # draft rather than silently assigning identity attributes.
+            if re.search(r"\b(?:he|she|him|his|her)\b", text, re.I):
+                raise ValueError("Use catalog names instead of unsupported gendered pronouns.")
             if re.search(r"https?://|\[[^\]]*\]\(", text):
                 raise ValueError("Model must select evidence handles, not generate citation markup or URLs.")
             sources = {}
@@ -211,6 +258,13 @@ class LLMTools:
         note = output.insufficiency_note.strip()
         if re.search(r"https?://|\[[^\]]*\]\(", note):
             raise ValueError("Limitations cannot introduce unverified links.")
+        if chinese and not all(re.search(r"[\u3400-\u9fff]", p.text) for p in output.paragraphs):
+            raise ValueError("Generated prose did not preserve the student's Chinese language.")
+        prose = " ".join(p.text for p in output.paragraphs)
+        timezones = set(re.findall(r"Event starts: [^.]+\b(E[SD]T)\b", " ".join(s.source_excerpt for s in snippets)))
+        if timezones and re.search(r"\b\d{1,2}:\d{2}\b", prose) and not (
+                any(zone in prose for zone in timezones) or re.search(r"Eastern|美东|东部时间", prose, re.I)):
+            raise ValueError("Scheduled event times must preserve the catalog timezone.")
         return "\n\n".join(paragraphs) + ("\n\n" + note if note else "")
 
     def verify_answer(self, query: str, answer: str, snippets: list[EvidenceSnippet]) -> VerificationResult:

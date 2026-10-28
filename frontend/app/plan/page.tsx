@@ -136,7 +136,7 @@ export default function PlanPage() {
   const stats = [
     { label: "Saved opportunities", value: summary.saved, note: "Possibilities to explore", icon: Bookmark, target: "saved" as Section, color: styles.statBlue },
     { label: "Tasks to do", value: summary.openTasks, note: summary.overdue ? `${summary.overdue} overdue deadline${summary.overdue === 1 ? "" : "s"} in your plan` : "One step at a time", icon: ListTodo, target: "tasks" as Section, color: styles.statGold },
-    { label: "Due in 7 days", value: summary.dueSoon, note: "Task & personal deadlines", icon: CalendarDays, target: "overview" as Section, color: styles.statRose },
+    { label: "Due in 7 days", value: summary.dueSoon, note: "Today through the next 6 days", icon: CalendarDays, target: "overview" as Section, color: styles.statRose },
     { label: "Tasks completed", value: summary.completedTasks, note: "A little progress adds up", icon: CheckCheck, target: "tasks" as Section, color: styles.statGreen },
   ];
 
@@ -166,12 +166,12 @@ export default function PlanPage() {
             </section>
             <section className={`${styles.panel} ${styles.deadlinePanel}`} aria-labelledby="deadline-title"><div className={styles.panelHeading}><div><p className={styles.kicker}>Keep an eye on</p><h2 id="deadline-title">On the horizon</h2></div><CalendarDays size={20} /></div>
               {summary.deadlines.length ? <ul className={styles.deadlineList}>{summary.deadlines.slice(0, 4).map(deadline => <li key={`${deadline.kind}-${deadline.id}`}><span className={`${styles.deadlineDot} ${daysUntil(deadline.date, today) < 0 ? styles.dotOverdue : ""}`} /><div><button className={styles.deadlineLink} onClick={() => setSection(deadline.kind === "task" ? "tasks" : "saved")}>{deadline.title}</button><span className={styles.deadlineContext}>{deadline.context}</span><span className={daysUntil(deadline.date, today) < 0 ? styles.overdue : styles.deadlineDate}>{deadlineLabel(deadline.date, today)}</span></div></li>)}</ul> : <div className={styles.quietEmpty}><CalendarDays size={29} /><h3>A little room to plan.</h3><p>Add task or personal deadlines to see what’s coming up.</p></div>}
-              <p className={styles.deadlineHint}>Your personal planning dates. Confirm official deadlines at the source.</p>
+              <p className={styles.deadlineHint}>Your earliest 4 pending deadlines, including overdue and later dates. Confirm official deadlines at the source.</p>
             </section>
           </div>
           <div className={styles.bottomGrid}>
             <section className={styles.discoveryCard}><div><span className={styles.kicker}>Stay curious</span><h2>Your next opportunity<br />could be a question away.</h2><p>Explore research, career resources, and campus events.</p><Link href="/ask">Ask Compass<ArrowRight size={16} /></Link></div><Compass className={styles.decorCompass} size={140} strokeWidth={.65} aria-hidden="true" /></section>
-            <section className={`${styles.panel} ${styles.profileNudge}`}><div className={styles.profileNudgeIcon}><CircleUserRound size={23} /></div><h2>{progress === 5 ? "Your space, a little more you." : "A little more you."}</h2><p>{progress === 5 ? "Your profile is ready. Keep your interests up to date as your plans evolve." : "Add your major and interests to keep your goals in view."}</p><div className={styles.progressLabel}><span>My profile</span><span>{progress} of 5 fields</span></div><progress value={progress} max={5} aria-label="Profile completion" /><button className={styles.textButton} onClick={() => setSection("profile")}>{progress === 5 ? "Edit profile" : "Complete profile"}<ChevronRight size={15} /></button></section>
+            <section className={`${styles.panel} ${styles.profileNudge}`}><div className={styles.profileNudgeIcon}><CircleUserRound size={23} /></div><h2>Your profile</h2><p>{progress === 5 ? "Your profile is ready. Keep your interests up to date as your plans evolve." : "Add your major and interests to keep your goals in view."}</p><div className={styles.progressLabel}><span>My profile</span><span>{progress} of 5 fields</span></div><progress value={progress} max={5} aria-label="Profile completion" /><button className={styles.textButton} onClick={() => setSection("profile")}>{progress === 5 ? "Edit profile" : "Complete profile"}<ChevronRight size={15} /></button></section>
           </div>
         </>}
         {section === "tasks" && planReady && <TaskBoard tasks={tasks} items={items} today={today} initialFilter={taskView} onAdd={createTask} onUpdate={changeTask} onRemove={deleteTask} />}

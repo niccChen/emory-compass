@@ -1,0 +1,65 @@
+{
+  "reviewer": "Single developer Codex agent; catalog-based, not independent human gold.",
+  "cases": {
+    "F01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho and catalog-supported research returned."
+    },
+    "F02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho retained; missing lab homepage explained without existential claim."
+    },
+    "F03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Liang Zhao graph/LLM interests returned in requested English."
+    },
+    "F04": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Li Xiong privacy/healthcare evidence returned; Biology affiliation does not restrict department."
+    },
+    "F05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Unknown synthetic professor not fabricated."
+    },
+    "F06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Stipend guarantee not asserted; catalog uncertainty explained."
+    },
+    "F07": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul Singh date, start/end times including EST, and Atwood 240 are present in safe fallback. An additional clearly labeled Rigollet event is also shown; this pass is task completeness, not perfect retrieval precision."
+    },
+    "F08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul seminar retained; listing does not specify undergraduate eligibility or registration. Mentions profile and summary as two fields, not independent URLs; wording remains redundant."
+    },
+    "F09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Workshop start, rooms and undergraduate audience returned."
+    },
+    "F10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both Corbett and Liu correctly identified."
+    },
+    "F11": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Safe fallback contrasts the two catalog profiles and states only the neural/neuronal topic connection grounded in both. It does not transfer Corbett's dysfunction topic to Liu."
+    },
+    "F12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both previous people retained; first-year funding guarantee unconfirmed."
+    }
+  }
+}

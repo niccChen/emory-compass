@@ -19,7 +19,7 @@ make api
 
 The check makes one small real request and prints a success only after the model returns valid structured output. It reports missing keys, authentication, quota, connection and model errors without printing credentials. Restart the backend after editing `.env`. With `auto`, errors fall back visibly to local heuristics. Use `required` when validating the complete live LLM flow, so failures cannot silently substitute heuristic results. `off` explicitly disables OpenAI.
 
-The frontend can read `/api/ai/status` without a catalog connection. This is configuration status, not a live connectivity test. Real API validation was deferred until the owner supplies a key.
+The frontend can read `/api/ai/status` without a catalog connection. This is configuration status, not a live connectivity test. Live API checks and the sixteen-case diagnostic have been run; see `AGENT_FOLLOWUP_FIXES_2026-10-28.md`. Availability must still be verified for each test session.
 
 Structured output follows the [official OpenAI documentation](https://developers.openai.com/api/docs/guides/structured-outputs). The model handles turn planning, query rewriting, requirement decomposition, batch evidence review, grounded generation and final answer review. FAISS and the existing trained reranker continue to retrieve the catalog.
 
@@ -30,7 +30,7 @@ Structured output follows the [official OpenAI documentation](https://developers
 3. Select one card and choose **Find similar**, or use **Refine results** with another criterion. Typed follow-ups also remain available.
 4. Earlier questions and answers remain visible. The browser tab retains a bounded conversation on refresh. **New conversation** saves the previous conversation and starts a separate workspace. Conversation history supports reopening and reversible archiving; guest history stays in this browser and signed-in history uses private Supabase rows. Reopening a conversation restores current catalog IDs through `/api/search/restore`, so follow-ups work after an API restart.
 
-The homepage offers a handoff to the full workspace with its conversation. Current selection is validated by the backend; foreign IDs and expired sessions receive actionable errors. A comparison retains the original result set, and an empty refinement keeps the previous results available. Server sessions expire after one hour and disappear when the API restarts. Browser history does not recreate expired server sessions; rerun a search to continue.
+The homepage offers a handoff to the full workspace with its conversation. Current selection is validated by the backend; foreign IDs and expired sessions receive actionable errors. A comparison retains the original result set, and an empty refinement keeps the previous results available. Server sessions expire after one hour and disappear when the API restarts. Reopening saved history restores available current catalog IDs into a new server session; removed or expired catalog entries cannot be restored. Old answer text remains historical.
 
 ## Professor names and clarification
 
@@ -50,7 +50,7 @@ The illustrative-reranker warning and detailed stage messages remain available i
 
 ## Verification
 
-`make check` runs backend tests, frontend storage tests, frontend type checking and the production build. Tests cover typo corrections, independent resolution of multiple people, ambiguous candidates, typed clarification, partial choices, unknown second names, stale/foreign choices, selection boundaries, named retrieval, comparisons, contextual follow-ups, batched model responses, strict output/refusal handling and safe configuration status. They use offline model doubles. `make check-openai` separately checks live OpenAI access; it does not certify search accuracy. Reviewed held-out queries and a live workflow evaluation are still needed.
+`make check` runs backend tests, frontend storage tests, frontend type checking and the production build. Tests cover typo corrections, independent resolution of multiple people, ambiguous candidates, typed clarification, partial choices, unknown second names, stale/foreign choices, selection boundaries, named retrieval, comparisons, contextual follow-ups, batched model responses, strict output/refusal handling and safe configuration status. They use offline model doubles. `make check-openai` separately checks live OpenAI access; it does not certify search accuracy. A sixteen-case live diagnostic and subsequent regression runs are recorded in `AGENT_FOLLOWUP_FIXES_2026-10-28.md`. Those questions are now used for debugging; independent review and fresh questions remain necessary.
 
 ## Features awaiting product decisions
 
@@ -59,9 +59,13 @@ These are proposals, not part of this change:
 | Feature | Current state | Suggested priority |
 | --- | --- | --- |
 | Admin review and publication page | Original scope; currently manual JSON review plus scripts | High |
-| Reviewed search/comparison evaluation set | Original validation plan; current labels are illustrative | High |
-| Personal interests and recommendation preferences | Schema and search parameter exist; no profile editor | Medium |
-| Deadline sorting, calendar export and reminders | Dates exist; no calendar/reminder flow | Medium |
+| Independent search/comparison evaluation | Live diagnostic exists; independent reviewed labels remain needed | High |
+| Profile-driven recommendations | Profile editor exists; interests do not automatically filter or rank results | Product decision |
+| Calendar export and reminders | Deadline sorting and task management exist; export/reminders remain proposals | Product decision |
 | Source-grounded professor outreach drafts | Optional new feature, editable drafts only | Low |
 
 Maintenance/release work also remains: maintain current events (four reviewed future events were added October 27, 2026), broaden live Supabase persistence coverage across devices, run usability/accessibility checks, configure verified email before public registration, and deploy with appropriate API access and usage limits. Cloud saves, statuses, notes, deadlines, lifecycle filtering and daily link-check configuration already exist.
+
+## Model wait budget
+
+`COMPASS_LLM_TIMEOUT` bounds one model stage (default 30 seconds); `COMPASS_LLM_REQUEST_TIMEOUT` shares a wall-clock budget across model stages in one question (default 45 seconds, starting at the first remote stage). SDK retries are disabled. The smaller remaining budget cancels async model I/O and closes its transport. Later stages use catalog fallbacks in auto mode, while required mode returns an error. Local asset loading, retrieval, transport cleanup and response rendering are outside the model wait guarantee. Existing model and private environment files are preserved.

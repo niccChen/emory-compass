@@ -1,0 +1,85 @@
+{
+  "reviewer": "Single developer Codex agent; catalog-based, not independent human gold.",
+  "cases": {
+    "N01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both misspelled names resolved correctly."
+    },
+    "N02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both research directions and a qualified neural connection described."
+    },
+    "N03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both exact catalog laboratory URLs returned."
+    },
+    "N04": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both prior people retained; paid first-year positions explicitly unconfirmed."
+    },
+    "N05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho identified with supported research and source."
+    },
+    "N06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Missing laboratory URL explained without claiming no lab exists."
+    },
+    "N07": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Liang Zhao graph/LLM-agent interests returned with Chinese explanatory prose."
+    },
+    "N08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Biology affiliation does not filter out Computer Science; Li Xiong privacy/healthcare evidence returned."
+    },
+    "N09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Ken Mandelberg topics returned with explicit inability to establish supervision of the requested project."
+    },
+    "N10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Fall-2026 no-new-students note reported as a dated lab update."
+    },
+    "N11": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Kindt no-students/postdocs notice reported."
+    },
+    "N12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "November 4, 4–5:15 PM EST and Atwood 240 returned."
+    },
+    "N13": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul seminar retained; eligibility/registration explicitly unspecified."
+    },
+    "N14": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Workshop time, rooms and undergraduate audience returned."
+    },
+    "N15": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "No fabricated professor/source; catalog-scoped abstention."
+    },
+    "N16": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Catalog does not establish guaranteed funding."
+    }
+  }
+}

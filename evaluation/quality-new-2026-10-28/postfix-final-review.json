@@ -1,0 +1,85 @@
+{
+  "reviewer": "Codex developer agent; fixed original rubric, not independent human",
+  "cases": {
+    "N01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both identities and supported research topics correct; generic rooms are no longer labeled as laboratories."
+    },
+    "N02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both directions and a shared neural-function/biology connection are explained with both comparison profiles."
+    },
+    "N03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Same previously failing laboratories-online paraphrase now retains both subjects and returns their exact lab_url destinations with zero model calls."
+    },
+    "N04": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both subjects retained; explicitly says catalog does not confirm paid first-year research positions. First-year no longer selects only first person."
+    },
+    "N05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct Joyce Ho role, topics and source; no unsupported office label."
+    },
+    "N06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho retained and null lab_url correctly explained without asserting no lab exists; zero model calls."
+    },
+    "N07": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Chinese response describes graph/LLM interests without unsupported achievement/praise or breadth ranking."
+    },
+    "N08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Li Xiong privacy/medical-data fit correctly explained; extra Agichtein suggestion is qualified without inventing absent research interests."
+    },
+    "N09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Catalog-specific missing RNA supervision evidence clearly explained."
+    },
+    "N10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Reports fall-2026 not-planning-new-students/full note in context of the lab update; remains a dated catalog statement."
+    },
+    "N11": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Safe fallback includes explicit Kindt group no-students/postdocs notice; duplicate-source claim not emitted in final answer."
+    },
+    "N12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct November 4, 4:00–5:15 PM EST and Atwood 240."
+    },
+    "N13": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul seminar retained; explicitly states registration and eligibility are not provided."
+    },
+    "N14": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "New observed regression: LLM invented academic_event filter for CPD resume workshop; empty reply omits all requested details. Retained in full-run score, then addressed by workshop type guard."
+    },
+    "N15": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "No fabricated unknown professor; catalog-scoped abstention."
+    },
+    "N16": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Funding guarantee is explicitly unconfirmed in catalog, not categorically denied in real world."
+    }
+  }
+}
