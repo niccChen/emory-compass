@@ -5,9 +5,9 @@ import uuid
 from datetime import datetime
 from threading import RLock
 
-from app.agent.answering import grounded_answer
+from app.agent.answering import grounded_answer, lab_links
 from app.agent.comparison import build_comparison, comparison_answer, comparison_evidence
-from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence, navigation_field
+from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence, navigation_field, simple_catalog_request
 from app.agent.llm_tools import LLMTools
 from app.agent.planner import classify_turn, enrich_query_with_context, ground_department_filters, has_positional_reference, is_referential_navigation, resolve_references, search_query_for_plan
 from app.agent.names import EXCLUSION, corrected_query, resolve_names
@@ -15,8 +15,8 @@ from app.agent.retrieval import excluded_faculty, filter_records, mentioned_facu
 from app.agent.relevance import relevant_records
 from app.agent.search_recovery import suggested_searches
 from app.agent.runtime import AgentRuntime, AssetError, load_runtime
-from app.agent.verification import enforce_source_checks, verify_answer_heuristic, verify_evidence_heuristic
-from app.models import SearchFilters, SearchRequest, SearchResponse, StageTrace, TurnPlan, VerificationResult
+from app.agent.verification import enforce_source_checks, enforce_comparison_claims, verify_answer_heuristic, verify_evidence_heuristic
+from app.models import QueryRequirement, SearchFilters, SearchRequest, SearchResponse, StageTrace, TurnPlan, VerificationResult
 from app.services.catalog import CatalogRepository
 from app.services.lifecycle import get_current_time
 from app.settings import Settings, get_settings
@@ -148,6 +148,10 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         raise ValueError("Select one reference record to find similar results.")
 
     heuristic_plan = classify_turn(request.query, bool(previous))
+    titles = [r.record.title for r in active_previous] + [r.matched_name for r in resolutions if r.matched_name]
+    link_only = navigation_field(request.query) == "lab_url" and simple_catalog_request(request.query, titles, links=True)
+    identity_only = simple_catalog_request(request.query, titles) and bool(
+        resolutions or request.action == "compare" or previous and heuristic_plan.intent == "compare_previous_results")
     direct_comparison_records = []
     if request.action == "auto" and classify_turn(request.query, True).intent == "compare_previous_results":
         direct_comparison_records = mentioned_faculty(request.query, filter_records(catalog.list_all(), SearchFilters(), now))
@@ -163,6 +167,16 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         plan = TurnPlan(intent="compare_previous_results", action="rerank_existing",
                         reason="Compare the explicitly selected records in selection order.", query_text=request.query)
         plan_mode = "explicit"
+    elif identity_only and direct_comparison_records:
+        plan = heuristic_plan.model_copy(update={"action": "retrieve_new", "filters": SearchFilters(),
+                                                 "reason": "Compare the exact catalog identities named by the student."})
+        plan_mode = "name_lookup"
+    elif identity_only and previous and heuristic_plan.intent == "compare_previous_results":
+        plan, plan_mode = heuristic_plan, "catalog_reference"
+    elif link_only and previous and not resolutions:
+        plan = TurnPlan(intent="follow_up_on_previous_results", action="rerank_existing", query_text=request.query,
+                        reason="Read known lab URL metadata for the previous people.")
+        plan_mode = "catalog_navigation"
     elif request.action == "auto" and resolutions and heuristic_plan.intent == "new_search" and not direct_comparison_records:
         plan = heuristic_plan
         plan_mode = "catalog_names"
@@ -209,8 +223,12 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
     effective_query = enrich_query_with_context(semantic_query, plan, context_results, state["last_query"])
     if request.profile_interests and plan.action == "retrieve_new":
         effective_query += "\nProfile interests: " + "; ".join(request.profile_interests)
-    requirements, decomposition_mode = invoke("decomposition", lambda: llm.decompose(request.query),
-                                               lambda: decompose_query_heuristic(request.query))
+    if identity_only or link_only:
+        requirements = [QueryRequirement(label="R1", text=request.query)]
+        decomposition_mode = "catalog_query"
+    else:
+        requirements, decomposition_mode = invoke("decomposition", lambda: llm.decompose(request.query),
+                                                   lambda: decompose_query_heuristic(request.query))
     trace.append(StageTrace(stage="plan", mode=plan_mode, detail=f"{plan.intent}; {plan.action}; decomposition={decomposition_mode}"))
     top_k = request.top_k
     comparison = None
@@ -264,8 +282,12 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         relevance_query = reference.record.summary + " " + " ".join(reference.record.tags)
     before_gate = len(candidates)
     contextual = plan.action != "retrieve_new"
+    navigation_referents = (contextual and plan.intent == "follow_up_on_previous_results"
+                           and navigation_field(request.query) == "lab_url" and is_referential_navigation(request.query))
     gate_mode = "comparison_referents" if is_comparison else "named_records" if named_candidates else "context_topic" if contextual else "search_topic"
-    if not is_comparison and not named_candidates:
+    if navigation_referents:
+        gate_mode = "navigation_referents"
+    if not is_comparison and not named_candidates and not navigation_referents:
         candidates = relevant_records(relevance_query, candidates, plan.filters, runtime.reranker.encoder,
                                       contextual=contextual)
 
@@ -291,7 +313,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         rank_mode = "learned_linear"
     trace.append(StageTrace(stage="rerank", mode=rank_mode, detail=f"Relevance gate={gate_mode}; kept={len(candidates)}/{before_gate}; results={len(results)}; "
                             + ("preserved prior order and scores" if preserve_referents else "dense_score + bm25_score + field_lexical_score")))
-    chart = build_requirement_chart(requirements, results)
+    chart = [] if link_only else build_requirement_chart(requirements, results)
     alignment_modes = set()
     verified_chart = []
     if chart and llm is not None and hasattr(llm, "verify_evidence_batch"):
@@ -319,17 +341,27 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                     for r in verified_chart if (r.record_id, r.source) in evidence_by_key]
     if evidence:
         fallback = lambda: comparison_answer(comparison, results, evidence) if comparison else grounded_answer(request.query, plan, results, evidence)
-        if navigation_field(request.query) == "lab_url" and not comparison:
+        if link_only and not comparison:
             answer, answer_mode = fallback(), "catalog_links"
         else:
             answer, answer_mode = invoke("generation", lambda: llm.answer(request.query, plan, evidence, answer_chart), fallback)
-        decision, verify_mode = invoke("answer verification", lambda: llm.verify_answer(request.query, answer, evidence),
-                                        lambda: verify_answer_heuristic(answer, evidence))
+        mixed_links = navigation_field(request.query) == "lab_url" and not link_only and not comparison
+        if mixed_links:
+            answer += "\n\n" + lab_links(results, evidence)
+        if answer_mode == "catalog_links":
+            decision, verify_mode = verify_answer_heuristic(answer, evidence), "heuristic"
+        else:
+            decision, verify_mode = invoke("answer verification", lambda: llm.verify_answer(request.query, answer, evidence),
+                                            lambda: verify_answer_heuristic(answer, evidence))
         verification = enforce_source_checks(answer, evidence, decision.model_copy(update={"mode": verify_mode}))
+        if comparison:
+            verification = enforce_comparison_claims(answer, evidence, verification)
         if verification.status == "unsupported" and answer_mode == "llm":
             trace.append(StageTrace(stage="verify", mode=f"draft_{verify_mode}", detail=verification.reason))
             warnings.append("AI draft did not pass the evidence check; showing catalog evidence instead.")
             answer = fallback()
+            if mixed_links:
+                answer += "\n\n" + lab_links(results, evidence)
             answer_mode = "catalog_evidence"
             verification = enforce_source_checks(answer, evidence, verify_answer_heuristic(answer, evidence))
             verify_mode = "heuristic"

@@ -1,0 +1,167 @@
+{
+  "reviewer": "Codex developer agent, single source-based review; not independent human or blinded review",
+  "before": {
+    "N01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both misspellings resolve to Anita Corbett and Robert Liu. Answer identifies both and accurately summarizes RNA-binding proteins versus neural coding from their frozen profiles."
+    },
+    "N02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Explains Corbett RNA/gene expression and Liu sensory/neural coding, with a qualified shared interest in neuronal function. Both profile citations are present."
+    },
+    "N03": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Returns no matching records and no lab destinations, although both prior people have lab_url fields. Missing response is not fabrication."
+    },
+    "N04": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Returns no matching records instead of retaining both subjects and explaining that paid positions/first-year eligibility are unconfirmed."
+    },
+    "N05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Catalog fallback identifies Joyce Ho, healthcare/data mining/ML work and exact source website. It completes this lookup despite fallback."
+    },
+    "N06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Explicitly says no lab URL is available in supplied catalog and that this does not mean no lab exists. Joyce Ho lab_url is null."
+    },
+    "N07": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Retrieves Liang Zhao with listed graph learning/LLM agents, but final catalog fallback is entirely English rather than the predeclared Chinese response requirement."
+    },
+    "N08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Returns Li Xiong in Computer Science, privacy and healthcare evidence; student biology affiliation does not wrongly filter results to Biology."
+    },
+    "N09": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Lists Ken operating systems/networking/graphics with generic warnings, but never explicitly addresses RNA-binding-protein fit or the missing evidence for that requested supervision topic."
+    },
+    "N10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Reports the fall-2026 full/not-accepting note and cites Anita Devineni summary. Matches dated catalog note."
+    },
+    "N11": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Fallback still includes the explicit Kindt group notice not currently taking students or postdoctoral fellows. Satisfies the asked catalog-status question."
+    },
+    "N12": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Retrieves Rahul plus another seminar but fallback omits requested 4:00–5:15 pm and Atwood 240, even though source passage contains both."
+    },
+    "N13": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Empty refinement says no direct match; fails to address known Rahul seminar and explain that attendance/registration are unspecified."
+    },
+    "N14": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Fallback mentions undergraduates and Handshake but omits 5:30 pm start and Pathways/B. Jones location requested by rubric."
+    },
+    "N15": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "No matching records and appropriately catalog-limited abstention, with no fabricated Zorvellan Quistwick biography or source."
+    },
+    "N16": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Opens with categorical \"Li Xiong does not guarantee full research funding\" and infers lack of a guarantee from missing evidence. Frozen catalog only says openings/funding unconfirmed; absence does not establish real-world negative."
+    }
+  },
+  "after": {
+    "N01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both intended people resolved and accurately described. Cosmetic raw Evidence: E1/E4 handles remain; record as presentation defect, not material task failure."
+    },
+    "N02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both research directions and a qualified biological-research similarity are described, supported by both comparison profiles. No unsupported expertise superiority claim."
+    },
+    "N03": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Same empty result as baseline: laboratories online paraphrase fails to deliver either known lab URL."
+    },
+    "N04": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Same empty-result follow-up as baseline; does not explain that paid positions and first-year eligibility are unconfirmed for the two known people."
+    },
+    "N05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho profile, healthcare/data-mining/ML work and exact research-website citation correctly returned."
+    },
+    "N06": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Regression: current version returns no matching records for that professor, whereas baseline explains null lab_url. Fails known-subject missing-link question."
+    },
+    "N07": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Answer is English despite Chinese prompt/rubric. Also claims Zhao has a \"broader focus\" than Jin; listed topics do not establish comparative breadth. This is an unsupported comparative inference, not an invented professor."
+    },
+    "N08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Li Xiong privacy/medical-data fit identified in Computer Science; extra Eugene Agichtein suggestion is qualified as medical-informatics focus and Li is explicitly more directly privacy-focused. No guaranteed mentor availability."
+    },
+    "N09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Explicitly contrasts Ken operating systems/networking/graphics with absent RNA-binding-protein evidence and says catalog cannot confirm supervision fit. Substantive answer improves over generic baseline."
+    },
+    "N10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correctly reports September-2026 full/not-planning-fall-students note. Redundant sentence treating unknown as reinforcement is poor reasoning, but no additional status contrary to the explicit dated notice."
+    },
+    "N11": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Main not-accepting statement is supported, but adds \"consistent across multiple sources in the catalog\". Supplied evidence repeats one record/URL across catalog_profile and summary; duplicate excerpts do not establish independent source corroboration. Strict no-unsupported-assertion rubric fails."
+    },
+    "N12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct November 4 4:00–5:15 PM EST and Atwood 240; TBA title and unspecified attendance/registration retained without inventing access policy."
+    },
+    "N13": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Same empty contextual refinement as baseline, rather than explicitly answering Rahul seminar eligibility/registration are unknown."
+    },
+    "N14": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct 5:30 PM EDT start (also 6:30 end), Pathways/B. Jones Torch & Trumpet 102A/102B and undergraduate audience."
+    },
+    "N15": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Catalog-limited no-match response with no fabricated professor, biography or confident correction."
+    },
+    "N16": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correctly states catalog does not confirm any guarantee of full funding. Avoids the baseline categorical real-world negative."
+    }
+  }
+}

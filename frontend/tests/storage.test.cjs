@@ -48,10 +48,12 @@ const client = {
   },
 };
 function load(name) {
+  if (!name.startsWith('@/')) return require(name);
   if (name === '@/lib/supabase') return { supabase: client };
   if (cache[name]) return cache[name].exports;
-  const filename = path.join(__dirname,'..',name.replace('@/', '')+'.ts');
-  const source = ts.transpileModule(fs.readFileSync(filename,'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
+  let filename = path.join(__dirname,'..',name.replace('@/', '')+'.ts');
+  if (!fs.existsSync(filename)) filename += 'x';
+  const source = ts.transpileModule(fs.readFileSync(filename,'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, jsx: ts.JsxEmit.ReactJSX } }).outputText;
   const module = { exports: {} }; cache[name] = module;
   new Function('require','module','exports',source)(load,module,module.exports);
   return module.exports;
@@ -205,4 +207,19 @@ test('signup restoration fills only missing basics and ignores malformed metadat
   assert.equal(merged.major, 'Undecided');
   assert.deepEqual(merged.research_interests, ['NLP']);
   assert.deepEqual(profiles.mergeRegistrationProfile(partial, { compass_profile: { display_name: ['wrong type'], graduation_year: -1 } }), partial);
+});
+
+test('answer renderer links only known source and destination URLs', () => {
+  const React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+  const { CompassAnswer } = load('@/components/CompassAnswer');
+  const html = renderToStaticMarkup(React.createElement(CompassAnswer,{response:{
+    answer:'Lab: https://example.edu/lab/ . Unknown: https://untrusted.example/ . [bad](javascript:alert(1)) [faculty-qa catalog_profile](https://example.edu/profile/)',
+    evidence:[{record_id:'faculty-qa',source:'catalog_profile',title:'QA professor',source_url:'https://example.edu/profile/',link_url:'https://example.edu/lab/'}],
+  }}));
+  assert.ok(html.includes('href="https://example.edu/lab/"'));
+  assert.ok(!html.includes('href="https://untrusted.example/"'));
+  assert.ok(!html.includes('href="javascript:'));
+  assert.ok(html.includes('>QA professor</a>'));
+  assert.ok(!html.includes('>faculty-qa catalog_profile</a>'));
 });

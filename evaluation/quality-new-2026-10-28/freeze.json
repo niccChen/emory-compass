@@ -1,0 +1,12 @@
+{
+  "suite.json": "3965beb96a4a69715cc0ba465c29f104f7eee47aedff4e0f6ee47fe85344e01d",
+  "catalog.json": "1d32659961de39626226306d37613187ffe8c2cc406a8c5c45856624e8683d91",
+  "baseline_commit": "0b3f52d7d29ccce8cc57975d08ac0f7f3dbddc38",
+  "current_tracked_diff_sha256": "fddb06016bb9a22b1c5cd13d196de7609db58f65530b08d896cea86a9e315416",
+  "excluded_runs": [
+    {
+      "path": "evaluation/runs/new-quality-2026-10-28-before",
+      "reason": "Interrupted: sandbox blocked API connections; all attempted model calls failed with APIConnectionError. Not a model-quality or latency result."
+    }
+  ]
+}

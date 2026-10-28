@@ -2,11 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Fragment, useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUp, ArrowUpRight, CheckCheck, GitCompareArrows, LoaderCircle, RotateCcw } from "lucide-react";
 import { searchCompass } from "@/lib/api";
 import type { SearchResponse } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
+import { CompassAnswer } from "@/components/CompassAnswer";
 import { getWorkingResults, saveConversation, saveConversationHandoff } from "@/lib/compass-conversation";
 import { supabase } from "@/lib/supabase";
 import { NameResolutionPanel } from "@/components/NameResolutionPanel";
@@ -20,13 +21,7 @@ const prompts = [
 ];
 
 function CitedAnswer({ response }: { response: SearchResponse }) {
-  const sources = new Set(response.evidence.map((item) => item.source_url));
-  return <div className="home-chat-answer">{response.answer.split(/(\[[^\]\n]+\]\(https?:\/\/[^\s)]+\))/g).map((part, index) => {
-    const match = part.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);
-    return match && sources.has(match[2])
-      ? <a key={index} href={match[2]} target="_blank" rel="noreferrer">{match[1]}</a>
-      : <Fragment key={index}>{part}</Fragment>;
-  })}</div>;
+  return <div className="home-chat-answer"><CompassAnswer response={response} /></div>;
 }
 
 export function HomeChat() {

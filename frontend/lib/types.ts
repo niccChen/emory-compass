@@ -72,6 +72,8 @@ export type SearchResponse = {
   results: RankedRecord[];
   evidence: Array<{
     record_id: string;
+    link_url?: string | null;
+    title?: string;
     source_name: string;
     source_url: string;
     source_excerpt: string;

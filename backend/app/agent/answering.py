@@ -1,9 +1,20 @@
-from app.agent.evidence import navigation_field
+from app.agent.evidence import navigation_field, simple_catalog_request
 from app.models import EvidenceSnippet, RankedRecord, TurnPlan
 
 
 def citation(snippet: EvidenceSnippet) -> str:
     return f"[{snippet.citation}]({snippet.source_url})"
+
+
+def lab_links(results: list[RankedRecord], evidence: list[EvidenceSnippet]) -> str:
+    lines = ["Lab links recorded in the catalog (not live-checked in this response):"]
+    for result in results:
+        link = next((s for s in evidence if s.record_id == result.record.id and s.source == "lab_url"), None)
+        if link and link.link_url:
+            lines.append(f"- {result.record.title}: {link.link_url} . Source: {citation(link)}")
+        else:
+            lines.append(f"- {result.record.title}: no lab website URL is available in the supplied catalog evidence. This does not mean no lab exists.")
+    return "\n\n".join(lines)
 
 
 def compare_evidence(results: list[RankedRecord], evidence: list[EvidenceSnippet]) -> str:
@@ -48,15 +59,8 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
     if plan.intent == "compare_previous_results":
         return compare_evidence(results, evidence)
     field = navigation_field(query)
-    if field == "lab_url":
-        lines = ["Lab links recorded for the selected previous results (not live-checked in this response):"]
-        for result in results:
-            link = next((s for s in evidence if s.record_id == result.record.id and s.source == field), None)
-            if link and link.link_url:
-                lines.append(f"- {result.record.title}: {link.link_url} . Source: {citation(link)}")
-            else:
-                lines.append(f"- {result.record.title}: no lab website URL is available in the supplied catalog evidence. This does not mean no lab exists.")
-        return "\n\n".join(lines)
+    if field == "lab_url" and simple_catalog_request(query, [r.record.title for r in results], links=True):
+        return lab_links(results, evidence)
     intro = {
         "aspect_filter": "Previous candidates ranked for the requested aspect; these are not all confirmed matches:",
         "follow_up_on_previous_results": "Evidence from your previous results:",
@@ -68,7 +72,7 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
         if snippet and snippet.source == "catalog_profile":
             # Present structured evidence as readable results, without exposing
             # internal field names or a mechanically cut-off summary.
-            department = result.record.department or "Department not listed"
+            department = result.record.department or result.record.organization or "Department not listed"
             description = snippet.source_excerpt.split("\nCatalog summary: ", 1)[-1]
             if description and description[-1] not in ".!?":
                 description = description.rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
@@ -77,5 +81,5 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
             lines.append(f'- {snippet.title} (catalog {snippet.source}): {snippet.source_excerpt} {citation(snippet)}')
         else:
             lines.append(f"- {result.record.title}: omitted from the bounded evidence context; no supported description is available here.")
-    lines.append("These catalog passages may be excerpts or summaries, not necessarily verbatim quotations. They do not establish unmentioned eligibility or recruiting availability. Heuristic retrieval does not verify that every requested topic is supported; confirm current details at the source.")
+    lines.append("Catalog descriptions may be summaries, not necessarily verbatim quotations. Check the linked sources for current details; student openings, funding and eligibility are not confirmed here.")
     return "\n\n".join(lines)

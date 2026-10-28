@@ -35,12 +35,29 @@ def verify_answer_heuristic(answer: str, snippets: list[EvidenceSnippet]) -> Ver
 
 
 def enforce_source_checks(answer: str, snippets: list[EvidenceSnippet], decision: VerificationResult) -> VerificationResult:
-    allowed = {s.citation for s in snippets}
-    citations = set(re.findall(r"\[([^\]]+)\]", answer))
+    allowed_pairs = {(s.citation, str(s.source_url)) for s in snippets}
+    citations = set(re.findall(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", answer))
     allowed_urls = {str(s.source_url) for s in snippets} | {str(s.link_url) for s in snippets if s.link_url}
     urls = set(re.findall(r"https?://[^\s)<>]+", answer))
-    if not snippets or not (citations & allowed) or citations - allowed or urls - allowed_urls:
+    if not snippets or not (citations & allowed_pairs) or citations - allowed_pairs or urls - allowed_urls:
         return decision.model_copy(update={"status": "unsupported", "reason": "Answer has missing or unrecognized source citations/URLs."})
     if decision.status == "supported" and any((date.today() - s.last_verified_at).days > 365 for s in snippets):
         return decision.model_copy(update={"status": "partially_supported", "reason": "At least one supporting source was checked over one year ago."})
+    return decision
+
+
+def enforce_comparison_claims(answer: str, snippets: list[EvidenceSnippet], decision: VerificationResult) -> VerificationResult:
+    """A narrow guard against expertise rankings the catalog does not establish.
+
+    This does not replace semantic review. More tags or longer profiles cannot
+    justify claims of broader expertise or a more theoretical/practical approach.
+    """
+    evidence = " ".join(s.source_excerpt.casefold() for s in snippets)
+    text = re.sub(r"\[[^\]]+\]\([^)]+\)", "", answer).casefold()
+    for sentence in re.split(r"[.!?\n]", text):
+        for match in re.finditer(r"\b(?:broader|narrower|more\s+(?:theoretical|practical|technical))\b", sentence):
+            if re.search(r"\b(?:not|cannot|unknown|unclear|unconfirmed)\b", sentence[:match.start()]):
+                continue
+            if match.group() not in evidence:
+                return decision.model_copy(update={"status":"unsupported", "reason":"Comparison introduces an expertise ranking absent from the supplied evidence."})
     return decision

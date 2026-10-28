@@ -16,7 +16,7 @@ This is a small regression pilot, not proof of deployment reliability or a held-
 - The initial suite fixes event filtering to October 20, 2026. The bundled career events are already past at that date; S07 tests empty-catalog handling, not whether Emory has any future events in reality.
 - The run saves the catalog and suite, full responses, source passages, alignment rows, stage traces, warnings, timings, Git revision, and file hashes. Source-age verification still uses the actual execution date; this is recorded separately from the event-filter date.
 - Assets must already match the catalog. Do not silently rebuild or retrain a model on evaluation labels. If the catalog changes, prepare matching assets deliberately and create a new run.
-- The current bundled JSON and index represent the same 141 records, but record ordering and UTC versus local-offset timestamp serialization produce different fingerprints. Using indexed metadata avoids that mismatch without changing or retraining the production assets.
+- Historical pilot: its JSON and index represented 141 records, with ordering/timestamp serialization differences requiring indexed metadata. As of October 27, the catalog has 145 records and canonical compatibility fingerprints normalize ordering and event instants; a separate ordered metadata hash protects vector-to-record mapping. The old workaround is not required for newly prepared assets. Preserve the original pilot snapshot when reproducing its results.
 
 ## 2. Run the production pipeline
 
