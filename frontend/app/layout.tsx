@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { AppShell } from "@/components/AppShell";
+import { SavedRecordsProvider } from "@/components/SavedRecordsProvider";
+import { GuestConversationImportProvider } from "@/components/GuestConversationImport";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -10,7 +12,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body><AppShell>{children}</AppShell></body>
+      <body><GuestConversationImportProvider><SavedRecordsProvider><AppShell>{children}</AppShell></SavedRecordsProvider></GuestConversationImportProvider></body>
     </html>
   );
 }

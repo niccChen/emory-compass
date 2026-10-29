@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, Compass, MessageCircle, Route, Search } from "lucide-react";
 import type { ReactNode } from "react";
+import { GuestConversationImportNotice } from "@/components/GuestConversationImport";
 import { AuthButton } from "@/components/AuthButton";
 
 const nav = [
@@ -19,7 +20,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <nav aria-label="Primary navigation">{nav.map(({ href, label, icon: Icon }) => <Link href={href} key={href}><Icon size={16} />{label}</Link>)}</nav>
         <div className="topbar-actions"><AuthButton /></div>
       </header>
-      <main id="main-content">{children}</main>
+      <main id="main-content"><GuestConversationImportNotice />{children}</main>
       <footer className="compass-footer"><Link href="/" className="footer-brand"><Compass size={22} />Emory Compass</Link><p>An independent student project, not an official Emory University service.<br />Always confirm details on the original source.</p><span>STAY CURIOUS. GO FURTHER.</span></footer>
     </div>
   );

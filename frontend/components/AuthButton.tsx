@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LogIn, LogOut } from "lucide-react";
 import type { Session } from "@supabase/supabase-js";
+import { captureGuestBeforeLogin } from "@/lib/conversation-history";
 import { supabase } from "@/lib/supabase";
 
 /** Top-bar account control: "Sign in" when signed out, the Emory email and "Sign out" when signed in. */
@@ -27,7 +28,7 @@ export function AuthButton() {
   if (!supabase || !ready) return null;
 
   if (!session) {
-    return <Link className="auth-button" href="/login"><LogIn size={16} />Sign in</Link>;
+    return <Link className="auth-button" href="/login" onClick={event => { if (!captureGuestBeforeLogin()) event.preventDefault(); }}><LogIn size={16} />Sign in</Link>;
   }
   return (
     <div className="auth-status">

@@ -3,6 +3,22 @@ import { safeSourceUrl } from "@/lib/compass-conversation";
 import { supabase } from "@/lib/supabase";
 
 const KEY = "emory-compass-plan";
+export const SAVED_ITEMS_CHANGED = "compass:saved-items-changed";
+function notifySavedItemsChanged() {
+  if (typeof window !== "undefined") {
+    window.dispatchEvent?.(new Event(SAVED_ITEMS_CHANGED));
+    // Invalidate other tabs without broadcasting account IDs or saved content.
+    try { window.localStorage.setItem(SAVED_ITEMS_CHANGED, crypto.randomUUID()); } catch { /* Focus/online refresh remains available. */ }
+  }
+}
+
+/** Read only catalog IDs for card status; do not load private notes or external items. */
+export async function loadSavedRecordIds(userId: string | null): Promise<Set<string>> {
+  if (!userId) return new Set(loadLocal().filter(item => item.itemType !== "external_internship").map(item => item.itemId));
+  const { data, error } = await supabase!.from("saved_items").select("catalog_record_id").eq("user_id", userId);
+  if (error) throw new Error(error.message);
+  return new Set((data || []).map(row => row.catalog_record_id as string));
+}
 
 // Signed-in students' items live in Supabase (saved_items, private by row-level security);
 // everyone else gets the browser-local demo plan.
@@ -26,14 +42,18 @@ type SavedRow = {
 function loadLocal(): SavedItem[] {
   if (typeof window === "undefined") return [];
   try {
-    return JSON.parse(window.localStorage.getItem(KEY) || "[]") as SavedItem[];
+    const items = JSON.parse(window.localStorage.getItem(KEY) || "[]");
+    if (!Array.isArray(items) || items.some(item => !item || typeof item.id !== "string" || typeof item.itemId !== "string"))
+      throw new Error("Invalid saved items.");
+    return items as SavedItem[];
   } catch {
-    return [];
+    throw new Error("Your browser plan could not be read. The original data has been kept; retry when browser storage is available.");
   }
 }
 
 function storeLocal(items: SavedItem[]): SavedItem[] {
   window.localStorage.setItem(KEY, JSON.stringify(items));
+  notifySavedItemsChanged();
   return items;
 }
 
@@ -84,14 +104,16 @@ export async function addExternalOpportunity(input: { title: string; organizatio
     organization: input.organization.trim(), sourceUrl: url, personalDeadline: input.deadline, notes: input.notes, status: "interested" }]);
 }
 
-export async function saveRecord(record: OpportunityRecord): Promise<void> {
+export async function saveRecord(record: OpportunityRecord, expectedUserId?: string | null): Promise<void> {
   const userId = await currentUserId();
+  if (expectedUserId !== undefined && userId !== expectedUserId) throw new Error("Your account changed. Please save again.");
   if (userId) {
     // Saving twice is a no-op: (user_id, catalog_record_id) is unique.
     const { error } = await supabase!
       .from("saved_items")
       .upsert({ user_id: userId, catalog_record_id: record.id }, { onConflict: "user_id,catalog_record_id", ignoreDuplicates: true });
     if (error) throw new Error(error.message);
+    notifySavedItemsChanged();
     return;
   }
   const current = loadLocal();
@@ -126,6 +148,7 @@ export async function removeSavedItem(id: string, itemType?: SavedItem["itemType
   if (await currentUserId()) {
     const { error } = await supabase!.from(itemType === "external_internship" ? "external_opportunities" : "saved_items").delete().eq("id", id);
     if (error) throw new Error(error.message);
+    notifySavedItemsChanged();
     return;
   }
   storeLocal(loadLocal().filter((item) => item.id !== id));
@@ -134,10 +157,14 @@ export async function removeSavedItem(id: string, itemType?: SavedItem["itemType
 }
 
 /** After sign-in, move demo items saved in this browser into the student's account. */
-export async function importLocalItems(): Promise<number> {
+export async function importLocalItems(expectedUserId?: string): Promise<number> {
   const userId = await currentUserId();
   const local = loadLocal();
+  if (expectedUserId && userId !== expectedUserId) throw new Error("Your account changed. Please retry importing your browser plan.");
   if (!userId || local.length === 0) return 0;
+  const checkOwner = async () => {
+    if (await currentUserId() !== userId) throw new Error("Your account changed. Your browser plan has been kept.");
+  };
   const catalogItems = local.filter(item => item.itemType !== "external_internship");
   const externalItems = local.filter(item => item.itemType === "external_internship");
   if (catalogItems.length) {
@@ -154,6 +181,7 @@ export async function importLocalItems(): Promise<number> {
   if (error) throw new Error(error.message);
   }
   if (externalItems.length) {
+    await checkOwner();
     const { error } = await supabase!.from("external_opportunities").upsert(externalItems.map(item => ({
       id: item.id, user_id: userId, title: item.title, organization: item.organization || "", external_url: item.sourceUrl,
       deadline: item.personalDeadline || null, status: item.status, notes: item.notes || "",
@@ -162,7 +190,9 @@ export async function importLocalItems(): Promise<number> {
   }
   const tasks = JSON.parse(localStorage.getItem("emory-compass-tasks") || "[]");
   if (tasks.length) {
+    await checkOwner();
     const cloud = await loadSavedItems();
+    await checkOwner();
     const rows = tasks.map((task: { id: string; itemId: string; title: string; dueDate?: string; completed: boolean }) => {
       const parent = local.find(item => item.id === task.itemId);
       const target = parent && cloud.find(item => item.itemId === parent.itemId && item.itemType === parent.itemType);
@@ -173,8 +203,17 @@ export async function importLocalItems(): Promise<number> {
     });
     const { error } = await supabase!.from("tasks").upsert(rows, { onConflict: "id", ignoreDuplicates: true });
     if (error) throw new Error(error.message);
-    localStorage.removeItem("emory-compass-tasks");
+    await checkOwner();
+    const importedTasks = new Set(tasks.map((task: unknown) => JSON.stringify(task)));
+    const currentTasks = JSON.parse(localStorage.getItem("emory-compass-tasks") || "[]");
+    const remainingTasks = currentTasks.filter((task: unknown) => !importedTasks.has(JSON.stringify(task)));
+    if (remainingTasks.length) localStorage.setItem("emory-compass-tasks", JSON.stringify(remainingTasks));
+    else localStorage.removeItem("emory-compass-tasks");
   }
-  storeLocal([]);
+  await checkOwner();
+  // Another tab can add or edit browser items while remote writes are pending.
+  // Only clear the exact snapshots acknowledged by this import.
+  const importedItems = new Set(local.map(item => JSON.stringify(item)));
+  storeLocal(loadLocal().filter(item => !importedItems.has(JSON.stringify(item))));
   return local.length;
 }

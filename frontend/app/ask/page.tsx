@@ -2,11 +2,11 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUp, ArrowUpRight, BookOpen, CalendarDays, Check, Compass, GitCompareArrows, GraduationCap, LoaderCircle, Plus, Search, ShieldCheck, SlidersHorizontal, Sparkles, X } from "lucide-react";
-import { searchCompass, restoreSearch } from "@/lib/api";
+import { searchWithRecovery, restoreSearch } from "@/lib/api";
 import { supabase } from "@/lib/supabase";
-import { archiveHistory, listHistory, readHistory, writeHistory, type HistoryEntry } from "@/lib/conversation-history";
+import { archiveHistory, listHistory, readHistory, writeHistory, writeGuestHistory, canRestoreGuestLegacy, importGuestHistory, CAPTURE_GUEST_CHAT, type HistoryEntry } from "@/lib/conversation-history";
 import type { RankedRecord, SearchAction, SearchResponse } from "@/lib/types";
-import { getWorkingResults, loadConversation, loadConversationHandoff, MAX_CONVERSATION_TURNS, safeSourceUrl, saveConversation, type ConversationTurn } from "@/lib/compass-conversation";
+import { getWorkingResults, loadConversation, loadConversationHandoffEntry, MAX_CONVERSATION_TURNS, safeSourceUrl, saveConversation, type ConversationTurn } from "@/lib/compass-conversation";
 import { CompassAnswer } from "@/components/CompassAnswer";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { NameResolutionPanel } from "@/components/NameResolutionPanel";
@@ -84,6 +84,23 @@ export default function AskPage() {
   const latestTurn = useRef<HTMLDivElement>(null);
   const shouldScroll = useRef(false);
 
+  const guestSnapshot = useRef({ ready: false, id: "", snapshot: { sessionId: "", turns: [] as ConversationTurn[], draft: "", selectedIds: [] as string[], results: [] as RankedRecord[] } });
+  guestSnapshot.current = { ready: ready && !owner, id: historyId, snapshot: { sessionId, turns, draft: query, selectedIds, results } };
+  function captureGuest() {
+    const current = guestSnapshot.current;
+    if (ownerRef.current !== null || !current.ready || !current.id || (!current.snapshot.turns.length && !current.snapshot.draft.trim())) return;
+    saveConversation(current.snapshot);
+    writeGuestHistory(current.id, current.snapshot);
+  }
+  useEffect(() => {
+    const capture = (event: Event) => {
+      try { captureGuest(); }
+      catch (error) { event.preventDefault(); setHistoryError(error instanceof Error ? error.message : "Your browser conversation could not be saved."); }
+    };
+    window.addEventListener(CAPTURE_GUEST_CHAT, capture);
+    return () => window.removeEventListener(CAPTURE_GUEST_CHAT, capture);
+  }, []);
+
   function applySnapshot(saved: ReturnType<typeof loadConversation>, storedId?: string) {
     if (saved && storedId) persisted.current.set(storedId, JSON.stringify({ sessionId: saved.sessionId, turns: saved.turns,
       draft: saved.draft, selectedIds: saved.selectedIds, results: saved.results || getWorkingResults(saved.turns) }));
@@ -100,14 +117,15 @@ export default function AskPage() {
       ownerRef.current = user;
       setReady(false); setOwner(user); setHistory([]); applySnapshot(null);
       try {
+        if (user) await importGuestHistory(user, true);
         const rows = await listHistory(user);
         const active = localStorage.getItem(`compass.ask.active.${user || "guest"}`);
         const selected = active ? rows.find(r => r.id === active && !r.archived) : rows.find(r => !r.archived);
-        const legacy = !user && !rows.length ? loadConversation() : null;
-        const handoff = loadConversationHandoff(user);
-        const saved = handoff || (selected ? await readHistory(user, selected.id) : legacy);
+        const legacy = !user && !rows.length && canRestoreGuestLegacy() ? loadConversation() : null;
+        const handoff = loadConversationHandoffEntry(user);
+        const saved = handoff?.snapshot || (selected ? await readHistory(user, selected.id) : legacy);
         if (disposed || token !== revision) return;
-        const storedId = handoff ? undefined : selected?.id;
+        const storedId = handoff ? handoff.historyId : selected?.id;
         setHistory(rows); setHistoryId(storedId || crypto.randomUUID()); applySnapshot(saved, storedId);
         setHistoryError(""); setReady(true);
       } catch (err) {
@@ -122,7 +140,10 @@ export default function AskPage() {
       let lastUser: string | null | undefined;
       const { data } = supabase.auth.onAuthStateChange((_event, session) => {
         const user = session?.user.id || null;
-        if (user !== lastUser) { lastUser = user; void initialize(user); }
+        if (user !== lastUser) {
+          if (lastUser === null && user) { try { captureGuest(); } catch { /* Canonical or rescued browser data is retained for retry. */ } }
+          lastUser = user; void initialize(user);
+        }
       });
       return () => { disposed = true; data.subscription.unsubscribe(); };
     }
@@ -131,9 +152,23 @@ export default function AskPage() {
 
   useEffect(() => {
     if (!ready) return;
-    // Homepage handoff remains tab-local. Account histories never enter the guest handoff.
-    if (!owner) saveConversation({ sessionId, turns, draft: query, selectedIds, results });
-    try { localStorage.setItem(`compass.ask.active.${owner || "guest"}`, historyId); }
+    const snapshot = { sessionId, turns, draft: query, selectedIds, results };
+    if (!owner) {
+      if (ownerRef.current !== null) return;
+      saveConversation(snapshot);
+      if (historyId && (turns.length || query.trim())) {
+        try {
+          const fingerprint = JSON.stringify(snapshot);
+          if (persisted.current.get(historyId) !== fingerprint) {
+            const row = writeGuestHistory(historyId, snapshot);
+            persisted.current.set(historyId, fingerprint);
+            setHistory(old => [row, ...old.filter(item => item.id !== row.id)]); setHistoryError("");
+          }
+        } catch (error) { setHistoryError(error instanceof Error ? error.message : "Browser conversation was not saved."); }
+      }
+      return;
+    }
+    try { localStorage.setItem(`compass.ask.active.${owner}`, historyId); }
     catch { setHistoryError("Browser storage is unavailable; keep this tab open until your conversation syncs."); }
     const timer = setTimeout(() => { void persistCurrent().catch(() => undefined); }, 600);
     return () => clearTimeout(timer);
@@ -192,17 +227,24 @@ export default function AskPage() {
     setPending({ query: submitted, action: nextAction }); setError("");
     try {
       let contextId = sessionId;
-      if (needsRestore.current) {
+      const restoreContext = async () => {
+        if (epoch !== searchEpoch.current) throw new Error("Conversation changed.");
         const last = turns.at(-1)?.response;
         const lastSearch = [...turns].reverse().find(t => t.response.plan.intent === "new_search")?.query || "";
-        contextId = results.length || last?.needs_clarification ? await restoreSearch(results.map(r => r.record.id),
+        const restored = results.length || last?.needs_clarification ? await restoreSearch(results.map(r => r.record.id),
           last?.comparison?.record_ids || [], lastSearch,
           last?.needs_clarification ? last.name_resolution_query || turns.at(-1)!.query : "") : "";
+        if (epoch !== searchEpoch.current) throw new Error("Conversation changed.");
         needsRestore.current = false;
-        setSessionId(contextId);
-      }
-      const response = await searchCompass(submitted, contextId, { action: nextAction, selected_record_ids: ids, name_choices: nameChoices });
+        setSessionId(restored);
+        return restored;
+      };
+      if (needsRestore.current && nextAction !== "new_search") contextId = await restoreContext();
+      const response = await searchWithRecovery(submitted, contextId,
+        { action: nextAction, selected_record_ids: ids, name_choices: nameChoices }, restoreContext,
+        () => epoch === searchEpoch.current);
       if (epoch !== searchEpoch.current) return;
+      needsRestore.current = false;
       setSessionId(response.session_id);
       setTurns((previous) => [...previous, { query: displayQuestion || submitted, response, action: nextAction }].slice(-MAX_CONVERSATION_TURNS));
       const isComparison = nextAction === "compare" || response.plan.intent === "compare_previous_results";
@@ -247,7 +289,7 @@ export default function AskPage() {
     <header className="workspace-heading"><div><p className="eyebrow">YOUR CURIOSITY. A CLEARER DIRECTION.</p><h1>Ask Compass</h1><p>Find people and opportunities. Compare your options. Keep exploring.</p></div><button className="workspace-reset" onClick={newConversation} disabled={loading || !ready}><Plus size={17} />New conversation</button></header>
 
     <details className="conversation-history"><summary>Conversation history ({history.filter(r => !r.archived).length})</summary>
-      <p>{owner ? "Saved to your account and available on your other devices." : "Saved in this browser. Sign in to keep new conversations in your account."} Up to {MAX_CONVERSATION_TURNS} recent questions per conversation.</p>
+      <p>{owner ? "Saved to your account and available on your other devices." : "Saved in this browser. Sign in to move browser conversations into your account."} Up to {MAX_CONVERSATION_TURNS} recent questions per conversation.</p>
       <label><input type="checkbox" checked={showArchived} onChange={e => setShowArchived(e.target.checked)} /> Show archived conversations</label>
       <ul>{history.filter(r => r.archived === showArchived).map(entry => <li key={entry.id}>
         <button disabled={loading || !ready || entry.id === historyId || entry.archived} onClick={() => void openConversation(entry.id)} aria-current={entry.id === historyId ? "true" : undefined}>{entry.title}</button>

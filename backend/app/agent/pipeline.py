@@ -27,11 +27,17 @@ _sessions: dict[str, dict] = {}
 _session_lock = RLock()
 
 
-def _session(session_id: str) -> tuple[str, dict]:
+class SearchSessionExpiredError(ValueError):
+    """A client must restore its catalog context before retrying this turn."""
+
+
+def _session(session_id: str, *, allow_missing: bool = False) -> tuple[str, dict]:
     with _session_lock:
         now = time.time()
         for key in [k for k, value in _sessions.items() if now - value["updated_at"] > SESSION_TTL_SECONDS]:
             _sessions.pop(key, None)
+        if session_id and session_id not in _sessions and not allow_missing:
+            raise SearchSessionExpiredError("This search session is missing or expired. Restore the saved conversation and retry.")
         sid = session_id if session_id in _sessions else str(uuid.uuid4())
         state = _sessions.setdefault(sid, {"ranked": [], "last_query": "", "active_compared_ids": [], "updated_at": now})
         return sid, {**state, "ranked": list(state["ranked"])}
@@ -41,7 +47,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                settings: Settings | None = None, llm=None, now: datetime | None = None) -> SearchResponse:
     now = now if now is not None else get_current_time()
     settings = settings or get_settings()
-    sid, state = _session(request.session_id)
+    sid, state = _session(request.session_id, allow_missing=request.action == "new_search")
     pending = state.get("pending_names")
     choices = dict(request.name_choices)
     # A plain-name reply can also answer the agent's clarification question.

@@ -7,17 +7,28 @@ const MAX_STORAGE_CHARACTERS = 1_500_000;
 export type ConversationTurn = { query: string; response: SearchResponse; action?: SearchAction };
 export type Conversation = { sessionId: string; turns: ConversationTurn[]; draft: string; selectedIds: string[]; results?: RankedRecord[] };
 
-export function saveConversationHandoff(owner: string | null, snapshot: Conversation): void {
-  try { sessionStorage.setItem("compass.ask.handoff.v1", JSON.stringify({ owner, snapshot })); } catch { /* Current page stays usable. */ }
+export function saveConversationHandoff(owner: string | null, snapshot: Conversation, historyId?: string): void {
+  try { sessionStorage.setItem("compass.ask.handoff.v1", JSON.stringify({ owner, snapshot, historyId })); } catch { /* Current page stays usable. */ }
 }
 
-export function loadConversationHandoff(owner: string | null): Conversation | null {
+export function loadConversationHandoffEntry(owner: string | null): { snapshot: Conversation; historyId?: string } | null {
   try {
     const data = JSON.parse(sessionStorage.getItem("compass.ask.handoff.v1") || "null");
     if (!data || data.owner !== owner || !Array.isArray(data.snapshot?.turns)) return null;
     sessionStorage.removeItem("compass.ask.handoff.v1");
-    return data.snapshot;
+    return { snapshot: data.snapshot, historyId: typeof data.historyId === "string" ? data.historyId : undefined };
   } catch { return null; }
+}
+
+export function loadConversationHandoff(owner: string | null): Conversation | null {
+  return loadConversationHandoffEntry(owner)?.snapshot || null;
+}
+
+export function clearGuestConversationCache(): void {
+  sessionStorage.removeItem(STORAGE_KEY);
+  sessionStorage.removeItem("compass.home.guest.active");
+  const handoff = JSON.parse(sessionStorage.getItem("compass.ask.handoff.v1") || "null");
+  if (handoff?.owner === null) sessionStorage.removeItem("compass.ask.handoff.v1");
 }
 
 export function getWorkingResults(turns: ConversationTurn[]): RankedRecord[] {

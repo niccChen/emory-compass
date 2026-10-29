@@ -6,7 +6,7 @@ from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from app.agent.pipeline import run_search
+from app.agent.pipeline import run_search, SearchSessionExpiredError
 from app.agent.pipeline import _sessions, _session_lock
 from app.agent.retrieval import filter_records
 from app.models import RankedRecord, SearchFilters
@@ -80,6 +80,8 @@ def search(request: SearchRequest, catalog: CatalogRepository = Depends(get_cata
         results = [RankedRecordResponse(**result.model_dump(exclude={"record"}),
                                        record=to_catalog_response(result.record, now)) for result in response.results]
         return SearchResponseWithLifecycle(**response.model_dump(exclude={"results"}), results=results)
+    except SearchSessionExpiredError as exc:
+        raise HTTPException(status_code=409, detail={"code": "search_session_expired", "message": str(exc)}) from exc
     except AssetError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
     except ValueError as exc:

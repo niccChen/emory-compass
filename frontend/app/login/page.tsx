@@ -4,7 +4,10 @@ import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, Bookmark, Check, Compass, GraduationCap, ListTodo, LockKeyhole } from "lucide-react";
+import { captureGuestBeforeLogin, takeImportedConversation } from "@/lib/conversation-history";
+import { useGuestConversationImport } from "@/components/GuestConversationImport";
 import { supabase } from "@/lib/supabase";
+import { importLocalItems } from "@/lib/saved";
 import { emptyProfile, requireBasicProfile } from "@/lib/profile";
 import { MajorSelect } from "@/components/MajorSelect";
 import styles from "./login.module.css";
@@ -15,6 +18,7 @@ const MIN_PASSWORD = 8;
 
 export default function LoginPage() {
   const router = useRouter();
+  const { run: importBrowserChats } = useGuestConversationImport();
   const [mode, setMode] = useState<"sign-in" | "sign-up">("sign-in");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -41,6 +45,7 @@ export default function LoginPage() {
       setError("Sign-in is not configured for this deployment.");
       return;
     }
+    if (!captureGuestBeforeLogin()) { setError("Your browser chat could not be saved. Keep its tab open and try again."); return; }
     setBusy(true);
     try {
       const credentials = { email: email.trim().toLowerCase(), password };
@@ -57,7 +62,11 @@ export default function LoginPage() {
         setPassword(""); setMode("sign-in"); return;
       }
       if (!data.session) throw new Error("Sign-in did not complete. Please try again.");
-      router.push("/plan");
+      let planImported = true;
+      try { await importLocalItems(data.session.user.id); } catch { planImported = false; /* My Space shows the existing retryable import error. */ }
+      try { await importBrowserChats(data.session.user.id); } catch { /* Root notice retains an explicit retry action. */ }
+      const importedChat = takeImportedConversation(data.session.user.id);
+      router.push(planImported && importedChat ? "/ask" : "/plan");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not connect. Please try again.");
     } finally { setBusy(false); }
@@ -68,7 +77,7 @@ export default function LoginPage() {
       <aside className={styles.story}><span className={styles.kicker}><Compass size={18} />YOUR NEXT CHAPTER</span><h2>A little direction.<br /><em>A world of possibility.</em></h2><p>Give your academic and career plans a place to grow.</p><ul><li><Bookmark size={18} /><span>Keep opportunities worth exploring.</span></li><li><ListTodo size={18} /><span>Turn a good idea into a next step.</span></li><li><GraduationCap size={18} /><span>Build a workspace that feels like you.</span></li></ul><Link href="/explore">Take a look around<ArrowRight size={15} /></Link><Compass size={210} strokeWidth={.5} className={styles.decor} aria-hidden="true" /></aside>
       <section className={styles.card} aria-labelledby="account-title">
         <div className={styles.modeSwitch} aria-label="Account action"><button type="button" aria-pressed={mode === "sign-in"} disabled={busy} onClick={() => { setMode("sign-in"); setError(""); setNotice(""); }}>Sign in</button><button type="button" aria-pressed={mode === "sign-up"} disabled={busy} onClick={() => { setMode("sign-up"); setError(""); setNotice(""); }}>Create account</button></div>
-        <header className={styles.heading}><p className={styles.kicker}>YOUR PERSONAL COMPASS</p><h1 id="account-title">{mode === "sign-in" ? "Welcome back." : "Make yourself at home."}</h1><p>{mode === "sign-in" ? "Sign in to pick up where you left off in My Space." : "Start with a few details. Your opportunities and next steps will all live here."}</p></header>
+        <header className={styles.heading}><p className={styles.kicker}>YOUR PERSONAL COMPASS</p><h1 id="account-title">{mode === "sign-in" ? "Welcome back." : "Make yourself at home."}</h1><p>{mode === "sign-in" ? "Sign in to move your browser conversations and saved opportunities into your account." : "Start with a few details. Your opportunities and next steps will all live here."}</p></header>
         {notice && <div className={styles.notice} role="status"><Check size={17} /><p>{notice}</p></div>}
         <form className={styles.form} onSubmit={submit}>
           <fieldset disabled={busy}>

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AlertTriangle, BookmarkCheck, BookmarkPlus, CalendarDays, Clock, ExternalLink, MapPin, ShieldCheck } from "lucide-react";
+import { useSavedRecords } from "@/components/SavedRecordsProvider";
 import { saveRecord } from "@/lib/saved";
 import { safeSourceUrl } from "@/lib/compass-conversation";
 import type { OpportunityRecord } from "@/lib/types";
@@ -14,14 +15,21 @@ const labels: Record<OpportunityRecord["record_type"], string> = {
 };
 
 export function OpportunityCard({ record }: { record: OpportunityRecord }) {
-  const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const savedRecords = useSavedRecords();
+  const scope = `${savedRecords.generation}:${record.id}`;
+  const [pendingSave, setPendingSave] = useState<{ scope: string; state: "saving" | "error" | "idle" }>({ scope: "", state: "idle" });
+  const saveState = pendingSave.scope === scope ? pendingSave.state : "idle";
+  const isSaved = savedRecords.ids.has(record.id);
   async function save() {
-    setSaveState("saving");
+    if (!savedRecords.ready || savedRecords.owner === undefined || isSaved || saveState === "saving") return;
+    const actor = savedRecords.generation;
+    setPendingSave({ scope, state: "saving" });
     try {
-      await saveRecord(record);
-      setSaveState("saved");
+      await saveRecord(record, savedRecords.owner);
+      savedRecords.markSaved(record.id, actor);
+      setPendingSave({ scope, state: "idle" });
     } catch {
-      setSaveState("error");
+      setPendingSave({ scope, state: "error" });
     }
   }
   const date = record.event_start
@@ -50,9 +58,9 @@ export function OpportunityCard({ record }: { record: OpportunityRecord }) {
         <blockquote>{record.source_excerpt}</blockquote>
       </details>
       <div className="card-actions">
-        <button onClick={() => void save()} disabled={saveState === "saving" || saveState === "saved"}>
-          {saveState === "saved" ? <><BookmarkCheck size={16} />Saved</> : <><BookmarkPlus size={16} />{saveState === "error" ? "Retry save" : "Save to My Plan"}</>}
-        </button>
+        {savedRecords.error ? <button onClick={savedRecords.retry}><BookmarkPlus size={16} />Retry saved status</button> : <button onClick={() => void save()} disabled={!savedRecords.ready || saveState === "saving" || isSaved}>
+          {isSaved ? <><BookmarkCheck size={16} />Saved</> : <><BookmarkPlus size={16} />{!savedRecords.ready ? "Checking saved status…" : saveState === "saving" ? "Saving…" : saveState === "error" ? "Retry save" : "Save to My Space"}</>}
+        </button>}
         {lab && <a href={lab} target="_blank" rel="noreferrer">Lab website<ExternalLink size={15} /></a>}
         {personal && <a href={personal} target="_blank" rel="noreferrer">Personal website<ExternalLink size={15} /></a>}
         {!lab && !personal && profile && <a href={profile} target="_blank" rel="noreferrer">{record.profile_url ? "Official profile" : "Official source"}<ExternalLink size={15} /></a>}
