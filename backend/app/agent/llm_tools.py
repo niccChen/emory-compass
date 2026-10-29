@@ -187,7 +187,9 @@ class LLMTools:
         handles = {f"E{i+1}": snippet for i, snippet in enumerate(snippets)}
         chinese = wants_chinese_prose(query)
         output = self._invoke(AnswerOutput,
-            "Answer from the supplied evidence only. Return one to six concise paragraphs, usually no more "
+            "Answer the question directly in the first sentence, from the supplied evidence only. Prefer one to three "
+            "short paragraphs; use up to six only when needed to cover the requested subjects. Avoid introductory filler "
+            "and extra candidates the user did not ask for. Return concise paragraphs, usually no more "
             "than 45 words each. Put the evidence handles (E1, E2, ...) supporting EACH paragraph in its citations "
             "array. Do not write URLs, Markdown links, citation markers or evidence IDs inside paragraph text: "
             "the application attaches the exact source links. Use bold names or bullets when helpful. "

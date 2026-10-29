@@ -145,7 +145,7 @@ def simple_catalog_request(query: str, titles: list[str], *, links: bool = False
                   "compare comparison please research emory look up for the of to with who is are their them these "
                   "those his her its first second third fourth fifth top one two three four five previous selected "
                   "results result people records record can could you do does they has have a an which what where "
-                  "that this each here listed located i person included in catalog".split())
+                  "that this each here listed recorded located i person him included in catalog".split())
     if links:
         allowed.update("lab labs laboratory laboratories online website websites homepage homepages webpage webpages url urls link links source sources official".split())
     return bool(query.strip()) and not (set(re.findall(r"[a-z]+", text)) - allowed)

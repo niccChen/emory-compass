@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUp, ArrowUpRight, BookOpen, CalendarDays, Check, Compass, GitCompareArrows, GraduationCap, LoaderCircle, Plus, Search, ShieldCheck, SlidersHorizontal, Sparkles, X } from "lucide-react";
 import { searchWithRecovery, restoreSearch } from "@/lib/api";
 import { supabase } from "@/lib/supabase";
-import { archiveHistory, listHistory, readHistory, writeHistory, writeGuestHistory, canRestoreGuestLegacy, importGuestHistory, CAPTURE_GUEST_CHAT, type HistoryEntry } from "@/lib/conversation-history";
+import { ConversationConflictError, archiveHistory, listHistory, readHistory, writeHistory, writeGuestHistory, canRestoreGuestLegacy, importGuestHistory, CAPTURE_GUEST_CHAT, type HistoryEntry } from "@/lib/conversation-history";
 import type { RankedRecord, SearchAction, SearchResponse } from "@/lib/types";
 import { getWorkingResults, loadConversation, loadConversationHandoffEntry, MAX_CONVERSATION_TURNS, safeSourceUrl, saveConversation, type ConversationTurn } from "@/lib/compass-conversation";
 import { CompassAnswer } from "@/components/CompassAnswer";
@@ -72,6 +72,7 @@ export default function AskPage() {
   const [historyId, setHistoryId] = useState("");
   const [owner, setOwner] = useState<string | null>(null);
   const [historyError, setHistoryError] = useState("");
+  const [saveStatus, setSaveStatus] = useState<"saved" | "saving" | "error" | "conflict">("saved");
   const [showArchived, setShowArchived] = useState(false);
   const [switching, setSwitching] = useState(false);
   const persisted = useRef(new Map<string, string>());
@@ -106,7 +107,7 @@ export default function AskPage() {
       draft: saved.draft, selectedIds: saved.selectedIds, results: saved.results || getWorkingResults(saved.turns) }));
     setQuery(saved?.draft || ""); setSessionId(saved?.sessionId || ""); setTurns(saved?.turns || []);
     setResults(saved?.results || getWorkingResults(saved?.turns || [])); setSelectedIds(saved?.selectedIds || []);
-    setError(""); setAction("auto"); needsRestore.current = true;
+    setError(""); setHistoryError(""); setSaveStatus("saved"); setAction("auto"); needsRestore.current = true;
   }
 
   useEffect(() => {
@@ -126,7 +127,7 @@ export default function AskPage() {
         const saved = handoff?.snapshot || (selected ? await readHistory(user, selected.id) : legacy);
         if (disposed || token !== revision) return;
         const storedId = handoff ? handoff.historyId : selected?.id;
-        setHistory(rows); setHistoryId(storedId || crypto.randomUUID()); applySnapshot(saved, storedId);
+        setHistory(rows); setHistoryId(storedId || crypto.randomUUID()); applySnapshot(saved, handoff ? undefined : storedId);
         setHistoryError(""); setReady(true);
       } catch (err) {
         if (disposed || token !== revision) return;
@@ -156,15 +157,15 @@ export default function AskPage() {
     if (!owner) {
       if (ownerRef.current !== null) return;
       saveConversation(snapshot);
-      if (historyId && (turns.length || query.trim())) {
+      if (historyId && (turns.length || query.trim() || persisted.current.has(historyId))) {
         try {
           const fingerprint = JSON.stringify(snapshot);
           if (persisted.current.get(historyId) !== fingerprint) {
             const row = writeGuestHistory(historyId, snapshot);
             persisted.current.set(historyId, fingerprint);
-            setHistory(old => [row, ...old.filter(item => item.id !== row.id)]); setHistoryError("");
+            setHistory(old => [row, ...old.filter(item => item.id !== row.id)]); setHistoryError(""); setSaveStatus("saved");
           }
-        } catch (error) { setHistoryError(error instanceof Error ? error.message : "Browser conversation was not saved."); }
+        } catch (error) { setSaveStatus("error"); setHistoryError(error instanceof Error ? error.message : "Browser conversation was not saved."); }
       }
       return;
     }
@@ -175,17 +176,69 @@ export default function AskPage() {
   }, [ready, owner, historyId, query, sessionId, turns, selectedIds, results]);
 
   async function persistCurrent() {
-    if (!historyId || (!turns.length && !query.trim())) return;
+    if (!historyId || (!turns.length && !query.trim() && !persisted.current.has(historyId))) return;
     const snapshot = { sessionId, turns, draft: query, selectedIds, results };
     const fingerprint = JSON.stringify(snapshot);
     if (persisted.current.get(historyId) === fingerprint) { await saveQueue.current.catch(() => undefined); return; }
+    setSaveStatus("saving");
     const operation = saveQueue.current.catch(() => undefined).then(() => writeHistory(owner, historyId, snapshot));
     saveQueue.current = operation;
     try {
       const row = await operation;
       persisted.current.set(historyId, fingerprint);
-      if (ownerRef.current === owner) { setHistory(old => [row, ...old.filter(r => r.id !== row.id)]); setHistoryError(""); }
-    } catch (err) { if (ownerRef.current === owner) setHistoryError(err instanceof Error ? err.message : "Conversation was not saved."); throw err; }
+      if (ownerRef.current === owner) { setHistory(old => [row, ...old.filter(r => r.id !== row.id)]); setHistoryError(""); setSaveStatus("saved"); }
+    } catch (err) {
+      if (ownerRef.current === owner) {
+        setSaveStatus(err instanceof ConversationConflictError ? "conflict" : "error");
+        setHistoryError(err instanceof Error ? err.message : "Conversation was not saved.");
+      }
+      throw err;
+    }
+  }
+
+  const currentFingerprint = JSON.stringify({ sessionId, turns, draft: query, selectedIds, results });
+  const unsaved = ready && Boolean(turns.length || query.trim() || persisted.current.has(historyId)) && persisted.current.get(historyId) !== currentFingerprint;
+  useEffect(() => {
+    if (!unsaved && !pending) return;
+    const leaving = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    const navigate = (event: MouseEvent) => {
+      const link = (event.target as Element)?.closest?.("a");
+      if (!link || link.target === "_blank" || link.origin !== location.origin || link.pathname === location.pathname) return;
+      event.preventDefault(); event.stopPropagation();
+      setHistoryError("Your latest changes are not saved yet. Save or keep a copy before leaving this page.");
+      if (saveStatus !== "conflict") void persistCurrent().catch(() => undefined);
+    };
+    window.addEventListener("beforeunload", leaving);
+    document.addEventListener("click", navigate, true);
+    return () => { window.removeEventListener("beforeunload", leaving); document.removeEventListener("click", navigate, true); };
+  }, [unsaved, pending, currentFingerprint, historyId, owner, saveStatus]);
+
+  async function keepCopy() {
+    if (switching || inFlight.current) return;
+    setSwitching(true);
+    try {
+      await saveQueue.current.catch(() => undefined);
+      const id = crypto.randomUUID();
+      const snapshot = { sessionId, turns, draft: query, selectedIds, results };
+      const row = await writeHistory(owner, id, snapshot);
+      if (ownerRef.current !== owner) return;
+      persisted.current.set(id, JSON.stringify(snapshot));
+      setHistoryId(id); setHistory(old => [row, ...old]); setSaveStatus("saved"); setHistoryError("");
+    } catch (err) { setSaveStatus("error"); setHistoryError(err instanceof Error ? err.message : "Copy could not be saved."); }
+    finally { setSwitching(false); }
+  }
+
+  async function reloadLatest() {
+    if (switching || inFlight.current) return;
+    if (unsaved && !window.confirm("Discard the changes in this tab and load the latest saved conversation? Choose Cancel to keep your draft and save a copy instead.")) return;
+    setSwitching(true);
+    try {
+      await saveQueue.current.catch(() => undefined);
+      const snapshot = await readHistory(owner, historyId);
+      if (ownerRef.current !== owner) return;
+      applySnapshot(snapshot, historyId);
+    } catch (err) { setHistoryError(err instanceof Error ? err.message : "Could not reload conversation."); }
+    finally { setSwitching(false); }
   }
 
   async function openConversation(id: string) {
@@ -288,6 +341,13 @@ export default function AskPage() {
   return <div className="content-page ask-workspace">
     <header className="workspace-heading"><div><p className="eyebrow">YOUR CURIOSITY. A CLEARER DIRECTION.</p><h1>Ask Compass</h1><p>Find people and opportunities. Compare your options. Keep exploring.</p></div><button className="workspace-reset" onClick={newConversation} disabled={loading || !ready}><Plus size={17} />New conversation</button></header>
 
+    <div className="search-note" role="status" aria-live="polite">
+      {!ready ? "Loading conversations…" : saveStatus === "conflict" ? "Not saved — another tab changed this conversation."
+        : saveStatus === "error" ? "Save failed. Your changes are still in this tab."
+        : saveStatus === "saving" ? "Saving…" : unsaved ? "Unsaved changes…" : owner ? "Saved to your account" : "Saved in this browser"}
+      {(saveStatus === "error" || (unsaved && saveStatus !== "conflict")) && <button type="button" disabled={loading} onClick={() => void persistCurrent().catch(() => undefined)}>Retry save</button>}
+      {(saveStatus === "conflict" || saveStatus === "error") && <><button type="button" disabled={loading} onClick={() => void keepCopy()}>Keep draft as a copy</button><button type="button" disabled={loading} onClick={() => void reloadLatest()}>Reload latest</button></>}
+    </div>
     <details className="conversation-history"><summary>Conversation history ({history.filter(r => !r.archived).length})</summary>
       <p>{owner ? "Saved to your account and available on your other devices." : "Saved in this browser. Sign in to move browser conversations into your account."} Up to {MAX_CONVERSATION_TURNS} recent questions per conversation.</p>
       <label><input type="checkbox" checked={showArchived} onChange={e => setShowArchived(e.target.checked)} /> Show archived conversations</label>

@@ -9,7 +9,7 @@ import type { SearchResponse } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { CompassAnswer } from "@/components/CompassAnswer";
 import { getWorkingResults, saveConversation, saveConversationHandoff, MAX_CONVERSATION_TURNS } from "@/lib/compass-conversation";
-import { CAPTURE_GUEST_CHAT, readGuestHistory, writeGuestHistory } from "@/lib/conversation-history";
+import { CAPTURE_GUEST_CHAT, ConversationConflictError, readGuestHistory, writeGuestHistory, writeHistory } from "@/lib/conversation-history";
 import { supabase } from "@/lib/supabase";
 import { NameResolutionPanel } from "@/components/NameResolutionPanel";
 import { SearchDetails, SearchNotes, SearchRecovery } from "@/components/SearchGuidance";
@@ -36,15 +36,20 @@ export function HomeChat() {
   const ownerEpoch = useRef(0);
   const ownerRef = useRef<string | null | undefined>(undefined);
   const historyId = useRef("");
+  const [saveStatus, setSaveStatus] = useState<"saved" | "saving" | "error" | "conflict">("saved");
+  const savedFingerprint = useRef("");
+  const saveQueue = useRef<Promise<unknown>>(Promise.resolve());
   const liveSnapshot = useRef({ sessionId, turns, draft: query, selectedIds: [] as string[], results: getWorkingResults(turns) });
   liveSnapshot.current = { sessionId, turns, draft: query, selectedIds: [], results: getWorkingResults(turns) };
   function captureGuest() {
     const snapshot = liveSnapshot.current;
-    if (ownerRef.current !== null || (!snapshot.turns.length && !snapshot.draft.trim())) return;
+    if (ownerRef.current !== null || (!snapshot.turns.length && !snapshot.draft.trim() && !savedFingerprint.current)) return;
     historyId.current ||= crypto.randomUUID();
     saveConversation(snapshot);
     writeGuestHistory(historyId.current, snapshot);
     sessionStorage.setItem("compass.home.guest.active", historyId.current);
+    savedFingerprint.current = JSON.stringify(snapshot);
+    setSaveStatus("saved");
   }
   useEffect(() => {
     let previous: string | null | undefined;
@@ -52,7 +57,7 @@ export function HomeChat() {
       if (previous === user) return;
       if (previous === null && user) { try { captureGuest(); } catch { /* Retained browser/rescue copy can be retried. */ } }
       ownerEpoch.current++;
-      if (previous !== undefined) { setTurns([]); setSessionId(""); setQuery(""); setError(""); setLoading(false); historyId.current = ""; }
+      if (previous !== undefined) { setTurns([]); setSessionId(""); setQuery(""); setError(""); setLoading(false); historyId.current = ""; savedFingerprint.current = ""; setSaveStatus("saved"); }
       ownerRef.current = user;
       if (!user) {
         try {
@@ -73,12 +78,50 @@ export function HomeChat() {
     window.addEventListener(CAPTURE_GUEST_CHAT, capture);
     return () => { listener?.data.subscription.unsubscribe(); window.removeEventListener(CAPTURE_GUEST_CHAT, capture); };
   }, []);
+  async function persistHome(asCopy = false) {
+    const snapshot = liveSnapshot.current, who = ownerRef.current, epoch = ownerEpoch.current;
+    if (who === undefined || (!snapshot.turns.length && !snapshot.draft.trim() && !savedFingerprint.current)) return;
+    const fingerprint = JSON.stringify(snapshot);
+    if (!asCopy && fingerprint === savedFingerprint.current) return;
+    if (asCopy) historyId.current = crypto.randomUUID();
+    historyId.current ||= crypto.randomUUID();
+    const id = historyId.current;
+    setSaveStatus("saving");
+    const operation = saveQueue.current.catch(() => undefined).then(() => writeHistory(who, id, snapshot));
+    saveQueue.current = operation;
+    try {
+      await operation;
+      if (epoch === ownerEpoch.current && id === historyId.current) {
+        savedFingerprint.current = fingerprint; setSaveStatus("saved");
+      }
+    } catch (reason) {
+      if (epoch === ownerEpoch.current) setSaveStatus(reason instanceof ConversationConflictError ? "conflict" : "error");
+    }
+  }
   useEffect(() => {
     if (!owner && ownerRef.current === null) {
       try { captureGuest(); }
-      catch { setError("Your browser conversation could not be saved. Keep this tab open and try again."); }
+      catch { setSaveStatus("error"); setError("Your browser conversation could not be saved. Keep this tab open and try again."); }
+      return;
     }
+    const timer = setTimeout(() => { void persistHome(); }, 600);
+    return () => clearTimeout(timer);
   }, [owner, sessionId, turns, query]);
+  const homeDirty = Boolean(turns.length || query.trim() || savedFingerprint.current) && JSON.stringify(liveSnapshot.current) !== savedFingerprint.current;
+  useEffect(() => {
+    if (!homeDirty && !loading) return;
+    const leaving = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    const navigate = (event: MouseEvent) => {
+      const link = (event.target as Element)?.closest?.("a");
+      if (!link || link.target === "_blank" || link.origin !== location.origin || link.pathname === location.pathname) return;
+      event.preventDefault(); event.stopPropagation();
+      setError("Your latest changes are not saved yet. Save or keep a copy before leaving this page.");
+      if (saveStatus !== "conflict") void persistHome();
+    };
+    window.addEventListener("beforeunload", leaving);
+    document.addEventListener("click", navigate, true);
+    return () => { window.removeEventListener("beforeunload", leaving); document.removeEventListener("click", navigate, true); };
+  }, [homeDirty, loading, query, turns, sessionId, saveStatus]);
 
   function handoff(compare = false): boolean {
     if (!turns.length && !query) return true;
@@ -88,7 +131,8 @@ export function HomeChat() {
       try { historyId.current ||= crypto.randomUUID(); writeGuestHistory(historyId.current, snapshot); saveConversation(snapshot); }
       catch { setError("Your browser conversation could not be saved. Keep this tab open and try again."); return false; }
     }
-    saveConversationHandoff(owner, snapshot, !owner ? historyId.current : undefined);
+    if (owner && (homeDirty || saveStatus === "saving")) { void persistHome(); setError("Saving your conversation. Please open the workspace again once saved."); return false; }
+    saveConversationHandoff(owner, snapshot, historyId.current || undefined);
     return true;
   }
 
@@ -134,7 +178,7 @@ export function HomeChat() {
       <header className="home-chat-header">
         <div className="guide-avatar"><Image src="/dooley-chibi-black.png" alt="" width={1254} height={1254} sizes="125px" /></div>
         <div><h2>Meet your Compass.</h2><p>Your academic &amp; career guide</p></div>
-        {turns.length > 0 && <button className="chat-reset" disabled={loading} aria-label="Start a new conversation" title="New conversation" onClick={() => { historyId.current = crypto.randomUUID(); sessionStorage.removeItem("compass.home.guest.active"); setTurns([]); setSessionId(""); setError(""); }}><RotateCcw size={17} /></button>}
+        {turns.length > 0 && <button className="chat-reset" disabled={loading || homeDirty || saveStatus === "saving"} aria-label="Start a new conversation" title="New conversation" onClick={() => { historyId.current = crypto.randomUUID(); savedFingerprint.current = ""; setSaveStatus("saved"); sessionStorage.removeItem("compass.home.guest.active"); setTurns([]); setSessionId(""); setError(""); }}><RotateCcw size={17} /></button>}
       </header>
       <div className="home-chat-body">
         <div className="chat-intro"><span className="chat-label">COMPASS</span><h3>Where would you<br />like to go next?</h3><p>Tell me what you&apos;re curious about. I&apos;ll help you find faculty, events, and career resources, with sources you can check.</p></div>
@@ -158,6 +202,11 @@ export function HomeChat() {
           {loading && <p className="chat-loading" role="status"><LoaderCircle size={16} /> Searching sources and checking the evidence...</p>}
           {error && <div className="error-box" role="alert">{error}</div>}
         </div>
+      </div>
+      <div role="status" className="search-note">
+        {saveStatus === "conflict" ? "Not saved — this conversation changed elsewhere." : saveStatus === "error" ? "Save failed. Keep this page open." : saveStatus === "saving" ? "Saving…" : homeDirty ? "Unsaved changes…" : owner ? "Saved to your account" : "Saved in this browser"}
+        {saveStatus === "error" && <button onClick={() => void persistHome()}>Retry save</button>}
+        {saveStatus === "conflict" && <button onClick={() => void persistHome(true)}>Keep draft as a copy</button>}
       </div>
       <form onSubmit={submit} className="home-chat-form">
         <label className="sr-only" htmlFor="home-question">Your question for Compass</label>

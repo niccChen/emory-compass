@@ -36,10 +36,8 @@ def build_comparison(results: list[RankedRecord]) -> RecordComparison:
 
 
 def comparison_answer(comparison: RecordComparison, results, evidence) -> str:
-    lines = [compare_evidence(results, evidence)]
-    lines.append("The comparison table shows each profile's listed focus, departments, topics, and sources. Shared and differing topic labels describe the catalog; they do not establish the extent of research overlap.")
-    lines.append("Topics missing from a profile are unknown, not ruled out. These records do not establish recruiting availability or eligibility.")
-    return "\n\n".join(lines)
+    return compare_evidence(results, evidence) + "\n\nTopics absent from a profile are unknown, not ruled out. See the comparison table for details."
+
 
 
 def comparison_evidence(results: list[RankedRecord]) -> list[EvidenceSnippet]:

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import time
 import uuid
 from datetime import datetime
@@ -278,6 +279,18 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         elif plan.intent == "new_search":
             named_candidates = mentioned_faculty(request.query, filter_records(catalog.list_all(), plan.filters, now))
             named_candidates = [record for record in named_candidates if record.id not in excluded_ids]
+            if not named_candidates:
+                # A named seminar speaker is an explicit subject, not a broad event search.
+                event_names = []
+                for record in eligible:
+                    if record.record_type not in {"academic_event", "career_event"} or ":" not in record.title:
+                        continue
+                    name = record.title.rsplit(":", 1)[-1].strip()
+                    words = name.split()
+                    if len(words) >= 2 and all(word[0].isupper() for word in words) and re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", request.query, re.I):
+                        event_names.append(record)
+                if event_names:
+                    named_candidates = sorted(event_names, key=lambda record: request.query.casefold().index(record.title.rsplit(":", 1)[-1].strip().casefold()))
         candidates = named_candidates or eligible[:recall_k]
         trace.append(StageTrace(stage="recall", mode="faiss", detail=f"IndexFlatIP; requested={recall_k}; ranked={len(ranked)}; eligible={len(eligible)}; kept={len(candidates)}"))
     else:

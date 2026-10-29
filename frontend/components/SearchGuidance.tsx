@@ -11,7 +11,6 @@ export function SearchNotes({ response }: { response: SearchResponse }) {
   const visible = response.warnings.filter((warning) => !technicalWarning(warning));
   const aiUnavailable = response.warnings.some((warning) => warning.startsWith("LLM "));
   return <>
-    {response.results.length > 0 && <p className="catalog-coverage-note">Compass covers selected Emory resources. Check the sources for current details.</p>}
     {aiUnavailable && response.results.length > 0 && <p className="catalog-coverage-note">AI review wasn’t available for every step; some checks used basic matching.</p>}
     {visible.length > 0 && <aside className="agent-notices" aria-label="Search notes">{visible.map((warning) => <p key={warning}>{warning}</p>)}</aside>}
   </>;
@@ -21,6 +20,7 @@ export function SearchDetails({ response }: { response: SearchResponse }) {
   if (!response.warnings.length && !response.trace.length) return null;
   return <details className="trace-panel search-technical-details">
     <summary>Search details</summary>
+    <p>Compass covers selected Emory resources. Catalog summaries may paraphrase sources; check the original pages for current details.</p>
     {response.warnings.length > 0 && <div className="technical-search-notes"><h3>Technical notes</h3>{response.warnings.map((warning) => <p key={warning}>{warning}</p>)}</div>}
     {response.trace.length > 0 && <ol>{response.trace.map((step, index) => <li key={`${step.stage}-${index}`}><strong>{step.stage}</strong><p>{step.detail}</p></li>)}</ol>}
   </details>;

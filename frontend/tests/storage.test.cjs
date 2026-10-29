@@ -5,7 +5,7 @@ const path = require('node:path');
 const ts = require('typescript');
 const { randomUUID } = require('node:crypto');
 global.crypto ||= { randomUUID };
-let user = null, tables = {}, cache = {}, userMetadata = {}, dbInterceptor = null;
+let user = null, tables = {}, cache = {}, userMetadata = {}, dbInterceptor = null, revisionCounter = 0;
 class Store {
   constructor() { this.rows = new Map(); }
   getItem(k) { return this.rows.get(k) ?? null; }
@@ -30,18 +30,21 @@ const client = {
           const injected = dbInterceptor?.({ table, action, body, filters, options });
           if (injected) return Promise.resolve(injected).then(resolve, reject);
           const rows = tables[table] ||= [];
+          let writtenRows = null;
           const ownerKey = table === 'profiles' ? 'id' : 'user_id';
           const match = r => r[ownerKey] === user && filters.every(([k,v]) => r[k] === v);
           if (action === 'insert' || action === 'upsert') for (const input of Array.isArray(body) ? body : [body]) {
             assert.equal(input[ownerKey], user);
             const keys = (options.onConflict || 'id').split(',');
             const old = rows.find(r => keys.every(k => r[k] === input[k]));
+            if (action === 'insert' && old) return Promise.resolve({data:null,error:{code:'23505',message:'duplicate'}}).then(resolve,reject);
             if (old && !options.ignoreDuplicates) Object.assign(old,input);
-            if (!old) rows.push({ id: randomUUID(), notes: '', status: 'interested', ...input });
+            if (!old) rows.push({ id: randomUUID(), notes: '', status: 'interested', updated_at: String(++revisionCounter), ...input });
+            writtenRows = rows.filter(r => keys.every(k => r[k] === input[k]));
           }
-          if (action === 'update') rows.filter(match).forEach(r => Object.assign(r,body));
+          if (action === 'update') { writtenRows = rows.filter(match); writtenRows.forEach(r => Object.assign(r,body,{updated_at:String(++revisionCounter)})); }
           if (action === 'delete') tables[table] = rows.filter(r => !match(r));
-          const data = rows.filter(match).map(r => table === 'saved_items' ? { ...r, catalog_records: { title: 'Catalog professor', record_type: 'faculty', source_url: 'https://example.edu/profile' } } : r);
+          const data = (writtenRows || rows.filter(match)).map(r => table === 'saved_items' ? { ...r, catalog_records: { title: 'Catalog professor', record_type: 'faculty', source_url: 'https://example.edu/profile' } } : r);
           return Promise.resolve({ data: single ? data[0] : data, error: null }).then(resolve,reject);
         } catch (err) { return Promise.reject(err).then(resolve,reject); }
       },
@@ -507,4 +510,35 @@ test('account saves invalidate other tabs without exposing saved content and tol
   localStorage.setItem = () => { throw new Error('Storage blocked'); };
   await saved.saveRecord(record, user);
   assert.equal(tables.saved_items.length, 1);
+});
+
+test('stale cloud chat save and archive cannot overwrite another tab; copy preserves local draft', async () => {
+  user = 'user-a';
+  const first = load('@/lib/conversation-history');
+  const id = randomUUID(), initial = {sessionId:'',turns:[],draft:'Original',selectedIds:[],results:[]};
+  await first.writeHistory(user,id,initial);
+  cache = {};
+  const second = load('@/lib/conversation-history');
+  await second.readHistory(user,id);
+  await first.writeHistory(user,id,{...initial,draft:'Changed by first tab'});
+  await assert.rejects(second.writeHistory(user,id,{...initial,draft:'Second tab draft'}), second.ConversationConflictError);
+  await assert.rejects(second.archiveHistory(user,id,true), second.ConversationConflictError);
+  assert.equal(tables.conversations[0].snapshot.draft,'Changed by first tab');
+  const copyId = randomUUID();
+  await second.writeHistory(user,copyId,{...initial,draft:'Second tab draft'});
+  assert.equal(tables.conversations.length,2);
+  await second.readHistory(user,id);
+  await second.writeHistory(user,id,{...initial,draft:'After explicit reload'});
+  assert.equal(tables.conversations[0].snapshot.draft,'After explicit reload');
+});
+
+test('new conversation insert never upserts over an existing unknown ID', async () => {
+  user = 'user-a';
+  const first = load('@/lib/conversation-history');
+  const id=randomUUID(), snapshot={sessionId:'',turns:[],draft:'Keep me',selectedIds:[]};
+  await first.writeHistory(user,id,snapshot);
+  cache = {};
+  const unknown = load('@/lib/conversation-history');
+  await assert.rejects(unknown.writeHistory(user,id,{...snapshot,draft:'Overwrite'}),unknown.ConversationConflictError);
+  assert.equal(tables.conversations[0].snapshot.draft,'Keep me');
 });

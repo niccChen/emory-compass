@@ -6,6 +6,12 @@ export type HistoryEntry = { id: string; title: string; updatedAt: string; archi
 type LocalEntry = HistoryEntry & { snapshot: Conversation; importOwner?: string; importId?: string };
 const KEY = "compass.ask.history.v1";
 const rescued = new Map<string, LocalEntry>();
+const revisions = new Map<string, string>();
+const revisionKey = (owner: string, id: string) => `${owner}:${id}`;
+export class ConversationConflictError extends Error {
+  constructor() { super("This conversation changed in another tab. Keep your draft as a copy, or reload the latest version."); }
+}
+
 
 function local(): LocalEntry[] {
   const raw = localStorage.getItem(KEY);
@@ -20,7 +26,11 @@ export async function listHistory(owner: string | null): Promise<HistoryEntry[]>
   if (!owner) return local().filter(r => !r.importOwner).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
   const { data, error } = await supabase!.from("conversations").select("id,title,updated_at,archived").eq("user_id", owner).order("updated_at", { ascending: false });
   if (error) throw new Error("Could not load account conversations: " + error.message);
-  return (data || []).map(r => ({ id: r.id, title: r.title, updatedAt: r.updated_at, archived: r.archived }));
+  return (data || []).map(r => {
+    const key = revisionKey(owner, r.id);
+    if (!revisions.has(key)) revisions.set(key, r.updated_at);
+    return { id: r.id, title: r.title, updatedAt: r.updated_at, archived: r.archived };
+  });
 }
 
 export async function readHistory(owner: string | null, id: string): Promise<Conversation> {
@@ -29,8 +39,9 @@ export async function readHistory(owner: string | null, id: string): Promise<Con
     if (!entry) throw new Error("Conversation no longer exists.");
     return entry.snapshot;
   }
-  const { data, error } = await supabase!.from("conversations").select("snapshot").eq("user_id", owner).eq("id", id).single();
+  const { data, error } = await supabase!.from("conversations").select("snapshot,updated_at").eq("user_id", owner).eq("id", id).single();
   if (error) throw new Error(error.message);
+  revisions.set(revisionKey(owner, id), data.updated_at);
   return data.snapshot as Conversation;
 }
 
@@ -38,8 +49,18 @@ export async function writeHistory(owner: string | null, id: string, snapshot: C
   const entry = { id, title: (snapshot.turns[0]?.query || snapshot.draft || "New conversation").slice(0, 120), updatedAt: new Date().toISOString(), archived: false };
   if (owner) {
     await assertOwner(owner);
-    const { error } = await supabase!.from("conversations").upsert({ id, user_id: owner, title: entry.title, snapshot, archived: false });
-    if (error) throw new Error("Conversation was not synced: " + error.message);
+    const key = revisionKey(owner, id), expected = revisions.get(key);
+    const body = { title: entry.title, snapshot: bounded(snapshot), archived: false };
+    const request = expected
+      ? supabase!.from("conversations").update(body).eq("user_id", owner).eq("id", id).eq("updated_at", expected)
+      : supabase!.from("conversations").insert({ id, user_id: owner, ...body });
+    const { data, error } = await request.select("updated_at").maybeSingle();
+    if (error || !data) {
+      if (error?.code === "23505" || (!error && !data)) throw new ConversationConflictError();
+      throw new Error("Conversation was not synced: " + (error?.message || "No acknowledgement received."));
+    }
+    revisions.set(key, data.updated_at);
+    entry.updatedAt = data.updated_at;
   } else return writeGuestHistory(id, snapshot);
 
   return entry;
@@ -47,8 +68,14 @@ export async function writeHistory(owner: string | null, id: string, snapshot: C
 
 export async function archiveHistory(owner: string | null, id: string, archived: boolean): Promise<void> {
   if (owner) {
-    const { error } = await supabase!.from("conversations").update({ archived }).eq("user_id", owner).eq("id", id);
+    await assertOwner(owner);
+    const key = revisionKey(owner, id), expected = revisions.get(key);
+    if (!expected) throw new ConversationConflictError();
+    const { data, error } = await supabase!.from("conversations").update({ archived }).eq("user_id", owner).eq("id", id)
+      .eq("updated_at", expected).select("updated_at").maybeSingle();
     if (error) throw new Error(error.message);
+    if (!data) throw new ConversationConflictError();
+    revisions.set(key, data.updated_at);
   } else {
     const rows = local();
     if (rows.find(row => row.id === id)?.importOwner) throw new Error("This conversation is linked to an account.");

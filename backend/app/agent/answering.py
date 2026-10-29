@@ -9,7 +9,7 @@ def citation(snippet: EvidenceSnippet) -> str:
 
 
 def lab_links(results: list[RankedRecord], evidence: list[EvidenceSnippet]) -> str:
-    lines = ["Lab links recorded in the catalog (not live-checked in this response):"]
+    lines = ["Listed lab websites (not live-checked):"]
     for result in results:
         link = next((s for s in evidence if s.record_id == result.record.id and s.source == "lab_url"), None)
         if link and link.link_url:
@@ -27,7 +27,9 @@ def compare_evidence(results: list[RankedRecord], evidence: list[EvidenceSnippet
         return "I do not have two referenced profiles with evidence to compare. Please select two results."
     lines = ["Comparison of the selected previous results, in their original order. This compares catalog descriptions, not confirmed openings:"]
     for index, (result, snippet) in enumerate(profiles, 1):
-        lines.append(f"- {index}. {result.record.title}: {snippet.source_excerpt} {citation(snippet)}")
+        description = snippet.source_excerpt.split("\nCatalog research tags:", 1)[0].removeprefix("Catalog summary: ")
+        description = description.replace("Research profile; availability of student positions is not confirmed.", "").strip()
+        lines.append(f"- {index}. {result.record.title}: {description} {citation(snippet)}")
     # Only contrast exact catalog tags present in the bounded evidence, not
     # assumed specialties or unsupported claims that one person is 'better'.
     tag_sets = [{tag.casefold() for tag in result.record.tags if tag in snippet.source_excerpt}
@@ -51,7 +53,7 @@ def compare_evidence(results: list[RankedRecord], evidence: list[EvidenceSnippet
             contrasts.append(f"{result.record.title}'s catalog lists {'; '.join(distinct[:4])} {citation(snippet)}")
     if contrasts:
         lines.append("Difference in the supplied descriptions: " + "; whereas ".join(contrasts) + ". These are catalog-label differences, not claims of exclusive expertise.")
-    lines.append("The evidence does not establish which person is recruiting or is a better fit for an unstated goal.")
+    lines.append("Recruiting and fit beyond the stated goal remain unconfirmed.")
     return "\n\n".join(lines)
 
 
@@ -69,11 +71,10 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
         return "\n\n".join(lines)
     if not results:
         if plan.action != "retrieve_new":
-            return ("No matching catalog records were retrieved. I couldn’t find a direct match within these results for that request. "
-                    "Your previous results are still available. You can try another condition or search a broader topic.")
-        return ("No matching catalog records were retrieved. I couldn’t find a direct match in the current catalog. "
-                "Compass covers a curated selection of Emory resources, so this doesn’t mean the research or opportunity doesn’t exist. "
-                "Try a broader topic below, or explore the catalog.")
+            return ("No matching catalog records were retrieved within these results. "
+                    "Your previous results are still available; try another condition or a broader topic.")
+        return ("No matching catalog records were retrieved: no direct match in the current catalog. This doesn’t mean the opportunity does not exist. "
+                "Try a broader topic or explore the catalog.")
     if plan.intent == "compare_previous_results":
         return compare_evidence(results, evidence)
     field = navigation_field(query)
@@ -83,7 +84,7 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
         "aspect_filter": "Previous candidates ranked for the requested aspect; these are not all confirmed matches:",
         "follow_up_on_previous_results": "Evidence from your previous results:",
         "combination_exploration": "Evidence for the combined request:",
-    }.get(plan.intent, "Ranked catalog candidates, not confirmed matches to every requested condition:")
+    }.get(plan.intent, "Catalog candidates; some requested conditions may be unconfirmed:")
     lines = [intro]
     for result in results:
         snippet = next((s for s in evidence if s.record_id == result.record.id), None)
@@ -96,6 +97,7 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
                 # Keep the bounded structured time/location/audience fields when
                 # a rejected AI draft falls back to the catalog.
                 description = snippet.source_excerpt.replace("\nCatalog summary: ", " ")
+            description = description.replace("Research profile; availability of student positions is not confirmed.", "").strip()
             if description and description[-1] not in ".!?":
                 description = description.rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
             lines.append(f"- **{result.record.title}** ({department}): {description} {citation(snippet)}")
@@ -105,5 +107,5 @@ def grounded_answer(query: str, plan: TurnPlan, results: list[RankedRecord], evi
             lines.append(f"- {result.record.title}: omitted from the bounded evidence context; no supported description is available here.")
     if re.search(r"\bsupervis(?:e|es|ing|ion)\b", query, re.I):
         lines.append("The supplied catalog descriptions do not establish whether the listed faculty can supervise the specific research project you asked about.")
-    lines.append("Catalog descriptions may be summaries, not necessarily verbatim quotations. Check the linked sources for current details; student openings, funding and eligibility are not confirmed here.")
+    lines.append("Catalog summaries are not necessarily verbatim; openings, funding and eligibility are not confirmed here. Check the sources for current details.")
     return "\n\n".join(lines)
