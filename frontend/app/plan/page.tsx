@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, ArrowUpRight, Bookmark, CalendarDays, Check, CheckCheck, ChevronRight, CircleUserRound, Compass, GraduationCap, LayoutDashboard, ListTodo, LockKeyhole, Plus, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Bell, Bookmark, CalendarDays, Check, CheckCheck, ChevronRight, CircleUserRound, Compass, GraduationCap, LayoutDashboard, ListTodo, LockKeyhole, Plus, Sparkles } from "lucide-react";
 import type { Session } from "@supabase/supabase-js";
 import { ProfilePanel } from "@/components/planner/ProfilePanel";
 import { SavedBoard, type ExternalInput, type SavedPatch } from "@/components/planner/SavedBoard";
@@ -156,6 +156,8 @@ export default function PlanPage() {
       {!session && <div className={styles.guestNote}><span><LockKeyhole size={14} />{supabaseConfigured ? "You’re using a browser-only workspace." : "Preview mode · Your changes are saved in this browser."}</span>{supabaseConfigured ? <Link href="/login">Sign in to sync your plan<ArrowRight size={14} /></Link> : <span>Your personal workspace, ready to explore.</span>}</div>}
       {session && <div className={styles.accountNote}><Check size={13} />Saved to your account<span>{session.user.email}</span></div>}
       {!loading && session && profileReady && !hasBasicProfile(profile) && <div className={styles.setupNote}><GraduationCap size={21} /><div><strong>Let’s make this space yours.</strong><p>Add your name, major, and graduation year to finish setting up your profile.</p></div>{section !== "profile" && <button className={styles.textButton} onClick={() => setSection("profile")}>Complete my profile<ArrowRight size={14} /></button>}</div>}
+      {!loading && profileReady && section === "overview" && profile.notification_channels.includes("in_app") && (summary.overdue > 0 || summary.dueSoon > 0) &&
+        <div className={styles.reminderBanner} role="status"><Bell size={18} /><div><strong>Deadline reminder</strong><p>{summary.overdue > 0 ? `${summary.overdue} overdue` : ""}{summary.overdue > 0 && summary.dueSoon > 0 ? " · " : ""}{summary.dueSoon > 0 ? `${summary.dueSoon} due in the next 7 days` : ""}</p></div><button className={styles.textButton} onClick={() => document.getElementById("deadline-title")?.scrollIntoView({ block: "center" })}>View deadlines<ArrowRight size={14} /></button></div>}
       {error && <div className={styles.errorBanner} role="alert">{error}<button className={styles.textButton} onClick={() => void refresh().catch(err => setError(err.message))}>Retry loading plan</button></div>}
       {loading ? <div className={styles.loading} role="status"><Compass size={30} /><p>Getting your workspace ready…</p></div> : <div key={accountKey}>
         {section === "overview" && <>
