@@ -7,7 +7,7 @@ const source = ts.transpileModule(fs.readFileSync(path.join(__dirname, '../lib/p
   { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
 const exported = { exports: {} };
 new Function('exports', source)(exported.exports);
-const { emoryDateKey, daysUntil, deadlineLabel, sortTasks, planSummary } = exported.exports;
+const { emoryDateKey, daysUntil, deadlineLabel, reminderDeadlines, sortTasks, planSummary } = exported.exports;
 
 test('calendar deadlines use Emory dates across midnight and daylight saving', () => {
   assert.equal(emoryDateKey(new Date('2026-10-28T02:00:00Z')), '2026-10-27');
@@ -42,4 +42,16 @@ test('task ordering puts overdue first, undated later, and completed last withou
     { id: 'late', title: 'Late', dueDate: '2026-10-26', completed: false }];
   assert.deepEqual(sortTasks(tasks).map(t => t.id), ['late', 'soon', 'undated', 'done']);
   assert.equal(tasks[0].id, 'done');
+});
+
+test('reminders appear on selected lead times and continue to include overdue deadlines', () => {
+  const deadlines = [
+    { id: 'overdue', date: '2026-10-26' },
+    { id: 'month', date: '2026-11-26' },
+    { id: 'two-weeks', date: '2026-11-10' },
+    { id: 'unselected', date: '2026-11-06' },
+  ];
+  assert.deepEqual(reminderDeadlines(deadlines, '2026-10-27', [30, 14, 7, 3, 1]).map(d => d.id),
+    ['overdue', 'month', 'two-weeks']);
+  assert.deepEqual(reminderDeadlines(deadlines, '2026-10-27', [10]).map(d => d.id), ['overdue', 'unselected']);
 });

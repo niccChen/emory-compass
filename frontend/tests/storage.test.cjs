@@ -147,12 +147,13 @@ test('profiles persist separately for guests and each signed-in student', async 
   let profiles = load('@/lib/profile');
   const guest = { ...profiles.emptyProfile, display_name: ' Guest ', major: 'Computer Science',
     graduation_year: 2028, research_interests: ['NLP', 'NLP', ' '], career_interests: ['Research'],
-    notification_channels: ['in_app', 'email'] };
+    notification_channels: ['in_app', 'email'], reminder_days_before: [1, 30, 7, 7, 10] };
   await profiles.saveStudentProfile(guest, null);
   cache = {}; profiles = load('@/lib/profile');
   assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Guest');
   assert.deepEqual((await profiles.loadStudentProfile(null)).research_interests, ['NLP']);
   assert.deepEqual((await profiles.loadStudentProfile(null)).notification_channels, ['in_app', 'email']);
+  assert.deepEqual((await profiles.loadStudentProfile(null)).reminder_days_before, [30, 10, 7, 1]);
   await profiles.saveStudentProfile({ ...guest, notification_channels: [] }, null);
   assert.deepEqual((await profiles.loadStudentProfile(null)).notification_channels, []);
   user = 'user-a';
@@ -175,7 +176,9 @@ test('invalid profile edits never overwrite a saved profile', async () => {
   await profiles.saveStudentProfile({ ...profiles.emptyProfile, display_name: 'Keep me' }, null);
   for (const patch of [{ graduation_year: 1999 }, { graduation_year: 2028.5 },
     { display_name: 'x'.repeat(81) }, { research_interests: Array(13).fill('a') },
-    { notification_channels: ['sms'] }]) {
+    { notification_channels: ['sms'] }, { reminder_days_before: [0] }, { reminder_days_before: [366] },
+    { reminder_days_before: Array.from({ length: 11 }, (_, index) => index + 1) },
+    { notification_channels: ['in_app'], reminder_days_before: [] }]) {
     await assert.rejects(profiles.saveStudentProfile({ ...profiles.emptyProfile, ...patch }, null));
   }
   assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Keep me');
