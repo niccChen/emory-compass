@@ -184,6 +184,20 @@ test('invalid profile edits never overwrite a saved profile', async () => {
   assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Keep me');
 });
 
+test('dismissed reminders are private, persist, and only hide the current reminder date', async () => {
+  const reminders = load('@/lib/reminders');
+  const deadline = { id: randomUUID(), kind: 'task', title: 'Submit application', context: 'Internship', date: '2026-12-01' };
+  await reminders.markRemindersRead([deadline], '2026-11-01', null);
+  assert.ok((await reminders.loadReadReminderKeys(null, '2026-11-01')).has(reminders.reminderOccurrenceKey(deadline, '2026-11-01')));
+  assert.equal((await reminders.loadReadReminderKeys(null, '2026-11-02')).size, 0);
+  user = 'user-a';
+  await reminders.markRemindersRead([deadline], '2026-11-03', user);
+  assert.ok((await reminders.loadReadReminderKeys(user, '2026-11-03')).has(reminders.reminderOccurrenceKey(deadline, '2026-11-03')));
+  user = 'user-b';
+  assert.equal((await reminders.loadReadReminderKeys(user, '2026-11-03')).size, 0);
+  await assert.rejects(reminders.markRemindersRead([deadline], '2026-11-03', 'user-a'), /account changed/);
+});
+
 test('registration requires a name, major, and graduation year; undecided students are supported', () => {
   const profiles = load('@/lib/profile');
   const basics = { ...profiles.emptyProfile, display_name: ' Student ', major: ' Undecided ', graduation_year: 2029 };

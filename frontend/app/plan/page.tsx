@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, ArrowUpRight, Bell, Bookmark, CalendarDays, Check, CheckCheck, ChevronRight, CircleUserRound, Compass, GraduationCap, LayoutDashboard, ListTodo, LockKeyhole, Plus, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Bell, Bookmark, CalendarDays, Check, CheckCheck, ChevronRight, CircleUserRound, Compass, GraduationCap, LayoutDashboard, ListTodo, LockKeyhole, Plus, Sparkles, X } from "lucide-react";
 import type { Session } from "@supabase/supabase-js";
 import { ProfilePanel } from "@/components/planner/ProfilePanel";
 import { SavedBoard, type ExternalInput, type SavedPatch } from "@/components/planner/SavedBoard";
@@ -11,6 +11,7 @@ import { addExternalOpportunity, currentUserId, importLocalItems, loadSavedItems
 import { addTask, loadTasks, removeTask, updateTask } from "@/lib/tasks";
 import { emptyProfile, hasBasicProfile, loadStudentProfile, profileProgress, requireBasicProfile, saveStudentProfile, type StudentProfile } from "@/lib/profile";
 import { daysUntil, deadlineLabel, emoryDateKey, planSummary, reminderDeadlines, sortTasks } from "@/lib/planner";
+import { loadReadReminderKeys, markRemindersRead, reminderOccurrenceKey } from "@/lib/reminders";
 import { supabase, supabaseConfigured } from "@/lib/supabase";
 import type { PlanTask, SavedItem } from "@/lib/types";
 import styles from "@/components/planner/workspace.module.css";
@@ -29,6 +30,8 @@ export default function PlanPage() {
   const [now, setNow] = useState<Date | null>(null);
   const accountEpoch = useRef(0);
   const [profileVersion, setProfileVersion] = useState(0);
+  const [readReminderKeys, setReadReminderKeys] = useState<Set<string>>(new Set());
+  const [reminderStatusReady, setReminderStatusReady] = useState(false), [updatingReminders, setUpdatingReminders] = useState(false);
 
   useEffect(() => {
     setNow(new Date());
@@ -60,8 +63,9 @@ export default function PlanPage() {
       if (stopped || owner === lastUser) return;
       lastUser = owner;
       const epoch = ++accountEpoch.current;
-      setSession(next); setItems([]); setTasks([]); setProfile({ ...emptyProfile });
+      setSession(next); setItems([]); setTasks([]); setProfile({ ...emptyProfile }); setReadReminderKeys(new Set());
       setLoading(true); setPlanReady(false); setProfileReady(false); setError(""); setProfileError(""); setAdding(false);
+      setReminderStatusReady(false); setUpdatingReminders(false);
       // Run storage calls after the auth notification has released its lock.
       const timer = setTimeout(() => {
         pending.delete(timer);
@@ -140,8 +144,35 @@ export default function PlanPage() {
     { label: "Tasks completed", value: summary.completedTasks, note: "A little progress adds up", icon: CheckCheck, target: "tasks" as Section, color: styles.statGreen },
   ];
   const activeReminders = reminderDeadlines(summary.deadlines, today, profile.reminder_days_before);
-  const overdueReminders = activeReminders.filter(deadline => daysUntil(deadline.date, today) < 0).length;
-  const upcomingReminders = activeReminders.length - overdueReminders;
+  const unreadReminders = activeReminders.filter(deadline => !readReminderKeys.has(reminderOccurrenceKey(deadline, today)));
+  const overdueReminders = unreadReminders.filter(deadline => daysUntil(deadline.date, today) < 0).length;
+  const upcomingReminders = unreadReminders.length - overdueReminders;
+
+  useEffect(() => {
+    if (!today || loading) return;
+    const epoch = accountEpoch.current;
+    const owner = session?.user.id || null;
+    setReminderStatusReady(false);
+    void loadReadReminderKeys(owner, today).then(keys => {
+      if (epoch === accountEpoch.current) setReadReminderKeys(keys);
+    }).catch(err => {
+      if (epoch === accountEpoch.current) setError(err instanceof Error ? err.message : "Could not load reminder status.");
+    }).finally(() => { if (epoch === accountEpoch.current) setReminderStatusReady(true); });
+  }, [today, loading, session?.user.id]);
+
+  async function dismissReminders(deadlines: typeof activeReminders) {
+    if (!deadlines.length || updatingReminders) return;
+    const epoch = accountEpoch.current;
+    const owner = session?.user.id || null;
+    setUpdatingReminders(true);
+    try {
+      const keys = await markRemindersRead(deadlines, today, owner);
+      if (epoch !== accountEpoch.current) return;
+      setReadReminderKeys(current => new Set([...current, ...keys]));
+    } catch (err) {
+      if (epoch === accountEpoch.current) setError(err instanceof Error ? err.message : "Could not update reminder status.");
+    } finally { if (epoch === accountEpoch.current) setUpdatingReminders(false); }
+  }
 
   return <div className={styles.workspace}>
     <aside className={styles.sidebar} aria-label="Personal workspace">
@@ -159,8 +190,8 @@ export default function PlanPage() {
       {!session && <div className={styles.guestNote}><span><LockKeyhole size={14} />{supabaseConfigured ? "You’re using a browser-only workspace." : "Preview mode · Your changes are saved in this browser."}</span>{supabaseConfigured ? <Link href="/login">Sign in to sync your plan<ArrowRight size={14} /></Link> : <span>Your personal workspace, ready to explore.</span>}</div>}
       {session && <div className={styles.accountNote}><Check size={13} />Saved to your account<span>{session.user.email}</span></div>}
       {!loading && session && profileReady && !hasBasicProfile(profile) && <div className={styles.setupNote}><GraduationCap size={21} /><div><strong>Let’s make this space yours.</strong><p>Add your name, major, and graduation year to finish setting up your profile.</p></div>{section !== "profile" && <button className={styles.textButton} onClick={() => setSection("profile")}>Complete my profile<ArrowRight size={14} /></button>}</div>}
-      {!loading && profileReady && section === "overview" && profile.notification_channels.includes("in_app") && activeReminders.length > 0 &&
-        <div className={styles.reminderBanner} role="status"><Bell size={18} /><div><strong>Deadline reminder</strong><p>{overdueReminders > 0 ? `${overdueReminders} overdue` : ""}{overdueReminders > 0 && upcomingReminders > 0 ? " · " : ""}{upcomingReminders > 0 ? `${upcomingReminders} reached your selected reminder time today` : ""}</p></div><button className={styles.textButton} onClick={() => document.getElementById("deadline-title")?.scrollIntoView({ block: "center" })}>View deadlines<ArrowRight size={14} /></button></div>}
+      {!loading && profileReady && reminderStatusReady && section === "overview" && profile.notification_channels.includes("in_app") && unreadReminders.length > 0 &&
+        <div className={styles.reminderBanner} role="status"><Bell size={18} /><div className={styles.reminderContent}><div className={styles.reminderHeading}><div><strong>Deadline reminder</strong><p>{overdueReminders > 0 ? `${overdueReminders} overdue` : ""}{overdueReminders > 0 && upcomingReminders > 0 ? " · " : ""}{upcomingReminders > 0 ? `${upcomingReminders} reached your selected reminder time today` : ""}</p></div><button className={styles.textButton} disabled={updatingReminders} onClick={() => void dismissReminders(unreadReminders)}><X size={13} />Dismiss all</button></div><ul className={styles.reminderList}>{unreadReminders.slice(0, 3).map(deadline => <li key={reminderOccurrenceKey(deadline, today)}><span><b>{deadline.title}</b><small>{deadlineLabel(deadline.date, today)} · {deadline.context}</small></span><button disabled={updatingReminders} onClick={() => void dismissReminders([deadline])}>Mark as read</button></li>)}</ul>{unreadReminders.length > 3 && <small className={styles.moreReminders}>+{unreadReminders.length - 3} more reminder{unreadReminders.length === 4 ? "" : "s"}</small>}</div><button className={styles.textButton} onClick={() => document.getElementById("deadline-title")?.scrollIntoView({ block: "center" })}>View deadlines<ArrowRight size={14} /></button></div>}
       {error && <div className={styles.errorBanner} role="alert">{error}<button className={styles.textButton} onClick={() => void refresh().catch(err => setError(err.message))}>Retry loading plan</button></div>}
       {loading ? <div className={styles.loading} role="status"><Compass size={30} /><p>Getting your workspace ready…</p></div> : <div key={accountKey}>
         {section === "overview" && <>
