@@ -6,7 +6,7 @@
 - **My tasks:** tasks from all saved opportunities, ordered by deadline. Add, edit, complete/reopen, and delete tasks. Each task belongs to an existing saved opportunity.
 - **Saved opportunities:** search by title, organization, or notes; filter by resource type and status; sort by deadline or title. Manage status, personal deadline, notes, and per-opportunity tasks. Save an external link or remove an opportunity and its tasks.
 - **My profile:** signed-in students provide their name, major/program (including Undecided), and expected graduation year. Research and career interests are optional personal profile notes and are not applied as search constraints. Browser-only guest profiles remain optional.
-- **Reminder preferences:** students can choose in-site reminders, email reminders, both, or an explicit **No reminders** option.
+- **Reminder preferences:** students choose the channel and one or more lead times: 30, 14, 7, 3 or 1 day before a deadline, plus one optional **Another time** value.
 
 Registration collects the three basic details together with email/password. The details travel in account metadata and are copied into missing `profiles` fields when My Space first loads, including after email confirmation. Existing profile edits take precedence. Older accounts with incomplete basics open the profile form automatically; saving the required details returns to the overview. These registration fields continue to use the existing profile columns.
 
@@ -14,9 +14,10 @@ Registration collects the three basic details together with email/password. The 
 
 Students manage reminder channels from **My profile**:
 
-- **In-site reminders** show a deadline banner in My Space when tasks are overdue or due within seven days.
+- **In-site reminders** show a deadline banner when a deadline is overdue or reaches one of the student's selected lead times.
 - **Email reminders** store the student's opt-in preference for a future scheduled email sender. Email delivery itself is not part of this change.
 - **No reminders** clears the other channels and turns all reminders off.
+- Reminder timing is stored on the private profile and applies to both saved-opportunity deadlines and task due dates.
 
 Signed-in preferences are stored in Supabase. Guest preferences stay in that browser's local storage. SMS is intentionally excluded because it would require collecting phone numbers and configuring a messaging provider.
 
