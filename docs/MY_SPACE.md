@@ -1,13 +1,24 @@
 # Student workspace
 
-`/plan` is the existing personal planner, now labeled **My Space** in the main navigation. Sign-in still redirects here. No new database migration is required; the account path uses the existing `profiles`, `saved_items`, `external_opportunities`, and `tasks` tables and their ownership policies.
+`/plan` is the existing personal planner, now labeled **My Space** in the main navigation. Sign-in still redirects here. The account path uses the existing `profiles`, `saved_items`, `external_opportunities`, and `tasks` tables and their ownership policies. The notification-preference migration adds one private field to `profiles`.
 
 - **Overview:** saved opportunities and pending/completed tasks. **Due in 7 days** counts pending task/personal deadlines from today through today + 6. **On the horizon** shows the earliest four pending deadlines across all dates, including overdue and dates beyond seven days. Overdue deadlines are labeled. Finished opportunities and completed tasks do not contribute pending deadlines.
 - **My tasks:** tasks from all saved opportunities, ordered by deadline. Add, edit, complete/reopen, and delete tasks. Each task belongs to an existing saved opportunity.
 - **Saved opportunities:** search by title, organization, or notes; filter by resource type and status; sort by deadline or title. Manage status, personal deadline, notes, and per-opportunity tasks. Save an external link or remove an opportunity and its tasks.
 - **My profile:** signed-in students provide their name, major/program (including Undecided), and expected graduation year. Research and career interests are optional personal profile notes and are not applied as search constraints. Browser-only guest profiles remain optional.
+- **Reminder preferences:** students can choose in-site reminders, email reminders, both, or an explicit **No reminders** option.
 
-Registration collects the three basic details together with email/password. The details travel in account metadata and are copied into missing `profiles` fields when My Space first loads, including after email confirmation. Existing profile edits take precedence. Older accounts with incomplete basics open the profile form automatically; saving the required details returns to the overview. No additional database migration is required.
+Registration collects the three basic details together with email/password. The details travel in account metadata and are copied into missing `profiles` fields when My Space first loads, including after email confirmation. Existing profile edits take precedence. Older accounts with incomplete basics open the profile form automatically; saving the required details returns to the overview. These registration fields continue to use the existing profile columns.
+
+## Reminder preferences
+
+Students manage reminder channels from **My profile**:
+
+- **In-site reminders** show a deadline banner in My Space when tasks are overdue or due within seven days.
+- **Email reminders** store the student's opt-in preference for a future scheduled email sender. Email delivery itself is not part of this change.
+- **No reminders** clears the other channels and turns all reminders off.
+
+Signed-in preferences are stored in Supabase. Guest preferences stay in that browser's local storage. SMS is intentionally excluded because it would require collecting phone numbers and configuring a messaging provider.
 
 ## Undergraduate major options
 

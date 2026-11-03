@@ -146,11 +146,15 @@ test('homepage handoff is one-time and belongs to the same account', () => {
 test('profiles persist separately for guests and each signed-in student', async () => {
   let profiles = load('@/lib/profile');
   const guest = { ...profiles.emptyProfile, display_name: ' Guest ', major: 'Computer Science',
-    graduation_year: 2028, research_interests: ['NLP', 'NLP', ' '], career_interests: ['Research'] };
+    graduation_year: 2028, research_interests: ['NLP', 'NLP', ' '], career_interests: ['Research'],
+    notification_channels: ['in_app', 'email'] };
   await profiles.saveStudentProfile(guest, null);
   cache = {}; profiles = load('@/lib/profile');
   assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Guest');
   assert.deepEqual((await profiles.loadStudentProfile(null)).research_interests, ['NLP']);
+  assert.deepEqual((await profiles.loadStudentProfile(null)).notification_channels, ['in_app', 'email']);
+  await profiles.saveStudentProfile({ ...guest, notification_channels: [] }, null);
+  assert.deepEqual((await profiles.loadStudentProfile(null)).notification_channels, []);
   user = 'user-a';
   assert.deepEqual(await profiles.loadStudentProfile(user), profiles.emptyProfile);
   await profiles.saveStudentProfile({ ...guest, display_name: 'Student A' }, user);
@@ -170,7 +174,8 @@ test('invalid profile edits never overwrite a saved profile', async () => {
   const profiles = load('@/lib/profile');
   await profiles.saveStudentProfile({ ...profiles.emptyProfile, display_name: 'Keep me' }, null);
   for (const patch of [{ graduation_year: 1999 }, { graduation_year: 2028.5 },
-    { display_name: 'x'.repeat(81) }, { research_interests: Array(13).fill('a') }]) {
+    { display_name: 'x'.repeat(81) }, { research_interests: Array(13).fill('a') },
+    { notification_channels: ['sms'] }]) {
     await assert.rejects(profiles.saveStudentProfile({ ...profiles.emptyProfile, ...patch }, null));
   }
   assert.equal((await profiles.loadStudentProfile(null)).display_name, 'Keep me');
