@@ -7,13 +7,17 @@ export type StudentProfile = {
   graduation_year: number | null;
   research_interests: string[];
   career_interests: string[];
+  notification_channels: NotificationChannel[];
 };
+
+export type NotificationChannel = "in_app" | "email";
 
 export const emptyProfile: StudentProfile = {
   display_name: "", major: "", graduation_year: null, research_interests: [], career_interests: [],
+  notification_channels: ["in_app"],
 };
 const KEY = "emory-compass-profile";
-const COLUMNS = "display_name,major,graduation_year,research_interests,career_interests";
+const COLUMNS = "display_name,major,graduation_year,research_interests,career_interests,notification_channels";
 
 export function normalizeProfile(profile: StudentProfile): StudentProfile {
   const text = (value: string, limit: number) => {
@@ -28,9 +32,15 @@ export function normalizeProfile(profile: StudentProfile): StudentProfile {
   if (year !== null && (!Number.isInteger(year) || year < 2000 || year > 2100)) {
     throw new Error("Choose a graduation year between 2000 and 2100.");
   }
+  const allowedChannels = new Set<NotificationChannel>(["in_app", "email"]);
+  if (!Array.isArray(profile.notification_channels)
+      || profile.notification_channels.some(channel => !allowedChannels.has(channel))) {
+    throw new Error("Choose a valid reminder method.");
+  }
   return {
     display_name: text(profile.display_name, 80), major: text(profile.major, 120), graduation_year: year,
     research_interests: interests(profile.research_interests), career_interests: interests(profile.career_interests),
+    notification_channels: [...new Set(profile.notification_channels)],
   };
 }
 
