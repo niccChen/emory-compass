@@ -10,7 +10,7 @@ import { TaskBoard, TaskList, type TaskPatch } from "@/components/planner/TaskBo
 import { addExternalOpportunity, currentUserId, importLocalItems, loadSavedItems, removeSavedItem, updateSavedItem } from "@/lib/saved";
 import { addTask, loadTasks, removeTask, updateTask } from "@/lib/tasks";
 import { emptyProfile, hasBasicProfile, loadStudentProfile, profileProgress, requireBasicProfile, saveStudentProfile, type StudentProfile } from "@/lib/profile";
-import { daysUntil, deadlineLabel, emoryDateKey, planSummary, sortTasks } from "@/lib/planner";
+import { daysUntil, deadlineLabel, emoryDateKey, planSummary, reminderDeadlines, sortTasks } from "@/lib/planner";
 import { supabase, supabaseConfigured } from "@/lib/supabase";
 import type { PlanTask, SavedItem } from "@/lib/types";
 import styles from "@/components/planner/workspace.module.css";
@@ -139,6 +139,9 @@ export default function PlanPage() {
     { label: "Due in 7 days", value: summary.dueSoon, note: "Today through the next 6 days", icon: CalendarDays, target: "overview" as Section, color: styles.statRose },
     { label: "Tasks completed", value: summary.completedTasks, note: "A little progress adds up", icon: CheckCheck, target: "tasks" as Section, color: styles.statGreen },
   ];
+  const activeReminders = reminderDeadlines(summary.deadlines, today, profile.reminder_days_before);
+  const overdueReminders = activeReminders.filter(deadline => daysUntil(deadline.date, today) < 0).length;
+  const upcomingReminders = activeReminders.length - overdueReminders;
 
   return <div className={styles.workspace}>
     <aside className={styles.sidebar} aria-label="Personal workspace">
@@ -156,8 +159,8 @@ export default function PlanPage() {
       {!session && <div className={styles.guestNote}><span><LockKeyhole size={14} />{supabaseConfigured ? "You’re using a browser-only workspace." : "Preview mode · Your changes are saved in this browser."}</span>{supabaseConfigured ? <Link href="/login">Sign in to sync your plan<ArrowRight size={14} /></Link> : <span>Your personal workspace, ready to explore.</span>}</div>}
       {session && <div className={styles.accountNote}><Check size={13} />Saved to your account<span>{session.user.email}</span></div>}
       {!loading && session && profileReady && !hasBasicProfile(profile) && <div className={styles.setupNote}><GraduationCap size={21} /><div><strong>Let’s make this space yours.</strong><p>Add your name, major, and graduation year to finish setting up your profile.</p></div>{section !== "profile" && <button className={styles.textButton} onClick={() => setSection("profile")}>Complete my profile<ArrowRight size={14} /></button>}</div>}
-      {!loading && profileReady && section === "overview" && profile.notification_channels.includes("in_app") && (summary.overdue > 0 || summary.dueSoon > 0) &&
-        <div className={styles.reminderBanner} role="status"><Bell size={18} /><div><strong>Deadline reminder</strong><p>{summary.overdue > 0 ? `${summary.overdue} overdue` : ""}{summary.overdue > 0 && summary.dueSoon > 0 ? " · " : ""}{summary.dueSoon > 0 ? `${summary.dueSoon} due in the next 7 days` : ""}</p></div><button className={styles.textButton} onClick={() => document.getElementById("deadline-title")?.scrollIntoView({ block: "center" })}>View deadlines<ArrowRight size={14} /></button></div>}
+      {!loading && profileReady && section === "overview" && profile.notification_channels.includes("in_app") && activeReminders.length > 0 &&
+        <div className={styles.reminderBanner} role="status"><Bell size={18} /><div><strong>Deadline reminder</strong><p>{overdueReminders > 0 ? `${overdueReminders} overdue` : ""}{overdueReminders > 0 && upcomingReminders > 0 ? " · " : ""}{upcomingReminders > 0 ? `${upcomingReminders} reached your selected reminder time today` : ""}</p></div><button className={styles.textButton} onClick={() => document.getElementById("deadline-title")?.scrollIntoView({ block: "center" })}>View deadlines<ArrowRight size={14} /></button></div>}
       {error && <div className={styles.errorBanner} role="alert">{error}<button className={styles.textButton} onClick={() => void refresh().catch(err => setError(err.message))}>Retry loading plan</button></div>}
       {loading ? <div className={styles.loading} role="status"><Compass size={30} /><p>Getting your workspace ready…</p></div> : <div key={accountKey}>
         {section === "overview" && <>

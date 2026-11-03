@@ -49,6 +49,14 @@ export function sortTasks(tasks: PlanTask[]): PlanTask[] {
 
 export type PlanDeadline = { id: string; title: string; context: string; date: string; kind: "task" | "opportunity" };
 
+export function reminderDeadlines(deadlines: PlanDeadline[], today: string, daysBefore: number[]): PlanDeadline[] {
+  const selected = new Set(daysBefore);
+  return deadlines.filter(deadline => {
+    const days = daysUntil(deadline.date, today);
+    return Number.isFinite(days) && (days < 0 || selected.has(days));
+  });
+}
+
 export function planSummary(items: SavedItem[], tasks: PlanTask[], today: string) {
   const parents = new Map(items.map(item => [item.id, item]));
   const linkedTasks = tasks.filter(task => parents.has(task.itemId));
