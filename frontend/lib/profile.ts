@@ -8,16 +8,18 @@ export type StudentProfile = {
   research_interests: string[];
   career_interests: string[];
   notification_channels: NotificationChannel[];
+  reminder_days_before: number[];
 };
 
 export type NotificationChannel = "in_app" | "email";
+export const STANDARD_REMINDER_DAYS = [30, 14, 7, 3, 1] as const;
 
 export const emptyProfile: StudentProfile = {
   display_name: "", major: "", graduation_year: null, research_interests: [], career_interests: [],
-  notification_channels: ["in_app"],
+  notification_channels: ["in_app"], reminder_days_before: [...STANDARD_REMINDER_DAYS],
 };
 const KEY = "emory-compass-profile";
-const COLUMNS = "display_name,major,graduation_year,research_interests,career_interests,notification_channels";
+const COLUMNS = "display_name,major,graduation_year,research_interests,career_interests,notification_channels,reminder_days_before";
 
 export function normalizeProfile(profile: StudentProfile): StudentProfile {
   const text = (value: string, limit: number) => {
@@ -37,10 +39,18 @@ export function normalizeProfile(profile: StudentProfile): StudentProfile {
       || profile.notification_channels.some(channel => !allowedChannels.has(channel))) {
     throw new Error("Choose a valid reminder method.");
   }
+  if (!Array.isArray(profile.reminder_days_before) || profile.reminder_days_before.length > 10
+      || profile.reminder_days_before.some(day => !Number.isInteger(day) || day < 1 || day > 365)) {
+    throw new Error("Choose up to 10 reminder times between 1 and 365 days before a deadline.");
+  }
+  const reminderDays = [...new Set(profile.reminder_days_before)].sort((a, b) => b - a);
+  if (profile.notification_channels.length && !reminderDays.length) {
+    throw new Error("Choose at least one reminder time, or turn reminders off.");
+  }
   return {
     display_name: text(profile.display_name, 80), major: text(profile.major, 120), graduation_year: year,
     research_interests: interests(profile.research_interests), career_interests: interests(profile.career_interests),
-    notification_channels: [...new Set(profile.notification_channels)],
+    notification_channels: [...new Set(profile.notification_channels)], reminder_days_before: reminderDays,
   };
 }
 

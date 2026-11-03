@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { Bell, BellOff, Check, GraduationCap, LockKeyhole, Mail, Save } from "lucide-react";
-import { hasBasicProfile, requireBasicProfile, type NotificationChannel, type StudentProfile } from "@/lib/profile";
+import { hasBasicProfile, requireBasicProfile, STANDARD_REMINDER_DAYS, type NotificationChannel, type StudentProfile } from "@/lib/profile";
 import styles from "./workspace.module.css";
 import { MajorSelect } from "@/components/MajorSelect";
 
@@ -17,6 +17,9 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const initialCustom = profile.reminder_days_before.find(day => !STANDARD_REMINDER_DAYS.includes(day as typeof STANDARD_REMINDER_DAYS[number]));
+  const [anotherTime, setAnotherTime] = useState(initialCustom !== undefined);
+  const [customDays, setCustomDays] = useState(initialCustom?.toString() || "");
   const onboarding = signedIn && !hasBasicProfile(profile);
 
   function toggleChannel(channel: NotificationChannel) {
@@ -25,12 +28,24 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
       : [...current.notification_channels, channel] }));
   }
 
+  function toggleReminderDay(day: number) {
+    setDraft(current => ({ ...current, reminder_days_before: current.reminder_days_before.includes(day)
+      ? current.reminder_days_before.filter(value => value !== day)
+      : [...current.reminder_days_before, day] }));
+  }
+
   async function submit(event: FormEvent) {
     event.preventDefault(); setBusy(true); setError(""); setMessage("");
     try {
+      const fixedDays = draft.reminder_days_before.filter(day => STANDARD_REMINDER_DAYS.includes(day as typeof STANDARD_REMINDER_DAYS[number]));
+      const customDay = anotherTime ? Number(customDays) : null;
+      if (anotherTime && (!Number.isInteger(customDay) || customDay! < 1 || customDay! > 365)) {
+        throw new Error("Enter another reminder time between 1 and 365 days before the deadline.");
+      }
       const next = { ...draft, graduation_year: year ? Number(year) : null,
         research_interests: research.split(",").map(value => value.trim()).filter(Boolean),
-        career_interests: career.split(",").map(value => value.trim()).filter(Boolean) };
+        career_interests: career.split(",").map(value => value.trim()).filter(Boolean),
+        reminder_days_before: customDay === null ? fixedDays : [...fixedDays, customDay] };
       await onSave(signedIn ? requireBasicProfile(next) : next);
       setMessage(signedIn ? "Your profile is saved to your account." : "Your profile is saved in this browser.");
     } catch (err) { setError(err instanceof Error ? err.message : "Could not save your profile."); }
@@ -69,6 +84,24 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
               <span><strong>No reminders</strong><small>Turn off all deadline reminders.</small></span>
             </label>
           </div>
+          <fieldset className={styles.reminderTiming} disabled={!draft.notification_channels.length}>
+            <legend>When should we remind you?</legend>
+            <p>Select as many times as you need. These settings apply to every deadline in My Space.</p>
+            <div className={styles.timingGrid}>
+              {STANDARD_REMINDER_DAYS.map(day => <label key={day} className={draft.reminder_days_before.includes(day) ? styles.channelSelected : ""}>
+                <input type="checkbox" checked={draft.reminder_days_before.includes(day)} onChange={() => toggleReminderDay(day)} />
+                <span><strong>{day === 30 ? "1 month before" : day === 14 ? "2 weeks before" : day === 7 ? "1 week before" : `${day} day${day === 1 ? "" : "s"} before`}</strong>{day === 30 && <small>Calculated as 30 days.</small>}</span>
+              </label>)}
+              <label className={anotherTime ? styles.channelSelected : ""}>
+                <input type="checkbox" checked={anotherTime} onChange={e => { setAnotherTime(e.target.checked); if (!e.target.checked) setCustomDays(""); }} />
+                <span><strong>Another time</strong><small>Choose a different number of days.</small></span>
+              </label>
+            </div>
+            {anotherTime && <label className={styles.customTiming}>Remind me
+              <span><input type="number" min="1" max="365" step="1" required value={customDays} onChange={e => setCustomDays(e.target.value)} />days before</span>
+            </label>}
+            {!draft.notification_channels.length && <span className={styles.fieldHint}>Choose a reminder method above to use these times.</span>}
+          </fieldset>
         </fieldset>
         <div className={styles.formFooter}><span className={styles.privacy}><LockKeyhole size={14} />{signedIn ? "Private to your account" : "Stored in this browser"}{email && <span> · {email}</span>}</span><button className={styles.primaryButton} type="submit"><Save size={15} />{busy ? "Saving…" : onboarding ? "Save and continue" : "Save profile"}</button></div>
       </fieldset>
