@@ -18,8 +18,9 @@ Students manage reminder channels from **My profile**:
 - **Email reminders** store the student's opt-in preference for a future scheduled email sender. Email delivery itself is not part of this change.
 - **No reminders** clears the other channels and turns all reminders off.
 - Reminder timing is stored on the private profile and applies to both saved-opportunity deadlines and task due dates.
+- Each visible in-site reminder can be **marked as read**, or the current group can be **dismissed all** at once. This hides only that day's occurrence, so the same deadline can appear again at the next selected reminder time. Overdue reminders can return on a later day.
 
-Signed-in preferences are stored in Supabase. Guest preferences stay in that browser's local storage. SMS is intentionally excluded because it would require collecting phone numbers and configuring a messaging provider.
+Signed-in preferences and read states are stored privately in Supabase. Guest preferences and read states stay in that browser's local storage. SMS is intentionally excluded because it would require collecting phone numbers and configuring a messaging provider.
 
 ## Undergraduate major options
 
