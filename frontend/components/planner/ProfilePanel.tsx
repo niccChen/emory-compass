@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { Bell, BellOff, Check, GraduationCap, LockKeyhole, Mail, Save } from "lucide-react";
-import { hasBasicProfile, requireBasicProfile, STANDARD_REMINDER_DAYS, type NotificationChannel, type StudentProfile } from "@/lib/profile";
+import { categorySupports, DEFAULT_NOTIFICATION_CATEGORIES, hasBasicProfile, NOTIFICATION_CATEGORIES, requireBasicProfile, STANDARD_REMINDER_DAYS, type NotificationCategory, type NotificationChannel, type StudentProfile } from "@/lib/profile";
 import styles from "./workspace.module.css";
 import { MajorSelect } from "@/components/MajorSelect";
 
@@ -32,6 +32,25 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
     setDraft(current => ({ ...current, reminder_days_before: current.reminder_days_before.includes(day)
       ? current.reminder_days_before.filter(value => value !== day)
       : [...current.reminder_days_before, day] }));
+  }
+
+  function categoryValue(category: NotificationCategory, channel: NotificationChannel): boolean {
+    return draft.notification_categories?.[category]?.[channel] ?? DEFAULT_NOTIFICATION_CATEGORIES[category][channel] ?? false;
+  }
+
+  function toggleCategory(category: NotificationCategory, channel: NotificationChannel) {
+    setDraft(current => {
+      const settings = { ...DEFAULT_NOTIFICATION_CATEGORIES[category], ...current.notification_categories?.[category] };
+      return { ...current, notification_categories: { ...current.notification_categories,
+        [category]: { ...settings, [channel]: !(settings[channel] ?? false) } } };
+    });
+  }
+
+  const channelLabels: Record<NotificationChannel, string> = { in_app: "My Space", email: "Email" };
+  function channelHint(channel: NotificationChannel): string {
+    if (channel === "email" && !signedIn) return "Sign in to use email";
+    if (!draft.notification_channels.includes(channel)) return channel === "email" ? "Turn on Email reminders above" : "Turn on In-site reminders above";
+    return "";
   }
 
   async function submit(event: FormEvent) {
@@ -101,6 +120,25 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
               <span><input type="number" min="1" max="365" step="1" required value={customDays} onChange={e => setCustomDays(e.target.value)} />days before</span>
             </label>}
             {!draft.notification_channels.length && <span className={styles.fieldHint}>Choose a reminder method above to use these times.</span>}
+          </fieldset>
+          <fieldset className={styles.messageCenter} id="message-center" disabled={!draft.notification_channels.length}>
+            <legend>Message center</legend>
+            <p>Turn each kind of message on or off for My Space and for email. A column only works when that reminder method is selected above.</p>
+            <div className={styles.messageTable} role="table" aria-label="Message settings by type">
+              <div className={styles.messageHeader} role="row"><span role="columnheader">Message</span>{(["in_app", "email"] as const).map(channel => <span role="columnheader" key={channel}>{channelLabels[channel]}{channelHint(channel) && <small>{channelHint(channel)}</small>}</span>)}</div>
+              {NOTIFICATION_CATEGORIES.map(category => <div className={styles.messageRow} role="row" key={category.id}>
+                <span role="cell"><strong>{category.label}</strong><small>{category.description}</small></span>
+                {(["in_app", "email"] as const).map(channel => {
+                  if (!categorySupports(category.id, channel)) return <span role="cell" key={channel} className={styles.notApplicable}>{channel === "in_app" ? "Shown on Overview" : "Not available"}</span>;
+                  const unavailable = Boolean(channelHint(channel));
+                  const on = categoryValue(category.id, channel);
+                  return <span role="cell" key={channel}><label className={[styles.switch, on && !unavailable ? styles.switchOn : "", unavailable ? styles.switchMuted : ""].filter(Boolean).join(" ")}>
+                    <input type="checkbox" role="switch" checked={on} disabled={unavailable} aria-label={`${category.label} by ${channelLabels[channel].toLowerCase()}`} onChange={() => toggleCategory(category.id, channel)} />
+                    <span aria-hidden="true" /><b>{unavailable ? "Off" : on ? "On" : "Off"}</b>
+                  </label></span>;
+                })}
+              </div>)}
+            </div>
           </fieldset>
         </fieldset>
         <div className={styles.formFooter}><span className={styles.privacy}><LockKeyhole size={14} />{signedIn ? "Private to your account" : "Stored in this browser"}{email && <span> · {email}</span>}</span><button className={styles.primaryButton} type="submit"><Save size={15} />{busy ? "Saving…" : onboarding ? "Save and continue" : "Save profile"}</button></div>

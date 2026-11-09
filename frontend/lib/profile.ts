@@ -9,17 +9,55 @@ export type StudentProfile = {
   career_interests: string[];
   notification_channels: NotificationChannel[];
   reminder_days_before: number[];
+  notification_categories: NotificationCategories;
 };
 
 export type NotificationChannel = "in_app" | "email";
 export const STANDARD_REMINDER_DAYS = [30, 14, 7, 3, 1] as const;
 
+/** Message center categories. Order is the order shown in My profile. */
+export const NOTIFICATION_CATEGORIES = [
+  { id: "deadline_reminders", label: "Deadline reminders", description: "Reminders at the times you pick below.", channels: ["in_app", "email"] },
+  { id: "overdue_alerts", label: "Overdue alerts", description: "A deadline passed and the item is not finished.", channels: ["in_app", "email"] },
+  { id: "daily_summary", label: "Daily summary", description: "One morning email with everything due in the next 7 days.", channels: ["email"] },
+  { id: "new_matches", label: "New for you", description: "New professors, events or resources that match your major or interests.", channels: ["in_app", "email"] },
+  { id: "event_changes", label: "Event changes", description: "A saved event changes time or place, or is removed.", channels: ["in_app", "email"] },
+] as const satisfies ReadonlyArray<{ id: string; label: string; description: string; channels: readonly NotificationChannel[] }>;
+
+export type NotificationCategory = typeof NOTIFICATION_CATEGORIES[number]["id"];
+export type NotificationCategories = Partial<Record<NotificationCategory, Partial<Record<NotificationChannel, boolean>>>>;
+
+/** Mirrors public.notification_default() in supabase/migrations/20261109000000_message_center.sql. */
+export const DEFAULT_NOTIFICATION_CATEGORIES: Record<NotificationCategory, Partial<Record<NotificationChannel, boolean>>> = {
+  deadline_reminders: { in_app: true, email: true },
+  overdue_alerts: { in_app: true, email: true },
+  daily_summary: { email: false },
+  new_matches: { in_app: true, email: false },
+  event_changes: { in_app: true, email: true },
+};
+
+export function categorySupports(category: NotificationCategory, channel: NotificationChannel): boolean {
+  return (NOTIFICATION_CATEGORIES.find(entry => entry.id === category)?.channels as readonly string[] | undefined)?.includes(channel) ?? false;
+}
+
+/** A category reaches a channel only when the channel itself is turned on, like notification_enabled() in SQL. */
+export function notificationEnabled(profile: Pick<StudentProfile, "notification_channels" | "notification_categories">,
+  category: NotificationCategory, channel: NotificationChannel): boolean {
+  if (!categorySupports(category, channel) || !profile.notification_channels.includes(channel)) return false;
+  return profile.notification_categories?.[category]?.[channel] ?? DEFAULT_NOTIFICATION_CATEGORIES[category][channel] ?? false;
+}
+
 export const emptyProfile: StudentProfile = {
   display_name: "", major: "", graduation_year: null, research_interests: [], career_interests: [],
   notification_channels: ["in_app"], reminder_days_before: [...STANDARD_REMINDER_DAYS],
+  notification_categories: structuredCloneCategories(DEFAULT_NOTIFICATION_CATEGORIES),
 };
+
+function structuredCloneCategories(value: NotificationCategories): NotificationCategories {
+  return Object.fromEntries(Object.entries(value).map(([key, channels]) => [key, { ...channels }])) as NotificationCategories;
+}
 const KEY = "emory-compass-profile";
-const COLUMNS = "display_name,major,graduation_year,research_interests,career_interests,notification_channels,reminder_days_before";
+const COLUMNS = "display_name,major,graduation_year,research_interests,career_interests,notification_channels,reminder_days_before,notification_categories";
 
 export function normalizeProfile(profile: StudentProfile): StudentProfile {
   const text = (value: string, limit: number) => {
@@ -44,6 +82,7 @@ export function normalizeProfile(profile: StudentProfile): StudentProfile {
     throw new Error("Choose up to 10 reminder times between 1 and 365 days before a deadline.");
   }
   const reminderDays = [...new Set(profile.reminder_days_before)].sort((a, b) => b - a);
+  const categories = normalizeCategories(profile.notification_categories);
   if (profile.notification_channels.length && !reminderDays.length) {
     throw new Error("Choose at least one reminder time, or turn reminders off.");
   }
@@ -51,7 +90,33 @@ export function normalizeProfile(profile: StudentProfile): StudentProfile {
     display_name: text(profile.display_name, 80), major: text(profile.major, 120), graduation_year: year,
     research_interests: interests(profile.research_interests), career_interests: interests(profile.career_interests),
     notification_channels: [...new Set(profile.notification_channels)], reminder_days_before: reminderDays,
+    notification_categories: categories,
   };
+}
+
+/** Accepts only known categories and channels, filling gaps with defaults. Mirrors valid_notification_categories(). */
+export function normalizeCategories(value: unknown): NotificationCategories {
+  if (value === undefined || value === null) return structuredCloneCategories(DEFAULT_NOTIFICATION_CATEGORIES);
+  const invalid = () => new Error("Choose valid message settings.");
+  if (typeof value !== "object" || Array.isArray(value)) throw invalid();
+  const input = value as Record<string, unknown>;
+  if (Object.keys(input).some(key => !NOTIFICATION_CATEGORIES.some(entry => entry.id === key))) throw invalid();
+  const result: NotificationCategories = {};
+  for (const { id } of NOTIFICATION_CATEGORIES) {
+    const raw = input[id] ?? {};
+    if (typeof raw !== "object" || raw === null || Array.isArray(raw)) throw invalid();
+    const settings = raw as Record<string, unknown>;
+    if (Object.keys(settings).some(channel => !(channel === "in_app" || channel === "email") || !categorySupports(id, channel))) throw invalid();
+    const entry: Partial<Record<NotificationChannel, boolean>> = {};
+    for (const channel of ["in_app", "email"] as const) {
+      if (!categorySupports(id, channel)) continue;
+      const setting = settings[channel];
+      if (setting !== undefined && typeof setting !== "boolean") throw invalid();
+      entry[channel] = (setting as boolean | undefined) ?? DEFAULT_NOTIFICATION_CATEGORIES[id][channel] ?? false;
+    }
+    result[id] = entry;
+  }
+  return result;
 }
 
 export function profileProgress(profile: StudentProfile): number {
