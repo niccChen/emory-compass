@@ -5440,5 +5440,201 @@
     "source_passages": [
       "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar."
     ]
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-cpd-pre-law-internship-workshop-2026-11-16",
+    "record_type": "career_event",
+    "title": "CPD Workshop: Pre-Law Internship Workshop",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Pre-Law Advising workshop on finding law, policy and public service internships, writing strong applications and resumes, and making the most of an internship.",
+    "tags": [
+      "pre-law",
+      "law",
+      "policy",
+      "public service",
+      "internships",
+      "resume",
+      "workshop"
+    ],
+    "audience": [
+      "undergraduate students"
+    ],
+    "event_start": "2026-11-16T17:30:00-05:00",
+    "event_end": "2026-11-16T18:15:00-05:00",
+    "location": "Pathways Center in B. Jones Center, Catalyst (219)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/16/cpd-workshop-pre-law-internship-workshop-2/",
+    "source_excerpt": "Join Pre-Law Advising for a hands-on workshop designed specifically for college students looking to build meaningful experience."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-lgs-masters-cs-data-science-economics-2026-11-17",
+    "record_type": "career_event",
+    "title": "Laney Graduate School Master's Info Session: Computer Science, Data Science and Economics",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Pathways Center session with Laney Graduate School program coordinators on Computer Science, Data Science and Economics master's programs, including 4+1 programs. Registration is required.",
+    "tags": [
+      "computer science",
+      "data science",
+      "economics",
+      "graduate school",
+      "master's programs",
+      "4+1"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": "2026-11-17T17:30:00-05:00",
+    "event_end": "2026-11-17T18:30:00-05:00",
+    "location": "Pathways Center in B. Jones Center, Torch & Trumpet Rooms (102A + 102B)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/17/laney-graduate-school-masters-info-session-cs-data-science-economics-programs/",
+    "source_excerpt": "an interactive, high-impact info session on Computer Science, Data Science, and Economics master’s programs, including the 4+1 programs."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-smbc-resume-review-workshop-2026-11-18",
+    "record_type": "career_event",
+    "title": "SMBC Resume Review Workshop",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Invite-only virtual resume workshop from SMBC with tips relevant to the financial industry. Listed eligibility is sophomore (second-year) undergraduates; participation is confirmed by the employer.",
+    "tags": [
+      "resume",
+      "finance",
+      "financial services",
+      "employer workshop"
+    ],
+    "audience": [
+      "sophomore undergraduates"
+    ],
+    "event_start": "2026-11-18T15:00:00-05:00",
+    "event_end": "2026-11-18T16:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/18/smbc-resume-review-workshop/",
+    "source_excerpt": "Eligibility – Sophomore/2nd Year students in a four year undergraduate program."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-media-arts-communication-networking-night-2026-11-18",
+    "record_type": "career_event",
+    "title": "Media, Arts & Communication Networking Night",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Evening networking with Emory alumni and professionals in the arts, media and communications, including film, museums, publishing, journalism and communications. The listing gives Atlanta as the location; check the event page for the venue.",
+    "tags": [
+      "networking",
+      "alumni",
+      "arts",
+      "media",
+      "communications",
+      "journalism"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": "2026-11-18T18:30:00-05:00",
+    "event_end": "2026-11-18T20:00:00-05:00",
+    "location": "Atlanta, Georgia (venue on the event page)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/18/media-arts-communication-networking-night-2/",
+    "source_excerpt": "Join us for an inspiring evening of networking, conversation, and career exploration with Emory alumni and professionals shaping the future of the arts, media, and communications landscape."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-smbc-financial-services-first-year-2026-11-19",
+    "record_type": "career_event",
+    "title": "How to Navigate Financial Services Recruiting as a First-Year Student",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Invite-only virtual session with SMBC campus recruiting and a current analyst on networking, resumes and internship timelines. Listed eligibility is first-year undergraduates.",
+    "tags": [
+      "finance",
+      "financial services",
+      "recruiting",
+      "internships",
+      "first-year"
+    ],
+    "audience": [
+      "first-year undergraduates"
+    ],
+    "event_start": "2026-11-19T15:00:00-05:00",
+    "event_end": "2026-11-19T16:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/19/how-to-navigate-financial-services-recruiting-as-a-first-year-student/",
+    "source_excerpt": "Eligibility – Freshmen/1st Year students in a four year undergraduate program."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-youth-villages-paid-summer-internships-2026-11-19",
+    "record_type": "career_event",
+    "title": "Paid Summer Internships at Youth Villages: Virtual Information Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session and Q&A about paid summer internships in Youth Villages' residential treatment programs in Tennessee, the application process and tips.",
+    "tags": [
+      "internships",
+      "psychology",
+      "social work",
+      "counseling",
+      "mental health"
+    ],
+    "audience": [
+      "bachelor's and master's students"
+    ],
+    "event_start": "2026-11-19T13:30:00-05:00",
+    "event_end": "2026-11-19T14:30:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/19/paid-summer-internships-at-youth-villages-virtual-information-session/",
+    "source_excerpt": "This session is ideal for bachelor’s and master’s students studying social work, psychology, counseling, or related fields who are interested in youth mental health."
+  },
+  {
+    "department": "Data and Decision Sciences",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "academic-dds-happy-hour-court-backlog-2026-11-20",
+    "record_type": "academic_event",
+    "title": "DDS Happy Hour Talk: Court Backlog and Judge Allocation",
+    "organization": "Emory Department of Data and Decision Sciences",
+    "summary": "Department talk listed on the Data and Decision Sciences events calendar. The speaker, room and undergraduate attendance are not listed.",
+    "tags": [
+      "data science",
+      "decision sciences",
+      "courts",
+      "talk"
+    ],
+    "audience": [],
+    "event_start": "2026-11-20T15:00:00-05:00",
+    "event_end": "2026-11-20T16:00:00-05:00",
+    "location": "Psychology Building",
+    "source_name": "Emory DDS Department Events",
+    "source_url": "https://datascience.emory.edu/news/events.html",
+    "source_excerpt": "Happy Hour Talk: Court Backlog and Judge Allocation, 3:00 PM - 4:00 PM, Psychology Building"
   }
 ]

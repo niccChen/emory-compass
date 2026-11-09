@@ -2,18 +2,20 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, ArrowUpRight, Bell, Bookmark, CalendarDays, Check, CheckCheck, ChevronRight, CircleUserRound, Compass, GraduationCap, LayoutDashboard, ListTodo, LockKeyhole, Plus, Sparkles, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Bell, Bookmark, BookmarkPlus, CalendarClock, CalendarDays, Check, CheckCheck, ChevronRight, CircleUserRound, Compass, GraduationCap, LayoutDashboard, ListTodo, LockKeyhole, Plus, Sparkles, X } from "lucide-react";
 import type { Session } from "@supabase/supabase-js";
 import { ProfilePanel } from "@/components/planner/ProfilePanel";
 import { SavedBoard, type ExternalInput, type SavedPatch } from "@/components/planner/SavedBoard";
 import { TaskBoard, TaskList, type TaskPatch } from "@/components/planner/TaskBoard";
-import { addExternalOpportunity, currentUserId, importLocalItems, loadSavedItems, removeSavedItem, updateSavedItem } from "@/lib/saved";
+import { acknowledgeEventChange, addExternalOpportunity, currentUserId, importLocalItems, loadSavedItems, removeSavedItem, saveRecord, updateSavedItem } from "@/lib/saved";
 import { addTask, loadTasks, removeTask, updateTask } from "@/lib/tasks";
-import { emptyProfile, hasBasicProfile, loadStudentProfile, profileProgress, requireBasicProfile, saveStudentProfile, type StudentProfile } from "@/lib/profile";
+import { emptyProfile, hasBasicProfile, loadStudentProfile, notificationEnabled, profileProgress, requireBasicProfile, saveStudentProfile, type StudentProfile } from "@/lib/profile";
+import { eventChanges, formatEventTime, newMatches, type EventChange } from "@/lib/notifications";
+import { getCatalog } from "@/lib/api";
 import { daysUntil, deadlineLabel, emoryDateKey, planSummary, reminderDeadlines, sortTasks } from "@/lib/planner";
 import { loadReadReminderKeys, markRemindersRead, reminderOccurrenceKey } from "@/lib/reminders";
 import { supabase, supabaseConfigured } from "@/lib/supabase";
-import type { PlanTask, SavedItem } from "@/lib/types";
+import type { OpportunityRecord, PlanTask, SavedItem } from "@/lib/types";
 import styles from "@/components/planner/workspace.module.css";
 
 type Section = "overview" | "tasks" | "saved" | "profile";
@@ -32,6 +34,22 @@ export default function PlanPage() {
   const [profileVersion, setProfileVersion] = useState(0);
   const [readReminderKeys, setReadReminderKeys] = useState<Set<string>>(new Set());
   const [reminderStatusReady, setReminderStatusReady] = useState(false), [updatingReminders, setUpdatingReminders] = useState(false);
+  const [catalog, setCatalog] = useState<OpportunityRecord[] | null>(null);
+  const [noticeBusy, setNoticeBusy] = useState("");
+
+  // Deep links from emails: /plan?section=profile opens the message center.
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get("section");
+    if (requested === "profile" || requested === "tasks" || requested === "saved") setSection(requested);
+  }, []);
+
+  // The catalog powers "New for you" and "Event updates". Expired records are included
+  // so an event that simply ended is not mistaken for one that was removed.
+  useEffect(() => {
+    let stopped = false;
+    getCatalog({ includeExpired: true }).then(records => { if (!stopped) setCatalog(records); }).catch(() => { if (!stopped) setCatalog(null); });
+    return () => { stopped = true; };
+  }, []);
 
   useEffect(() => {
     setNow(new Date());
@@ -143,7 +161,26 @@ export default function PlanPage() {
     { label: "Due in 7 days", value: summary.dueSoon, note: "Today through the next 6 days", icon: CalendarDays, target: "overview" as Section, color: styles.statRose },
     { label: "Tasks completed", value: summary.completedTasks, note: "A little progress adds up", icon: CheckCheck, target: "tasks" as Section, color: styles.statGreen },
   ];
-  const activeReminders = reminderDeadlines(summary.deadlines, today, profile.reminder_days_before);
+  const showLeadTime = notificationEnabled(profile, "deadline_reminders", "in_app");
+  const showOverdue = notificationEnabled(profile, "overdue_alerts", "in_app");
+  const activeReminders = reminderDeadlines(summary.deadlines, today, profile.reminder_days_before)
+    .filter(deadline => daysUntil(deadline.date, today) < 0 ? showOverdue : showLeadTime);
+  const matches = catalog && today && notificationEnabled(profile, "new_matches", "in_app") ? newMatches(catalog, profile, items, today) : [];
+  const changes = catalog && notificationEnabled(profile, "event_changes", "in_app") ? eventChanges(items, catalog) : [];
+
+  async function saveMatch(record: OpportunityRecord) {
+    setNoticeBusy(record.id);
+    try { await mutate(() => saveRecord(record, session?.user.id || null)); }
+    catch (err) { setError(err instanceof Error ? err.message : "Could not save this opportunity."); }
+    finally { setNoticeBusy(""); }
+  }
+
+  async function acknowledge(change: EventChange) {
+    setNoticeBusy(change.item.id);
+    try { await mutate(() => acknowledgeEventChange(change.item, change.record)); }
+    catch (err) { setError(err instanceof Error ? err.message : "Could not update this event."); }
+    finally { setNoticeBusy(""); }
+  }
   const unreadReminders = activeReminders.filter(deadline => !readReminderKeys.has(reminderOccurrenceKey(deadline, today)));
   const overdueReminders = unreadReminders.filter(deadline => daysUntil(deadline.date, today) < 0).length;
   const upcomingReminders = unreadReminders.length - overdueReminders;
@@ -190,12 +227,33 @@ export default function PlanPage() {
       {!session && <div className={styles.guestNote}><span><LockKeyhole size={14} />{supabaseConfigured ? "You’re using a browser-only workspace." : "Preview mode · Your changes are saved in this browser."}</span>{supabaseConfigured ? <Link href="/login">Sign in to sync your plan<ArrowRight size={14} /></Link> : <span>Your personal workspace, ready to explore.</span>}</div>}
       {session && <div className={styles.accountNote}><Check size={13} />Saved to your account<span>{session.user.email}</span></div>}
       {!loading && session && profileReady && !hasBasicProfile(profile) && <div className={styles.setupNote}><GraduationCap size={21} /><div><strong>Let’s make this space yours.</strong><p>Add your name, major, and graduation year to finish setting up your profile.</p></div>{section !== "profile" && <button className={styles.textButton} onClick={() => setSection("profile")}>Complete my profile<ArrowRight size={14} /></button>}</div>}
-      {!loading && profileReady && reminderStatusReady && section === "overview" && profile.notification_channels.includes("in_app") && unreadReminders.length > 0 &&
+      {!loading && profileReady && reminderStatusReady && section === "overview" && unreadReminders.length > 0 &&
         <div className={styles.reminderBanner} role="status"><Bell size={18} /><div className={styles.reminderContent}><div className={styles.reminderHeading}><div><strong>Deadline reminder</strong><p>{overdueReminders > 0 ? `${overdueReminders} overdue` : ""}{overdueReminders > 0 && upcomingReminders > 0 ? " · " : ""}{upcomingReminders > 0 ? `${upcomingReminders} reached your selected reminder time today` : ""}</p></div><button className={styles.textButton} disabled={updatingReminders} onClick={() => void dismissReminders(unreadReminders)}><X size={13} />Dismiss all</button></div><ul className={styles.reminderList}>{unreadReminders.slice(0, 3).map(deadline => <li key={reminderOccurrenceKey(deadline, today)}><span><b>{deadline.title}</b><small>{deadlineLabel(deadline.date, today)} · {deadline.context}</small></span><button disabled={updatingReminders} onClick={() => void dismissReminders([deadline])}>Mark as read</button></li>)}</ul>{unreadReminders.length > 3 && <small className={styles.moreReminders}>+{unreadReminders.length - 3} more reminder{unreadReminders.length === 4 ? "" : "s"}</small>}</div><button className={styles.textButton} onClick={() => document.getElementById("deadline-title")?.scrollIntoView({ block: "center" })}>View deadlines<ArrowRight size={14} /></button></div>}
       {error && <div className={styles.errorBanner} role="alert">{error}<button className={styles.textButton} onClick={() => void refresh().catch(err => setError(err.message))}>Retry loading plan</button></div>}
       {loading ? <div className={styles.loading} role="status"><Compass size={30} /><p>Getting your workspace ready…</p></div> : <div key={accountKey}>
         {section === "overview" && <>
           <section className={styles.stats} aria-label="Plan overview">{stats.map(({ label, value, note, icon: Icon, target, color }) => <button className={styles.stat} key={label} onClick={() => { setTaskView(label === "Tasks completed" ? "completed" : "open"); setSection(target); if (label === "Due in 7 days") document.getElementById("deadline-title")?.scrollIntoView({ block: "center" }); }}><div className={styles.statTop}><span className={`${styles.statIcon} ${color}`}><Icon size={18} /></span><ArrowUpRight size={14} /></div><strong>{planReady ? value.toString().padStart(2, "0") : "–"}</strong><span className={styles.statLabel}>{label}</span><small>{note}</small></button>)}</section>
+          {(changes.length > 0 || matches.length > 0) && <div className={styles.noticeGrid}>
+            {changes.length > 0 && <section className={`${styles.panel} ${styles.noticePanel}`} aria-labelledby="event-updates-title">
+              <div className={styles.panelHeading}><div><p className={styles.kicker}>Please double-check</p><h2 id="event-updates-title">Event updates</h2></div><CalendarClock size={20} /></div>
+              <ul className={styles.noticeList}>{changes.map(change => <li key={change.item.id}>
+                <div><b>{change.item.title}</b>
+                  {change.changes.includes("removed") ? <small>No longer listed in the Compass catalog. Check the official page before you go.</small>
+                    : <small>{change.changes.includes("time") && <>Time: <s>{formatEventTime(change.item.eventSnapshot?.event_start)}</s> → {formatEventTime(change.record?.event_start)}</>}{change.changes.length > 1 && <br />}{change.changes.includes("location") && <>Place: <s>{change.item.eventSnapshot?.location || "Not listed"}</s> → {change.record?.location || "Not listed"}</>}</small>}
+                </div>
+                <span className={styles.noticeActions}>{change.record && <a href={change.record.registration_url || change.record.source_url} target="_blank" rel="noreferrer">Official page<ArrowUpRight size={12} /></a>}<button disabled={noticeBusy === change.item.id} onClick={() => void acknowledge(change)}>Got it</button></span>
+              </li>)}</ul>
+            </section>}
+            {matches.length > 0 && <section className={`${styles.panel} ${styles.noticePanel}`} aria-labelledby="new-matches-title">
+              <div className={styles.panelHeading}><div><p className={styles.kicker}>Recently added</p><h2 id="new-matches-title">New for you</h2></div><Sparkles size={20} /></div>
+              <ul className={styles.noticeList}>{matches.slice(0, 4).map(({ record, term }) => <li key={record.id}>
+                <div><b>{record.title}</b><small>{record.event_start ? `${formatEventTime(record.event_start)} · ` : ""}{record.department || record.organization} · matches “{term}”</small></div>
+                <span className={styles.noticeActions}><a href={record.registration_url || record.profile_url || record.source_url} target="_blank" rel="noreferrer">Source<ArrowUpRight size={12} /></a><button disabled={noticeBusy === record.id} onClick={() => void saveMatch(record)}><BookmarkPlus size={12} />Save</button></span>
+              </li>)}</ul>
+              {matches.length > 4 && <small className={styles.moreReminders}>+{matches.length - 4} more</small>}
+              <p className={styles.deadlineHint}>Based on your major and interests in My profile.</p>
+            </section>}
+          </div>}
           <div className={styles.overviewGrid}>
             <section className={`${styles.panel} ${styles.nextSteps}`} aria-labelledby="next-title"><div className={styles.panelHeading}><div><p className={styles.kicker}>A little progress today</p><h2 id="next-title">Your next steps</h2></div><button className={styles.textButton} onClick={() => setSection("tasks")}>View all<ArrowRight size={14} /></button></div>
               {openTasks.length ? <TaskList tasks={openTasks.slice(0, 4)} items={items} today={today} onUpdate={changeTask} onRemove={deleteTask} /> : <div className={styles.empty}><span className={styles.emptyIcon}><ListTodo size={28} /></span><h3>{summary.completedTasks ? "A little breathing room." : "Big plans start small."}</h3><p>{summary.completedTasks ? "Your tasks are complete. Add your next step when you’re ready." : "Add a next step to a saved opportunity. We’ll keep it all together here."}</p><button className={styles.outlineButton} onClick={() => setSection(items.length ? "tasks" : "saved")}><Plus size={15} />{items.length ? "Plan a next step" : "Start your plan"}</button></div>}

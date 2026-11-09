@@ -6607,5 +6607,119 @@
         "count": 1
       }
     ]
+  },
+  {
+    "id": "WEB-7e48f154e9",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/16/cpd-workshop-pre-law-internship-workshop-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-cpd-pre-law-internship-workshop-2026-11-16",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-fdd1713b72",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/17/laney-graduate-school-masters-info-session-cs-data-science-economics-programs/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-lgs-masters-cs-data-science-economics-2026-11-17",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3567d6a00b",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/18/smbc-resume-review-workshop/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-smbc-resume-review-workshop-2026-11-18",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-4b1d82031a",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/18/media-arts-communication-networking-night-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-media-arts-communication-networking-night-2026-11-18",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3b2eedcdcf",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/19/how-to-navigate-financial-services-recruiting-as-a-first-year-student/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-smbc-financial-services-first-year-2026-11-19",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-437ee8f6fd",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/19/paid-summer-internships-at-youth-villages-virtual-information-session/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-youth-villages-paid-summer-internships-2026-11-19",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
   }
 ]

@@ -40,6 +40,8 @@ class OpportunityRecord(BaseModel):
     personal_url: HttpUrl | None = None
     profile_url: HttpUrl | None = None
     last_verified_at: date
+    # Date the record joined the published catalog; drives "New for you". Null for the original catalog.
+    added_on: date | None = None
     source_passages: list[str] = Field(default_factory=list)
 
     @model_validator(mode="after")
