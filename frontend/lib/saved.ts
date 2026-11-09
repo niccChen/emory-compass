@@ -1,4 +1,4 @@
-import type { OpportunityRecord, SavedItem } from "@/lib/types";
+import type { EventSnapshot, OpportunityRecord, SavedItem } from "@/lib/types";
 import { safeSourceUrl } from "@/lib/compass-conversation";
 import { supabase } from "@/lib/supabase";
 
@@ -29,6 +29,7 @@ type SavedRow = {
   status: SavedItem["status"];
   personal_deadline: string | null;
   notes: string;
+  event_snapshot: EventSnapshot | null;
   catalog_records: {
     title: string;
     record_type: SavedItem["itemType"];
@@ -74,6 +75,7 @@ function fromRow(row: SavedRow): SavedItem {
     status: row.status,
     personalDeadline: row.personal_deadline ?? undefined,
     notes: row.notes,
+    eventSnapshot: row.event_snapshot ?? null,
   };
 }
 
@@ -81,7 +83,7 @@ export async function loadSavedItems(): Promise<SavedItem[]> {
   if (!(await currentUserId())) return loadLocal();
   const { data, error } = await supabase!
     .from("saved_items")
-    .select("id, catalog_record_id, status, personal_deadline, notes, catalog_records(title, record_type, source_url, profile_url, lab_url, personal_url)")
+    .select("id, catalog_record_id, status, personal_deadline, notes, event_snapshot, catalog_records(title, record_type, source_url, profile_url, lab_url, personal_url)")
     .order("created_at", { ascending: true });
   if (error) throw new Error(error.message);
   const external = await supabase!.from("external_opportunities").select("id,title,organization,external_url,deadline,status,notes").order("created_at");
@@ -127,8 +129,25 @@ export async function saveRecord(record: OpportunityRecord, expectedUserId?: str
       title: record.title,
       sourceUrl: record.lab_url || record.personal_url || record.profile_url || record.source_url,
       status: "interested",
+      // Signed-in saves get the same snapshot from a database trigger.
+      eventSnapshot: isEvent(record) ? { event_start: record.event_start, event_end: record.event_end, location: record.location } : null,
     },
   ]);
+}
+
+function isEvent(record: Pick<OpportunityRecord, "record_type">): boolean {
+  return record.record_type === "academic_event" || record.record_type === "career_event";
+}
+
+/** Marks an event change as seen by storing the current time and place, or stops tracking a removed event. */
+export async function acknowledgeEventChange(item: SavedItem, record: OpportunityRecord | null): Promise<void> {
+  const snapshot: EventSnapshot | null = record ? { event_start: record.event_start, event_end: record.event_end, location: record.location } : null;
+  if (await currentUserId()) {
+    const { error } = await supabase!.from("saved_items").update({ event_snapshot: snapshot }).eq("id", item.id);
+    if (error) throw new Error(error.message);
+    return;
+  }
+  storeLocal(loadLocal().map(entry => entry.id === item.id ? { ...entry, eventSnapshot: snapshot } : entry));
 }
 
 export async function updateSavedItem(id: string, patch: Partial<Pick<SavedItem, "status" | "personalDeadline" | "notes">>, itemType?: SavedItem["itemType"]): Promise<void> {

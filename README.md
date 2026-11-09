@@ -80,7 +80,7 @@ Retrieval currently uses illustrative training labels. See the [agent architectu
 
 ## Run locally
 
-Use **Python 3.10+**, **Node.js 20.9+**, and npm.
+Use **Python 3.10 to 3.12** (the pinned numpy 1.26 has no Python 3.13 wheels), **Node.js 20.9+**, and npm.
 
 ```bash
 git clone https://github.com/niccChen/emory-compass.git

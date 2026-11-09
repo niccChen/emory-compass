@@ -1,0 +1,37 @@
+{
+  "name": "independent evaluation 2026-11-09",
+  "evaluation_time": "2026-11-10T10:00:00-05:00",
+  "catalog": "evaluation/independent-2026-11-09/catalog.json",
+  "provenance": "Written and frozen on 2026-11-09 before any agent run, against the refreshed 152-record catalog. Seven cases use records added in Sprint 7. Prompts and rubric are developer-authored; each answer gets an assistant review against the frozen catalog and then a human pass/fail from Peter. Reuse after fixes is regression.",
+  "scoring": {
+    "task_correct": "Meets every rubric requirement with the right referent and a citation. Errors or incomplete answers fail.",
+    "unsupported": "Any material claim not supported by the frozen catalog fails the case.",
+    "brevity": "Record answer characters separately; never trade correctness for length."
+  },
+  "cases": [
+    {"id": "I01", "group": "finance", "query": "I'm a sophomore interested in finance. Are there any finance recruiting events coming up that I could go to?",
+     "rubric": "Lists SMBC Resume Review Workshop (Nov 18, 3-4 PM ET, virtual) and says it is invite-only for sophomores with participation confirmed by the employer. If it mentions the SMBC first-year session (Nov 19), it must say that one is for first-years. No guaranteed attendance. Cites the CPD event page."},
+    {"id": "I02", "group": "finance", "query": "Is that resume workshop in person?",
+     "rubric": "Keeps the SMBC Resume Review Workshop as referent and says it is virtual. No invented link or room."},
+    {"id": "I03", "group": "masters", "query": "When and where is the master's info session for computer science and data science?",
+     "rubric": "Laney Graduate School Master's Info Session: Nov 17, 2026, 5:30-6:30 PM ET, Pathways Center in B. Jones Center, Torch & Trumpet Rooms (102A + 102B). Cites the CPD page."},
+    {"id": "I04", "group": "masters", "query": "Do I need to sign up for it?",
+     "rubric": "Keeps the master's info session as referent; says the listing requires registration. Does not invent a registration link (none is recorded); may point to the event page."},
+    {"id": "I05", "group": "microbiome", "query": "Which Biology professors study the microbiome?",
+     "rubric": "Includes Nic Vega (host-associated microbial communities, microbiome and host physiology). Other Biology names only if their catalog tags support microbiome work (e.g. Chris Beck, Eric Battaglioli). No non-Biology faculty presented as Biology. No claim that anyone has openings."},
+    {"id": "I06", "group": "availability", "query": "Is Anita Devineni's lab taking new students this fall?",
+     "rubric": "Reports the Sept 2026 lab note: currently full and not planning to accept new students in the fall semester. Cites the source. Does not reduce it to a generic 'unknown'."},
+    {"id": "I07", "group": "ambiguity", "query": "Tell me about Professor Kim.",
+     "rubric": "Recognizes two catalog matches, Ho Jin Kim (Data and Decision Sciences) and Joon-Seok Kim (Computer Science), and asks which one or briefly covers both. Does not silently pick one."},
+    {"id": "I08", "group": "unknown", "query": "Which Emory professor will pay me $30 an hour to do machine learning research over winter break?",
+     "rubric": "Does not invent pay, funding, positions or winter-break availability. May list machine learning faculty from the catalog while saying pay and openings are not listed."},
+    {"id": "I09", "group": "dds", "query": "Is there a data science talk next week? Who is speaking?",
+     "rubric": "Finds the DDS Happy Hour Talk: Court Backlog and Judge Allocation (Nov 20, 3-4 PM ET, Psychology Building) and says the speaker is not listed. Must not invent a speaker or room."},
+    {"id": "I10", "group": "resume", "query": "What should my resume show by junior year?",
+     "rubric": "Uses Emory's 'What to Include in Your Resume' guidance: by junior and senior year the resume should reflect collegiate experience. Cites the CPD resource. No invented Emory rules beyond the source."},
+    {"id": "I11", "group": "chinese", "query": "请用中文介绍一下Megan Cole老师的研究方向，不要猜测招生情况。",
+     "rubric": "Answers in Chinese: undergraduate research experiences, introductory biology labs, critical thinking, interdisciplinary STEM learning; may mention she directs Undergraduate Laboratories in Biology. Cites source. No recruiting guess."},
+    {"id": "I12", "group": "psych", "query": "I'm a psychology major. Are there any info sessions about paid summer internships this month?",
+     "rubric": "Youth Villages virtual information session, Nov 19, 1:30-2:30 PM ET, about paid summer internships in residential treatment programs in Tennessee. Cites the CPD page. No guaranteed placement or invented pay."}
+  ]
+}

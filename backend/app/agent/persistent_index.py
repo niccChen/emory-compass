@@ -16,6 +16,8 @@ def ordered_fingerprint(records: list[OpportunityRecord]) -> str:
     payload = []
     for record in records:
         row = record.model_dump(mode="json")
+        # added_on only drives "New for you"; it is not searched, so it must not invalidate the index.
+        row.pop("added_on", None)
         # Postgres normalizes timestamptz to UTC; identical instants in a JSON
         # source may use the local Eastern offset. This is not a content change.
         for field in ("event_start", "event_end"):
