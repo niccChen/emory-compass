@@ -59,7 +59,10 @@ def test_singular_seminar_eligibility_does_not_filter_out_event(catalog,runtime,
         'academic-event-econometrics-rahul-singh-2026-11-04',
         'academic-event-econometrics-philippe-rigollet-2026-11-12'])]
     _sessions['eligibility-regression']={'ranked':rows,'last_query':'Rahul Singh seminar','active_compared_ids':[],'updated_at':time()}
-    answer=run_search(SearchRequest(query='Can a first-year undergraduate definitely attend that talk without registering?',session_id='eligibility-regression'),catalog,runtime,config)
+    # Pin the clock before the November 4 seminar; otherwise the event expires and the test depends on today's date.
+    from datetime import datetime
+    from app.services.lifecycle import EMORY_TIMEZONE
+    answer=run_search(SearchRequest(query='Can a first-year undergraduate definitely attend that talk without registering?',session_id='eligibility-regression'),catalog,runtime,config,now=datetime(2026,10,29,12,tzinfo=EMORY_TIMEZONE))
     assert [r.record.id for r in answer.results]==['academic-event-econometrics-rahul-singh-2026-11-04']
     assert 'eligibility or registration requirements' in answer.answer
 

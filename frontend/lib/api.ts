@@ -2,8 +2,8 @@ import type { AiStatus, OpportunityRecord, SearchOptions, SearchResponse } from 
 
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
 
-export async function getCatalog(): Promise<OpportunityRecord[]> {
-  const response = await fetch(`${API_BASE}/api/catalog`, { cache: "no-store" });
+export async function getCatalog(options: { includeExpired?: boolean } = {}): Promise<OpportunityRecord[]> {
+  const response = await fetch(`${API_BASE}/api/catalog${options.includeExpired ? "?include_expired=true" : ""}`, { cache: "no-store" });
   if (!response.ok) throw new Error("Compass catalog is unavailable.");
   return response.json();
 }

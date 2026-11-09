@@ -16,7 +16,7 @@ CATALOG_COLUMNS = (
     "id", "record_type", "title", "organization", "department", "summary", "tags", "audience",
     "event_start", "event_end", "location", "source_name", "source_url", "source_excerpt",
     "contact_url", "registration_url", "lab_url", "personal_url", "profile_url", "last_verified_at",
-    "source_passages",
+    "source_passages", "added_on",
 )
 
 

@@ -123,7 +123,7 @@ def main() -> None:
         columns = ["id", "record_type", "title", "organization", "department", "summary", "tags", "audience",
                    "event_start", "event_end", "location", "source_name", "source_url", "source_excerpt",
                    "source_passages", "contact_url", "registration_url", "lab_url", "personal_url", "profile_url",
-                   "last_verified_at"]
+                   "last_verified_at", "added_on"]
         array_columns = {"tags", "audience", "source_passages"}
         for r in catalog:
             # Older hand-written records omit empty list fields; the columns are NOT NULL arrays.
