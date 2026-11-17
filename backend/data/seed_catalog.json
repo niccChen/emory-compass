@@ -5338,5 +5338,299 @@
     "contact_url": null,
     "registration_url": null,
     "last_verified_at": "2026-10-05"
+  },
+  {
+    "id": "career-fao-schwarz-fellowship-2026-11-17",
+    "record_type": "career_event",
+    "title": "FAO Schwarz Fellowship in Social Impact Info Session",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Virtual employer info session with the FAO Schwarz Fellowship program, which places fellows in social-impact roles at nonprofits and social enterprises. Attendees learn about fellowship eligibility, compensation, and the application process.",
+    "tags": [
+      "nonprofit",
+      "social impact",
+      "fellowship",
+      "employer information session",
+      "networking"
+    ],
+    "audience": [
+      "all students"
+    ],
+    "event_start": "2026-11-17T14:00:00-05:00",
+    "event_end": "2026-11-17T14:45:00-05:00",
+    "location": "Virtual; RSVP via Handshake",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "FAO Schwarz Fellowship in Social Impact Info Session - November 2026, Tue, Nov 17 from 2pm - 2:45pm",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "career-laney-ms-info-session-2026-11-17",
+    "record_type": "career_event",
+    "title": "Laney Graduate School Master's Info Session: CS, Data Science & Economics",
+    "organization": "Emory Laney Graduate School",
+    "department": null,
+    "summary": "Information session about Laney Graduate School master's programs in Computer Science, Data Science, and Economics. Learn about admission requirements, curriculum, funding, and career outcomes.",
+    "tags": [
+      "graduate school",
+      "computer science",
+      "data science",
+      "economics",
+      "master's program",
+      "information session"
+    ],
+    "audience": [
+      "undergraduate students",
+      "graduate students"
+    ],
+    "event_start": "2026-11-17T17:30:00-05:00",
+    "event_end": "2026-11-17T18:30:00-05:00",
+    "location": "Virtual or on-campus; RSVP via Handshake",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "Laney Graduate School Master's Info Session: CS, Data Science & Economics Programs, Tue, Nov 17 from 5:30pm - 6:30pm",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "career-smbc-resume-review-2026-11-18",
+    "record_type": "career_event",
+    "title": "SMBC Resume Review Workshop",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Resume review workshop in partnership with SMBC (Sumitomo Mitsui Banking Corporation). Get one-on-one feedback on your resume from professionals and learn what financial-services employers look for.",
+    "tags": [
+      "resume",
+      "finance",
+      "banking",
+      "workshop",
+      "career preparation"
+    ],
+    "audience": [
+      "undergraduate students",
+      "graduate students"
+    ],
+    "event_start": "2026-11-18T15:00:00-05:00",
+    "event_end": "2026-11-18T16:00:00-05:00",
+    "location": "B. Jones Center or Virtual; RSVP via Handshake",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "SMBC Resume Review Workshop, Wed, Nov 18 from 3pm - 4pm",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "career-fin-services-first-year-2026-11-19",
+    "record_type": "career_event",
+    "title": "How to Navigate Financial Services Recruiting as a First-Year Student",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "CPD workshop for first-year students interested in investment banking, consulting, and financial services. Covers timeline, networking, and how to position yourself early in your Emory career.",
+    "tags": [
+      "finance",
+      "consulting",
+      "investment banking",
+      "first-year",
+      "workshop",
+      "recruiting timeline"
+    ],
+    "audience": [
+      "first-year undergraduate students",
+      "undergraduate students"
+    ],
+    "event_start": "2026-11-19T15:00:00-05:00",
+    "event_end": "2026-11-19T16:00:00-05:00",
+    "location": "B. Jones Center or Virtual; RSVP via Handshake",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "How to Navigate Financial Services Recruiting as a First-Year Student, Thu, Nov 19 from 3pm - 4pm",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "career-wpp-media-launchpad-2026-12-08",
+    "record_type": "career_event",
+    "title": "WPP Media Launch Pad Info Session",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Employer information session with WPP Media Launch Pad, a rotational early-career program in media, advertising, and marketing communications. Learn about full-time roles and the application process.",
+    "tags": [
+      "media",
+      "advertising",
+      "marketing",
+      "employer information session",
+      "full-time",
+      "networking"
+    ],
+    "audience": [
+      "undergraduate students",
+      "graduate students"
+    ],
+    "event_start": "2026-12-08T16:00:00-05:00",
+    "event_end": "2026-12-08T17:00:00-05:00",
+    "location": "Virtual or on-campus; RSVP via Handshake",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "WPP Media Launch Pad Info Session, Tue, Dec 8 from 4pm - 5pm",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "resource-cpd-career-coaching",
+    "record_type": "career_resource",
+    "title": "CPD One-on-One Career Coaching",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Free 30-minute career coaching appointments with a CPD coach who specializes in your career community. Coaches help with resume review, job search strategy, interview prep, and exploring career paths.",
+    "tags": [
+      "career coaching",
+      "advising",
+      "resume",
+      "interview prep",
+      "job search",
+      "internship"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "B. Jones Center, 200 Dowman Drive, Suite 200; also virtual",
+    "source_name": "Emory CPD Career Coaching",
+    "source_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "source_excerpt": "These 30-minute collaborative appointments are personalized, focused, and built around your goals.",
+    "contact_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "registration_url": null,
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "resource-cpd-essentials-101",
+    "record_type": "career_resource",
+    "title": "CPD Career Essentials 101: Self-Guided Online Course",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Free self-paced online course covering resume and cover letter writing, job and internship searching, LinkedIn and personal branding, interview skills, and networking. Includes a module connecting your major to career opportunities.",
+    "tags": [
+      "career preparation",
+      "resume",
+      "job search",
+      "LinkedIn",
+      "interviewing",
+      "online course",
+      "self-paced"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "Online",
+    "source_name": "Emory CPD Career Coaching",
+    "source_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "source_excerpt": "This interactive online course helps Emory students feel confident and prepared for life after college.",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "resource-cpd-recruiting-timelines",
+    "record_type": "career_resource",
+    "title": "CPD Recruiting Timelines by Industry",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Industry-specific PDF guides showing when internship and full-time hiring typically opens for Business/Consulting/Finance, Health Care, Technology, Law, Nonprofit, Government, and other sectors. Essential for planning your application timeline.",
+    "tags": [
+      "recruiting timeline",
+      "internship",
+      "full-time",
+      "career planning",
+      "business",
+      "consulting",
+      "finance",
+      "health care",
+      "technology",
+      "law"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "Online (downloadable PDFs)",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "Industries don't all recruit on the same timeline. Learn when internship and full-time hiring typically occurs within your career community so you can plan ahead and apply with confidence.",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "academic-bioentrepreneurship-networking-2026-11-19",
+    "record_type": "academic_event",
+    "title": "Bioentrepreneurship Networking: ACME POCT, HomeLab & AppHatchery",
+    "organization": "Emory Innovation Center",
+    "department": "School of Medicine",
+    "summary": "Year-end bioentrepreneurship networking featuring speaker Wilbur Lam (MD, PhD) and interactive tech stations on rapid diagnostics, low-cost instrumentation, and space-enabled bioengineering. Co-sponsored by ACME POCT, Georgia Tech HomeLab, and CTSA AppHatchery. Free food; open to all.",
+    "tags": [
+      "bioentrepreneurship",
+      "networking",
+      "innovation",
+      "diagnostics",
+      "bioengineering",
+      "life sciences"
+    ],
+    "audience": [
+      "all students",
+      "faculty",
+      "staff"
+    ],
+    "event_start": "2026-11-19T16:30:00-05:00",
+    "event_end": "2026-11-19T18:00:00-05:00",
+    "location": "HSRB-II, Room N600 (6th floor), 1750 Haygood Drive NE, Atlanta, GA 30307",
+    "source_name": "Emory University Events",
+    "source_url": "https://www.emory.edu/events",
+    "source_excerpt": "Bioentrepreneurship Networking — November 19 — 4:30 – 6:00 p.m., HSRB-II, 6th floor, N600",
+    "contact_url": null,
+    "registration_url": "https://www.emory.edu/events",
+    "last_verified_at": "2026-11-17"
+  },
+  {
+    "id": "academic-techstars-founder-catalyst-2026",
+    "record_type": "academic_event",
+    "title": "Techstars Emory Founder Catalyst 2027 — Applications Open",
+    "organization": "Techstars / Emory University",
+    "department": null,
+    "summary": "Free 10-week pre-accelerator for early-stage Emory-affiliated founders (students, faculty, staff, alumni) to strengthen business models, refine pitches, and prepare to raise capital. Applications open through December 4, 2026.",
+    "tags": [
+      "startup",
+      "entrepreneurship",
+      "pre-accelerator",
+      "funding",
+      "pitch",
+      "innovation",
+      "application"
+    ],
+    "audience": [
+      "undergraduate students",
+      "graduate students",
+      "faculty",
+      "staff",
+      "alumni"
+    ],
+    "event_start": "2026-10-19T00:00:00-04:00",
+    "event_end": "2026-12-04T23:59:00-05:00",
+    "location": "Application deadline December 4; program on Emory campus",
+    "source_name": "Emory University Events",
+    "source_url": "https://www.emory.edu/events",
+    "source_excerpt": "Applications are officially OPEN for the 2027 Techstars Emory Founder Catalyst Program! ... Applications due December 4 at 11:59 pm.",
+    "contact_url": null,
+    "registration_url": "https://4c546.share.hsforms.com",
+    "last_verified_at": "2026-11-17"
   }
 ]
