@@ -114,7 +114,12 @@ port = 54324
 # sender_name = "Admin"
 
 [functions.send-email-reminders]
-verify_jwt = false
+# The daily cron sends the project's anon key as its bearer token plus the x-cron-secret header.
+verify_jwt = true
+
+[functions.send-test-email]
+# Only signed-in students can ask for a test email.
+verify_jwt = true
 
 [storage]
 enabled = true

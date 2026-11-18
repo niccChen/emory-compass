@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Bell, BellOff, Check, GraduationCap, LockKeyhole, Mail, Save } from "lucide-react";
-import { categorySupports, DEFAULT_NOTIFICATION_CATEGORIES, hasBasicProfile, NOTIFICATION_CATEGORIES, requireBasicProfile, STANDARD_REMINDER_DAYS, type NotificationCategory, type NotificationChannel, type StudentProfile } from "@/lib/profile";
+import { Bell, BellOff, Check, GraduationCap, LockKeyhole, Mail, Save, Send } from "lucide-react";
+import { categorySupports, DEFAULT_NOTIFICATION_CATEGORIES, hasBasicProfile, NOTIFICATION_CATEGORIES, requireBasicProfile, sendTestEmail, STANDARD_REMINDER_DAYS, type NotificationCategory, type NotificationChannel, type StudentProfile } from "@/lib/profile";
 import styles from "./workspace.module.css";
 import { MajorSelect } from "@/components/MajorSelect";
 
@@ -21,6 +21,24 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
   const [anotherTime, setAnotherTime] = useState(initialCustom !== undefined);
   const [customDays, setCustomDays] = useState(initialCustom?.toString() || "");
   const onboarding = signedIn && !hasBasicProfile(profile);
+  const [testEmail, setTestEmail] = useState<{ busy: boolean; message: string; error: string }>({ busy: false, message: "", error: "" });
+  const unsavedMessageSettings = JSON.stringify([draft.notification_channels, draft.notification_categories])
+    !== JSON.stringify([profile.notification_channels, profile.notification_categories]);
+  const testEmailHint = !signedIn ? "Sign in to use email."
+    : !profile.notification_channels.includes("email") ? "Turn on Email reminders above and save your profile first."
+    : unsavedMessageSettings ? "Save your profile first so the test uses these settings."
+    : `Sends one sample to ${email || "your Emory email"}. Up to one every 10 minutes.`;
+  const canSendTest = signedIn && profile.notification_channels.includes("email") && !unsavedMessageSettings && !testEmail.busy;
+
+  async function requestTestEmail() {
+    setTestEmail({ busy: true, message: "", error: "" });
+    try {
+      const to = await sendTestEmail();
+      setTestEmail({ busy: false, message: `Test email sent to ${to}. It should arrive within a minute.`, error: "" });
+    } catch (err) {
+      setTestEmail({ busy: false, message: "", error: err instanceof Error ? err.message : "The test email could not be sent." });
+    }
+  }
 
   function toggleChannel(channel: NotificationChannel) {
     setDraft(current => ({ ...current, notification_channels: current.notification_channels.includes(channel)
@@ -139,6 +157,14 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
                 })}
               </div>)}
             </div>
+            <div className={styles.testEmailRow}>
+              <span><strong>See what our emails look like</strong><small id="test-email-hint">{testEmailHint}</small></span>
+              <button type="button" className={styles.outlineButton} disabled={!canSendTest} aria-describedby="test-email-hint" onClick={() => void requestTestEmail()}>
+                <Send size={14} />{testEmail.busy ? "Sending…" : "Send me a test email"}
+              </button>
+            </div>
+            {testEmail.message && <p className={styles.success} role="status"><Check size={16} />{testEmail.message}</p>}
+            {testEmail.error && <p className={styles.error} role="alert">{testEmail.error}</p>}
           </fieldset>
         </fieldset>
         <div className={styles.formFooter}><span className={styles.privacy}><LockKeyhole size={14} />{signedIn ? "Private to your account" : "Stored in this browser"}{email && <span> · {email}</span>}</span><button className={styles.primaryButton} type="submit"><Save size={15} />{busy ? "Saving…" : onboarding ? "Save and continue" : "Save profile"}</button></div>

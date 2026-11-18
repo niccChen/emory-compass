@@ -7,3 +7,15 @@ Run: gpt-4o-mini, mode auto, evaluation time 2026-11-10 10:00 ET, on Peter's Mac
 Review: each answer was checked against the frozen catalog by the assistant, then given a human pass/fail by Peter. Result 9 / 12 pass; mean 5.2 s per answer; 41 model calls.
 
 Misses: I03/I04 searched academic events only while the master's info session is stored as a career event; I10 attached Emory's citation to general advice. I01 passed with a note (an extra "register" line). These are Sprint 8 fixes. Once used for fixes, this suite becomes regression, not a fresh estimate.
+
+## Sprint 8 re-tests (2026-11-17)
+
+Same frozen questions and catalog, after fixing the misses. These are regression checks, not fresh accuracy estimates.
+
+| Run | Agent | Result | Mean time |
+|---|---|---|---|
+| 2026-11-09 | Sprint 7 | 9 pass, 3 fail (I03, I04, I10) | 5.2 s |
+| retest | + event types, no uncited advice | 10 pass, I01 borderline, I04 fail | 6.3 s |
+| retest3 | + follow-up "it" fix | 11 pass, I01 borderline | 5.5 s |
+
+I01 still leaves out that the SMBC workshop is invite-only. Answers and verdicts: answers-retest.md, answers-retest3.md. An extra run on the pre-fix code (retest2-before-followup-fix) passed I04 by chance, which shows run-to-run variation. A run with an expired OpenAI key (retest-openai-auth-failed) used the fallback mode and is not a result.

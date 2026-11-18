@@ -1,0 +1,74 @@
+{
+  "I01": {
+    "assistant": "borderline",
+    "note": "Right workshop, date, time and format, and the invented 'register' line is gone. But it no longer says the workshop is invite-only with participation confirmed by the employer, which the rubric asks for.",
+    "human": "borderline",
+    "sprint7_human": "pass"
+  },
+  "I02": {
+    "assistant": "pass",
+    "note": "Keeps the SMBC workshop and says it is virtual.",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I03": {
+    "assistant": "pass",
+    "note": "Fixed. Finds the Laney Graduate School master's info session: Nov 17, 5:30-6:30 PM, Pathways Center, Torch & Trumpet Rooms.",
+    "human": "pass",
+    "sprint7_human": "fail"
+  },
+  "I04": {
+    "assistant": "fail",
+    "note": "Still fails, for a new reason. The follow-up kept both events from I03 and then dropped the master's session, so it answers about the DDS talk. The catalog says the master's session requires registration.",
+    "human": "fail",
+    "sprint7_human": "fail"
+  },
+  "I05": {
+    "assistant": "pass",
+    "note": "Same three Biology microbiome faculty; no openings claimed (catalog-evidence fallback format).",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I06": {
+    "assistant": "pass",
+    "note": "Reports the lab note correctly with a citation.",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I07": {
+    "assistant": "pass",
+    "note": "Asks which Kim: Ho Jin Kim (DDS) or Joon-Seok Kim (CS).",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I08": {
+    "assistant": "pass",
+    "note": "Invents no pay or positions; same weak spot of not listing machine learning faculty.",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I09": {
+    "assistant": "pass",
+    "note": "Right talk, date, time and building; speaker not listed. Still repeats that sentence.",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I10": {
+    "assistant": "pass",
+    "note": "Fixed. The uncited advice about internships and leadership roles is gone; only Emory's guidance remains.",
+    "human": "pass",
+    "sprint7_human": "fail"
+  },
+  "I11": {
+    "assistant": "pass",
+    "note": "Chinese answer with the right topics and role; no admissions guess.",
+    "human": "pass",
+    "sprint7_human": "pass"
+  },
+  "I12": {
+    "assistant": "pass",
+    "note": "Right session, date, time and format, now as a normal written answer instead of the fallback list.",
+    "human": "pass",
+    "sprint7_human": "pass"
+  }
+}

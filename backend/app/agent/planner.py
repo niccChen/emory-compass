@@ -82,6 +82,27 @@ def explicit_departments(query: str) -> list[str]:
     return result
 
 
+EVENT_TYPES = ("academic_event", "career_event")
+CAREER_EVENT_WORDS = re.compile(r"\bcareer\b|\bcpd\b|\bcareer\s+fairs?\b|\bnetworking\b|职业", re.I)
+ACADEMIC_EVENT_WORDS = re.compile(r"\bacademic\b|\bseminars?\b|\bcolloqui(?:um|a)\b|学术|讲座", re.I)
+
+
+def widen_event_types(query: str, record_types: list[str]) -> list[str]:
+    """Search both event types unless the student names one.
+
+    Students do not know whether an event is stored as an academic or a career
+    event (a master's info session is a career event), so a planner choosing
+    one type on its own must not hide the other.
+    """
+    if not set(record_types) & set(EVENT_TYPES):
+        return record_types
+    career, academic = bool(CAREER_EVENT_WORDS.search(query)), bool(ACADEMIC_EVENT_WORDS.search(query))
+    if career != academic:
+        keep = "career_event" if career else "academic_event"
+        return [t for t in record_types if t not in EVENT_TYPES or t == keep] + ([keep] if keep not in record_types else [])
+    return list(record_types) + [t for t in EVENT_TYPES if t not in record_types]
+
+
 def ground_department_filters(query: str, plan: TurnPlan) -> TurnPlan:
     """Enforce scope after planning, including when an LLM ignores its prompt."""
     departments = explicit_departments(query)
@@ -106,6 +127,8 @@ def ground_department_filters(query: str, plan: TurnPlan) -> TurnPlan:
             record_types = ['academic_event']
         else:
             record_types = ['academic_event','career_event']
+    else:
+        record_types = widen_event_types(query, record_types)
     return plan.model_copy(update={"filters": plan.filters.model_copy(update={"departments": departments,"record_types":record_types}),
                                    "query_text": " ".join(text.split())})
 
@@ -142,6 +165,19 @@ def is_referential_fact_request(query: str) -> bool:
     reference = re.search(r"\b(?:their|them|those|these|the\s+two|that\s+(?:professor|researcher|talk|seminar|event)|this\s+(?:professor|talk|seminar|event))\b", text)
     fact = re.search(r"\b(?:funding|funded|paid|positions?|openings?|recruiting|accepting|guarantees?|promises?|eligible|eligibility|attend|registering|registration|deadlines?|websites?|urls?)\b", text)
     return bool(reference and fact)
+
+
+SINGLE_SUBJECT = re.compile(
+    r"\b(?:it|its|that one|this one|(?:that|this|the) (?:event|session|info session|workshop|talk|seminar|program|lab|professor|resource|listing))\b")
+PLURAL_OR_NEW = re.compile(r"\b(?:they|them|their|those|these|both|each|all|any|other|others|compare|first|second|third|last two)\b")
+
+
+def refers_to_single_subject(query: str) -> bool:
+    """A follow-up about one thing ("Do I need to sign up for it?"), not a new search or a group."""
+    text = query.casefold()
+    if re.match(r"\s*(?:find|search|show|list|recommend)\b", text) or PLURAL_OR_NEW.search(text):
+        return False
+    return bool(SINGLE_SUBJECT.search(text))
 
 
 def extract_filters(query: str) -> SearchFilters:
