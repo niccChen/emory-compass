@@ -137,6 +137,29 @@ export function requireBasicProfile(profile: StudentProfile): StudentProfile {
   return cleaned;
 }
 
+/** Categories a student can choose to get by email when creating an account, in message center order. */
+export const SIGNUP_EMAIL_CATEGORIES = NOTIFICATION_CATEGORIES.filter(category => categorySupports(category.id, "email"));
+
+/** Keep only known, email-capable category ids; anything malformed counts as no choice. */
+export function normalizeSignupEmailChoices(value: unknown): NotificationCategory[] {
+  if (!Array.isArray(value) || value.length > SIGNUP_EMAIL_CATEGORIES.length) return [];
+  if (!value.every(item => typeof item === "string" && SIGNUP_EMAIL_CATEGORIES.some(category => category.id === item))) return [];
+  return SIGNUP_EMAIL_CATEGORIES.map(category => category.id).filter(id => value.includes(id));
+}
+
+/** Emails start off. Choosing any at sign-up turns on email for exactly those kinds and no others. */
+export function applySignupEmailChoices(profile: StudentProfile, value: unknown): StudentProfile {
+  const choices = normalizeSignupEmailChoices(value);
+  if (!choices.length) return profile;
+  const categories = structuredCloneCategories({ ...DEFAULT_NOTIFICATION_CATEGORIES, ...profile.notification_categories });
+  for (const category of SIGNUP_EMAIL_CATEGORIES) {
+    categories[category.id] = { ...categories[category.id], email: choices.includes(category.id) };
+  }
+  const channels = profile.notification_channels.includes("email") ? profile.notification_channels
+    : [...profile.notification_channels, "email" as const];
+  return { ...profile, notification_channels: channels, notification_categories: categories };
+}
+
 // Registration metadata survives email confirmation. Only fill missing basics;
 // later profile edits and interests always take precedence over signup values.
 export function mergeRegistrationProfile(profile: StudentProfile, metadata: unknown): StudentProfile {
@@ -149,8 +172,9 @@ export function mergeRegistrationProfile(profile: StudentProfile, metadata: unkn
     registered = requireBasicProfile({ ...emptyProfile, display_name: fields.display_name as string,
       major: fields.major as string, graduation_year: fields.graduation_year as number });
   } catch { return profile; }
-  return { ...profile, display_name: profile.display_name || registered.display_name,
+  const merged = { ...profile, display_name: profile.display_name || registered.display_name,
     major: profile.major || registered.major, graduation_year: profile.graduation_year ?? registered.graduation_year };
+  return applySignupEmailChoices(merged, (candidate as Record<string, unknown>).email_categories);
 }
 
 async function assertOwner(owner: string | null) {
@@ -182,4 +206,21 @@ export async function saveStudentProfile(profile: StudentProfile, owner: string 
     if (error) throw new Error("Could not save your profile: " + error.message);
   }
   return cleaned;
+}
+
+/** Asks the send-test-email Edge Function to email the signed-in student one sample. Returns the address it went to. */
+export async function sendTestEmail(): Promise<string> {
+  const fallback = "The test email could not be sent. Please try again in a moment.";
+  if (!supabase) throw new Error("Sign in to send a test email.");
+  const { data, error } = await supabase.functions.invoke("send-test-email", { body: {} });
+  if (error) {
+    const context = (error as { context?: unknown }).context;
+    let message = fallback;
+    if (context instanceof Response) {
+      try { const body = await context.json(); if (typeof body?.error === "string") message = body.error; } catch { /* keep fallback */ }
+    }
+    throw new Error(message);
+  }
+  if (!data || typeof data.to !== "string") throw new Error(fallback);
+  return data.to;
 }

@@ -42,3 +42,19 @@ Migration `supabase/migrations/20261109000000_message_center.sql`:
 - `frontend/tests/message-center.test.cjs`: settings normalization, channel rule, guest persistence, New for you and Event updates logic.
 - `supabase/functions/send-email-reminders/email_messages_test.ts`: grouping and email copy, including HTML escaping and safe links. Run with `deno test`.
 - `tests/test_added_on.py`: `added_on` parsing, API output and index fingerprint.
+
+## Email choices at sign-up (Sprint 8)
+
+Create account has an optional "Emails from Compass" step with one checkbox per email-capable kind, all unchecked. Following the Sprint 7 review, nothing is emailed unless the student picks it. The choices travel with the sign-up details (`compass_profile.email_categories`) and are applied the first time the student opens My Space (`applySignupEmailChoices` in `frontend/lib/profile.ts`): picking any turns on the email channel for exactly those kinds; picking none leaves email off. Unknown or malformed values are ignored. Tests: `frontend/tests/signup-email-choices.test.cjs`.
+
+## Send me a test email (Sprint 8)
+
+Below the Message center table, a signed-in student with Email reminders saved can email themselves one sample that lists which kinds they get by email.
+
+- `supabase/functions/send-test-email` (Verify JWT on). The recipient is always the verified account's own Emory address, never a value from the request. Unconfirmed or non-Emory accounts are refused.
+- `email_test_sends` and `claim_test_email()` (migration `20261117000000_test_emails.sql`) allow one test email per 10 minutes and 5 per day per student; a failed send does not use up the 10 minutes. Students can read only their own rows and cannot claim or insert.
+- The button stays disabled for guests, when Email reminders is off, and while switch changes are unsaved.
+- Tests: `supabase/functions/send-test-email/handler_test.ts` (11) and `tests/sql/test_email_test.sql` (11).
+- With the free Resend sender, the email only reaches the Resend account owner; other students see "could not be sent" until a sending domain is verified.
+
+Deploy: apply the migration, then deploy `send-test-email` (dashboard editor or `supabase functions deploy send-test-email`). It reuses the `RESEND_API_KEY`, `REMINDER_FROM_EMAIL` and `APP_URL` secrets.

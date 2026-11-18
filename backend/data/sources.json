@@ -6721,5 +6721,138 @@
         "count": 1
       }
     ]
+  },
+  {
+    "id": "WEB-40de157136",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/19/%f0%9f%93%8b-americorps-nccc-ready-to-apply/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-americorps-nccc-ready-to-apply-2026-11-19",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-43bc8d8e62",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/20/grad-school-application-support-drop-ins/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-grad-school-application-drop-ins-2026-11-20",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-93ba00716e",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/02/ares-campus-recruiting-virtual-information-session/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-ares-campus-recruiting-info-session-2026-12-02",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7f669a1563",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/04/ask-a-teacher-open-office-half-hours-for-non-traditional-teaching-candidates/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-nyu-teacher-residency-office-hours-2026-12-04",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-76258721da",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/04/pgia-senior-career-cohort-6/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2026-12-04",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-b0c66982e1",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/08/wpp-media-launch-pad-info-session-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-wpp-media-launch-pad-info-session-2026-12-08",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1523a97bab",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/10/houlihan-lokey-information-session-financial-and-valuation-advisory-3/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-houlihan-lokey-fva-info-session-2026-12-10",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
   }
 ]

@@ -13,6 +13,7 @@ from openai import APIError
 from pydantic import BaseModel, Field
 
 from app.agent.evidence import build_rag_context, wants_chinese_prose
+from app.agent.verification import strip_unsupported_advice
 from app.models import EvidenceMatch, EvidenceSnippet, QueryRequirement, SearchFilters, TurnPlan, VerificationResult
 from app.settings import Settings
 from app.services.lifecycle import get_current_time
@@ -209,6 +210,8 @@ class LLMTools:
             "For each requested condition disclose missing support. Ranking scores do not prove qualification. "
             "Do not describe a heuristic alignment judgment as a verified fact. Do not discuss unasked dimensions "
             "or repeat the same missing-evidence disclaimer for every person. State a shared limitation once. "
+            "Do not add advice, tips or instructions (for example to register, apply early or include internships) "
+            "unless the evidence states them; a citation means the catalog says it. "
             "Use names rather than guessing gendered pronouns. Do not write 'evidence supports their relevance'. "
             "For unknown openings/funding say 'The supplied catalog does not confirm ...', not 'Neither professor "
             "has confirmed ...': missing catalog evidence says nothing about what professors have said elsewhere. "
@@ -241,6 +244,9 @@ class LLMTools:
                 if not set(re.findall(r"E\d+", suffix.group(1))) <= set(refs):
                     raise ValueError("Unknown inline evidence references.")
                 text = text[:suffix.start()].rstrip()
+            text = strip_unsupported_advice(text, " ".join(handles[ref].title + " " + handles[ref].source_excerpt for ref in refs))
+            if not text:
+                continue
             people = {handles[ref].record_id: handles[ref].title for ref in refs}
             if len(people) == 1:
                 name = next(iter(people.values()))
@@ -257,6 +263,8 @@ class LLMTools:
                 snippet = handles[ref]
                 sources.setdefault((snippet.record_id, str(snippet.source_url)), snippet)
             paragraphs.append(text + " " + " ".join(f"[{s.citation}]({s.source_url})" for s in sources.values()))
+        if not paragraphs:
+            raise ValueError("Generated answer had only unsupported advice.")
         note = output.insufficiency_note.strip()
         if re.search(r"https?://|\[[^\]]*\]\(", note):
             raise ValueError("Limitations cannot introduce unverified links.")

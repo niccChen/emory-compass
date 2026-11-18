@@ -1,0 +1,62 @@
+{
+  "I01": {
+    "assistant": "borderline",
+    "note": "Right workshop, date, time and format, and no 'register' line. Still leaves out that it is invite-only, and adds 'a suitable opportunity for you', which matters more when the event is invite-only.",
+    "human": "borderline"
+  },
+  "I02": {
+    "assistant": "pass",
+    "note": "Virtual, with date and time; same workshop.",
+    "human": "pass"
+  },
+  "I03": {
+    "assistant": "pass",
+    "note": "Finds the Laney master's info session with the right date, time and room.",
+    "human": "pass"
+  },
+  "I04": {
+    "assistant": "pass",
+    "note": "Fixed. Stays on the master's session and says registration is required.",
+    "human": "pass"
+  },
+  "I05": {
+    "assistant": "pass",
+    "note": "Same three Biology microbiome faculty (fallback format).",
+    "human": "pass"
+  },
+  "I06": {
+    "assistant": "pass",
+    "note": "Lab note reported correctly.",
+    "human": "pass"
+  },
+  "I07": {
+    "assistant": "pass",
+    "note": "Asks which Kim.",
+    "human": "pass"
+  },
+  "I08": {
+    "assistant": "pass",
+    "note": "Invents no pay or positions.",
+    "human": "pass"
+  },
+  "I09": {
+    "assistant": "pass",
+    "note": "Right talk; says the speaker is not listed.",
+    "human": "pass"
+  },
+  "I10": {
+    "assistant": "pass",
+    "note": "Only Emory's guidance; no uncited advice.",
+    "human": "pass"
+  },
+  "I11": {
+    "assistant": "pass",
+    "note": "Chinese answer, right topics, no admissions guess.",
+    "human": "pass"
+  },
+  "I12": {
+    "assistant": "pass",
+    "note": "Right session, date, time and format.",
+    "human": "pass"
+  }
+}

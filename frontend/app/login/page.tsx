@@ -3,12 +3,12 @@
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, Bookmark, Check, Compass, GraduationCap, ListTodo, LockKeyhole } from "lucide-react";
+import { ArrowRight, Bookmark, Check, Compass, GraduationCap, ListTodo, LockKeyhole, Mail } from "lucide-react";
 import { captureGuestBeforeLogin, takeImportedConversation } from "@/lib/conversation-history";
 import { useGuestConversationImport } from "@/components/GuestConversationImport";
 import { supabase } from "@/lib/supabase";
 import { importLocalItems } from "@/lib/saved";
-import { emptyProfile, requireBasicProfile } from "@/lib/profile";
+import { emptyProfile, requireBasicProfile, SIGNUP_EMAIL_CATEGORIES, type NotificationCategory } from "@/lib/profile";
 import { MajorSelect } from "@/components/MajorSelect";
 import styles from "./login.module.css";
 
@@ -28,6 +28,9 @@ export default function LoginPage() {
   const [name, setName] = useState("");
   const [major, setMajor] = useState("");
   const [year, setYear] = useState("");
+  const [emailChoices, setEmailChoices] = useState<NotificationCategory[]>([]);
+  const toggleEmailChoice = (id: NotificationCategory) =>
+    setEmailChoices(current => current.includes(id) ? current.filter(value => value !== id) : [...current, id]);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -54,6 +57,7 @@ export default function LoginPage() {
       const { data, error: authError } = profile
         ? await supabase.auth.signUp({ ...credentials, options: { data: { compass_profile: {
           display_name: profile.display_name, major: profile.major, graduation_year: profile.graduation_year,
+          email_categories: emailChoices,
         } } } })
         : await supabase.auth.signInWithPassword(credentials);
       if (authError) throw authError;
@@ -86,6 +90,14 @@ export default function LoginPage() {
               <label>Undergraduate major<MajorSelect required value={major} onChange={setMajor} /></label>
               <label>Expected graduation year<input required name="graduationYear" type="number" min="2000" max="2100" step="1" placeholder="e.g. 2028" value={year} onChange={e => setYear(e.target.value)} /></label>
             </div></div>}
+            {mode === "sign-up" && <fieldset className={styles.emailChoices} aria-describedby="email-choices-hint">
+              <legend><Mail size={14} />Emails from Compass <span>Optional</span></legend>
+              <p id="email-choices-hint">Nothing is emailed unless you pick it. You can change this anytime in My profile.</p>
+              <div className={styles.choiceList}>{SIGNUP_EMAIL_CATEGORIES.map(category => <label key={category.id} className={emailChoices.includes(category.id) ? styles.choiceOn : ""}>
+                <input type="checkbox" checked={emailChoices.includes(category.id)} onChange={() => toggleEmailChoice(category.id)} />
+                <span><strong>{category.label}</strong><small>{category.id === "deadline_reminders" ? "Before your deadlines, at times you can change later." : category.description}</small></span>
+              </label>)}</div>
+            </fieldset>}
             <div className={styles.credentials}>{mode === "sign-up" && <h3>Your sign-in details</h3>}
               <label>Emory email<input type="email" required autoComplete="email" placeholder="netid@emory.edu" value={email} onChange={event => setEmail(event.target.value)} /></label>
               <label>Password<input type="password" required minLength={mode === "sign-up" ? MIN_PASSWORD : undefined} autoComplete={mode === "sign-in" ? "current-password" : "new-password"} value={password} onChange={event => setPassword(event.target.value)} aria-describedby={mode === "sign-up" ? "password-hint" : undefined} />{mode === "sign-up" && <span id="password-hint" className={styles.hint}>Use at least 8 characters.</span>}</label>
