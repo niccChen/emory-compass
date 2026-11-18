@@ -58,3 +58,11 @@
 
 .noticeGrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:20px; margin:0 0 22px; }.noticePanel { padding:22px 24px!important; }.noticeList { list-style:none; padding:0; margin:12px 0 0; border-top:1px solid #edf0f3; }.noticeList li { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:11px 0; border-bottom:1px solid #edf0f3; }.noticeList li>div { min-width:0; }.noticeList b { display:block; color:#344d61; font-size:11px; font-weight:600; }.noticeList small { display:block; color:#81929f; font-size:9px; line-height:1.6; margin-top:3px; }.noticeList s { color:#a3afb7; }.noticeActions { display:flex; align-items:center; gap:10px; flex-shrink:0; }.noticeActions a { display:inline-flex; align-items:center; gap:3px; color:#526f85; font-size:9px; }.noticeActions button { display:inline-flex; align-items:center; gap:4px; border:1px solid #cbdbe5; border-radius:4px; background:#fff; color:#526f85; padding:5px 9px; font-size:9px; cursor:pointer; }.noticeActions button:hover { background:#eaf2f7; }.noticeActions button:disabled { opacity:.55; cursor:wait; }
 @media(max-width:580px) { .noticeGrid { grid-template-columns:1fr; }.noticeList li { flex-direction:column; align-items:flex-start; } }
+
+.testEmailRow { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-top:14px; padding:14px 16px; border:1px dashed #d5dde5; border-radius:8px; background:#fbfcfd; }
+.testEmailRow>span { display:grid; gap:3px; min-width:0; }
+.testEmailRow strong { color:#344d61; font-size:11px; font-weight:600; }
+.testEmailRow small { color:#89969f; font-size:10px; line-height:1.55; }
+.messageCenter>.success,.messageCenter>.error { margin:10px 0 0; }
+.testEmailRow button { flex-shrink:0; white-space:nowrap; }
+@media(max-width:600px) { .testEmailRow { flex-direction:column; align-items:stretch; } }

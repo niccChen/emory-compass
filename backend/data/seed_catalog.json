@@ -5636,5 +5636,312 @@
     "source_name": "Emory DDS Department Events",
     "source_url": "https://datascience.emory.edu/news/events.html",
     "source_excerpt": "Happy Hour Talk: Court Backlog and Judge Allocation, 3:00 PM - 4:00 PM, Psychology Building"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-americorps-nccc-ready-to-apply-2026-11-19",
+    "record_type": "career_event",
+    "title": "AmeriCorps NCCC: Ready to Apply?",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual overview of AmeriCorps NCCC, a full-time 10-month service program that covers lodging and travel, with a walkthrough of the My.AmeriCorps application portal. Registration is through a link on the event page.",
+    "tags": [
+      "service",
+      "AmeriCorps",
+      "public service",
+      "applications",
+      "gap year"
+    ],
+    "audience": [],
+    "event_start": "2026-11-19T13:00:00-05:00",
+    "event_end": "2026-11-19T14:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/19/%f0%9f%93%8b-americorps-nccc-ready-to-apply/",
+    "source_excerpt": "This session gives you an overview of AmeriCorps NCCC, walks you through the My.AmeriCorps portal, and shares helpful tips so you can submit a strong application and know what to expect once you’re selected."
+  },
+  {
+    "department": "Data and Decision Sciences",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "academic-dds-ms-data-science-info-session-2026-11-19",
+    "record_type": "academic_event",
+    "title": "Consider DSci! Master's in Data Science Info Session",
+    "organization": "Emory Department of Data and Decision Sciences",
+    "summary": "Virtual Zoom session on Emory's Master's in Data Science, a 12-month, 30-credit, STEM-designated program taught on campus, covering curriculum and admissions, including the GRE becoming optional for Fall 2027. The department calendar says attendees receive an application fee waiver code. A first session runs the same day at 8 AM.",
+    "tags": [
+      "data science",
+      "graduate school",
+      "master's programs",
+      "admissions",
+      "info session"
+    ],
+    "audience": [
+      "prospective students"
+    ],
+    "event_start": "2026-11-19T15:00:00-05:00",
+    "event_end": "2026-11-19T16:00:00-05:00",
+    "location": "Virtual (Zoom)",
+    "source_name": "Emory DDS Department Events",
+    "source_url": "https://datascience.emory.edu/news/events.html",
+    "source_excerpt": "Consider DSci! Master's in Data Science Info Session #2, 3:00 PM - 4:00 PM. Attendees can register for either one through Zoom. Everyone who attends will receive a code that waives their application fee."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-grad-school-application-drop-ins-2026-11-20",
+    "record_type": "career_event",
+    "title": "Grad School Application Support Drop-Ins",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual drop-in feedback on grad school application materials before December 1 deadlines, with a career coach from the Technology, Data & Physical Sciences Career Community. Open to all students, with a focus on computer science, data science, math, physics and engineering programs; first come, first served.",
+    "tags": [
+      "graduate school",
+      "applications",
+      "statement of purpose",
+      "computer science",
+      "data science",
+      "career coaching"
+    ],
+    "audience": [
+      "all students"
+    ],
+    "event_start": "2026-11-20T12:00:00-05:00",
+    "event_end": "2026-11-20T12:30:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/20/grad-school-application-support-drop-ins/",
+    "source_excerpt": "Applying to grad school with a December 1 deadline? Drop in for quick, focused feedback on your application materials before you submit."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-ares-campus-recruiting-info-session-2026-12-02",
+    "record_type": "career_event",
+    "title": "Ares: Campus Recruiting Virtual Information Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Ares Management's campus recruiting team on Summer 2028 internships for current sophomores graduating between December 2028 and August 2029. The page says applications are expected to open in Winter 2026.",
+    "tags": [
+      "finance",
+      "investment management",
+      "internships",
+      "recruiting",
+      "sophomores"
+    ],
+    "audience": [
+      "sophomores graduating December 2028 to August 2029"
+    ],
+    "event_start": "2026-12-02T17:00:00-05:00",
+    "event_end": "2026-12-02T18:30:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/02/ares-campus-recruiting-virtual-information-session/",
+    "source_excerpt": "learn more about our Summer 2028 Internship Opportunities for current sophomores graduating between December 2028 and August 2029."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-nyu-teacher-residency-office-hours-2026-12-04",
+    "record_type": "career_event",
+    "title": "Ask A Teacher: Open Office Hours for Non-Traditional Teaching Candidates",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Open virtual Q&A with the NYU Teacher Residency recruitment team for anyone curious about K-12 teaching, including alternate-route paths. No set agenda.",
+    "tags": [
+      "teaching",
+      "education",
+      "K-12",
+      "teacher residency"
+    ],
+    "audience": [],
+    "event_start": "2026-12-04T10:45:00-05:00",
+    "event_end": "2026-12-04T11:15:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/04/ask-a-teacher-open-office-half-hours-for-non-traditional-teaching-candidates/",
+    "source_excerpt": "This open Office Hours session has no set agenda and will exist as an open discussion where those interested can ask questions of our recruitment team."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-pgia-senior-career-cohort-2026-12-04",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly in-person cohort meeting for seniors interested in policy, government and international affairs careers, covering job search, grad school, interviews and networking.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "job search",
+      "seniors"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "event_start": "2026-12-04T17:00:00-05:00",
+    "event_end": "2026-12-04T18:00:00-05:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/04/pgia-senior-career-cohort-6/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers focused on job search, grad school, interviews, networking, and more"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-wpp-media-launch-pad-info-session-2026-12-08",
+    "record_type": "career_event",
+    "title": "WPP Media Launch Pad Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual session with WPP Media's emerging talent recruiters on entry-level and summer internship roles in media, marketing and advertising, and on the application process.",
+    "tags": [
+      "media",
+      "marketing",
+      "advertising",
+      "internships",
+      "entry-level jobs"
+    ],
+    "audience": [],
+    "event_start": "2026-12-08T16:00:00-05:00",
+    "event_end": "2026-12-08T17:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/08/wpp-media-launch-pad-info-session-2/",
+    "source_excerpt": "An opportunity for prospective candidates to learn more about our media, marketing, and advertising entry-level opportunities, summer internship program"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-houlihan-lokey-fva-info-session-2026-12-10",
+    "record_type": "career_event",
+    "title": "Houlihan Lokey Information Session: Financial and Valuation Advisory",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual session with Houlihan Lokey's Financial and Valuation Advisory team for sophomores and graduate students graduating between December 2028 and May 2029. Questions are limited to Financial and Valuation Advisory.",
+    "tags": [
+      "finance",
+      "valuation",
+      "investment banking",
+      "internships",
+      "sophomores"
+    ],
+    "audience": [
+      "sophomores and graduate students graduating December 2028 to May 2029"
+    ],
+    "event_start": "2026-12-10T18:00:00-05:00",
+    "event_end": "2026-12-10T19:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/10/houlihan-lokey-information-session-financial-and-valuation-advisory-3/",
+    "source_excerpt": "For sophomores and graduate students graduating between Dec 2028 and May 2029"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [
+      "Wednesday, March 3 4:00 pm - 5:15 pm Isaiah Andrews, MIT Economics Location: Rich 108 Title: TBA"
+    ],
+    "id": "academic-event-econometrics-isaiah-andrews-2027-03-03",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Isaiah Andrews",
+    "organization": "Emory Department of Economics",
+    "summary": "Isaiah Andrews (MIT Economics) is listed in the Spring 2027 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2027-03-03T16:00:00-05:00",
+    "event_end": "2027-03-03T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, March 3 4:00 pm - 5:15 pm Isaiah Andrews, MIT Economics Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [
+      "Wednesday, March 17 4:00 pm - 5:15 pm Jack Porter, University of Wisconsin-Madison Location: Rich 108 Title: TBA"
+    ],
+    "id": "academic-event-econometrics-jack-porter-2027-03-17",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Jack Porter",
+    "organization": "Emory Department of Economics",
+    "summary": "Jack Porter (University of Wisconsin-Madison) is listed in the Spring 2027 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2027-03-17T16:00:00-04:00",
+    "event_end": "2027-03-17T17:15:00-04:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, March 17 4:00 pm - 5:15 pm Jack Porter, University of Wisconsin-Madison Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [
+      "Wednesday, March 31 4:00 pm - 5:15 pm Soonwoo Kwon, Brown University Location: Rich 108 Title: TBA"
+    ],
+    "id": "academic-event-econometrics-soonwoo-kwon-2027-03-31",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Soonwoo Kwon",
+    "organization": "Emory Department of Economics",
+    "summary": "Soonwoo Kwon (Brown University) is listed in the Spring 2027 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2027-03-31T16:00:00-04:00",
+    "event_end": "2027-03-31T17:15:00-04:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, March 31 4:00 pm - 5:15 pm Soonwoo Kwon, Brown University Location: Rich 108 Title: TBA"
   }
 ]

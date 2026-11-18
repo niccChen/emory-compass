@@ -13,3 +13,17 @@
 @media(max-width:600px) { .page { grid-template-columns:1fr; padding:0 17px; margin:22px auto 35px; }.story { border-radius:10px 10px 0 0; padding:28px; }.story .kicker { margin-bottom:10px; }.story h2 { font-size:28px; margin:0; }.story>p,.story ul,.story>a { display:none; }.decor { bottom:-170px; right:-50px; }.card { border:1px solid #e2e7eb; border-top:0; border-radius:0 0 10px 10px; padding:25px 23px; }.heading h1 { font-size:29px; }.modeSwitch { margin-bottom:25px; }.privacy { align-items:flex-start; text-align:center; }.privacy svg { margin-top:2px; } }
 .form select { width:100%; min-width:0; border:1px solid #dfe5eb; border-radius:5px; padding:11px 30px 11px 12px; color:#12365a; font-size:12px; background:white; text-overflow:ellipsis; }
 .form select:focus-visible { outline:2px solid #b49a65; outline-offset:2px; }
+
+.emailChoices { border-top:1px solid #edf0f3 !important; padding-top:22px !important; margin-top:23px !important; }
+.emailChoices legend { display:flex; align-items:center; gap:7px; font-size:12px; font-weight:600; color:#37536b; padding:0; float:left; width:100%; margin-bottom:7px; }
+.emailChoices legend span { font-size:9px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:#a0aab3; background:#f4f6f8; border-radius:3px; padding:2px 6px; }
+.emailChoices legend svg { color:#b49a65; }
+.emailChoices>p { clear:both; font-size:10px; color:#909ca6; line-height:1.7; margin:0 0 12px; }
+.choiceList { display:grid; gap:7px; }
+.form .choiceList label { display:flex; align-items:flex-start; gap:11px; border:1px solid #e6eaee; border-radius:5px; padding:10px 12px; cursor:pointer; }
+.form .choiceList label:hover { border-color:#cfd8e0; }
+.form .choiceList label.choiceOn { border-color:#9fb0c0; background:#f7f9fb; }
+.form .choiceList input { width:15px; height:15px; margin:2px 0 0; padding:0; flex-shrink:0; accent-color:#12365a; }
+.choiceList strong { display:block; color:#12365a; font-size:11px; font-weight:600; }
+.choiceList small { display:block; color:#909ca6; font-size:10px; line-height:1.6; margin-top:2px; }
+.emailChoices+.credentials { border-top:1px solid #edf0f3; padding-top:22px; margin-top:23px; }

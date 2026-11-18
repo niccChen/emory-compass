@@ -10,14 +10,14 @@ from app.agent.answering import grounded_answer, lab_links
 from app.agent.comparison import build_comparison, comparison_answer, comparison_evidence
 from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence, navigation_field, simple_catalog_request
 from app.agent.llm_tools import LLMTools
-from app.agent.planner import classify_turn, enrich_query_with_context, ground_department_filters, has_positional_reference, is_referential_navigation, is_referential_fact_request, resolve_references, search_query_for_plan
+from app.agent.planner import classify_turn, enrich_query_with_context, ground_department_filters, has_positional_reference, is_referential_navigation, is_referential_fact_request, refers_to_single_subject, resolve_references, search_query_for_plan
 from app.agent.names import EXCLUSION, corrected_query, resolve_names
 from app.agent.retrieval import excluded_faculty, filter_records, mentioned_faculty, query_without_exclusions
 from app.agent.relevance import relevant_records
 from app.agent.search_recovery import suggested_searches
 from app.agent.runtime import AgentRuntime, AssetError, load_runtime
 from app.agent.verification import enforce_source_checks, enforce_comparison_claims, verify_answer_heuristic, verify_evidence_heuristic
-from app.models import QueryRequirement, SearchFilters, SearchRequest, SearchResponse, StageTrace, TurnPlan, VerificationResult
+from app.models import QueryRequirement, RankedRecord, SearchFilters, SearchRequest, SearchResponse, StageTrace, TurnPlan, VerificationResult
 from app.services.catalog import CatalogRepository
 from app.services.lifecycle import get_current_time
 from app.settings import Settings, get_settings
@@ -40,8 +40,14 @@ def _session(session_id: str, *, allow_missing: bool = False) -> tuple[str, dict
         if session_id and session_id not in _sessions and not allow_missing:
             raise SearchSessionExpiredError("This search session is missing or expired. Restore the saved conversation and retry.")
         sid = session_id if session_id in _sessions else str(uuid.uuid4())
-        state = _sessions.setdefault(sid, {"ranked": [], "last_query": "", "active_compared_ids": [], "updated_at": now})
+        state = _sessions.setdefault(sid, {"ranked": [], "last_query": "", "active_compared_ids": [], "answer_ids": [], "updated_at": now})
         return sid, {**state, "ranked": list(state["ranked"])}
+
+
+def answered_record_ids(answer: str, results: list[RankedRecord]) -> list[str]:
+    """Records the answer actually cited, in result order."""
+    cited = {match for match in re.findall(r"\[([^\]\s]+) [a-z_]+\]\(https?://", answer)}
+    return [r.record.id for r in results if r.record.id in cited]
 
 
 def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: AgentRuntime | None = None,
@@ -221,6 +227,18 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                                        "query_text":request.query, "filters":SearchFilters(),
                                        "reason":"Check requested facts about prior subjects without requiring missing facts for retrieval."})
         plan_mode += "+fact_context_guard"
+    # "it" means the record the previous answer was about: the only one it cited, or the
+    # top-ranked one when it listed several. The search may also have kept other records
+    # (e.g. a second event found by a wider search) that the student never asked about.
+    answered_ids = [rid for rid in state.get("answer_ids", []) if rid in previous_by_id]
+    single_subject = (request.action == "auto" and bool(previous) and not resolutions and not selected_ids
+                      and bool(answered_ids) and refers_to_single_subject(request.query))
+    if single_subject:
+        plan = plan.model_copy(update={"intent":"follow_up_on_previous_results", "action":"rerank_existing",
+                                       "query_text":request.query, "filters":SearchFilters(),
+                                       "reason":"Keep the one subject the previous answer was about."})
+        plan_mode += "+subject_guard"
+        fact_follow_up = True
     plan = ground_department_filters(request.query, plan)
     semantic_query = search_query_for_plan(plan.query_text.strip() or request.query, plan)
     reference = None
@@ -297,6 +315,8 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         working_set = ([previous_by_id[record_id] for record_id in selected_ids] if selected_ids else
                        previous if request.action != "auto" else active_previous)
         working_set = resolve_references(request.query, working_set)
+        if single_subject:
+            working_set = [previous_by_id[answered_ids[0]]]
         candidates = filter_records([r.record for r in working_set], plan.filters, now)
         candidates = [record for record in candidates if record.id not in excluded_ids]
         trace.append(StageTrace(stage="recall", mode="working_set", detail=f"Reused {len(candidates)} previous records; no fresh corpus retrieval."))
@@ -408,6 +428,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         _sessions[sid] = {"ranked": previous if keep_working_set else results,
                           "last_query": request.query if plan.intent == "new_search" or direct_comparison_records else state["last_query"],
                           "active_compared_ids": comparison.record_ids if comparison else active_ids if keep_working_set else [],
+                          "answer_ids": state.get("answer_ids", []) if keep_working_set else answered_record_ids(answer, results),
                           "updated_at": time.time()}
     return SearchResponse(session_id=sid, plan=plan, answer=answer, results=results, evidence=evidence,
                           verification=verification, warnings=warnings, requirements=requirements,
