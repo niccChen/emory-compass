@@ -34,6 +34,37 @@ def verify_answer_heuristic(answer: str, snippets: list[EvidenceSnippet]) -> Ver
     return VerificationResult(status=status, reason=f"Lexical check only: answer/evidence overlap={overlap:.2f}; semantic support not independently established.")
 
 
+ADVICE = re.compile(
+    r"\b(?:make\s+sure|be\s+sure|don'?t\s+forget|do\s+not\s+forget|remember\s+to|you\s+should|you\s+may\s+want\s+to|"
+    r"you\s+might\s+want\s+to|we\s+recommend|i\s+recommend|it\s+is\s+recommended|"
+    r"it'?s\s+(?:important|a\s+good\s+idea|wise|helpful|best|recommended)\s+to|"
+    r"it\s+is\s+(?:important|a\s+good\s+idea|wise|helpful|best)\s+to|consider\s+\w+ing)\b|建议(?:你|您)|记得|务必",
+    re.I)
+ADVICE_WORDS = {"make", "sure", "forget", "remember", "should", "may", "might", "want", "recommend", "recommended",
+                "important", "good", "idea", "wise", "helpful", "best", "consider", "you", "your", "it's", "its", "any",
+                "also", "while", "that", "this", "can", "will", "would", "could", "not", "don't"}
+
+
+def strip_unsupported_advice(text: str, evidence: str) -> str:
+    """Drop advice sentences whose content is not in the cited evidence.
+
+    The answer writer sometimes appends general tips (\"make sure to
+    register\", \"include internships\") under a catalog citation. A citation
+    must mean the catalog says it, so unsupported advice is removed rather than
+    attributed to Emory. Factual sentences are left to the verifier.
+    """
+    evidence_terms = {t.rstrip("s") for t in _terms(evidence)}
+    kept = []
+    for sentence in re.split(r"(?<=[.!?。！？])\s+", text.strip()):
+        if ADVICE.search(sentence):
+            terms = {t.rstrip("s") for t in _terms(sentence)} - ADVICE_WORDS
+            cjk = not terms and re.search(r"[\u3400-\u9fff]", sentence)
+            if cjk or not terms or len(terms & evidence_terms) / len(terms) < 0.6:
+                continue
+        kept.append(sentence)
+    return " ".join(kept).strip()
+
+
 def enforce_source_checks(answer: str, snippets: list[EvidenceSnippet], decision: VerificationResult) -> VerificationResult:
     allowed_pairs = {(s.citation, str(s.source_url)) for s in snippets}
     citations = set(re.findall(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", answer))
