@@ -7,6 +7,7 @@ from datetime import datetime
 from threading import RLock
 
 from app.agent.answering import grounded_answer, lab_links
+from app.agent.eligibility import add_eligibility
 from app.agent.comparison import build_comparison, comparison_answer, comparison_evidence
 from app.agent.evidence import answer_evidence, build_requirement_chart, decompose_query_heuristic, gather_evidence, navigation_field, simple_catalog_request
 from app.agent.llm_tools import LLMTools
@@ -410,6 +411,11 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
             answer_mode = "catalog_evidence"
             verification = enforce_source_checks(answer, evidence, verify_answer_heuristic(answer, evidence))
             verify_mode = "heuristic"
+        # Invite-only or class-year limits on a cited event are always shown, after the
+        # evidence check, as a fixed line built from the catalog record itself.
+        from app.agent.evidence import wants_chinese_prose
+        answer = add_eligibility(answer, results, evidence, answered_record_ids(answer, results),
+                                 chinese=wants_chinese_prose(request.query))
     else:
         answer = grounded_answer(request.query, plan, [], [])
         if getattr(llm, '_connection_failed', False):

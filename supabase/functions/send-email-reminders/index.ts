@@ -7,6 +7,7 @@ import {
   type ClaimedMessage,
   type ClaimedReminder,
 } from "./email.ts";
+import { unsubscribeHeaders, unsubscribeLink, type UnsubscribeConfig, type UnsubscribeScope } from "./unsubscribe.ts";
 
 const jsonHeaders = { "content-type": "application/json" };
 
@@ -27,9 +28,17 @@ Deno.serve(async (request) => {
   const resendKey = Deno.env.get("RESEND_API_KEY");
   const fromEmail = Deno.env.get("REMINDER_FROM_EMAIL");
   const appUrl = Deno.env.get("APP_URL");
-  if (!supabaseUrl || !serviceRoleKey || !resendKey || !fromEmail || !appUrl) {
+  const unsubscribeSecret = Deno.env.get("UNSUBSCRIBE_SECRET");
+  const unsubscribePage = Deno.env.get("UNSUBSCRIBE_PAGE_URL");
+  if (!supabaseUrl || !serviceRoleKey || !resendKey || !fromEmail || !appUrl || !unsubscribeSecret || !unsubscribePage) {
     return json({ error: "Email reminder secrets are incomplete" }, 500);
   }
+  const unsubscribe: UnsubscribeConfig = {
+    secret: unsubscribeSecret,
+    pageUrl: unsubscribePage,
+    functionUrl: `${supabaseUrl.replace(/\/$/, "")}/functions/v1/unsubscribe`,
+  };
+  const linkFor = (userId: string, scope: UnsubscribeScope) => unsubscribeLink(unsubscribe, userId, scope);
 
   let body: { run_date?: string; limit?: number } = {};
   try {
@@ -45,7 +54,8 @@ Deno.serve(async (request) => {
     auth: { persistSession: false, autoRefreshToken: false },
   });
 
-  async function send(to: string, copy: { subject: string; text: string; html: string }, idempotencyKey: string) {
+  async function send(to: string, copy: { subject: string; text: string; html: string }, idempotencyKey: string,
+    headers: Record<string, string>) {
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: {
@@ -53,7 +63,7 @@ Deno.serve(async (request) => {
         "content-type": "application/json",
         "idempotency-key": idempotencyKey,
       },
-      body: JSON.stringify({ from: fromEmail, to: [to], subject: copy.subject, text: copy.text, html: copy.html }),
+      body: JSON.stringify({ from: fromEmail, to: [to], subject: copy.subject, text: copy.text, html: copy.html, headers }),
     });
     const payload = await response.json().catch(() => ({}));
     if (!response.ok) throw new Error(payload?.message || `Resend returned ${response.status}`);
@@ -65,9 +75,21 @@ Deno.serve(async (request) => {
   if (reminderClaim.error) return json({ error: reminderClaim.error.message }, 500);
   const reminders = (reminderClaim.data ?? []) as ClaimedReminder[];
   const reminderResults = [];
+  // The claim result has no user id, so read it from the delivery rows to sign the unsubscribe link.
+  const owners = new Map<string, string>();
+  if (reminders.length) {
+    const lookup = await supabase.from("email_reminder_deliveries").select("id,user_id")
+      .in("id", reminders.map(reminder => reminder.delivery_id));
+    if (lookup.error) return json({ error: lookup.error.message }, 500);
+    for (const row of lookup.data ?? []) owners.set(row.id, row.user_id);
+  }
   for (const reminder of reminders) {
     try {
-      const id = await send(reminder.recipient_email, reminderCopy(reminder, appUrl), `deadline/${reminder.delivery_id}`);
+      const owner = owners.get(reminder.delivery_id);
+      if (!owner) throw new Error("Reminder owner not found");
+      const link = await linkFor(owner, "deadline_reminders");
+      const id = await send(reminder.recipient_email, reminderCopy(reminder, appUrl, link), `deadline/${reminder.delivery_id}`,
+        unsubscribeHeaders(link));
       await supabase.from("email_reminder_deliveries").update({
         status: "sent", provider_message_id: id, sent_at: new Date().toISOString(), last_error: null,
       }).eq("id", reminder.delivery_id);
@@ -90,8 +112,9 @@ Deno.serve(async (request) => {
   for (const group of groups) {
     const ids = group.items.map(item => item.delivery_id);
     try {
-      const id = await send(group.recipient_email, messageCopy(group, appUrl, runDate),
-        `${group.category}/${runDate}/${[...ids].sort().join(",").slice(0, 200)}`);
+      const link = await linkFor(group.user_id, group.category);
+      const id = await send(group.recipient_email, messageCopy(group, appUrl, runDate, link),
+        `${group.category}/${runDate}/${[...ids].sort().join(",").slice(0, 200)}`, unsubscribeHeaders(link));
       await supabase.from("email_message_deliveries").update({
         status: "sent", provider_message_id: id, sent_at: new Date().toISOString(), last_error: null,
       }).in("id", ids);
