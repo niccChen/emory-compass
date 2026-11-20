@@ -121,6 +121,10 @@ verify_jwt = true
 # Only signed-in students can ask for a test email.
 verify_jwt = true
 
+[functions.unsubscribe]
+# Opened from an inbox with no sign-in. Each link's HMAC signature (UNSUBSCRIBE_SECRET) authorizes it.
+verify_jwt = false
+
 [storage]
 enabled = true
 # The maximum file size allowed (e.g. "5MB", "500KB").

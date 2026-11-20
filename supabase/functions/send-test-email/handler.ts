@@ -1,4 +1,5 @@
 import { escapeHtml, mySpaceUrl } from "../send-email-reminders/email.ts";
+import { unsubscribeHeaders, unsubscribeLabel, unsubscribeLine, type UnsubscribeLink } from "../send-email-reminders/unsubscribe.ts";
 
 export type Channel = "in_app" | "email";
 export type Categories = Record<string, Partial<Record<Channel, boolean>>>;
@@ -23,7 +24,7 @@ export function emailKindsOn(profile: TestProfile): string[] {
   return EMAIL_KINDS.filter(kind => profile.notification_categories?.[kind.id]?.email ?? kind.default).map(kind => kind.label);
 }
 
-export function testEmailCopy(profile: TestProfile, appUrl: string) {
+export function testEmailCopy(profile: TestProfile, appUrl: string, unsubscribe?: UnsubscribeLink) {
   const firstName = profile.display_name?.trim().split(/\s+/)[0] || "there";
   const planUrl = mySpaceUrl(appUrl);
   const settingsUrl = `${planUrl}?section=profile`;
@@ -40,6 +41,7 @@ export function testEmailCopy(profile: TestProfile, appUrl: string) {
     "",
     `Open My Space: ${planUrl}`,
     `Change which messages you get: ${settingsUrl}`,
+    unsubscribe ? unsubscribeLine(unsubscribe) : "",
   ].filter((line, index, lines) => line || lines[index - 1]).join("\n");
   const list = (items: string[]) => items.map(item => `<li>${escapeHtml(item)}</li>`).join("");
   const html = `
@@ -48,7 +50,8 @@ export function testEmailCopy(profile: TestProfile, appUrl: string) {
     ${on.length ? `<p><strong>You get these by email:</strong></p><ul>${list(on)}</ul>` : "<p>You have no kinds of email turned on yet.</p>"}
     ${off.length ? `<p style="color:#6b7480">Turned off: ${escapeHtml(off.join(", "))}</p>` : ""}
     <p><a href="${escapeHtml(planUrl)}">Open My Space</a></p>
-    <p style="color:#6b7480;font-size:12px">Change which messages you get in <a href="${escapeHtml(settingsUrl)}">My profile · Message center</a>.</p>
+    <p style="color:#6b7480;font-size:12px">Change which messages you get in <a href="${escapeHtml(settingsUrl)}">My profile · Message center</a>.${
+      unsubscribe ? ` <a href="${escapeHtml(unsubscribe.pageUrl)}">${escapeHtml(unsubscribeLabel(unsubscribe))}</a>` : ""}</p>
   `;
   return { subject, text, html };
 }
@@ -59,7 +62,10 @@ export type Deps = {
   getUser: (token: string) => Promise<VerifiedUser | null>;
   loadProfile: (userId: string) => Promise<TestProfile | null>;
   claim: (userId: string) => Promise<{ send_id: string | null; wait_seconds: number }>;
-  send: (to: string, copy: { subject: string; text: string; html: string }, idempotencyKey: string) => Promise<string | undefined>;
+  /** Signed "turn off all Compass email" link for this student. */
+  unsubscribeLink: (userId: string) => Promise<UnsubscribeLink>;
+  send: (to: string, copy: { subject: string; text: string; html: string }, idempotencyKey: string,
+    headers: Record<string, string>) => Promise<string | undefined>;
   record: (sendId: string, result: { status: "sent" | "failed"; provider_message_id?: string; last_error?: string }) => Promise<void>;
 };
 
@@ -109,7 +115,9 @@ async function sendForVerifiedUser(request: Request, deps: Deps, json: (body: un
     return json({ error: `You can send another test email in ${minutes} minute${minutes === 1 ? "" : "s"}.`, wait_seconds: claimed.wait_seconds }, 429);
   }
   try {
-    const id = await deps.send(user.email, testEmailCopy(profile, deps.appUrl), `test/${claimed.send_id}`);
+    const link = await deps.unsubscribeLink(user.id);
+    const id = await deps.send(user.email, testEmailCopy(profile, deps.appUrl, link), `test/${claimed.send_id}`,
+      unsubscribeHeaders(link));
     await deps.record(claimed.send_id, { status: "sent", provider_message_id: id });
     return json({ sent: true, to: user.email });
   } catch (error) {

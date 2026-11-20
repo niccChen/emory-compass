@@ -1,5 +1,12 @@
 import assert from "node:assert/strict";
 import { emailKindsOn, handleTestEmail, testEmailCopy, type Deps, type TestProfile } from "./handler.ts";
+import { unsubscribeLink } from "../send-email-reminders/unsubscribe.ts";
+
+const unsubscribeConfig = {
+  secret: "test-secret",
+  pageUrl: "https://example.github.io/compass-unsubscribe/",
+  functionUrl: "https://x.supabase.co/functions/v1/unsubscribe",
+};
 
 const profile: TestProfile = {
   display_name: "Peter Chen",
@@ -9,6 +16,8 @@ const profile: TestProfile = {
 
 function deps(overrides: Partial<Deps> = {}) {
   const sent: Array<{ to: string; subject: string; key: string }> = [];
+  const headers: Array<Record<string, string>> = [];
+  const texts: string[] = [];
   const recorded: Array<{ id: string; status: string }> = [];
   const value: Deps = {
     appUrl: "http://localhost:3000",
@@ -16,11 +25,17 @@ function deps(overrides: Partial<Deps> = {}) {
     getUser: async token => token === "good" ? { id: "user-1", email: "peter.chen@emory.edu", email_confirmed: true } : null,
     loadProfile: async () => profile,
     claim: async () => ({ send_id: "send-1", wait_seconds: 0 }),
-    send: async (to, copy, key) => { sent.push({ to, subject: copy.subject, key }); return "re_123"; },
+    unsubscribeLink: userId => unsubscribeLink(unsubscribeConfig, userId, "all"),
+    send: async (to, copy, key, extra) => {
+      sent.push({ to, subject: copy.subject, key });
+      headers.push(extra);
+      texts.push(copy.text);
+      return "re_123";
+    },
     record: async (id, result) => { recorded.push({ id, status: result.status }); },
     ...overrides,
   };
-  return { value, sent, recorded };
+  return { value, sent, recorded, headers, texts };
 }
 
 const post = (headers: Record<string, string> = {}, body = "{}") =>
@@ -115,4 +130,18 @@ Deno.test("names are escaped in the HTML version", () => {
   const copy = testEmailCopy({ ...profile, display_name: "<script>x</script> Lee" }, "http://localhost:3000");
   assert.doesNotMatch(copy.html, /<script>/);
   assert.match(copy.html, /&lt;script&gt;/);
+});
+
+Deno.test("the test email carries an unsubscribe link and one-click headers", async () => {
+  const d = deps({ getUser: async () => ({ id: "00000000-0000-4000-8000-0000000000a1", email: "peter.chen@emory.edu", email_confirmed: true }) });
+  const response = await handleTestEmail(post({ authorization: "Bearer good" }), d.value);
+  assert.equal(response.status, 200);
+  assert.match(d.texts[0], /Unsubscribe from all Compass emails: https:\/\/example\.github\.io\/compass-unsubscribe\/\?u=/);
+  assert.equal(d.headers[0]["List-Unsubscribe-Post"], "List-Unsubscribe=One-Click");
+  assert.match(d.headers[0]["List-Unsubscribe"], /^<https:\/\/x\.supabase\.co\/functions\/v1\/unsubscribe\?u=.+&c=all&s=.+>$/);
+});
+
+Deno.test("the test email copy keeps working without a link", () => {
+  const copy = testEmailCopy(profile, "http://localhost:3000");
+  assert.equal(copy.text.includes("Unsubscribe"), false);
 });

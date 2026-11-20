@@ -30,3 +30,13 @@ Deno.test("builds reminder copy and escapes untrusted HTML", () => {
 Deno.test("builds a safe My Space link from the configured application URL", () => {
   assertEquals(mySpaceUrl("https://example.org/app/"), "https://example.org/app/plan");
 });
+
+Deno.test("reminder emails end with settings and an unsubscribe link", async () => {
+  const { unsubscribeLink } = await import("./unsubscribe.ts");
+  const link = await unsubscribeLink({ secret: "s", pageUrl: "https://example.github.io/compass-unsubscribe/",
+    functionUrl: "https://x.supabase.co/functions/v1/unsubscribe" }, "00000000-0000-4000-8000-0000000000a1", "deadline_reminders");
+  const copy = reminderCopy(reminder, "https://compass.emory.edu/", link);
+  assertStringIncludes(copy.text, "Change which messages you get: https://compass.emory.edu/plan?section=profile");
+  assertStringIncludes(copy.text, "Unsubscribe from deadline reminder emails: https://example.github.io/compass-unsubscribe/?u=");
+  assertStringIncludes(copy.html, ">Unsubscribe from deadline reminder emails</a>");
+});
