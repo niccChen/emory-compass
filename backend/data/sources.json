@@ -6854,5 +6854,119 @@
         "count": 1
       }
     ]
+  },
+  {
+    "id": "WEB-25a9b7f180",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/08/how-to-navigate-financial-services-recruiting-as-a-first-year-student-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-smbc-financial-services-first-year-2027-01-08",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1a31ed2e96",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/14/fao-schwarz-fellowship-in-social-impact-info-session-january-2027/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-fao-schwarz-fellowship-info-session-2027-01-14",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-0c764d3f70",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/22/pgia-senior-career-cohort-7/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-01-22",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-248947cf33",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/25/emory-law-school-fair-2027/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-emory-law-school-fair-2027-01-25",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-c02c4fc768",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/26/navigating-the-federal-hiring-process-usajobs-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-usajobs-federal-hiring-2027-01-26",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-dcf11aef5a",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/29/employer-site-visit-united-talent-agency-uta-atlanta/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-uta-atlanta-site-visit-2027-01-29",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
   }
 ]

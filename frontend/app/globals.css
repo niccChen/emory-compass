@@ -45,6 +45,10 @@ button, input, textarea, select { font: inherit; }
 .type-chip { display:inline-flex; width:max-content; padding:.3rem .55rem; border-radius:4px; background:#e8e2d5; color:#564b3e; text-transform:capitalize; font-size:.75rem; font-weight:700; }
 .type-faculty { background:#e1ebf6; color:#174c79; }.type-career_event { background:#f7e9bd; color:#6d5000; }.type-career_resource { background:#ddefe8; color:#1f614d; }
 .meta-line { display:flex; align-items:center; gap:.4rem; color:var(--green); font-size:.78rem; }
+.eligibility-line { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .5rem; color:var(--green); font-size:.78rem; }
+.eligibility-line strong { font-weight:600; }
+.eligibility-limited { color:#6b510c; background:#faf0d4; border-radius:6px; padding:.45rem .6rem; }
+.eligibility-chip { display:inline-flex; padding:.15rem .45rem; border-radius:4px; background:var(--navy); color:#fff; font-size:.7rem; font-weight:600; }
 .lifecycle-badge { display:inline-flex; align-items:center; gap:.35rem; padding:.3rem .55rem; border-radius:4px; font-size:.75rem; font-weight:600; }
 .lifecycle-active { background:#e9f2ee; color:var(--green); }
 .lifecycle-stale { background:#faf0d4; color:#6b510c; }
