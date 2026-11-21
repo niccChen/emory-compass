@@ -94,7 +94,8 @@ def test_each_limited_event_gets_its_own_line(records):
     out = add_eligibility(answer, [ranked(r) for r in (smbc, first_year, lgs)],
                           [snippet_for(r) for r in (smbc, first_year, lgs)], [SMBC_ID, FIRST_YEAR_ID, LGS_ID])
     lines = out.split("\n\n")[-1].split("\n")
-    assert len(lines) == 3 and all(line.startswith("- **Who can attend**") for line in lines)
+    assert len(lines) == 3
+    assert [line.split("**")[1] for line in lines] == ["Who can attend", "Who can attend", "Registration"]
 
 
 def test_no_limits_means_no_change(records):
@@ -123,3 +124,24 @@ def test_pipeline_adds_the_line_to_a_finance_question(catalog, runtime, config):
         record = next(r.record for r in response.results if r.record.id == rid)
         # Either the answer said it or the added line did: every limit is in the final answer.
         assert _already_stated(response.answer, record, eligibility_facts(record)), rid
+
+
+def test_registration_only_events_get_a_registration_label(records):
+    """When signing up is the only limit, the line is labeled Registration, not Who can attend (I03 re-check)."""
+    lgs = records[LGS_ID]
+    answer = f"The Laney master's info session is on Nov 17 at 5:30 PM. {cite(lgs)}"
+    out = add_eligibility(answer, [ranked(lgs)], [snippet_for(lgs)], [LGS_ID])
+    assert out.endswith(f"- **Registration**: {lgs.title} requires registration. {cite(lgs)}")
+    assert "Who can attend" not in out
+
+
+def test_registration_only_line_in_chinese(records):
+    lgs = records[LGS_ID]
+    out = add_eligibility(f"硕士信息会。{cite(lgs)}", [ranked(lgs)], [snippet_for(lgs)], [LGS_ID], chinese=True)
+    assert f"**报名**：{lgs.title}需要报名" in out and "参加资格" not in out
+
+
+def test_limited_events_with_registration_keep_who_can_attend(records):
+    uta = records["career-uta-atlanta-site-visit-2027-01-29"]
+    out = add_eligibility(f"UTA visit on Jan 29. {cite(uta)}", [ranked(uta)], [snippet_for(uta)], [uta.id])
+    assert "**Who can attend**" in out and "registration is required" in out

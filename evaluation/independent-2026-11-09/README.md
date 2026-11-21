@@ -17,5 +17,11 @@ Same frozen questions and catalog, after fixing the misses. These are regression
 | 2026-11-09 | Sprint 7 | 9 pass, 3 fail (I03, I04, I10) | 5.2 s |
 | retest | + event types, no uncited advice | 10 pass, I01 borderline, I04 fail | 6.3 s |
 | retest3 | + follow-up "it" fix | 11 pass, I01 borderline | 5.5 s |
+| retest4 (Sprint 9, 2026-11-20) | + Who can attend line | 12 pass | 4.7 s |
 
 I01 still leaves out that the SMBC workshop is invite-only. Answers and verdicts: answers-retest.md, answers-retest3.md. An extra run on the pre-fix code (retest2-before-followup-fix) passed I04 by chance, which shows run-to-run variation. A run with an expired OpenAI key (retest-openai-auth-failed) used the fallback mode and is not a result.
+
+
+## Sprint 9 re-test (2026-11-20)
+
+The Who can attend line now states I01's invite-only limit. 12 of 12 pass on human review; answers and verdicts in answers-retest4.md. One wording issue found in I03, a registration-only limit labeled Who can attend, is now labeled Registration. Assets for this run were rebuilt for the frozen catalog with COMPASS_CATALOG_SOURCE=json and COMPASS_CATALOG_PATH set directly (make assets reads .env, which overrides them).

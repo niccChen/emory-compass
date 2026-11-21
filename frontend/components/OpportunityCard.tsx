@@ -56,7 +56,7 @@ export function OpportunityCard({ record }: { record: OpportunityRecord }) {
       {record.location && <p className="meta-line"><MapPin size={15} />{record.location}</p>}
       {eligibility && <div className={`eligibility-line${eligibility.limited ? " eligibility-limited" : ""}`}>
         <Users size={15} aria-hidden="true" />
-        <span><strong>Who can attend:</strong> {eligibility.audience ?? "Not listed"}</span>
+        {eligibility.audience && <span><strong>Who can attend:</strong> {eligibility.audience}</span>}
         {eligibility.inviteOnly && <span className="eligibility-chip">Invite-only</span>}
         {eligibility.registrationRequired && <span className="eligibility-chip">Registration required</span>}
       </div>}
