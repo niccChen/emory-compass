@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Unsubscribe · Emory Compass</title>
+  <style>
+    :root {
+      --navy: #012169; --gold: #f2a900; --ink: #1d2733; --muted: #5d6875;
+      --bg: #f5f6f8; --card: #ffffff; --line: #dfe3e8; --ok: #2f6f4f; --bad: #a33a2b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e8ecf1; --muted: #a8b2bd; --bg: #0e1520; --card: #172131; --line: #2a3648; --ok: #7cc79f; --bad: #f0907f; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px;
+      background: var(--bg); color: var(--ink); font: 16px/1.5 Arial, Helvetica, sans-serif; }
+    main { width: 100%; max-width: 440px; background: var(--card); border: 1px solid var(--line);
+      border-top: 6px solid var(--navy); border-radius: 10px; padding: 28px 24px; }
+    .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; font-weight: 700; color: var(--navy); }
+    @media (prefers-color-scheme: dark) { .brand { color: #c9d6f2; } }
+    .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--gold); }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    p { margin: 0 0 16px; color: var(--muted); }
+    button { width: 100%; padding: 12px 16px; border-radius: 8px; font: 600 16px Arial, Helvetica, sans-serif;
+      cursor: pointer; border: 2px solid var(--navy); margin-top: 10px; }
+    .primary { background: var(--navy); color: #fff; }
+    .secondary { background: transparent; color: var(--ink); border-color: var(--line); }
+    button:disabled { opacity: .6; cursor: wait; }
+    .status { margin-top: 16px; font-weight: 600; }
+    .status.ok { color: var(--ok); } .status.bad { color: var(--bad); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="dot"></span>Emory Compass</div>
+  <h1 id="title">Checking your link…</h1>
+  <p id="lead"></p>
+  <div id="actions" hidden>
+    <button id="one" class="primary" type="button"></button>
+    <button id="all" class="secondary" type="button">Turn off all Compass emails</button>
+  </div>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <p id="after" hidden>You can turn emails back on any time in My profile · Message center.</p>
+</main>
+<script>
+  // The Emory Compass unsubscribe function. It needs no sign-in: the signed link is the proof.
+  const ENDPOINT = "https://nosmalezksmwkjgkebkp.supabase.co/functions/v1/unsubscribe";
+  const params = new URLSearchParams(location.search);
+  const link = { u: params.get("u"), c: params.get("c"), s: params.get("s") };
+  const el = id => document.getElementById(id);
+
+  function fail(message) {
+    el("title").textContent = "This link didn't work";
+    el("lead").textContent = message;
+    el("actions").hidden = true;
+  }
+
+  async function unsubscribe(scope, button) {
+    for (const b of document.querySelectorAll("button")) b.disabled = true;
+    el("status").className = "status";
+    el("status").textContent = "Saving…";
+    try {
+      const response = await fetch(ENDPOINT, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ ...link, scope }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || "Something went wrong. Please try again.");
+      el("title").textContent = "You're unsubscribed";
+      el("lead").textContent = result.scope === "all"
+        ? "You won't get any more emails from Emory Compass."
+        : `You won't get ${result.label} emails anymore. Other Compass emails you chose still arrive.`;
+      el("status").textContent = "";
+      el("actions").hidden = result.scope === "all";
+      el("one").hidden = true;
+      el("after").hidden = false;
+      for (const b of document.querySelectorAll("button")) b.disabled = false;
+    } catch (error) {
+      el("status").className = "status bad";
+      el("status").textContent = error.message;
+      for (const b of document.querySelectorAll("button")) b.disabled = false;
+    }
+  }
+
+  (async () => {
+    if (!link.u || !link.c || !link.s) return fail("The link is missing a part. Please use the link from your email again.");
+    try {
+      const response = await fetch(`${ENDPOINT}?${new URLSearchParams(link)}`);
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || !result.valid) return fail(result.error || "Please use the link from your email again.");
+      el("actions").hidden = false;
+      if (result.scope === "all") {
+        el("title").textContent = "Unsubscribe from Emory Compass";
+        el("lead").textContent = "This turns off every Compass email. Reminders inside the site keep working.";
+        el("one").hidden = true;
+        el("all").className = "primary";
+      } else {
+        el("title").textContent = `Stop ${result.label} emails?`;
+        el("lead").textContent = `Pick one. You'll stop getting ${result.label} emails, or you can turn off every Compass email.`;
+        el("one").textContent = `Unsubscribe from ${result.label} emails`;
+      }
+      el("one").onclick = () => unsubscribe("category");
+      el("all").onclick = () => unsubscribe("all");
+    } catch {
+      fail("We couldn't reach Compass. Check your connection and refresh this page.");
+    }
+  })();
+</script>
+</body>
+</html>

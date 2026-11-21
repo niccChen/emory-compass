@@ -56,3 +56,16 @@ Deno.test("only http and https item links become links", () => {
   assert.equal(copy.html.includes("javascript:"), false);
   assert.equal(copy.subject, "New on Compass: 2 matches for your interests");
 });
+
+Deno.test("message emails end with an unsubscribe link for their own category", async () => {
+  const { unsubscribeLink } = await import("./unsubscribe.ts");
+  const [group] = groupMessages([
+    { ...base, user_id: "00000000-0000-4000-8000-0000000000a1", delivery_id: "1", category: "event_changes", dedupe_key: "a", item_title: "Seminar" },
+  ]);
+  const link = await unsubscribeLink({ secret: "s", pageUrl: "https://example.github.io/compass-unsubscribe/",
+    functionUrl: "https://x.supabase.co/functions/v1/unsubscribe" }, group.user_id, group.category);
+  const copy = messageCopy(group, "https://compass.example.edu", "2026-11-11", link);
+  assert.match(copy.text, /Unsubscribe from event change emails: https:\/\/example\.github\.io\/compass-unsubscribe\/\?u=.+&c=event_changes&s=/);
+  assert.ok(copy.html.includes(">Unsubscribe from event change emails</a>"));
+  assert.ok(copy.html.includes("&amp;c=event_changes"));
+});

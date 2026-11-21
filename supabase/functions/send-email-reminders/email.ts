@@ -1,3 +1,5 @@
+import { unsubscribeLabel, unsubscribeLine, type UnsubscribeLink } from "./unsubscribe.ts";
+
 export type ClaimedReminder = {
   delivery_id: string;
   recipient_email: string;
@@ -29,6 +31,17 @@ export function escapeHtml(value: string): string {
   }[character] ?? character));
 }
 
+/** Footer every Compass email ends with: where to change settings, plus the unsubscribe link. */
+function footer(settingsUrl: string, unsubscribe?: UnsubscribeLink) {
+  const text = [
+    `Change which messages you get: ${settingsUrl}`,
+    unsubscribe ? unsubscribeLine(unsubscribe) : "",
+  ].filter(Boolean);
+  const html = `<p style="color:#6b7480;font-size:12px">You can change which messages you get in <a href="${escapeHtml(settingsUrl)}">My profile · Message center</a>.${
+    unsubscribe ? ` <a href="${escapeHtml(unsubscribe.pageUrl)}">${escapeHtml(unsubscribeLabel(unsubscribe))}</a>` : ""}</p>`;
+  return { text, html };
+}
+
 export function mySpaceUrl(appUrl: string): string {
   const url = new URL(appUrl);
   if (!['http:', 'https:'].includes(url.protocol)) throw new Error('APP_URL must use HTTP or HTTPS');
@@ -38,12 +51,13 @@ export function mySpaceUrl(appUrl: string): string {
   return url.toString();
 }
 
-export function reminderCopy(reminder: ClaimedReminder, appUrl: string) {
+export function reminderCopy(reminder: ClaimedReminder, appUrl: string, unsubscribe?: UnsubscribeLink) {
   const firstName = reminder.recipient_name?.trim().split(/\s+/)[0] || "there";
   const days = reminder.reminder_days_before;
   const timing = days === 1 ? "tomorrow" : `in ${days} days`;
   const planUrl = mySpaceUrl(appUrl);
   const subject = `Reminder: ${reminder.item_title} is due ${timing}`;
+  const end = footer(`${planUrl}?section=profile`, unsubscribe);
   const text = [
     `Hi ${firstName},`,
     "",
@@ -51,13 +65,16 @@ export function reminderCopy(reminder: ClaimedReminder, appUrl: string) {
     reminder.item_context ? `Related to: ${reminder.item_context}` : "",
     "",
     `Open My Space to continue working on your plan: ${planUrl}`,
-  ].filter(Boolean).join("\n");
+    "",
+    ...end.text,
+  ].filter((line, index, lines) => line || lines[index - 1]).join("\n");
   const html = `
     <p>Hi ${escapeHtml(firstName)},</p>
     <p>This is your Emory Compass reminder that <strong>${escapeHtml(reminder.item_title)}</strong>
     is due ${escapeHtml(timing)} (${escapeHtml(reminder.deadline_date)}).</p>
     ${reminder.item_context ? `<p>Related to: ${escapeHtml(reminder.item_context)}</p>` : ""}
     <p>Click <a href="${escapeHtml(planUrl)}">Open My Space</a> to continue working on your plan.</p>
+    ${end.html}
   `;
   return { subject, text, html };
 }
@@ -141,7 +158,7 @@ const HEADINGS: Record<MessageCategory, { subject: (count: number) => string; in
   },
 };
 
-export function messageCopy(group: MessageGroup, appUrl: string, runDate: string) {
+export function messageCopy(group: MessageGroup, appUrl: string, runDate: string, unsubscribe?: UnsubscribeLink) {
   const firstName = group.recipient_name?.trim().split(/\s+/)[0] || "there";
   const planUrl = mySpaceUrl(appUrl);
   const settingsUrl = `${planUrl}?section=profile`;
@@ -151,20 +168,21 @@ export function messageCopy(group: MessageGroup, appUrl: string, runDate: string
     return { item, when, link: safeLink(item.item_url) };
   });
   const subject = heading.subject(group.items.length);
+  const end = footer(settingsUrl, unsubscribe);
   const text = [
     `Hi ${firstName},`,
     heading.intro,
     ...lines.map(({ item, when, link }) =>
       `- ${item.item_title}${when ? ` (${when})` : ""}${item.item_context ? ` · ${item.item_context}` : ""}${link ? ` · ${link}` : ""}`),
     `Open My Space: ${planUrl}`,
-    `Change which messages you get: ${settingsUrl}`,
+    ...end.text,
   ].join("\n");
   const html = `
     <p>Hi ${escapeHtml(firstName)},</p>
     <p>${escapeHtml(heading.intro)}</p>
     <ul>${lines.map(({ item, when, link }) => `<li><strong>${link ? `<a href="${escapeHtml(link)}">${escapeHtml(item.item_title)}</a>` : escapeHtml(item.item_title)}</strong>${when ? ` (${escapeHtml(when)})` : ""}${item.item_context ? ` · ${escapeHtml(item.item_context)}` : ""}</li>`).join("")}</ul>
     <p><a href="${escapeHtml(planUrl)}">Open My Space</a></p>
-    <p style="color:#6b7480;font-size:12px">You can turn this kind of message off in <a href="${escapeHtml(settingsUrl)}">My profile · Message center</a>.</p>
+    ${end.html}
   `;
   return { subject, text, html };
 }
