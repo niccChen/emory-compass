@@ -85,7 +85,8 @@ def _already_stated(answer: str, record: OpportunityRecord, facts: list[str]) ->
 
 def add_eligibility(answer: str, records: list[RankedRecord], evidence: list[EvidenceSnippet],
                     cited_ids: list[str], chinese: bool = False) -> str:
-    """Append one cited 'Who can attend' line per cited event with listed limits."""
+    """Append one cited line per cited event with listed limits: 'Who can attend', or 'Registration' when
+    signing up is the only limit."""
     by_id = {result.record.id: result.record for result in records}
     lines = []
     for record_id in cited_ids:
@@ -97,7 +98,11 @@ def add_eligibility(answer: str, records: list[RankedRecord], evidence: list[Evi
         if not facts or snippet is None or _already_stated(answer, record, facts):
             continue
         cite = f"[{snippet.citation}]({snippet.source_url})"
-        if chinese:
+        if facts == ["registration is required"]:
+            # No limit on who can come, only a sign-up step: label it as registration.
+            lines.append(f"- **报名**：{record.title}需要报名（以目录列出的为准）。{cite}" if chinese
+                         else f"- **Registration**: {record.title} requires registration. {cite}")
+        elif chinese:
             lines.append(f"- **参加资格**：{record.title}：{'，'.join(facts)}（以目录列出的为准）。{cite}")
         else:
             lines.append(f"- **Who can attend**: {sentence(record.title, facts)} {cite}")
