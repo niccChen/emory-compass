@@ -6109,5 +6109,299 @@
     "source_name": "Emory CPD Events",
     "source_url": "https://cpd.emory.edu/events/2027/01/29/employer-site-visit-united-talent-agency-uta-atlanta/",
     "source_excerpt": "Application Deadline: December 3, 2026, at 11:59 a.m. Available to undergraduate students in the College of Arts & Sciences, Goizueta Business School, and Oxford College"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/events/2026/12/03/intern-at-the-met-the-metropolitan-museum-of-art/",
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+    ],
+    "audience": [
+      "current students and recent graduates"
+    ],
+    "id": "career-intern-at-the-met-info-session-2026-12-03",
+    "record_type": "career_event",
+    "title": "Intern at The Met: Rubio Butterfield Internship Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session with The Metropolitan Museum of Art about its Rubio Butterfield Internship. Open to current students and recent graduates; join through the attend link on the CPD page. The CPD listing shows 3:00 to 4:45 PM; the event text describes a 45-minute session.",
+    "tags": [
+      "museum",
+      "arts",
+      "internship",
+      "info session",
+      "virtual"
+    ],
+    "event_start": "2026-12-03T15:00:00-05:00",
+    "event_end": "2026-12-03T16:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/03/intern-at-the-met-the-metropolitan-museum-of-art/",
+    "source_excerpt": "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/events/2026/12/11/intern-at-the-met-the-metropolitan-museum-of-art-2/",
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+    ],
+    "audience": [
+      "current students and recent graduates"
+    ],
+    "id": "career-intern-at-the-met-info-session-2026-12-11",
+    "record_type": "career_event",
+    "title": "Intern at The Met: Rubio Butterfield Internship Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session with The Metropolitan Museum of Art about its Rubio Butterfield Internship. Open to current students and recent graduates; join through the attend link on the CPD page.",
+    "tags": [
+      "museum",
+      "arts",
+      "internship",
+      "info session",
+      "virtual"
+    ],
+    "event_start": "2026-12-11T11:00:00-05:00",
+    "event_end": "2026-12-11T11:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/11/intern-at-the-met-the-metropolitan-museum-of-art-2/",
+    "source_excerpt": "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/",
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+    ],
+    "audience": [
+      "current students and recent graduates"
+    ],
+    "id": "career-intern-at-the-met-info-session-2027-01-06",
+    "record_type": "career_event",
+    "title": "Intern at The Met: Rubio Butterfield Internship Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session with The Metropolitan Museum of Art about its Rubio Butterfield Internship. Open to current students and recent graduates; join through the attend link on the CPD page.",
+    "tags": [
+      "museum",
+      "arts",
+      "internship",
+      "info session",
+      "virtual"
+    ],
+    "event_start": "2027-01-06T17:00:00-05:00",
+    "event_end": "2027-01-06T17:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/",
+    "source_excerpt": "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "id": "career-pgia-senior-career-cohort-2027-02-12",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly CPD cohort meeting for seniors interested in policy, government and international affairs (PGIA) careers. Meets at the Pathways Center in the B. Jones Center.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "career cohort",
+      "seniors"
+    ],
+    "event_start": "2027-02-12T17:00:00-05:00",
+    "event_end": "2027-02-12T18:00:00-05:00",
+    "location": "Pathways Center, B. Jones Center",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/02/12/pgia-senior-career-cohort-8/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "id": "career-pgia-senior-career-cohort-2027-03-26",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly CPD cohort meeting for seniors interested in policy, government and international affairs (PGIA) careers. Meets at the Pathways Center in the B. Jones Center.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "career cohort",
+      "seniors"
+    ],
+    "event_start": "2027-03-26T17:00:00-04:00",
+    "event_end": "2027-03-26T18:00:00-04:00",
+    "location": "Pathways Center, B. Jones Center",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/03/26/pgia-senior-career-cohort-9/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "id": "career-pgia-senior-career-cohort-2027-04-16",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly CPD cohort meeting for seniors interested in policy, government and international affairs (PGIA) careers. Meets at the Pathways Center in the B. Jones Center.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "career cohort",
+      "seniors"
+    ],
+    "event_start": "2027-04-16T17:00:00-04:00",
+    "event_end": "2027-04-16T18:00:00-04:00",
+    "location": "Pathways Center, B. Jones Center",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/04/16/pgia-senior-career-cohort-10/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, February 15 4:00 pm - 5:15 pm Xinyu Hua, HKUST Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-xinyu-hua-2027-02-15",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Xinyu Hua",
+    "organization": "Emory Department of Economics",
+    "summary": "Xinyu Hua (HKUST) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-02-15T16:00:00-05:00",
+    "event_end": "2027-02-15T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, February 15 4:00 pm - 5:15 pm Xinyu Hua, HKUST Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, February 22 4:00 pm - 5:15 pm Boli Xu, University of Iowa Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-boli-xu-2027-02-22",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Boli Xu",
+    "organization": "Emory Department of Economics",
+    "summary": "Boli Xu (University of Iowa) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-02-22T16:00:00-05:00",
+    "event_end": "2027-02-22T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, February 22 4:00 pm - 5:15 pm Boli Xu, University of Iowa Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, March 1 4:00 pm - 5:15 pm Alberto Bisin, NYU Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-alberto-bisin-2027-03-01",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Alberto Bisin",
+    "organization": "Emory Department of Economics",
+    "summary": "Alberto Bisin (NYU) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-03-01T16:00:00-05:00",
+    "event_end": "2027-03-01T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, March 1 4:00 pm - 5:15 pm Alberto Bisin, NYU Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, March 15 4:00 pm - 5:15 pm Annie Liang, Northwestern Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-annie-liang-2027-03-15",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Annie Liang",
+    "organization": "Emory Department of Economics",
+    "summary": "Annie Liang (Northwestern) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-03-15T16:00:00-04:00",
+    "event_end": "2027-03-15T17:15:00-04:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, March 15 4:00 pm - 5:15 pm Annie Liang, Northwestern Location: Rich 108 Title: TBA"
   }
 ]

@@ -1498,6 +1498,26 @@
     "used_by": []
   },
   {
+    "id": "ECON-02",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Economic Theory Seminars",
+    "unit": "Economics",
+    "url": "https://economics.emory.edu/news/seminar-theory.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-11-28",
+    "recheck_interval_days": 7,
+    "check_scope": "Spring 2027 speaker dates, explicit start/end times and locations checked on official page",
+    "notes": "Selected seminars only; titles TBA and student attendance eligibility not stated. Eastern times interpreted in America/New_York.",
+    "also_relevant_to": [
+      "Mathematics"
+    ],
+    "affiliation_basis": "Official Emory Economics department page",
+    "affiliation_evidence_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "used_by": []
+  },
+  {
     "id": "CPD-03",
     "layer": "entry_point",
     "kind": "Career resource",
@@ -6964,6 +6984,120 @@
     "used_by": [
       {
         "record_id": "career-uta-atlanta-site-visit-2027-01-29",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-e2adbf64c3",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/03/intern-at-the-met-the-metropolitan-museum-of-art/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-intern-at-the-met-info-session-2026-12-03",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-bac395a4f4",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/11/intern-at-the-met-the-metropolitan-museum-of-art-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-intern-at-the-met-info-session-2026-12-11",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d2de1e5e10",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-intern-at-the-met-info-session-2027-01-06",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3eb4a939ca",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/02/12/pgia-senior-career-cohort-8/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-02-12",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-82d230b0b4",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/03/26/pgia-senior-career-cohort-9/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-03-26",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-56758b8324",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/04/16/pgia-senior-career-cohort-10/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-04-16",
         "use": "catalog_evidence",
         "count": 1
       }
