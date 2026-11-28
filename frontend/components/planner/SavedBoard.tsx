@@ -2,18 +2,22 @@
 
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import { ArrowUpRight, Bookmark, CalendarDays, ChevronDown, ExternalLink, Plus, Search, Trash2, X } from "lucide-react";
+import { ArrowUpRight, Bookmark, CalendarDays, ChevronDown, ExternalLink, History, Plus, Search, Trash2, X } from "lucide-react";
 import { PlanTasks } from "@/components/PlanTasks";
 import { safeSourceUrl } from "@/lib/compass-conversation";
+import { endedLabel } from "@/lib/past-events";
 import { deadlineLabel, daysUntil, itemLabels, statusLabels } from "@/lib/planner";
 import type { PlanTask, SavedItem } from "@/lib/types";
 import styles from "./workspace.module.css";
 
+/** "Nov 16" for a YYYY-MM-DD calendar date, without shifting time zones. */
+const shortDate = (day: string) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(`${day}T12:00:00Z`));
+
 export type SavedPatch = Partial<Pick<SavedItem, "status" | "personalDeadline" | "notes">>;
 export type ExternalInput = { title: string; organization: string; url: string; deadline: string; notes: string };
 
-function SavedCard({ item, tasks, today, onChange, onRemove, refresh, onError }: {
-  item: SavedItem; tasks: PlanTask[]; today: string; onChange: (item: SavedItem, patch: SavedPatch) => Promise<void>;
+function SavedCard({ item, tasks, today, ended, onChange, onRemove, refresh, onError }: {
+  item: SavedItem; tasks: PlanTask[]; today: string; ended?: string; onChange: (item: SavedItem, patch: SavedPatch) => Promise<void>;
   onRemove: (item: SavedItem) => Promise<void>; refresh: () => Promise<void>; onError: (message: string) => void;
 }) {
   const [editing, setEditing] = useState(false), [confirming, setConfirming] = useState(false), [busy, setBusy] = useState(false);
@@ -31,9 +35,9 @@ function SavedCard({ item, tasks, today, onChange, onRemove, refresh, onError }:
     catch (err) { onError(err instanceof Error ? err.message : "Could not remove opportunity."); setBusy(false); }
   }
   return <article className={styles.savedCard} aria-label={item.title}>
-    <div className={styles.savedCardTop}><span className={styles.resourceType}>{itemLabels[item.itemType]}</span><span className={`${styles.statusBadge} ${item.status === "completed" || item.status === "attended" ? styles.finishedBadge : ""}`}>{statusLabels[item.status]}</span></div>
+    <div className={styles.savedCardTop}><span className={styles.resourceType}>{itemLabels[item.itemType]}</span><span className={styles.badgeRow}>{ended && <span className={styles.pastBadge}><History size={11} aria-hidden="true" />Past · {ended}</span>}<span className={`${styles.statusBadge} ${item.status === "completed" || item.status === "attended" ? styles.finishedBadge : ""}`}>{statusLabels[item.status]}</span></span></div>
     <h3>{item.title}</h3>{item.organization && <p className={styles.description}>{item.organization}</p>}
-    <div className={styles.savedMeta}><span className={!["completed", "attended"].includes(item.status) && daysUntil(item.personalDeadline, today) < 0 ? styles.overdue : ""}><CalendarDays size={14} />{item.personalDeadline ? deadlineLabel(item.personalDeadline, today) : "No personal deadline"}</span><span>{tasks.filter(task => !task.completed).length} open task{tasks.filter(task => !task.completed).length === 1 ? "" : "s"}</span></div>
+    <div className={styles.savedMeta}><span className={!ended && !["completed", "attended"].includes(item.status) && daysUntil(item.personalDeadline, today) < 0 ? styles.overdue : ""}><CalendarDays size={14} />{item.personalDeadline ? (ended ? `Deadline was ${shortDate(item.personalDeadline)}` : deadlineLabel(item.personalDeadline, today)) : "No personal deadline"}</span><span>{tasks.filter(task => !task.completed).length} open task{tasks.filter(task => !task.completed).length === 1 ? "" : "s"}</span></div>
     {item.notes && !editing && <p className={styles.savedNotes}>{item.notes}</p>}
     <div className={styles.savedActions}><button className={styles.textButton} aria-expanded={editing} onClick={() => { if (!editing) { setStatus(item.status); setDeadline(item.personalDeadline || ""); setNotes(item.notes || ""); } setEditing(!editing); }}>Manage plan<ChevronDown size={14} className={editing ? styles.rotate : ""} /></button>{url && <a href={url} target="_blank" rel="noreferrer">View source<ArrowUpRight size={14} /></a>}</div>
     {editing && <div className={styles.savedEditor}>
@@ -48,8 +52,8 @@ function SavedCard({ item, tasks, today, onChange, onRemove, refresh, onError }:
   </article>;
 }
 
-export function SavedBoard({ items, tasks, today, adding, setAdding, onAdd, onChange, onRemove, refresh, onError }: {
-  items: SavedItem[]; tasks: PlanTask[]; today: string; adding: boolean; setAdding: (value: boolean) => void;
+export function SavedBoard({ items, tasks, today, now, past, adding, setAdding, onAdd, onChange, onRemove, refresh, onError }: {
+  items: SavedItem[]; tasks: PlanTask[]; today: string; now: Date | null; past: Map<string, string>; adding: boolean; setAdding: (value: boolean) => void;
   onAdd: (input: ExternalInput) => Promise<void>; onChange: (item: SavedItem, patch: SavedPatch) => Promise<void>;
   onRemove: (item: SavedItem) => Promise<void>; refresh: () => Promise<void>; onError: (message: string) => void;
 }) {
@@ -60,6 +64,10 @@ export function SavedBoard({ items, tasks, today, adding, setAdding, onAdd, onCh
     && `${item.title} ${item.organization || ""} ${item.notes || ""}`.toLowerCase().includes(query.toLowerCase().trim()));
   const visible = sort === "deadline" ? [...filtered].sort((a, b) => (a.personalDeadline || "9999").localeCompare(b.personalDeadline || "9999"))
     : sort === "title" ? [...filtered].sort((a, b) => a.title.localeCompare(b.title)) : filtered;
+  // Events that already ended move to a Past events section at the bottom, kept as history.
+  const upcoming = visible.filter(item => !past.has(item.id)), ended = visible.filter(item => past.has(item.id));
+  const card = (item: SavedItem) => <SavedCard key={item.id} item={item} tasks={tasks.filter(task => task.itemId === item.id)} today={today}
+    ended={past.has(item.id) && now ? endedLabel(past.get(item.id)!, now) : undefined} onChange={onChange} onRemove={onRemove} refresh={refresh} onError={onError} />;
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault(); const submittedDeadline = String(new FormData(event.currentTarget).get("deadline") || ""); setBusy(true); setError("");
     try {
@@ -87,7 +95,12 @@ export function SavedBoard({ items, tasks, today, adding, setAdding, onAdd, onCh
       <label><span className="sr-only">Sort opportunities</span><select value={sort} onChange={e => setSort(e.target.value)}><option value="saved">Saved order</option><option value="deadline">Deadline first</option><option value="title">Title A–Z</option></select></label>
     </div>}
     {items.length > 0 && <p className={styles.resultCount} aria-live="polite">{visible.length} of {items.length} opportunit{items.length === 1 ? "y" : "ies"}{(query || type !== "all" || status !== "all") && <button className={styles.textButton} onClick={() => { setQuery(""); setType("all"); setStatus("all"); }}>Clear filters</button>}</p>}
-    <div className={styles.savedGrid}>{visible.map(item => <SavedCard key={item.id} item={item} tasks={tasks.filter(task => task.itemId === item.id)} today={today} onChange={onChange} onRemove={onRemove} refresh={refresh} onError={onError} />)}</div>
+    {upcoming.length > 0 && <div className={styles.savedGrid}>{upcoming.map(card)}</div>}
+    {ended.length > 0 && <details className={styles.pastSection} open={upcoming.length === 0}>
+      <summary><History size={15} aria-hidden="true" />Past events<span className={styles.pastCount}>{ended.length}</span><ChevronDown size={15} className={styles.pastChevron} aria-hidden="true" /></summary>
+      <p className={styles.description}>Events you saved that already happened stay here as your history. Mark the ones you went to as Attended.</p>
+      <div className={styles.savedGrid}>{ended.map(card)}</div>
+    </details>}
     {!visible.length && <div className={`${styles.panel} ${styles.empty}`}><span className={styles.emptyIcon}><Bookmark size={26} /></span><h3>{items.length ? "No opportunities match yet." : "Your next possibility belongs here."}</h3><p>{items.length ? "Try a different filter or search term." : "Save a professor, an event, or a resource from Explore. You can also add a link of your own."}</p>{!items.length && <Link className={styles.primaryButton} href="/explore">Explore opportunities<ArrowUpRight size={15} /></Link>}</div>}
   </section>;
 }
