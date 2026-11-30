@@ -1,5 +1,7 @@
 # Student testing kit (Sprint 10)
 
+> Sprint 10 update: we did not run in-person sessions. We ran these six tasks with 10 AI-simulated testers instead, fixed the top two problems and re-ran the affected tasks. See `docs/AI_TESTING.md`. The kit stays here for future sessions.
+
 A 10-minute in-person session with each of 3 to 5 Emory students who are not on the team, run on one team laptop. We watch where they get stuck, fix the top problem, and report what we saw at the showcase.
 
 Log everything in the Google Sheet **Emory Compass Student Testing Log (Sprint 10)** (Peter's Drive): https://docs.google.com/spreadsheets/d/1WqlxF5hlyAePlD_JQzQ8bUkRU4lxpwHfNwR_yIXrl3g/edit
@@ -52,7 +54,7 @@ Read one task at a time, start the timer, and stop it when the "Done when" colum
 | T2 | Find an upcoming event you might go to and save it. | Event shows in Saved opportunities |
 | T3 | Add a next step for that event, due next week. | Task shows in My tasks with the date |
 | T4 | Make Compass remind you 5 days before your deadlines. | "Another time" set to 5 and saved |
-| T5 | Turn off one kind of email you would not want. | A switch in Message center is off and saved |
+| T5 | Turn off one of the emails you picked at sign-up. | A "Send by email" switch in Message center is off and saved |
 | T6 | Ask Compass a question about an event this month. | Gets an answer with a source link |
 
 ## How to fill in the Sheet
