@@ -81,7 +81,6 @@ Read one task at a time, start the timer, and stop it when the "Done when" colum
 ## Rules
 
 - Write P1 to P5 only. No names, emails or anything personal in the Sheet.
-- Do not use the "Send me a test email" button. The free Resend sender only delivers to the Resend account owner, so it fails for anyone else.
 - Participants keep their accounts. If someone asks for theirs to be deleted, tell the team, and we delete it in Supabase.
 
 ## After all sessions
