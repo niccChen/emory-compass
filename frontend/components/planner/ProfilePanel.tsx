@@ -5,6 +5,7 @@ import { Bell, BellOff, Check, GraduationCap, LockKeyhole, Mail, Save, Send } fr
 import { categorySupports, DEFAULT_NOTIFICATION_CATEGORIES, hasBasicProfile, NOTIFICATION_CATEGORIES, requireBasicProfile, sendTestEmail, STANDARD_REMINDER_DAYS, type NotificationCategory, type NotificationChannel, type StudentProfile } from "@/lib/profile";
 import styles from "./workspace.module.css";
 import { MajorSelect } from "@/components/MajorSelect";
+import { MESSAGE_COLUMN_LABELS, saveStatus } from "@/lib/save-status";
 
 export function ProfilePanel({ profile, email, signedIn, onSave }: {
   profile: StudentProfile; email?: string; signedIn: boolean;
@@ -17,6 +18,8 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [dirty, setDirty] = useState(false);
+  const [justSaved, setJustSaved] = useState(false);
   const initialCustom = profile.reminder_days_before.find(day => !STANDARD_REMINDER_DAYS.includes(day as typeof STANDARD_REMINDER_DAYS[number]));
   const [anotherTime, setAnotherTime] = useState(initialCustom !== undefined);
   const [customDays, setCustomDays] = useState(initialCustom?.toString() || "");
@@ -85,14 +88,17 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
         reminder_days_before: customDay === null ? fixedDays : [...fixedDays, customDay] };
       await onSave(signedIn ? requireBasicProfile(next) : next);
       setMessage(signedIn ? "Your profile is saved to your account." : "Your profile is saved in this browser.");
+      setDirty(false); setJustSaved(true);
     } catch (err) { setError(err instanceof Error ? err.message : "Could not save your profile."); }
     finally { setBusy(false); }
   }
 
+  const status = saveStatus({ dirty, busy, justSaved });
+
   return <section className={styles.panel} aria-labelledby="profile-title">
     <div className={styles.panelHeading}><div><p className={styles.kicker}>A little about you</p><h2 id="profile-title">My profile</h2></div><GraduationCap size={25} /></div>
     <p className={styles.description}>{signedIn ? "Start with your name, major, and expected graduation year. Research and career interests are optional." : "Keep your academic interests and next chapter in one place. All fields are optional in browser mode."}</p>
-    <form className={styles.profileForm} onSubmit={submit} onChange={() => { setMessage(""); setError(""); }}>
+    <form className={styles.profileForm} onSubmit={submit} onChange={() => { setMessage(""); setError(""); setDirty(true); setJustSaved(false); }}>
       <fieldset disabled={busy}>
         <div className={styles.formGrid}>
           <label>Your name<input required={signedIn} autoComplete="name" maxLength={80} placeholder="What should we call you?" value={draft.display_name} onChange={e => setDraft({ ...draft, display_name: e.target.value })} /></label>
@@ -143,7 +149,7 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
             <legend>Message center</legend>
             <p>Turn each kind of message on or off for My Space and for email. A column only works when that reminder method is selected above.</p>
             <div className={styles.messageTable} role="table" aria-label="Message settings by type">
-              <div className={styles.messageHeader} role="row"><span role="columnheader">Message</span>{(["in_app", "email"] as const).map(channel => <span role="columnheader" key={channel}>{channelLabels[channel]}{channelHint(channel) && <small>{channelHint(channel)}</small>}</span>)}</div>
+              <div className={styles.messageHeader} role="row"><span role="columnheader">Message</span>{(["in_app", "email"] as const).map(channel => <span role="columnheader" key={channel}>{MESSAGE_COLUMN_LABELS[channel]}{channelHint(channel) && <small>{channelHint(channel)}</small>}</span>)}</div>
               {NOTIFICATION_CATEGORIES.map(category => <div className={styles.messageRow} role="row" key={category.id}>
                 <span role="cell"><strong>{category.label}</strong><small>{category.description}</small></span>
                 {(["in_app", "email"] as const).map(channel => {
@@ -167,7 +173,13 @@ export function ProfilePanel({ profile, email, signedIn, onSave }: {
             {testEmail.error && <p className={styles.error} role="alert">{testEmail.error}</p>}
           </fieldset>
         </fieldset>
-        <div className={styles.formFooter}><span className={styles.privacy}><LockKeyhole size={14} />{signedIn ? "Private to your account" : "Stored in this browser"}{email && <span> · {email}</span>}</span><button className={styles.primaryButton} type="submit"><Save size={15} />{busy ? "Saving…" : onboarding ? "Save and continue" : "Save profile"}</button></div>
+        <div className={[styles.formFooter, styles.saveBar, status.tone === "unsaved" ? styles.saveBarUnsaved : ""].filter(Boolean).join(" ")}>
+          <span className={styles.privacy}><LockKeyhole size={14} />{signedIn ? "Private to your account" : "Stored in this browser"}{email && <span> · {email}</span>}</span>
+          <span className={styles.saveActions}>
+            {status.text && <span className={[styles.saveStatus, styles[`saveStatus_${status.tone}`]].join(" ")} role="status" aria-live="polite">{status.tone === "saved" && <Check size={14} />}{status.text}</span>}
+            <button className={styles.primaryButton} type="submit"><Save size={15} />{busy ? "Saving…" : onboarding ? "Save and continue" : "Save profile"}</button>
+          </span>
+        </div>
       </fieldset>
       {message && <p className={styles.success} role="status"><Check size={16} />{message}</p>}
       {error && <p className={styles.error} role="alert">{error}</p>}
