@@ -6968,5 +6968,24 @@
         "count": 1
       }
     ]
+  },
+  {
+    "id": "WEB-4253a703d1",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/?shared_category=law-policy-government",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-29",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-02-12",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
   }
 ]
