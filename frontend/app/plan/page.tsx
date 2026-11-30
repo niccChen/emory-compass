@@ -6,6 +6,7 @@ import { ArrowRight, ArrowUpRight, Bell, Bookmark, BookmarkPlus, CalendarClock, 
 import type { Session } from "@supabase/supabase-js";
 import { ProfilePanel } from "@/components/planner/ProfilePanel";
 import { SavedBoard, type ExternalInput, type SavedPatch } from "@/components/planner/SavedBoard";
+import { pastEvents } from "@/lib/past-events";
 import { TaskBoard, TaskList, type TaskPatch } from "@/components/planner/TaskBoard";
 import { acknowledgeEventChange, addExternalOpportunity, currentUserId, importLocalItems, loadSavedItems, removeSavedItem, saveRecord, updateSavedItem } from "@/lib/saved";
 import { addTask, loadTasks, removeTask, updateTask } from "@/lib/tasks";
@@ -165,6 +166,7 @@ export default function PlanPage() {
   const showOverdue = notificationEnabled(profile, "overdue_alerts", "in_app");
   const activeReminders = reminderDeadlines(summary.deadlines, today, profile.reminder_days_before)
     .filter(deadline => daysUntil(deadline.date, today) < 0 ? showOverdue : showLeadTime);
+  const past = now ? pastEvents(items, catalog, now) : new Map<string, string>();
   const matches = catalog && today && notificationEnabled(profile, "new_matches", "in_app") ? newMatches(catalog, profile, items, today) : [];
   const changes = catalog && notificationEnabled(profile, "event_changes", "in_app") ? eventChanges(items, catalog) : [];
 
@@ -269,7 +271,7 @@ export default function PlanPage() {
           </div>
         </>}
         {section === "tasks" && planReady && <TaskBoard tasks={tasks} items={items} today={today} initialFilter={taskView} onAdd={createTask} onUpdate={changeTask} onRemove={deleteTask} />}
-        {section === "saved" && planReady && <SavedBoard items={items} tasks={tasks} today={today} adding={adding} setAdding={setAdding} onAdd={createExternal} onChange={changeSaved} onRemove={deleteSaved} refresh={refresh} onError={setError} />}
+        {section === "saved" && planReady && <SavedBoard items={items} tasks={tasks} today={today} now={now} past={past} adding={adding} setAdding={setAdding} onAdd={createExternal} onChange={changeSaved} onRemove={deleteSaved} refresh={refresh} onError={setError} />}
         {section === "profile" && (profileReady ? <ProfilePanel key={profileVersion} profile={profile} email={session?.user.email} signedIn={Boolean(session)} onSave={saveProfile} /> : <div className={styles.errorBanner} role="alert">{profileError || "Your profile is unavailable."}<button className={styles.textButton} onClick={() => void refreshProfile(session?.user.id || null).catch(err => setProfileError(err.message))}>Retry loading profile</button></div>)}
       </div>}
     </div>
