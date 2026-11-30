@@ -6109,5 +6109,92 @@
     "source_name": "Emory CPD Events",
     "source_url": "https://cpd.emory.edu/events/2027/01/29/employer-site-visit-united-talent-agency-uta-atlanta/",
     "source_excerpt": "Application Deadline: December 3, 2026, at 11:59 a.m. Available to undergraduate students in the College of Arts & Sciences, Goizueta Business School, and Oxford College"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-29",
+    "added_on": "2026-11-29",
+    "source_passages": [],
+    "id": "career-pgia-senior-career-cohort-2027-02-12",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "In-person PGIA Senior Career Cohort session listed by Emory Career and Professional Development for students in their senior year.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "job search",
+      "seniors"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "event_start": "2027-02-12T17:00:00-05:00",
+    "event_end": "2027-02-12T18:00:00-05:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/?shared_category=law-policy-government",
+    "source_excerpt": "PGIA Senior Career Cohort; 2027-02-12; 5pm - 6pm; Pathways Center in B. Jones Center, 200 Dowman Drive, Atlanta, Georgia 30322."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-29",
+    "added_on": "2026-11-29",
+    "source_passages": [],
+    "id": "career-pgia-senior-career-cohort-2027-03-26",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "In-person PGIA Senior Career Cohort session listed by Emory Career and Professional Development for students in their senior year.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "job search",
+      "seniors"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "event_start": "2027-03-26T17:00:00-04:00",
+    "event_end": "2027-03-26T18:00:00-04:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/?shared_category=law-policy-government",
+    "source_excerpt": "PGIA Senior Career Cohort; 2027-03-26; 5pm - 6pm; Pathways Center in B. Jones Center, 200 Dowman Drive, Atlanta, Georgia 30322."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-29",
+    "added_on": "2026-11-29",
+    "source_passages": [],
+    "id": "career-pgia-senior-career-cohort-2027-04-16",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "In-person PGIA Senior Career Cohort session listed by Emory Career and Professional Development for students in their senior year.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "job search",
+      "seniors"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "event_start": "2027-04-16T17:00:00-04:00",
+    "event_end": "2027-04-16T18:00:00-04:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/?shared_category=law-policy-government",
+    "source_excerpt": "PGIA Senior Career Cohort; 2027-04-16; 5pm - 6pm; Pathways Center in B. Jones Center, 200 Dowman Drive, Atlanta, Georgia 30322."
   }
 ]
