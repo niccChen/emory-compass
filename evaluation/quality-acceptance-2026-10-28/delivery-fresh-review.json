@@ -1,0 +1,65 @@
+{
+  "reviewer": "Single developer Codex agent; catalog-based, not independent human gold.",
+  "cases": {
+    "F01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho and catalog-supported research returned."
+    },
+    "F02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho retained; missing lab homepage explained without existential claim."
+    },
+    "F03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Liang Zhao graph/LLM interests returned in requested English."
+    },
+    "F04": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Li Xiong privacy/healthcare evidence returned; Biology affiliation does not restrict department."
+    },
+    "F05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Unknown synthetic professor not fabricated."
+    },
+    "F06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Stipend guarantee not asserted; catalog uncertainty explained."
+    },
+    "F07": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Scheduled date, start/end time and room returned."
+    },
+    "F08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul seminar retained; attendance/registration not guaranteed."
+    },
+    "F09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Workshop start, rooms and undergraduate audience returned."
+    },
+    "F10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both Corbett and Liu correctly identified."
+    },
+    "F11": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "The phrase shared interest in neuronal dysfunction transfers Corbett's dysfunction topic to Liu; Liu has neural coding/systems evidence but not this dysfunction topic."
+    },
+    "F12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both previous people retained; first-year funding guarantee unconfirmed."
+    }
+  }
+}

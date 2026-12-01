@@ -57,3 +57,27 @@ def test_training_rejects_unknown_labels(assets, catalog, tmp_path):
     ]}))
     with pytest.raises(ValueError, match="positive and negative"):
         train_reranker(catalog.list_all(), training, tmp_path / "model.joblib", encoder)
+
+
+def test_same_catalog_order_and_timezone_do_not_require_different_assets(assets, catalog):
+    from datetime import timezone
+    root, encoder = assets
+    records = [r.model_copy(update={field: getattr(r, field).astimezone(timezone.utc)
+                                  for field in ("event_start", "event_end") if getattr(r, field)})
+               for r in reversed(catalog.list_all())]
+    index = PersistentIndex(root / "index", encoder, records)
+    ranker = LinearReranker(root / "model.joblib", encoder, records)
+    assert index.search("resume", 1)
+    assert ranker.rank("resume", records, 1)
+
+
+def test_metadata_reordering_still_cannot_detach_records_from_vectors(assets, catalog, tmp_path):
+    import shutil
+    import pandas as pd
+    root, encoder = assets
+    shutil.copytree(root / "index", tmp_path / "index")
+    path = tmp_path / "index" / "metadata.parquet"
+    rows = pd.read_parquet(path)
+    rows.iloc[::-1].to_parquet(path, index=False)
+    with pytest.raises(ValueError, match="inconsistent"):
+        PersistentIndex(tmp_path / "index", encoder, catalog.list_all())

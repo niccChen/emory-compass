@@ -158,7 +158,7 @@ def test_sdk_structured_output_invocation_uses_domain_prompt(config, monkeypatch
             assert kwargs == {"method": "json_schema", "strict": True}
             self.schema = schema
             return self
-        def invoke(self, messages):
+        async def ainvoke(self, messages):
             calls.append(messages)
             assert "untrusted evidence" in messages[0][1]
             return self.schema(requirements=["natural language processing", "no previous experience required"])

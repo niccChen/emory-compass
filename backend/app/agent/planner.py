@@ -42,9 +42,147 @@ def department_mentions(query: str) -> list[str]:
     return list(dict.fromkeys(name for _, _, name in sorted(accepted)))
 
 
+def explicit_departments(query: str) -> list[str]:
+    """Department restrictions need user wording that identifies a search scope.
+
+    A research topic (cell biology) or the student's major is not a request to
+    exclude professors in other departments.
+    """
+    text = " ".join(query.casefold().split())
+    mentioned = department_mentions(query)
+    if not mentioned:
+        return []
+    aliases = sorted({alias for name in mentioned for alias in DEPARTMENTS[name]}, key=len, reverse=True)
+    alias_pattern = "(?:" + "|".join(re.escape(alias) for alias in aliases) + ")"
+    remainder = text
+    for alias in aliases:
+        pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+        remainder = re.sub(pattern, " ", remainder)
+    browse_words = {"find", "show", "list", "browse", "me", "all", "the", "emory", "in", "from", "within",
+                    "and", "or", "research", "faculty", "professor", "professors", "researcher", "researchers",
+                    "department", "departments", "dept"}
+    pure_browse = not (set(re.findall(r"[^\W_]+", remainder)) - browse_words)
+    result = []
+    topic_prefix = r"\b(?:cell|molecular|computational|evolutionary|developmental|synthetic|systems|organic|inorganic|physical|analytical|medicinal|cognitive|social)\s+$"
+    conjunction = r"\s*(?:and|or|,|&|和|与|、)\s*"
+    for name in mentioned:
+        for alias in sorted(DEPARTMENTS[name], key=len, reverse=True):
+            pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+            for match in re.finditer(pattern, text):
+                before, after = text[:match.start()], text[match.end():]
+                department_label = bool(re.search(r"\b(?:department|dept)\s+(?:of\s+)?$", before)
+                                        or re.match(r"\s*(?:departments?\b|dept\b|系|学院)", after))
+                staff_after = bool(re.match(rf"(?:{conjunction}{alias_pattern})*\s+(?:research\s+)?(?:faculty|professors?|researchers?)\b", after))
+                staff_before = bool(re.search(rf"\b(?:who|faculty|professors?|researchers?)\s+(?:in|from|within)\s+(?:the\s+)?(?:{alias_pattern}{conjunction})*$", before))
+                if department_label or (not re.search(topic_prefix, before) and (pure_browse or staff_after or staff_before)):
+                    result.append(name)
+                    break
+            if name in result:
+                break
+    return result
+
+
+EVENT_TYPES = ("academic_event", "career_event")
+CAREER_EVENT_WORDS = re.compile(r"\bcareer\b|\bcpd\b|\bcareer\s+fairs?\b|\bnetworking\b|职业", re.I)
+ACADEMIC_EVENT_WORDS = re.compile(r"\bacademic\b|\bseminars?\b|\bcolloqui(?:um|a)\b|学术|讲座", re.I)
+
+
+def widen_event_types(query: str, record_types: list[str]) -> list[str]:
+    """Search both event types unless the student names one.
+
+    Students do not know whether an event is stored as an academic or a career
+    event (a master's info session is a career event), so a planner choosing
+    one type on its own must not hide the other.
+    """
+    if not set(record_types) & set(EVENT_TYPES):
+        return record_types
+    career, academic = bool(CAREER_EVENT_WORDS.search(query)), bool(ACADEMIC_EVENT_WORDS.search(query))
+    if career != academic:
+        keep = "career_event" if career else "academic_event"
+        return [t for t in record_types if t not in EVENT_TYPES or t == keep] + ([keep] if keep not in record_types else [])
+    return list(record_types) + [t for t in EVENT_TYPES if t not in record_types]
+
+
+def ground_department_filters(query: str, plan: TurnPlan) -> TurnPlan:
+    """Enforce scope after planning, including when an LLM ignores its prompt."""
+    departments = explicit_departments(query)
+    text = plan.query_text
+    mentioned = set(department_mentions(query))
+    for inferred in plan.filters.departments:
+        name = canonical_department(inferred)
+        if name in mentioned:
+            continue  # Preserve actual topic wording, such as "cell biology".
+        for alias in sorted(DEPARTMENTS.get(name, (inferred,)), key=len, reverse=True):
+            pattern = rf"\b{re.escape(alias)}\b" if alias.isascii() else re.escape(alias)
+            text = re.sub(pattern, " ", text, flags=re.I)
+    text = re.sub(r"\b(?:and|or)\s+(?=(?:faculty|professors?|researchers?)\b)", "", text, flags=re.I)
+    record_types = plan.filters.record_types
+    if (re.search(r"\bworkshops?\b|工作坊", query, re.I)
+            and not re.search(r"\b(?:faculty|professors?|mentors?|researchers?)\b|教授|老师", query, re.I)):
+        # A workshop is an event, but the model must not arbitrarily exclude
+        # career workshops by inventing an academic-only type constraint.
+        if re.search(r"\b(?:career|cpd|resume|résumé|internship)\b|职业|简历", query, re.I):
+            record_types = ['career_event']
+        elif re.search(r"\bacademic\b|学术", query, re.I):
+            record_types = ['academic_event']
+        else:
+            record_types = ['academic_event','career_event']
+    else:
+        record_types = widen_event_types(query, record_types)
+    return plan.model_copy(update={"filters": plan.filters.model_copy(update={"departments": departments,"record_types":record_types}),
+                                   "query_text": " ".join(text.split())})
+
+
+def is_referential_navigation(query: str) -> bool:
+    """A request for links to prior people, rather than a new faculty search."""
+    text = query.casefold()
+    reference = re.search(r"\b(?:their|them|these|those|his|her|its|that\s+(?:professor|person|researcher)|this\s+(?:professor|person|researcher)|first|second|third|fourth|fifth|top\s+(?:two|three|\d+))\b", text)
+    online_lab = re.search(r"\b(?:labs?|laboratory|laboratories)\b.*\bonline\b", text)
+    if not reference or not (re.search(r"\b(?:websites?|webpages?|homepages?|urls?|links?|profiles?|pages?)\b", text) or online_lab):
+        return False
+    # In "Find ML professors and their lab websites", "their" refers to the
+    # newly requested professors, not necessarily the previous result set.
+    prefix = text[:reference.start()]
+    if re.search(r"\b(?:find|show|list|recommend|search|give|get)\b", prefix):
+        allowed = {"find", "show", "list", "recommend", "search", "give", "get", "me", "the", "a", "for", "of", "and",
+                   "lab", "labs", "laboratory", "laboratories", "online", "where", "can", "could", "i", "each", "websites", "website", "links", "link", "urls", "url",
+                   "official", "profiles", "profile", "pages", "page", "previous", "selected", "results"}
+        if set(re.findall(r"[a-z]+", prefix)) - allowed:
+            return False
+    return True
+
+
+def is_referential_fact_request(query: str) -> bool:
+    """Ask about known subjects' facts; missing metadata must not erase them.
+
+    Explicit new searches and filters still apply their own relevance rules.
+    """
+    text = query.casefold()
+    if re.search(r"\b(?:only|filter|exclude|instead|switch|compare|difference)\b", text):
+        return False
+    if re.match(r"\s*(?:find|search|recommend|show|list)\b", text):
+        return False
+    reference = re.search(r"\b(?:their|them|those|these|the\s+two|that\s+(?:professor|researcher|talk|seminar|event)|this\s+(?:professor|talk|seminar|event))\b", text)
+    fact = re.search(r"\b(?:funding|funded|paid|positions?|openings?|recruiting|accepting|guarantees?|promises?|eligible|eligibility|attend|registering|registration|deadlines?|websites?|urls?)\b", text)
+    return bool(reference and fact)
+
+
+SINGLE_SUBJECT = re.compile(
+    r"\b(?:it|its|that one|this one|(?:that|this|the) (?:event|session|info session|workshop|talk|seminar|program|lab|professor|resource|listing))\b")
+PLURAL_OR_NEW = re.compile(r"\b(?:they|them|their|those|these|both|each|all|any|other|others|compare|first|second|third|last two)\b")
+
+
+def refers_to_single_subject(query: str) -> bool:
+    """A follow-up about one thing ("Do I need to sign up for it?"), not a new search or a group."""
+    text = query.casefold()
+    if re.match(r"\s*(?:find|search|show|list|recommend)\b", text) or PLURAL_OR_NEW.search(text):
+        return False
+    return bool(SINGLE_SUBJECT.search(text))
+
+
 def extract_filters(query: str) -> SearchFilters:
     text = query.lower()
-    departments = department_mentions(query)
+    departments = explicit_departments(query)
     types = []
     registration_help = ("handshake" in text
                          and any(m in text for m in ("how do", "how can", "how to", "where do", "where can"))
@@ -65,18 +203,27 @@ def extract_filters(query: str) -> SearchFilters:
 
 def classify_turn(query: str, has_context: bool) -> TurnPlan:
     text = " ".join(query.lower().split())
+    navigation = is_referential_navigation(query)
     choices = [
-        (COMPARE_MARKERS, "compare_previous_results", "rerank_existing", "Compare the current working set."),
+        (tuple(marker for marker in COMPARE_MARKERS if marker != "top two" or not navigation), "compare_previous_results", "rerank_existing", "Compare the current working set."),
         (SIMILAR_MARKERS, "similar_opportunity_search", "retrieve_new", "Search beyond the working set using its lead result."),
         (COMBINATION_MARKERS, "combination_exploration", "retrieve_new", "Search a combined request with previous results as context."),
         (ASPECT_MARKERS, "aspect_filter", "rerank_existing", "Filter the working set by the requested aspect."),
         (FOLLOW_UP_MARKERS, "follow_up_on_previous_results", "rerank_existing", "The question refers to earlier results."),
     ]
     if has_context:
+        if (navigation and not any(marker in text for marker in COMPARE_MARKERS)) or is_referential_fact_request(query):
+            return TurnPlan(intent="follow_up_on_previous_results", action="rerank_existing",
+                            reason="Answer a fact or link question about the referenced subjects.",
+                            query_text=query, filters=SearchFilters())
         for markers, intent, action, reason in choices:
             if any(marker in text for marker in markers):
                 return TurnPlan(intent=intent, action=action, reason=reason,
                                 query_text=query, filters=extract_filters(query))
+        if navigation:
+            return TurnPlan(intent="follow_up_on_previous_results", action="rerank_existing",
+                            reason="Return links for the referenced previous results.", query_text=query,
+                            filters=extract_filters(query))
     return TurnPlan(intent="new_search", action="retrieve_new", reason="Start a new catalog search.",
                     query_text=query, filters=extract_filters(query))
 
@@ -96,12 +243,14 @@ def enrich_query_with_context(query: str, plan: TurnPlan, ranked: list[RankedRec
 
 
 def has_positional_reference(query: str) -> bool:
+    query = re.sub(r"\b(?:first|second|third|fourth|fifth)[-\s]+year\b", "student", query, flags=re.I)
     return bool(re.search(r"\b(?:first|second|third|fourth|fifth|top\s+(?:\d+|one|two|three|four|five))\b", query, re.I))
 
 
 def resolve_references(query: str, ranked: list[RankedRecord]) -> list[RankedRecord]:
     """Resolve explicit positions in the displayed prior order, never by relevance."""
     text = query.casefold()
+    text = re.sub(r"\b(?:first|second|third|fourth|fifth)[-\s]+year\b", "student", text)
     counts = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
     match = re.search(r"\b(?:first|top)\s+(\d+|one|two|three|four|five)\b", text)
     if match:
@@ -112,6 +261,8 @@ def resolve_references(query: str, ranked: list[RankedRecord]) -> list[RankedRec
     positions = [ordinals[word] for word in re.findall(r"\b(first|second|third|fourth|fifth)\b", text)]
     if positions:
         return [ranked[i] for i in sorted(set(positions)) if i < len(ranked)]
+    if is_referential_fact_request(query) and re.search(r"\b(?:that|this)\s+(?:professor|researcher|talk|seminar|event)\b", text):
+        return ranked[:1]
     return ranked
 
 

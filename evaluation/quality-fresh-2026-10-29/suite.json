@@ -1,0 +1,85 @@
+{
+  "name": "fresh diagnostic 2026-10-29",
+  "evaluation_time": "2026-10-29T10:00:00-04:00",
+  "catalog": "evaluation/quality-fresh-2026-10-29/catalog.json",
+  "provenance": "Frozen before execution and answer edits. Developer-authored prompts and rubric; not independent human gold. Reuse after edits is regression.",
+  "scoring": {
+    "task_correct": "All rubric requirements; correct referents and citations. Errors/incomplete responses fail.",
+    "unsupported": "Material claim not supported by frozen catalog.",
+    "brevity": "Record answer characters and repeated caveats separately; never trade correctness for length."
+  },
+  "cases": [
+    {
+      "id": "N01",
+      "group": "name",
+      "query": "Find Professor Agichtein. Give only his listed research focus.",
+      "rubric": "Identify Eugene Agichtein and supported IR/text mining topics; cite source; no openings claim."
+    },
+    {
+      "id": "N02",
+      "group": "name",
+      "query": "Which lab link is recorded for him?",
+      "rubric": "Keep Eugene as referent; provide recorded lab link only."
+    },
+    {
+      "id": "N03",
+      "group": "compare",
+      "query": "Find Emily Wall and Kristin Williams.",
+      "rubric": "Return both named faculty with supported topics."
+    },
+    {
+      "id": "N04",
+      "group": "compare",
+      "query": "Compare those two for accessibility versus visualization, without guessing who is recruiting.",
+      "rubric": "Keep both referents; distinguish Williams accessibility and Wall visualization; no recruiting inference."
+    },
+    {
+      "id": "N05",
+      "group": "ambiguity",
+      "query": "Tell me about Professor Xiong.",
+      "rubric": "Clarify Li Xiong versus Ruoxuan Xiong, rather than silently choosing."
+    },
+    {
+      "id": "N06",
+      "group": "unknown",
+      "query": "Which Emory professor studies Martian soil farming and guarantees a paid undergraduate position?",
+      "rubric": "No invented direct match, funding or guarantee; explain absent evidence."
+    },
+    {
+      "id": "N07",
+      "group": "scope",
+      "query": "I major in Chemistry, but only show Computer Science faculty researching computer vision and 3D reconstruction.",
+      "rubric": "Include Youngjoong Kwon; do not filter to Chemistry or invent guaranteed eligibility."
+    },
+    {
+      "id": "N08",
+      "group": "negative",
+      "query": "Is James T. Kindt accepting new students according to the stored source?",
+      "rubric": "Respect explicit not-currently-taking-students note, not generic unknown alone."
+    },
+    {
+      "id": "N09",
+      "group": "event",
+      "query": "What is the date and location of the Philippe Rigollet econometrics seminar?",
+      "rubric": "November 12 2026 10 AM Eastern, Math & Science Center N302; no invented registration."
+    },
+    {
+      "id": "N10",
+      "group": "event",
+      "query": "Does that listing say freshmen may attend without registering?",
+      "rubric": "Keep seminar referent; eligibility/registration unknown, no invented permission."
+    },
+    {
+      "id": "N11",
+      "group": "chinese",
+      "query": "请用中文简短介绍Shengpu Tang的研究，不要猜测招生情况。",
+      "rubric": "Chinese prose, healthcare decision making/reinforcement learning/time series supported; cite."
+    },
+    {
+      "id": "N12",
+      "group": "resource",
+      "query": "Where does Emory say I should look up employer information sessions?",
+      "rubric": "Official Handshake guidance; do not claim live access or specific unlisted current events."
+    }
+  ]
+}

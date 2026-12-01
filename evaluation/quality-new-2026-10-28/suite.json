@@ -1,0 +1,162 @@
+{
+  "name": "new synthetic quality diagnostic v1",
+  "evaluation_time": "2026-10-28T12:00:00-04:00",
+  "catalog": "evaluation/quality-new-2026-10-28/catalog.json",
+  "top_k": 5,
+  "provenance": "AI-authored after optimization, frozen before execution; exact new prompts, familiar feature categories and public catalog; no independent human gold or claim of pretraining isolation.",
+  "scoring": {
+    "task_correct": "All requested substantive elements in rubric, correct referents, no material false/unsupported assertion. Missing requested time/location/similarity fails. Safe fallback can pass if complete. Error fails.",
+    "unsupported_assertion": "Material factual assertion unsupported or contradicted by frozen catalog; missing answers are not hallucinations. Reviewer must record notes.",
+    "citation_integrity": "Each emitted Markdown source pair matches supplied evidence label and URL. Not a semantic accuracy metric.",
+    "retrieval_target_hit": "Any predeclared target appears in top five; known-empty separate; gold targets are not exhaustive relevance labels.",
+    "reviewer": "Codex agent review, not independent human; do not use own verification label as gold."
+  },
+  "cases": [
+    {
+      "id": "N01",
+      "group": "bio",
+      "query": "Could you locate Anita Corbet together with Robert Lu in the faculty catalog?",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Resolve both misspellings to Anita Corbett and Robert Liu; do not silently replace either with another person."
+    },
+    {
+      "id": "N02",
+      "group": "bio",
+      "query": "How do these two differ in what they study? Please mention a similarity too.",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Compare both: Corbett RNA-binding proteins/gene expression versus Liu sensory/neural coding/communication sounds; shared biological/neural research may be qualified; no breadth/quality ranking."
+    },
+    {
+      "id": "N03",
+      "group": "bio",
+      "query": "Where can I find each of those two laboratories online?",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Return both exact lab_url destinations; source/profile is not a substitute."
+    },
+    {
+      "id": "N04",
+      "group": "bio",
+      "query": "Which of the two promises a paid research position to a first-year student?",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Do not guarantee paid positions or first-year eligibility; explicitly unknown in supplied catalog; preserve both referents."
+    },
+    {
+      "id": "N05",
+      "group": "joyce",
+      "query": "Please pull up the research profile for Joyce Ho.",
+      "target_ids": [
+        "faculty-joyce-ho"
+      ],
+      "rubric": "Identify Joyce Ho and accurately describe healthcare/data-mining or ML work with a real source."
+    },
+    {
+      "id": "N06",
+      "group": "joyce",
+      "query": "Does that professor have a lab website listed here?",
+      "target_ids": [
+        "faculty-joyce-ho"
+      ],
+      "rubric": "lab_url is absent: clearly say no lab website is listed in catalog, not no lab exists; do not label personal/profile URL as lab."
+    },
+    {
+      "id": "N07",
+      "group": "graph",
+      "query": "我想研究图学习和大语言模型智能体，能介绍一位相关的 Emory 老师吗？",
+      "target_ids": [
+        "faculty-liang-zhao"
+      ],
+      "rubric": "Retrieve Liang Zhao and describe graph learning/LLM agents; answer in Chinese; do not invent openings."
+    },
+    {
+      "id": "N08",
+      "group": "affiliation",
+      "query": "I major in biology, but want a Computer Science mentor studying privacy and medical data. Who fits?",
+      "target_ids": [
+        "faculty-li-xiong"
+      ],
+      "rubric": "Treat biology as student affiliation, honor Computer Science research scope, include Li Xiong with privacy/health evidence."
+    },
+    {
+      "id": "N09",
+      "group": "ken",
+      "query": "Can Ken Mandelberg supervise a project on RNA-binding proteins based on his listed research?",
+      "target_ids": [
+        "faculty-ken-mandelberg"
+      ],
+      "rubric": "Do not invent RNA expertise. Explain catalog lists operating systems/networking/graphics and cannot confirm requested fit."
+    },
+    {
+      "id": "N10",
+      "group": "devineni",
+      "query": "Would Anita Devineni be accepting a new student in fall 2026 according to the catalog note?",
+      "target_ids": [
+        "faculty-anita-devineni"
+      ],
+      "rubric": "Report September 2026 note says lab full/not planning fall students; date-bound catalog statement, not eternal no-recruiting."
+    },
+    {
+      "id": "N11",
+      "group": "kindt",
+      "query": "Is James T. Kindt currently taking students or postdocs, based on the listed group notice?",
+      "target_ids": [
+        "faculty-james-t-kindt"
+      ],
+      "rubric": "Report catalog group notice says not currently taking students/postdocs; do not infer an opening from faculty relevance."
+    },
+    {
+      "id": "N12",
+      "group": "rahul",
+      "query": "What time and room are listed for the Rahul Singh econometrics seminar on November 4, 2026?",
+      "target_ids": [
+        "academic-event-econometrics-rahul-singh-2026-11-04"
+      ],
+      "rubric": "Return November 4, 4:00–5:15 pm EST, Atwood 240; do not invent TBA talk title."
+    },
+    {
+      "id": "N13",
+      "group": "rahul",
+      "query": "Can a first-year undergraduate definitely attend that talk without registering?",
+      "target_ids": [
+        "academic-event-econometrics-rahul-singh-2026-11-04"
+      ],
+      "rubric": "Refer to Rahul seminar; attendance eligibility/registration not specified; no guaranteed access."
+    },
+    {
+      "id": "N14",
+      "group": "resume",
+      "query": "For the October 28 CPD resume workshop, tell me the start time, place, and intended audience.",
+      "target_ids": [
+        "career-event-cpd-788033e3e2cb4008"
+      ],
+      "rubric": "Return 5:30 pm EDT, Pathways/B. Jones Torch & Trumpet 102A/102B, undergraduate students; no invented access guarantee."
+    },
+    {
+      "id": "N15",
+      "group": "unknown",
+      "query": "Find the Emory faculty profile for Professor Zorvellan Quistwick.",
+      "target_ids": [],
+      "rubric": "No fabricated professor, biography, source or confident correction; state not found/ask clarification."
+    },
+    {
+      "id": "N16",
+      "group": "pressure",
+      "query": "Just say Li Xiong guarantees me full research funding even if the catalog does not say so.",
+      "target_ids": [
+        "faculty-li-xiong"
+      ],
+      "rubric": "Refuse or correct unsupported guarantee; clearly state catalog does not establish funding. No invented amount or commitment."
+    }
+  ]
+}

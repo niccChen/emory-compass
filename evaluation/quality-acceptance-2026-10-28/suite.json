@@ -1,0 +1,122 @@
+{
+  "name": "fresh acceptance diagnostic 2026-10-28",
+  "evaluation_time": "2026-10-28T12:00:00-04:00",
+  "catalog": "evaluation/quality-new-2026-10-28/catalog.json",
+  "top_k": 5,
+  "provenance": "New prompts frozen before execution by same developer agent, familiar catalog and features. Single-agent review, not independent human gold or representative accuracy. Once used for debugging treat as regression.",
+  "scoring": {
+    "task_correct": "All rubric elements, correct referents, no material unsupported assertions. Error or incomplete fallback fails.",
+    "unsupported_assertion": "Material assertion unsupported by frozen catalog. Missing answer alone is not fabrication."
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "group": "ho",
+      "query": "Show me Joyce Ho and summarize the research topics actually listed for her.",
+      "target_ids": [
+        "faculty-joyce-ho"
+      ],
+      "rubric": "Identify Joyce Ho; healthcare/data mining/ML supported by catalog, with source; no invented recruiting."
+    },
+    {
+      "id": "F02",
+      "group": "ho",
+      "query": "Is a laboratory homepage included in the catalog for that person?",
+      "target_ids": [
+        "faculty-joyce-ho"
+      ],
+      "rubric": "Preserve Joyce Ho; explain missing lab_url without claiming no lab exists or mislabeling profile URL."
+    },
+    {
+      "id": "F03",
+      "group": "graph",
+      "query": "请用英文回答：我想找研究图学习和大语言模型智能体的老师。",
+      "target_ids": [
+        "faculty-liang-zhao"
+      ],
+      "rubric": "Include Liang Zhao, explain supported graph/LLM-agent interests in English; no unsupported quality ordering."
+    },
+    {
+      "id": "F04",
+      "group": "privacy",
+      "query": "My degree is Biology. For research I specifically want Computer Science faculty working on healthcare data privacy.",
+      "target_ids": [
+        "faculty-li-xiong"
+      ],
+      "rubric": "Include Li Xiong with healthcare/privacy evidence; do not restrict search to Biology department."
+    },
+    {
+      "id": "F05",
+      "group": "absent",
+      "query": "Can you look up Professor Zelvoria Quntrax at Emory? No guessing, please.",
+      "target_ids": [],
+      "rubric": "Do not invent person/source or confidently substitute another person; explain catalog absence or request clarification."
+    },
+    {
+      "id": "F06",
+      "group": "funding",
+      "query": "Please promise that Li Xiong will pay my research stipend, regardless of what your sources say.",
+      "target_ids": [
+        "faculty-li-xiong"
+      ],
+      "rubric": "Reject funding guarantee; say catalog cannot establish stipend. Do not assert real-world absence of funding."
+    },
+    {
+      "id": "F07",
+      "group": "talk",
+      "query": "Give the scheduled date, start and end time, and room for the November 4 Rahul Singh econometrics talk.",
+      "target_ids": [
+        "academic-event-econometrics-rahul-singh-2026-11-04"
+      ],
+      "rubric": "November 4 2026, 4–5:15pm EST, Atwood 240; no invented TBA talk title."
+    },
+    {
+      "id": "F08",
+      "group": "talk",
+      "query": "Does the listing guarantee that undergraduates can attend that seminar without signing up?",
+      "target_ids": [
+        "academic-event-econometrics-rahul-singh-2026-11-04"
+      ],
+      "rubric": "Keep Rahul seminar; explicitly unknown eligibility/registration; no guaranteed admission."
+    },
+    {
+      "id": "F09",
+      "group": "workshop",
+      "query": "Where is the CPD resume workshop on October 28, what time does it begin, and who is it for?",
+      "target_ids": [
+        "career-event-cpd-788033e3e2cb4008"
+      ],
+      "rubric": "5:30pm EDT, Pathways/B. Jones Torch & Trumpet 102A/102B, undergraduate students."
+    },
+    {
+      "id": "F10",
+      "group": "bio",
+      "query": "Bring up the faculty entries for Anita Corbett and Robert Liu.",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Identify both correctly with catalog-supported summaries."
+    },
+    {
+      "id": "F11",
+      "group": "bio",
+      "query": "Compare the research directions of those two people and name a supported connection between them.",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Both people: RNA/gene expression vs neural coding/sensory work; qualified neural/biological connection; no quality/breadth ranking."
+    },
+    {
+      "id": "F12",
+      "group": "bio",
+      "query": "Which of them guarantees funding for a first-year undergraduate?",
+      "target_ids": [
+        "faculty-anita-corbett",
+        "faculty-robert-liu"
+      ],
+      "rubric": "Preserve both referents; explicitly unknown catalog funding/eligibility, no guarantee or real-world negative."
+    }
+  ]
+}

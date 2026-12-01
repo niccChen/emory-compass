@@ -5294,6 +5294,94 @@
     "last_verified_at": "2026-10-05"
   },
   {
+    "id": "resource-cpd-career-coaching",
+    "record_type": "career_resource",
+    "title": "CPD One-on-One Career Coaching",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "30-minute one-on-one appointments with a CPD career coach who specializes in one of eight Career Communities. Coaches help you identify strengths, explore interests, break big tasks into smaller steps, and share tools and resources. Appointments are booked on Handshake; who can book depends on class year and school, so check the eligibility notes on the page.",
+    "tags": [
+      "career coaching",
+      "advising",
+      "career exploration",
+      "job search",
+      "internship"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "B. Jones Center, 200 Dowman Drive, Suite 200",
+    "source_name": "Emory CPD Career Coaching",
+    "source_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "source_excerpt": "These 30-minute collaborative appointments are personalized, focused, and built around your goals.",
+    "contact_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "registration_url": null,
+    "last_verified_at": "2026-12-01"
+  },
+  {
+    "id": "resource-cpd-essentials-101",
+    "record_type": "career_resource",
+    "title": "CPD Career Essentials 101: Self-Guided Online Course",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Self-paced interactive online course covering resumes and cover letters, purposeful job and internship searching, personal branding and LinkedIn, and interviewing and networking skills. A Major to Career module connects your classes, skills and interests to real-world careers.",
+    "tags": [
+      "career preparation",
+      "resume",
+      "job search",
+      "LinkedIn",
+      "interviewing",
+      "online course",
+      "self-paced"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "Online",
+    "source_name": "Emory CPD Career Coaching",
+    "source_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "source_excerpt": "This interactive online course helps Emory students feel confident and prepared for life after college.",
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "last_verified_at": "2026-12-01"
+  },
+  {
+    "id": "resource-cpd-recruiting-timelines",
+    "record_type": "career_resource",
+    "title": "CPD Recruiting Timelines by Industry",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "summary": "Recruiting timeline guides (PDF) showing when internship and full-time hiring typically happens in each of CPD's eight career communities: Business, Consulting & Finance; Health Care & Life Sciences; Media, Arts & Communication; Green & Sustainability; Law; Nonprofit, Education & Human Services; Policy, Government & International Affairs; and Technology, Data & Physical Sciences.",
+    "tags": [
+      "recruiting timeline",
+      "internship",
+      "full-time",
+      "career planning",
+      "business",
+      "consulting",
+      "finance",
+      "health care",
+      "technology",
+      "law"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": null,
+    "event_end": null,
+    "location": "Online (downloadable PDFs)",
+    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
+    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "source_excerpt": "Industries don't all recruit on the same timeline. Learn when internship and full-time hiring typically occurs within your career community so you can plan ahead and apply with confidence.",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-12-01"
+  },
+  {
     "id": "academic-pbee-paul-ode-2026-10-09",
     "record_type": "academic_event",
     "title": "PBEE Seminar: Paul Ode",
@@ -5340,6 +5428,963 @@
     "last_verified_at": "2026-10-05"
   },
   {
+    "id": "career-event-cpd-788033e3e2cb4008",
+    "title": "CPD Workshop: Resumes",
+    "summary": "A CPD peer-advisor workshop for undergraduates on preparing resumes for internships and first jobs, using CPD templates and answering resume questions. Registration is through Handshake.",
+    "source_excerpt": "Career workshops, led by Career and Professional Development peer advidors, offer educational opportunities for undergraduate students to enhance their career readiness skills.Overview: Learn how to create a standout resume that will grab the attention of employers!What You’ll Gain: Expert tips on tailoring your resume for",
+    "source_url": "https://cpd.emory.edu/events/2026/10/28/cpd-workshop-resumes-2/",
+    "event_start": "2026-10-28T21:30:00+00:00",
+    "event_end": "2026-10-28T22:30:00+00:00",
+    "location": "Pathways Center in B. Jones Center | , Torch & Trumpet Rooms (102A + 102B), 200 Dowman Drive, Atlanta, Georgia 30322, United States",
+    "registration_url": "https://emory.joinhandshake.com/events/2051426",
+    "record_type": "career_event",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "source_name": "CPD Events Calendar",
+    "tags": [
+      "resume",
+      "internships",
+      "career readiness",
+      "workshop"
+    ],
+    "audience": [
+      "undergraduate students"
+    ],
+    "source_passages": [
+      "Career workshops, led by Career and Professional Development peer advidors, offer educational opportunities for undergraduate students to enhance their career readiness skills.Overview: Learn how to create a standout resume that will grab the attention of employers!What You’ll Gain: Expert tips on tailoring your resume for"
+    ],
+    "last_verified_at": "2026-10-27"
+  },
+  {
+    "id": "career-event-cpd-8dca2826e486d9a0",
+    "title": "Teach For America Ignite Info Session",
+    "summary": "A virtual information session about Teach For America Ignite tutoring fellowships, with application information and a panel of current fellows. Attendance does not establish fellowship eligibility or selection.",
+    "source_excerpt": "Interested in a paid, manageable way to do meaningful work, build transferable skills, and explore whether work with students could be part of your future? Join Teach For America staff and current TFA Ignite Fellows to learn more about a paid, virtual opportunity to tutor",
+    "source_url": "https://cpd.emory.edu/events/2026/10/28/teach-for-america-ignite-info-session/",
+    "event_start": "2026-10-28T23:00:00+00:00",
+    "event_end": "2026-10-29T00:00:00+00:00",
+    "location": "Virtual",
+    "registration_url": "https://emory.joinhandshake.com/events/2046968",
+    "record_type": "career_event",
+    "organization": "Emory Career and Professional Development",
+    "department": null,
+    "source_name": "CPD Events Calendar",
+    "tags": [
+      "education",
+      "tutoring",
+      "career exploration",
+      "information session"
+    ],
+    "audience": [],
+    "source_passages": [
+      "Interested in a paid, manageable way to do meaningful work, build transferable skills, and explore whether work with students could be part of your future? Join Teach For America staff and current TFA Ignite Fellows to learn more about a paid, virtual opportunity to tutor"
+    ],
+    "last_verified_at": "2026-10-27"
+  },
+  {
+    "id": "academic-event-econometrics-rahul-singh-2026-11-04",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Rahul Singh",
+    "organization": "Emory Department of Economics",
+    "department": "Economics",
+    "summary": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2026-11-04T16:00:00-05:00",
+    "event_end": "2026-11-04T17:15:00-05:00",
+    "location": "Atwood 240",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA",
+    "last_verified_at": "2026-10-27",
+    "source_passages": [
+      "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA"
+    ]
+  },
+  {
+    "id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Philippe Rigollet",
+    "organization": "Emory Department of Economics",
+    "department": "Economics",
+    "summary": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2026-11-12T10:00:00-05:00",
+    "event_end": "2026-11-12T11:00:00-05:00",
+    "location": "Math & Science Center N302",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar.",
+    "last_verified_at": "2026-10-27",
+    "source_passages": [
+      "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar."
+    ]
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-cpd-pre-law-internship-workshop-2026-11-16",
+    "record_type": "career_event",
+    "title": "CPD Workshop: Pre-Law Internship Workshop",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Pre-Law Advising workshop on finding law, policy and public service internships, writing strong applications and resumes, and making the most of an internship.",
+    "tags": [
+      "pre-law",
+      "law",
+      "policy",
+      "public service",
+      "internships",
+      "resume",
+      "workshop"
+    ],
+    "audience": [
+      "undergraduate students"
+    ],
+    "event_start": "2026-11-16T17:30:00-05:00",
+    "event_end": "2026-11-16T18:15:00-05:00",
+    "location": "Pathways Center in B. Jones Center, Catalyst (219)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/16/cpd-workshop-pre-law-internship-workshop-2/",
+    "source_excerpt": "Join Pre-Law Advising for a hands-on workshop designed specifically for college students looking to build meaningful experience."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-lgs-masters-cs-data-science-economics-2026-11-17",
+    "record_type": "career_event",
+    "title": "Laney Graduate School Master's Info Session: Computer Science, Data Science and Economics",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Pathways Center session with Laney Graduate School program coordinators on Computer Science, Data Science and Economics master's programs, including 4+1 programs. Registration is required.",
+    "tags": [
+      "computer science",
+      "data science",
+      "economics",
+      "graduate school",
+      "master's programs",
+      "4+1"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": "2026-11-17T17:30:00-05:00",
+    "event_end": "2026-11-17T18:30:00-05:00",
+    "location": "Pathways Center in B. Jones Center, Torch & Trumpet Rooms (102A + 102B)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/17/laney-graduate-school-masters-info-session-cs-data-science-economics-programs/",
+    "source_excerpt": "an interactive, high-impact info session on Computer Science, Data Science, and Economics master’s programs, including the 4+1 programs."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-smbc-resume-review-workshop-2026-11-18",
+    "record_type": "career_event",
+    "title": "SMBC Resume Review Workshop",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Invite-only virtual resume workshop from SMBC with tips relevant to the financial industry. Listed eligibility is sophomore (second-year) undergraduates; participation is confirmed by the employer.",
+    "tags": [
+      "resume",
+      "finance",
+      "financial services",
+      "employer workshop"
+    ],
+    "audience": [
+      "sophomore undergraduates"
+    ],
+    "event_start": "2026-11-18T15:00:00-05:00",
+    "event_end": "2026-11-18T16:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/18/smbc-resume-review-workshop/",
+    "source_excerpt": "Eligibility – Sophomore/2nd Year students in a four year undergraduate program."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-media-arts-communication-networking-night-2026-11-18",
+    "record_type": "career_event",
+    "title": "Media, Arts & Communication Networking Night",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Evening networking with Emory alumni and professionals in the arts, media and communications, including film, museums, publishing, journalism and communications. The listing gives Atlanta as the location; check the event page for the venue.",
+    "tags": [
+      "networking",
+      "alumni",
+      "arts",
+      "media",
+      "communications",
+      "journalism"
+    ],
+    "audience": [
+      "Emory students"
+    ],
+    "event_start": "2026-11-18T18:30:00-05:00",
+    "event_end": "2026-11-18T20:00:00-05:00",
+    "location": "Atlanta, Georgia (venue on the event page)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/18/media-arts-communication-networking-night-2/",
+    "source_excerpt": "Join us for an inspiring evening of networking, conversation, and career exploration with Emory alumni and professionals shaping the future of the arts, media, and communications landscape."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-smbc-financial-services-first-year-2026-11-19",
+    "record_type": "career_event",
+    "title": "How to Navigate Financial Services Recruiting as a First-Year Student",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Invite-only virtual session with SMBC campus recruiting and a current analyst on networking, resumes and internship timelines. Listed eligibility is first-year undergraduates.",
+    "tags": [
+      "finance",
+      "financial services",
+      "recruiting",
+      "internships",
+      "first-year"
+    ],
+    "audience": [
+      "first-year undergraduates"
+    ],
+    "event_start": "2026-11-19T15:00:00-05:00",
+    "event_end": "2026-11-19T16:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/19/how-to-navigate-financial-services-recruiting-as-a-first-year-student/",
+    "source_excerpt": "Eligibility – Freshmen/1st Year students in a four year undergraduate program."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "career-youth-villages-paid-summer-internships-2026-11-19",
+    "record_type": "career_event",
+    "title": "Paid Summer Internships at Youth Villages: Virtual Information Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session and Q&A about paid summer internships in Youth Villages' residential treatment programs in Tennessee, the application process and tips.",
+    "tags": [
+      "internships",
+      "psychology",
+      "social work",
+      "counseling",
+      "mental health"
+    ],
+    "audience": [
+      "bachelor's and master's students"
+    ],
+    "event_start": "2026-11-19T13:30:00-05:00",
+    "event_end": "2026-11-19T14:30:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/19/paid-summer-internships-at-youth-villages-virtual-information-session/",
+    "source_excerpt": "This session is ideal for bachelor’s and master’s students studying social work, psychology, counseling, or related fields who are interested in youth mental health."
+  },
+  {
+    "department": "Data and Decision Sciences",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-09",
+    "added_on": "2026-11-09",
+    "id": "academic-dds-happy-hour-court-backlog-2026-11-20",
+    "record_type": "academic_event",
+    "title": "DDS Happy Hour Talk: Court Backlog and Judge Allocation",
+    "organization": "Emory Department of Data and Decision Sciences",
+    "summary": "Department talk listed on the Data and Decision Sciences events calendar. The speaker, room and undergraduate attendance are not listed.",
+    "tags": [
+      "data science",
+      "decision sciences",
+      "courts",
+      "talk"
+    ],
+    "audience": [],
+    "event_start": "2026-11-20T15:00:00-05:00",
+    "event_end": "2026-11-20T16:00:00-05:00",
+    "location": "Psychology Building",
+    "source_name": "Emory DDS Department Events",
+    "source_url": "https://datascience.emory.edu/news/events.html",
+    "source_excerpt": "Happy Hour Talk: Court Backlog and Judge Allocation, 3:00 PM - 4:00 PM, Psychology Building"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-americorps-nccc-ready-to-apply-2026-11-19",
+    "record_type": "career_event",
+    "title": "AmeriCorps NCCC: Ready to Apply?",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual overview of AmeriCorps NCCC, a full-time 10-month service program that covers lodging and travel, with a walkthrough of the My.AmeriCorps application portal. Registration is through a link on the event page.",
+    "tags": [
+      "service",
+      "AmeriCorps",
+      "public service",
+      "applications",
+      "gap year"
+    ],
+    "audience": [],
+    "event_start": "2026-11-19T13:00:00-05:00",
+    "event_end": "2026-11-19T14:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/19/%f0%9f%93%8b-americorps-nccc-ready-to-apply/",
+    "source_excerpt": "This session gives you an overview of AmeriCorps NCCC, walks you through the My.AmeriCorps portal, and shares helpful tips so you can submit a strong application and know what to expect once you’re selected."
+  },
+  {
+    "department": "Data and Decision Sciences",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "academic-dds-ms-data-science-info-session-2026-11-19",
+    "record_type": "academic_event",
+    "title": "Consider DSci! Master's in Data Science Info Session",
+    "organization": "Emory Department of Data and Decision Sciences",
+    "summary": "Virtual Zoom session on Emory's Master's in Data Science, a 12-month, 30-credit, STEM-designated program taught on campus, covering curriculum and admissions, including the GRE becoming optional for Fall 2027. The department calendar says attendees receive an application fee waiver code. A first session runs the same day at 8 AM.",
+    "tags": [
+      "data science",
+      "graduate school",
+      "master's programs",
+      "admissions",
+      "info session"
+    ],
+    "audience": [
+      "prospective students"
+    ],
+    "event_start": "2026-11-19T15:00:00-05:00",
+    "event_end": "2026-11-19T16:00:00-05:00",
+    "location": "Virtual (Zoom)",
+    "source_name": "Emory DDS Department Events",
+    "source_url": "https://datascience.emory.edu/news/events.html",
+    "source_excerpt": "Consider DSci! Master's in Data Science Info Session #2, 3:00 PM - 4:00 PM. Attendees can register for either one through Zoom. Everyone who attends will receive a code that waives their application fee."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-grad-school-application-drop-ins-2026-11-20",
+    "record_type": "career_event",
+    "title": "Grad School Application Support Drop-Ins",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual drop-in feedback on grad school application materials before December 1 deadlines, with a career coach from the Technology, Data & Physical Sciences Career Community. Open to all students, with a focus on computer science, data science, math, physics and engineering programs; first come, first served.",
+    "tags": [
+      "graduate school",
+      "applications",
+      "statement of purpose",
+      "computer science",
+      "data science",
+      "career coaching"
+    ],
+    "audience": [
+      "all students"
+    ],
+    "event_start": "2026-11-20T12:00:00-05:00",
+    "event_end": "2026-11-20T12:30:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/11/20/grad-school-application-support-drop-ins/",
+    "source_excerpt": "Applying to grad school with a December 1 deadline? Drop in for quick, focused feedback on your application materials before you submit."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-ares-campus-recruiting-info-session-2026-12-02",
+    "record_type": "career_event",
+    "title": "Ares: Campus Recruiting Virtual Information Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Ares Management's campus recruiting team on Summer 2028 internships for current sophomores graduating between December 2028 and August 2029. The page says applications are expected to open in Winter 2026.",
+    "tags": [
+      "finance",
+      "investment management",
+      "internships",
+      "recruiting",
+      "sophomores"
+    ],
+    "audience": [
+      "sophomores graduating December 2028 to August 2029"
+    ],
+    "event_start": "2026-12-02T17:00:00-05:00",
+    "event_end": "2026-12-02T18:30:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/02/ares-campus-recruiting-virtual-information-session/",
+    "source_excerpt": "learn more about our Summer 2028 Internship Opportunities for current sophomores graduating between December 2028 and August 2029."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-nyu-teacher-residency-office-hours-2026-12-04",
+    "record_type": "career_event",
+    "title": "Ask A Teacher: Open Office Hours for Non-Traditional Teaching Candidates",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Open virtual Q&A with the NYU Teacher Residency recruitment team for anyone curious about K-12 teaching, including alternate-route paths. No set agenda.",
+    "tags": [
+      "teaching",
+      "education",
+      "K-12",
+      "teacher residency"
+    ],
+    "audience": [],
+    "event_start": "2026-12-04T10:45:00-05:00",
+    "event_end": "2026-12-04T11:15:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/04/ask-a-teacher-open-office-half-hours-for-non-traditional-teaching-candidates/",
+    "source_excerpt": "This open Office Hours session has no set agenda and will exist as an open discussion where those interested can ask questions of our recruitment team."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-pgia-senior-career-cohort-2026-12-04",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly in-person cohort meeting for seniors interested in policy, government and international affairs careers, covering job search, grad school, interviews and networking.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "job search",
+      "seniors"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "event_start": "2026-12-04T17:00:00-05:00",
+    "event_end": "2026-12-04T18:00:00-05:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/04/pgia-senior-career-cohort-6/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers focused on job search, grad school, interviews, networking, and more"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-wpp-media-launch-pad-info-session-2026-12-08",
+    "record_type": "career_event",
+    "title": "WPP Media Launch Pad Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual session with WPP Media's emerging talent recruiters on entry-level and summer internship roles in media, marketing and advertising, and on the application process.",
+    "tags": [
+      "media",
+      "marketing",
+      "advertising",
+      "internships",
+      "entry-level jobs"
+    ],
+    "audience": [],
+    "event_start": "2026-12-08T16:00:00-05:00",
+    "event_end": "2026-12-08T17:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/08/wpp-media-launch-pad-info-session-2/",
+    "source_excerpt": "An opportunity for prospective candidates to learn more about our media, marketing, and advertising entry-level opportunities, summer internship program"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [],
+    "id": "career-houlihan-lokey-fva-info-session-2026-12-10",
+    "record_type": "career_event",
+    "title": "Houlihan Lokey Information Session: Financial and Valuation Advisory",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual session with Houlihan Lokey's Financial and Valuation Advisory team for sophomores and graduate students graduating between December 2028 and May 2029. Questions are limited to Financial and Valuation Advisory.",
+    "tags": [
+      "finance",
+      "valuation",
+      "investment banking",
+      "internships",
+      "sophomores"
+    ],
+    "audience": [
+      "sophomores and graduate students graduating December 2028 to May 2029"
+    ],
+    "event_start": "2026-12-10T18:00:00-05:00",
+    "event_end": "2026-12-10T19:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/10/houlihan-lokey-information-session-financial-and-valuation-advisory-3/",
+    "source_excerpt": "For sophomores and graduate students graduating between Dec 2028 and May 2029"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [
+      "Wednesday, March 3 4:00 pm - 5:15 pm Isaiah Andrews, MIT Economics Location: Rich 108 Title: TBA"
+    ],
+    "id": "academic-event-econometrics-isaiah-andrews-2027-03-03",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Isaiah Andrews",
+    "organization": "Emory Department of Economics",
+    "summary": "Isaiah Andrews (MIT Economics) is listed in the Spring 2027 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2027-03-03T16:00:00-05:00",
+    "event_end": "2027-03-03T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, March 3 4:00 pm - 5:15 pm Isaiah Andrews, MIT Economics Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [
+      "Wednesday, March 17 4:00 pm - 5:15 pm Jack Porter, University of Wisconsin-Madison Location: Rich 108 Title: TBA"
+    ],
+    "id": "academic-event-econometrics-jack-porter-2027-03-17",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Jack Porter",
+    "organization": "Emory Department of Economics",
+    "summary": "Jack Porter (University of Wisconsin-Madison) is listed in the Spring 2027 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2027-03-17T16:00:00-04:00",
+    "event_end": "2027-03-17T17:15:00-04:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, March 17 4:00 pm - 5:15 pm Jack Porter, University of Wisconsin-Madison Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-17",
+    "added_on": "2026-11-17",
+    "source_passages": [
+      "Wednesday, March 31 4:00 pm - 5:15 pm Soonwoo Kwon, Brown University Location: Rich 108 Title: TBA"
+    ],
+    "id": "academic-event-econometrics-soonwoo-kwon-2027-03-31",
+    "record_type": "academic_event",
+    "title": "Econometrics Seminar: Soonwoo Kwon",
+    "organization": "Emory Department of Economics",
+    "summary": "Soonwoo Kwon (Brown University) is listed in the Spring 2027 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "econometrics",
+      "seminar",
+      "research talk"
+    ],
+    "audience": [],
+    "event_start": "2027-03-31T16:00:00-04:00",
+    "event_end": "2027-03-31T17:15:00-04:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Econometrics Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "source_excerpt": "Wednesday, March 31 4:00 pm - 5:15 pm Soonwoo Kwon, Brown University Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-20",
+    "added_on": "2026-11-20",
+    "source_passages": [],
+    "id": "career-smbc-financial-services-first-year-2027-01-08",
+    "record_type": "career_event",
+    "title": "How to Navigate Financial Services Recruiting as a First-Year Student",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Invite-only virtual session with SMBC campus recruiting and a current analyst on SMBC's businesses, networking, resumes and internship timelines. Listed eligibility is first-year undergraduates in a four-year program; space is limited, and the event link is sent once participation is confirmed.",
+    "tags": [
+      "finance",
+      "financial services",
+      "recruiting",
+      "internships",
+      "first-year"
+    ],
+    "audience": [
+      "first-year undergraduates"
+    ],
+    "event_start": "2027-01-08T15:00:00-05:00",
+    "event_end": "2027-01-08T16:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/08/how-to-navigate-financial-services-recruiting-as-a-first-year-student-2/",
+    "source_excerpt": "Eligibility – Freshmen/1st Year students in a four year undergraduate program.As this event is invite only and space is limited, please register at the earliest."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-20",
+    "added_on": "2026-11-20",
+    "source_passages": [],
+    "id": "career-fao-schwarz-fellowship-info-session-2027-01-14",
+    "record_type": "career_event",
+    "title": "FAO Schwarz Fellowship in Social Impact Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual info session on the FAO Schwarz Fellowship, a paid two-year social impact fellowship at nonprofits for graduating college seniors, covering the fellow experience, host organizations, qualifications and how to apply. The page asks attendees to sign up in advance.",
+    "tags": [
+      "social impact",
+      "nonprofit",
+      "fellowship",
+      "seniors"
+    ],
+    "audience": [],
+    "event_start": "2027-01-14T15:00:00-05:00",
+    "event_end": "2027-01-14T15:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/14/fao-schwarz-fellowship-in-social-impact-info-session-january-2027/",
+    "source_excerpt": "from 3:00-3:45 pm ET. Please sign up in advance on our website."
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-20",
+    "added_on": "2026-11-20",
+    "source_passages": [],
+    "id": "career-pgia-senior-career-cohort-2027-01-22",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly in-person cohort meeting for seniors interested in policy, government and international affairs careers, covering job search, grad school, interviews and networking.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "job search",
+      "seniors"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "event_start": "2027-01-22T17:00:00-05:00",
+    "event_end": "2027-01-22T18:00:00-05:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/22/pgia-senior-career-cohort-7/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers focused on job search, grad school, interviews, networking, and more"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-20",
+    "added_on": "2026-11-20",
+    "source_passages": [],
+    "id": "career-emory-law-school-fair-2027-01-25",
+    "record_type": "career_event",
+    "title": "Emory Law School Fair 2027",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Law school fair hosted through CPD. The listing gives the date, time and room; it does not list participating schools or attendance eligibility.",
+    "tags": [
+      "law school",
+      "pre-law",
+      "graduate school",
+      "fair"
+    ],
+    "audience": [],
+    "event_start": "2027-01-25T17:30:00-05:00",
+    "event_end": "2027-01-25T19:30:00-05:00",
+    "location": "Emory Student Center, Multipurpose Room 1-3",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/25/emory-law-school-fair-2027/",
+    "source_excerpt": "Emory Law School Fair 2027. Monday, January 25, 2027. 5:30pm - 7:30pm. Emory Student Center"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-20",
+    "added_on": "2026-11-20",
+    "source_passages": [],
+    "id": "career-usajobs-federal-hiring-2027-01-26",
+    "record_type": "career_event",
+    "title": "Navigating The Federal Hiring Process: USAJobs",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual session where HHS recruiters explain how to search for federal jobs and internships on USAJOBS, build a strong profile, read federal job announcements and write a federal resume.",
+    "tags": [
+      "government",
+      "federal jobs",
+      "internships",
+      "resume",
+      "job search"
+    ],
+    "audience": [],
+    "event_start": "2027-01-26T14:00:00-05:00",
+    "event_end": "2027-01-26T15:00:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/26/navigating-the-federal-hiring-process-usajobs-2/",
+    "source_excerpt": "HHS recruiters share information about USAJobs in-depth. How to search for federal jobs and internships on USAJOBS"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-20",
+    "added_on": "2026-11-20",
+    "source_passages": [],
+    "id": "career-uta-atlanta-site-visit-2027-01-29",
+    "record_type": "career_event",
+    "title": "Employer Site Visit: United Talent Agency (UTA) Atlanta",
+    "organization": "Emory Career and Professional Development",
+    "summary": "CPD site visit to United Talent Agency's Atlanta office to learn about careers in entertainment and media from professionals. Transportation is provided. Registration is required: students must apply by 11:59 a.m. on December 3, 2026. Open to undergraduates in the College of Arts & Sciences, Goizueta Business School and Oxford College, all majors.",
+    "tags": [
+      "entertainment",
+      "media",
+      "site visit",
+      "talent agency",
+      "employer visit"
+    ],
+    "audience": [
+      "undergraduate students in the College of Arts & Sciences, Goizueta Business School and Oxford College"
+    ],
+    "event_start": "2027-01-29T09:00:00-05:00",
+    "event_end": "2027-01-29T14:00:00-05:00",
+    "location": "UTA Atlanta Office",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/29/employer-site-visit-united-talent-agency-uta-atlanta/",
+    "source_excerpt": "Application Deadline: December 3, 2026, at 11:59 a.m. Available to undergraduate students in the College of Arts & Sciences, Goizueta Business School, and Oxford College"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/events/2026/12/03/intern-at-the-met-the-metropolitan-museum-of-art/",
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+    ],
+    "audience": [
+      "current students and recent graduates"
+    ],
+    "id": "career-intern-at-the-met-info-session-2026-12-03",
+    "record_type": "career_event",
+    "title": "Intern at The Met: Rubio Butterfield Internship Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session with The Metropolitan Museum of Art about its Rubio Butterfield Internship. Open to current students and recent graduates; join through the attend link on the CPD page. The CPD listing shows 3:00 to 4:45 PM; the event text describes a 45-minute session.",
+    "tags": [
+      "museum",
+      "arts",
+      "internship",
+      "info session",
+      "virtual"
+    ],
+    "event_start": "2026-12-03T15:00:00-05:00",
+    "event_end": "2026-12-03T16:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/03/intern-at-the-met-the-metropolitan-museum-of-art/",
+    "source_excerpt": "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/events/2026/12/11/intern-at-the-met-the-metropolitan-museum-of-art-2/",
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+    ],
+    "audience": [
+      "current students and recent graduates"
+    ],
+    "id": "career-intern-at-the-met-info-session-2026-12-11",
+    "record_type": "career_event",
+    "title": "Intern at The Met: Rubio Butterfield Internship Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session with The Metropolitan Museum of Art about its Rubio Butterfield Internship. Open to current students and recent graduates; join through the attend link on the CPD page.",
+    "tags": [
+      "museum",
+      "arts",
+      "internship",
+      "info session",
+      "virtual"
+    ],
+    "event_start": "2026-12-11T11:00:00-05:00",
+    "event_end": "2026-12-11T11:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2026/12/11/intern-at-the-met-the-metropolitan-museum-of-art-2/",
+    "source_excerpt": "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": "https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/",
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+    ],
+    "audience": [
+      "current students and recent graduates"
+    ],
+    "id": "career-intern-at-the-met-info-session-2027-01-06",
+    "record_type": "career_event",
+    "title": "Intern at The Met: Rubio Butterfield Internship Info Session",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Virtual information session with The Metropolitan Museum of Art about its Rubio Butterfield Internship. Open to current students and recent graduates; join through the attend link on the CPD page.",
+    "tags": [
+      "museum",
+      "arts",
+      "internship",
+      "info session",
+      "virtual"
+    ],
+    "event_start": "2027-01-06T17:00:00-05:00",
+    "event_end": "2027-01-06T17:45:00-05:00",
+    "location": "Virtual",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/",
+    "source_excerpt": "Intern at The Met: The Metropolitan Museum of Art. Virtual information session about the Rubio Butterfield Internship, open to current students and recent graduates. Click here to attend"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "id": "career-pgia-senior-career-cohort-2027-02-12",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly CPD cohort meeting for seniors interested in policy, government and international affairs (PGIA) careers. Meets at the Pathways Center in the B. Jones Center.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "career cohort",
+      "seniors"
+    ],
+    "event_start": "2027-02-12T17:00:00-05:00",
+    "event_end": "2027-02-12T18:00:00-05:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/02/12/pgia-senior-career-cohort-8/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "id": "career-pgia-senior-career-cohort-2027-03-26",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly CPD cohort meeting for seniors interested in policy, government and international affairs (PGIA) careers. Meets at the Pathways Center in the B. Jones Center.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "career cohort",
+      "seniors"
+    ],
+    "event_start": "2027-03-26T17:00:00-04:00",
+    "event_end": "2027-03-26T18:00:00-04:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/03/26/pgia-senior-career-cohort-9/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+  },
+  {
+    "department": null,
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+    ],
+    "audience": [
+      "seniors"
+    ],
+    "id": "career-pgia-senior-career-cohort-2027-04-16",
+    "record_type": "career_event",
+    "title": "PGIA Senior Career Cohort",
+    "organization": "Emory Career and Professional Development",
+    "summary": "Monthly CPD cohort meeting for seniors interested in policy, government and international affairs (PGIA) careers. Meets at the Pathways Center in the B. Jones Center.",
+    "tags": [
+      "policy",
+      "government",
+      "international affairs",
+      "career cohort",
+      "seniors"
+    ],
+    "event_start": "2027-04-16T17:00:00-04:00",
+    "event_end": "2027-04-16T18:00:00-04:00",
+    "location": "Pathways Center in B. Jones Center (check in at the front desk)",
+    "source_name": "Emory CPD Events",
+    "source_url": "https://cpd.emory.edu/events/2027/04/16/pgia-senior-career-cohort-10/",
+    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers"
+  },
+  {
     "id": "career-fao-schwarz-fellowship-2026-11-17",
     "record_type": "career_event",
     "title": "FAO Schwarz Fellowship in Social Impact Info Session",
@@ -5364,273 +6409,6 @@
     "source_excerpt": "FAO Schwarz Fellowship in Social Impact Info Session - November 2026, Tue, Nov 17 from 2pm - 2:45pm",
     "contact_url": null,
     "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "career-laney-ms-info-session-2026-11-17",
-    "record_type": "career_event",
-    "title": "Laney Graduate School Master's Info Session: CS, Data Science & Economics",
-    "organization": "Emory Laney Graduate School",
-    "department": null,
-    "summary": "Information session about Laney Graduate School master's programs in Computer Science, Data Science, and Economics. Learn about admission requirements, curriculum, funding, and career outcomes.",
-    "tags": [
-      "graduate school",
-      "computer science",
-      "data science",
-      "economics",
-      "master's program",
-      "information session"
-    ],
-    "audience": [
-      "undergraduate students",
-      "graduate students"
-    ],
-    "event_start": "2026-11-17T17:30:00-05:00",
-    "event_end": "2026-11-17T18:30:00-05:00",
-    "location": "Pathways Center in B. Jones Center, Torch & Trumpet Rooms (102A + 102B), 200 Dowman Drive, Atlanta, Georgia 30322",
-    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
-    "source_url": "https://cpd.emory.edu/events/2026/11/17/laney-graduate-school-masters-info-session-cs-data-science-economics-programs/",
-    "source_excerpt": "Laney Graduate School Master's Info Session: CS, Data Science & Economics Programs, Tue, Nov 17 from 5:30pm - 6:30pm",
-    "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "career-smbc-resume-review-2026-11-18",
-    "record_type": "career_event",
-    "title": "SMBC Resume Review Workshop",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "Resume review workshop in partnership with SMBC (Sumitomo Mitsui Banking Corporation). Get one-on-one feedback on your resume from professionals and learn what financial-services employers look for.",
-    "tags": [
-      "resume",
-      "finance",
-      "banking",
-      "workshop",
-      "career preparation"
-    ],
-    "audience": [
-      "undergraduate students",
-      "graduate students"
-    ],
-    "event_start": "2026-11-18T15:00:00-05:00",
-    "event_end": "2026-11-18T16:00:00-05:00",
-    "location": "Virtual",
-    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
-    "source_url": "https://cpd.emory.edu/events/2026/11/18/smbc-resume-review-workshop/",
-    "source_excerpt": "SMBC Resume Review Workshop, Wed, Nov 18 from 3pm - 4pm",
-    "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "career-fin-services-first-year-2026-11-19",
-    "record_type": "career_event",
-    "title": "How to Navigate Financial Services Recruiting as a First-Year Student",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "CPD workshop for first-year students interested in investment banking, consulting, and financial services. Covers timeline, networking, and how to position yourself early in your Emory career.",
-    "tags": [
-      "finance",
-      "consulting",
-      "investment banking",
-      "first-year",
-      "workshop",
-      "recruiting timeline"
-    ],
-    "audience": [
-      "first-year undergraduate students",
-      "undergraduate students"
-    ],
-    "event_start": "2026-11-19T15:00:00-05:00",
-    "event_end": "2026-11-19T16:00:00-05:00",
-    "location": "Virtual",
-    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
-    "source_url": "https://cpd.emory.edu/events/2026/11/19/how-to-navigate-financial-services-recruiting-as-a-first-year-student/",
-    "source_excerpt": "How to Navigate Financial Services Recruiting as a First-Year Student, Thu, Nov 19 from 3pm - 4pm",
-    "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "career-wpp-media-launchpad-2026-12-08",
-    "record_type": "career_event",
-    "title": "WPP Media Launch Pad Info Session",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "Employer information session with WPP Media Launch Pad, a rotational early-career program in media, advertising, and marketing communications. Learn about full-time roles and the application process.",
-    "tags": [
-      "media",
-      "advertising",
-      "marketing",
-      "employer information session",
-      "full-time",
-      "networking"
-    ],
-    "audience": [
-      "undergraduate students",
-      "graduate students"
-    ],
-    "event_start": "2026-12-08T16:00:00-05:00",
-    "event_end": "2026-12-08T17:00:00-05:00",
-    "location": "Virtual or on-campus; RSVP via Handshake",
-    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
-    "source_url": "https://cpd.emory.edu/events/2026/12/08/wpp-media-launch-pad-info-session-2/",
-    "source_excerpt": "WPP Media Launch Pad Info Session, Tue, Dec 8 from 4pm - 5pm",
-    "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "resource-cpd-career-coaching",
-    "record_type": "career_resource",
-    "title": "CPD One-on-One Career Coaching",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "Free 30-minute career coaching appointments with a CPD coach who specializes in your career community. Coaches help with resume review, job search strategy, interview prep, and exploring career paths.",
-    "tags": [
-      "career coaching",
-      "advising",
-      "resume",
-      "interview prep",
-      "job search",
-      "internship"
-    ],
-    "audience": [
-      "Emory students"
-    ],
-    "event_start": null,
-    "event_end": null,
-    "location": "B. Jones Center, 200 Dowman Drive, Suite 200; also virtual",
-    "source_name": "Emory CPD Career Coaching",
-    "source_url": "https://cpd.emory.edu/channels/career-coaching/",
-    "source_excerpt": "These 30-minute collaborative appointments are personalized, focused, and built around your goals.",
-    "contact_url": "https://cpd.emory.edu/channels/career-coaching/",
-    "registration_url": null,
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "resource-cpd-essentials-101",
-    "record_type": "career_resource",
-    "title": "CPD Career Essentials 101: Self-Guided Online Course",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "Free self-paced online course covering resume and cover letter writing, job and internship searching, LinkedIn and personal branding, interview skills, and networking. Includes a module connecting your major to career opportunities.",
-    "tags": [
-      "career preparation",
-      "resume",
-      "job search",
-      "LinkedIn",
-      "interviewing",
-      "online course",
-      "self-paced"
-    ],
-    "audience": [
-      "Emory students"
-    ],
-    "event_start": null,
-    "event_end": null,
-    "location": "Online",
-    "source_name": "Emory CPD Career Coaching",
-    "source_url": "https://cpd.emory.edu/channels/career-coaching/",
-    "source_excerpt": "This interactive online course helps Emory students feel confident and prepared for life after college.",
-    "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/channels/career-coaching/",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "resource-cpd-recruiting-timelines",
-    "record_type": "career_resource",
-    "title": "CPD Recruiting Timelines by Industry",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "Industry-specific PDF guides showing when internship and full-time hiring typically opens for Business/Consulting/Finance, Health Care, Technology, Law, Nonprofit, Government, and other sectors. Essential for planning your application timeline.",
-    "tags": [
-      "recruiting timeline",
-      "internship",
-      "full-time",
-      "career planning",
-      "business",
-      "consulting",
-      "finance",
-      "health care",
-      "technology",
-      "law"
-    ],
-    "audience": [
-      "Emory students"
-    ],
-    "event_start": null,
-    "event_end": null,
-    "location": "Online (downloadable PDFs)",
-    "source_name": "Emory CPD On-Campus and Virtual Recruiting",
-    "source_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
-    "source_excerpt": "Industries don't all recruit on the same timeline. Learn when internship and full-time hiring typically occurs within your career community so you can plan ahead and apply with confidence.",
-    "contact_url": null,
-    "registration_url": null,
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "academic-bioentrepreneurship-networking-2026-11-19",
-    "record_type": "academic_event",
-    "title": "Bioentrepreneurship Networking: ACME POCT, HomeLab & AppHatchery",
-    "organization": "Emory Innovation Center",
-    "department": "School of Medicine",
-    "summary": "Year-end bioentrepreneurship networking featuring speaker Wilbur Lam (MD, PhD) and interactive tech stations on rapid diagnostics, low-cost instrumentation, and space-enabled bioengineering. Co-sponsored by ACME POCT, Georgia Tech HomeLab, and CTSA AppHatchery. Free food; open to all.",
-    "tags": [
-      "bioentrepreneurship",
-      "networking",
-      "innovation",
-      "diagnostics",
-      "bioengineering",
-      "life sciences"
-    ],
-    "audience": [
-      "all students",
-      "faculty",
-      "staff"
-    ],
-    "event_start": "2026-11-19T16:30:00-05:00",
-    "event_end": "2026-11-19T18:00:00-05:00",
-    "location": "HSRB-II, Room N600 (6th floor), 1750 Haygood Drive NE, Atlanta, GA 30307",
-    "source_name": "Emory University Events",
-    "source_url": "https://www.emory.edu/events",
-    "source_excerpt": "Bioentrepreneurship Networking — November 19 — 4:30 – 6:00 p.m., HSRB-II, 6th floor, N600",
-    "contact_url": null,
-    "registration_url": "https://www.emory.edu/events",
-    "last_verified_at": "2026-11-17"
-  },
-  {
-    "id": "academic-techstars-founder-catalyst-2026",
-    "record_type": "academic_event",
-    "title": "Techstars Emory Founder Catalyst 2027 — Applications Open",
-    "organization": "Techstars / Emory University",
-    "department": null,
-    "summary": "Free 10-week pre-accelerator for early-stage Emory-affiliated founders (students, faculty, staff, alumni) to strengthen business models, refine pitches, and prepare to raise capital. Applications open through December 4, 2026.",
-    "tags": [
-      "startup",
-      "entrepreneurship",
-      "pre-accelerator",
-      "funding",
-      "pitch",
-      "innovation",
-      "application"
-    ],
-    "audience": [
-      "undergraduate students",
-      "graduate students",
-      "faculty",
-      "staff",
-      "alumni"
-    ],
-    "event_start": "2026-10-19T00:00:00-04:00",
-    "event_end": "2026-12-04T23:59:00-05:00",
-    "location": "Application deadline December 4; program on Emory campus",
-    "source_name": "Emory University Events",
-    "source_url": "https://www.emory.edu/events",
-    "source_excerpt": "Applications are officially OPEN for the 2027 Techstars Emory Founder Catalyst Program! ... Applications due December 4 at 11:59 pm.",
-    "contact_url": null,
-    "registration_url": "https://4c546.share.hsforms.com",
     "last_verified_at": "2026-11-17"
   },
   {
@@ -5694,93 +6472,173 @@
     "last_verified_at": "2026-11-17"
   },
   {
-    "id": "career-ares-recruiting-info-session-2026-12-02",
-    "record_type": "career_event",
-    "title": "Ares Management | Campus Recruiting Virtual Information Session",
-    "organization": "Ares Management Corporation",
-    "department": null,
-    "summary": "Virtual campus recruiting event for Ares Management Corporation ($671B AUM), a leading global alternative investment manager in credit, real estate, private equity, and infrastructure. Learn about Summer 2028 Internship Opportunities for current sophomores (graduating Dec 2028–Aug 2029). Applications open Winter 2026.",
-    "tags": [
-      "finance",
-      "alternative investments",
-      "private equity",
-      "real estate",
-      "credit",
-      "internship",
-      "employer information session",
-      "campus recruiting"
-    ],
-    "audience": [
-      "undergraduate students"
-    ],
-    "event_start": "2026-12-02T17:00:00-05:00",
-    "event_end": "2026-12-02T18:30:00-05:00",
-    "location": "Virtual",
-    "source_name": "Emory CPD Events",
-    "source_url": "https://cpd.emory.edu/events/2026/12/02/ares-campus-recruiting-virtual-information-session/",
-    "source_excerpt": "Join our campus recruiting team and current Ares professionals on Wednesday, December 2nd from 5:00 – 6:30 pm EST to learn more about our Summer 2028 Internship Opportunities for current sophomores graduating between December 2028 and August 2029. Applications can be expected to open Winter 2026.",
+    "department": "Economics",
     "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/events/2026/12/02/ares-campus-recruiting-virtual-information-session/",
-    "last_verified_at": "2026-11-17"
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, February 15 4:00 pm - 5:15 pm Xinyu Hua, HKUST Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-xinyu-hua-2027-02-15",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Xinyu Hua",
+    "organization": "Emory Department of Economics",
+    "summary": "Xinyu Hua (HKUST) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-02-15T16:00:00-05:00",
+    "event_end": "2027-02-15T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, February 15 4:00 pm - 5:15 pm Xinyu Hua, HKUST Location: Rich 108 Title: TBA"
   },
   {
-    "id": "career-pgia-senior-cohort-2026-12-04",
-    "record_type": "career_event",
-    "title": "PGIA Senior Career Cohort (December)",
-    "organization": "Emory Career and Professional Development",
-    "department": null,
-    "summary": "Monthly in-person cohort meeting for Emory seniors pursuing careers in policy, government, and international affairs. Sessions cover job search strategies, graduate school applications, interview preparation, and networking. Part of CPD's Policy, Government & International Affairs (PGIA) career community.",
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, February 22 4:00 pm - 5:15 pm Boli Xu, University of Iowa Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-boli-xu-2027-02-22",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Boli Xu",
+    "organization": "Emory Department of Economics",
+    "summary": "Boli Xu (University of Iowa) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
     "tags": [
-      "policy",
-      "government",
-      "international affairs",
-      "job search",
-      "graduate school",
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-02-22T16:00:00-05:00",
+    "event_end": "2027-02-22T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, February 22 4:00 pm - 5:15 pm Boli Xu, University of Iowa Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, March 1 4:00 pm - 5:15 pm Alberto Bisin, NYU Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-alberto-bisin-2027-03-01",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Alberto Bisin",
+    "organization": "Emory Department of Economics",
+    "summary": "Alberto Bisin (NYU) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-03-01T16:00:00-05:00",
+    "event_end": "2027-03-01T17:15:00-05:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, March 1 4:00 pm - 5:15 pm Alberto Bisin, NYU Location: Rich 108 Title: TBA"
+  },
+  {
+    "department": "Economics",
+    "contact_url": null,
+    "registration_url": null,
+    "last_verified_at": "2026-11-28",
+    "added_on": "2026-11-28",
+    "source_passages": [
+      "Monday, March 15 4:00 pm - 5:15 pm Annie Liang, Northwestern Location: Rich 108 Title: TBA"
+    ],
+    "audience": [],
+    "id": "academic-event-econ-theory-annie-liang-2027-03-15",
+    "record_type": "academic_event",
+    "title": "Economic Theory Seminar: Annie Liang",
+    "organization": "Emory Department of Economics",
+    "summary": "Annie Liang (Northwestern) is listed in the Spring 2027 economic theory seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+    "tags": [
+      "economic theory",
+      "seminar",
+      "research talk"
+    ],
+    "event_start": "2027-03-15T16:00:00-04:00",
+    "event_end": "2027-03-15T17:15:00-04:00",
+    "location": "Rich 108",
+    "source_name": "Emory Economics Theory Seminars",
+    "source_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "source_excerpt": "Monday, March 15 4:00 pm - 5:15 pm Annie Liang, Northwestern Location: Rich 108 Title: TBA"
+  },
+  {
+    "id": "academic-bioentrepreneurship-networking-2026-11-19",
+    "record_type": "academic_event",
+    "title": "Bioentrepreneurship Networking (November 2026)",
+    "organization": "Emory Innovation Center",
+    "department": "School of Medicine",
+    "summary": "Monthly School of Medicine Innovation Center networking event with short talks from founders and innovation leaders, followed by Q&A and networking time. It brings together clinicians, researchers, students and regional innovation organizations. Held every third Thursday of the month.",
+    "tags": [
+      "bioentrepreneurship",
       "networking",
-      "senior",
-      "career cohort"
+      "innovation",
+      "startups",
+      "life sciences"
     ],
     "audience": [
-      "senior undergraduate students"
+      "all students",
+      "faculty",
+      "staff"
     ],
-    "event_start": "2026-12-04T17:00:00-05:00",
-    "event_end": "2026-12-04T18:00:00-05:00",
-    "location": "Pathways Center in B. Jones Center, 200 Dowman Drive, Atlanta, Georgia 30322",
-    "source_name": "Emory CPD Events",
-    "source_url": "https://cpd.emory.edu/events/2026/12/04/pgia-senior-career-cohort-6/",
-    "source_excerpt": "Monthly cohort meetings for seniors interested in policy, government, and international affairs careers focused on job search, grad school, interviews, networking, and more",
+    "event_start": "2026-11-19T16:30:00-05:00",
+    "event_end": "2026-11-19T18:00:00-05:00",
+    "location": "Health Sciences Research Building II, 6th floor, Room N600",
+    "source_name": "Emory School of Medicine Innovation Center: Education and Networking",
+    "source_url": "https://med.emory.edu/research/research-innovation/entrepreneurship/innovation-center/education-networking.html",
+    "source_excerpt": "When: Every third Thursday of the month Time: 4:30 pm - 6:00 pm Where: Emory's Health Sciences Research Building II, 6th floor, Room N600.",
     "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/events/2026/12/04/pgia-senior-career-cohort-6/",
-    "last_verified_at": "2026-11-17"
+    "registration_url": null,
+    "last_verified_at": "2026-12-01"
   },
   {
-    "id": "career-houlihan-lokey-info-session-2026-12-10",
-    "record_type": "career_event",
-    "title": "Houlihan Lokey Information Session (Financial and Valuation Advisory)",
-    "organization": "Houlihan Lokey",
+    "id": "academic-techstars-founder-catalyst-2026",
+    "record_type": "academic_event",
+    "title": "Techstars Emory Founder Catalyst 2027 — Applications Open",
+    "organization": "Goizueta Center for Entrepreneurship and Innovation, with Techstars and The Hatchery",
     "department": null,
-    "summary": "Virtual employer information session with Houlihan Lokey, a leading global investment bank specializing in mergers and acquisitions, capital markets, financial restructuring, and financial and valuation advisory. Learn about careers and opportunities in their Financial and Valuation Advisory group.",
+    "summary": "Ten-week program for idea- and early-stage Emory-affiliated founders (undergraduate and graduate students, faculty, staff and alumni) to sharpen business models, refine investor pitches and become investment-ready, with mentorship and connections. Cohort 2027 applications opened October 19 and close December 4, 2026.",
     "tags": [
-      "investment banking",
-      "M&A",
-      "valuation",
-      "finance",
-      "employer information session",
-      "Houlihan Lokey",
-      "financial advisory"
+      "startup",
+      "entrepreneurship",
+      "pre-accelerator",
+      "funding",
+      "pitch",
+      "innovation",
+      "application"
     ],
     "audience": [
       "undergraduate students",
-      "graduate students"
+      "graduate students",
+      "faculty",
+      "staff",
+      "alumni"
     ],
-    "event_start": "2026-12-10T18:00:00-05:00",
-    "event_end": "2026-12-10T19:00:00-05:00",
-    "location": "Virtual",
-    "source_name": "Emory CPD Events",
-    "source_url": "https://cpd.emory.edu/events/2026/12/10/houlihan-lokey-information-session-financial-and-valuation-advisory-3/",
-    "source_excerpt": "Houlihan Lokey Information Session (Financial and Valuation Advisory), Thursday, December 10, 2026, 6pm - 7pm, Virtual",
-    "contact_url": null,
-    "registration_url": "https://cpd.emory.edu/events/2026/12/10/houlihan-lokey-information-session-financial-and-valuation-advisory-3/",
-    "last_verified_at": "2026-11-17"
+    "event_start": "2026-10-19T00:00:00-04:00",
+    "event_end": "2026-12-04T23:59:00-05:00",
+    "location": "Emory University (Goizueta Business School program)",
+    "source_name": "Goizueta Business School: Techstars Emory Founder Catalyst",
+    "source_url": "https://goizueta.emory.edu/faculty/entrepreneurship-innovation/programs/startup-launch",
+    "source_excerpt": "Mark your calendars - Cohort 2027 applications will open on October 19th and close December 4th!",
+    "contact_url": "https://goizueta.emory.edu/faculty/entrepreneurship-innovation/programs/startup-launch",
+    "registration_url": "https://share.hsforms.com/2WF-ojg7jSeurMuPIr9V7tw4c546",
+    "last_verified_at": "2026-12-01"
   }
 ]

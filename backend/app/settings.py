@@ -2,6 +2,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -17,7 +18,8 @@ class Settings(BaseSettings):
     compass_reranker_path: str = "backend/data/models/linear_reranker.joblib"
     compass_training_path: str = "backend/data/reranker_training.json"
     compass_llm_mode: Literal["auto", "off", "required"] = "auto"
-    compass_llm_timeout: float = 30.0
+    compass_llm_timeout: float = Field(default=30.0, gt=0, allow_inf_nan=False)
+    compass_llm_request_timeout: float = Field(default=45.0, gt=0, allow_inf_nan=False)
     frontend_origin: str = "http://localhost:3000"
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")

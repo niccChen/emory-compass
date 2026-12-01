@@ -1478,6 +1478,172 @@
     "used_by": []
   },
   {
+    "id": "ECON-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Econometrics Seminars",
+    "unit": "Economics",
+    "url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-27",
+    "recheck_interval_days": 7,
+    "check_scope": "Fall 2026 speaker dates, explicit start/end times and locations checked on official page",
+    "notes": "Selected seminars only; titles TBA and student attendance eligibility not stated. Eastern times interpreted in America/New_York.",
+    "also_relevant_to": [
+      "Mathematics"
+    ],
+    "affiliation_basis": "Official Emory Economics department page",
+    "affiliation_evidence_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+    "used_by": []
+  },
+  {
+    "id": "ECON-02",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Economic Theory Seminars",
+    "unit": "Economics",
+    "url": "https://economics.emory.edu/news/seminar-theory.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-11-28",
+    "recheck_interval_days": 7,
+    "check_scope": "Spring 2027 speaker dates, explicit start/end times and locations checked on official page",
+    "notes": "Selected seminars only; titles TBA and student attendance eligibility not stated. Eastern times interpreted in America/New_York.",
+    "also_relevant_to": [
+      "Mathematics"
+    ],
+    "affiliation_basis": "Official Emory Economics department page",
+    "affiliation_evidence_url": "https://economics.emory.edu/news/seminar-theory.html",
+    "used_by": []
+  },
+  {
+    "id": "CPD-03",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "Emory CPD Handshake Guide",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Existing catalog source registered; retains previous review date",
+    "notes": "Registry traceability only; not a new source verification in this change.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory page",
+    "affiliation_evidence_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+    "used_by": []
+  },
+  {
+    "id": "CPD-04",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "Emory CPD Resume Guide",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Existing catalog source registered; retains previous review date",
+    "notes": "Registry traceability only; not a new source verification in this change.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory page",
+    "affiliation_evidence_url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
+    "used_by": []
+  },
+  {
+    "id": "PBEE-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Emory PBEE Fall 2026 Seminar Schedule",
+    "unit": "PBEE",
+    "url": "https://biomed.emory.edu/PROGRAM_SITES/PBEE/news-events/seminars/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-10-05",
+    "recheck_interval_days": 7,
+    "check_scope": "Existing catalog source registered; retains previous review date",
+    "notes": "Registry traceability only; not a new source verification in this change.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory page",
+    "affiliation_evidence_url": "https://biomed.emory.edu/PROGRAM_SITES/PBEE/news-events/seminars/",
+    "used_by": []
+  },
+  {
+    "id": "CPD-05",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "CPD Career Coaching",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/channels/career-coaching/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-12-01",
+    "recheck_interval_days": 30,
+    "check_scope": "One-on-one coaching format and Essentials 101 course description checked on official page",
+    "notes": "Appointments booked on Handshake; eligibility varies by class year and school. Page does not state cost or a virtual option.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory CPD page",
+    "affiliation_evidence_url": "https://cpd.emory.edu/channels/career-coaching/",
+    "used_by": []
+  },
+  {
+    "id": "CPD-06",
+    "layer": "entry_point",
+    "kind": "Career resource",
+    "name": "CPD On-Campus and Virtual Recruiting",
+    "unit": "CPD",
+    "url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-12-01",
+    "recheck_interval_days": 30,
+    "check_scope": "Recruiting Timelines section and its eight career-community guides checked on official page",
+    "notes": "Timelines describe typical hiring windows, not specific employer deadlines.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory CPD page",
+    "affiliation_evidence_url": "https://cpd.emory.edu/channels/fairs-interviews-info-sessions/",
+    "used_by": []
+  },
+  {
+    "id": "SOM-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Bioentrepreneurship Networking Series",
+    "unit": "School of Medicine Innovation Center",
+    "url": "https://med.emory.edu/research/research-innovation/entrepreneurship/innovation-center/education-networking.html",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-12-01",
+    "recheck_interval_days": 30,
+    "check_scope": "Series schedule (third Thursday monthly, 4:30-6:00 pm, HSRB-II N600) checked on official page",
+    "notes": "Session speakers are announced on Emory's Trumba events calendar, not on this page; past sessions drop off that calendar.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory School of Medicine page",
+    "affiliation_evidence_url": "https://med.emory.edu/research/research-innovation/entrepreneurship/innovation-center/education-networking.html",
+    "used_by": []
+  },
+  {
+    "id": "GBS-01",
+    "layer": "entry_point",
+    "kind": "Academic events",
+    "name": "Techstars Emory Founder Catalyst",
+    "unit": "Goizueta Center for Entrepreneurship and Innovation",
+    "url": "https://goizueta.emory.edu/faculty/entrepreneurship-innovation/programs/startup-launch",
+    "status": "ok",
+    "check_method": "registry_review",
+    "last_checked": "2026-12-01",
+    "recheck_interval_days": 14,
+    "check_scope": "Cohort 2027 application window (Oct 19 - Dec 4), eligibility and ten-week format checked on official page",
+    "notes": "Application form linked from the page; page does not state cost or a closing time.",
+    "also_relevant_to": [],
+    "affiliation_basis": "Official Emory Goizueta Business School page",
+    "affiliation_evidence_url": "https://goizueta.emory.edu/faculty/entrepreneurship-innovation/programs/startup-launch",
+    "used_by": []
+  },
+  {
     "id": "WEB-01f36b76e7",
     "layer": "evidence_page",
     "kind": "faculty_profile",
@@ -6454,6 +6620,614 @@
       {
         "faculty_id": "faculty-ruoxuan-xiong",
         "use": "statement",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-8a8b09177d",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/10/06/coffee-chats-teach-for-america/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-05",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-teach-for-america-2026-10-06",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-09d600b53f",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/?shared_category=fairs-interviews-info-sessions",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-09-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-link-group-2026",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-205b04a212",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/10/28/cpd-workshop-resumes-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-27",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-event-cpd-788033e3e2cb4008",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-af48f7aa8d",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/10/28/teach-for-america-ignite-info-session/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-10-27",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-event-cpd-8dca2826e486d9a0",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7e48f154e9",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/16/cpd-workshop-pre-law-internship-workshop-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-cpd-pre-law-internship-workshop-2026-11-16",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-fdd1713b72",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/17/laney-graduate-school-masters-info-session-cs-data-science-economics-programs/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-lgs-masters-cs-data-science-economics-2026-11-17",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3567d6a00b",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/18/smbc-resume-review-workshop/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-smbc-resume-review-workshop-2026-11-18",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-4b1d82031a",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/18/media-arts-communication-networking-night-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-media-arts-communication-networking-night-2026-11-18",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3b2eedcdcf",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/19/how-to-navigate-financial-services-recruiting-as-a-first-year-student/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-smbc-financial-services-first-year-2026-11-19",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-437ee8f6fd",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/19/paid-summer-internships-at-youth-villages-virtual-information-session/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-09",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-youth-villages-paid-summer-internships-2026-11-19",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-40de157136",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/19/%f0%9f%93%8b-americorps-nccc-ready-to-apply/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-americorps-nccc-ready-to-apply-2026-11-19",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-43bc8d8e62",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/20/grad-school-application-support-drop-ins/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-grad-school-application-drop-ins-2026-11-20",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-93ba00716e",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/02/ares-campus-recruiting-virtual-information-session/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-ares-campus-recruiting-info-session-2026-12-02",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7f669a1563",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/04/ask-a-teacher-open-office-half-hours-for-non-traditional-teaching-candidates/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-nyu-teacher-residency-office-hours-2026-12-04",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-76258721da",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/04/pgia-senior-career-cohort-6/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2026-12-04",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-b0c66982e1",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/08/wpp-media-launch-pad-info-session-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-wpp-media-launch-pad-info-session-2026-12-08",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1523a97bab",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/10/houlihan-lokey-information-session-financial-and-valuation-advisory-3/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-houlihan-lokey-fva-info-session-2026-12-10",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-25a9b7f180",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/08/how-to-navigate-financial-services-recruiting-as-a-first-year-student-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-smbc-financial-services-first-year-2027-01-08",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-1a31ed2e96",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/14/fao-schwarz-fellowship-in-social-impact-info-session-january-2027/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-fao-schwarz-fellowship-info-session-2027-01-14",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-0c764d3f70",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/22/pgia-senior-career-cohort-7/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-01-22",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-248947cf33",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/25/emory-law-school-fair-2027/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-emory-law-school-fair-2027-01-25",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-c02c4fc768",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/26/navigating-the-federal-hiring-process-usajobs-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-usajobs-federal-hiring-2027-01-26",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-dcf11aef5a",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/29/employer-site-visit-united-talent-agency-uta-atlanta/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-20",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-uta-atlanta-site-visit-2027-01-29",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-e2adbf64c3",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/03/intern-at-the-met-the-metropolitan-museum-of-art/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-intern-at-the-met-info-session-2026-12-03",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-bac395a4f4",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/12/11/intern-at-the-met-the-metropolitan-museum-of-art-2/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-intern-at-the-met-info-session-2026-12-11",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-d2de1e5e10",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-intern-at-the-met-info-session-2027-01-06",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-3eb4a939ca",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/02/12/pgia-senior-career-cohort-8/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-02-12",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-82d230b0b4",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/03/26/pgia-senior-career-cohort-9/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-03-26",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-56758b8324",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2027/04/16/pgia-senior-career-cohort-10/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-28",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-pgia-senior-career-cohort-2027-04-16",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-8a5add4d74",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/17/fao-schwarz-fellowship-in-social-impact-info-session-november-2026/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-fao-schwarz-fellowship-2026-11-17",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-7d55630531",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/18/mckinsey-unpacked/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-mckinsey-unpacked-2026-11-18",
+        "use": "catalog_evidence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "WEB-88937a5679",
+    "layer": "evidence_page",
+    "kind": "career_event",
+    "url": "https://cpd.emory.edu/events/2026/11/17/hudson-political-studies-stipend-fellowship-virtual-open-house/",
+    "status": "ok",
+    "check_method": "quote_browser",
+    "last_checked": "2026-11-17",
+    "entry_source_ids": [
+      "CPD-01"
+    ],
+    "used_by": [
+      {
+        "record_id": "career-hudson-political-fellowship-2026-11-17",
+        "use": "catalog_evidence",
         "count": 1
       }
     ]

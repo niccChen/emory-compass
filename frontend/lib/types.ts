@@ -22,6 +22,7 @@ export type OpportunityRecord = {
   personal_url?: string | null;
   profile_url?: string | null;
   last_verified_at: string;
+  added_on?: string | null;
   lifecycle_status: LifecycleStatus;
   source_passages?: string[];
 };
@@ -72,6 +73,8 @@ export type SearchResponse = {
   results: RankedRecord[];
   evidence: Array<{
     record_id: string;
+    link_url?: string | null;
+    title?: string;
     source_name: string;
     source_url: string;
     source_excerpt: string;
@@ -112,4 +115,11 @@ export type SavedItem = {
   status: "interested" | "preparing" | "contacted" | "applied" | "attended" | "completed";
   personalDeadline?: string;
   notes?: string;
+  organization?: string;
+  /** Event time and place when the student saved (or last acknowledged) a catalog event. */
+  eventSnapshot?: EventSnapshot | null;
 };
+
+export type EventSnapshot = { event_start: string | null; event_end: string | null; location: string | null };
+
+export type PlanTask = { id: string; itemId: string; title: string; dueDate?: string; completed: boolean };

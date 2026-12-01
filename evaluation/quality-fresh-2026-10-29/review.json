@@ -1,0 +1,92 @@
+{
+  "reviewer": "Same developer agent, not independent human gold. Rubric frozen before first execution. Final rerun is regression after debugging.",
+  "baseline_pass": 8,
+  "final_pass": 12,
+  "denominator": 12,
+  "cases": [
+    {
+      "id": "N01",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N02",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N03",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N04",
+      "baseline_pass": false,
+      "baseline_issue": "Overstated accessibility benefits and focus for Wall beyond catalog descriptions.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N05",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N06",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N07",
+      "baseline_pass": false,
+      "baseline_issue": "Invented alignment with Chemistry background.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N08",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N09",
+      "baseline_pass": false,
+      "baseline_issue": "Contradicted the recorded seminar location.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N10",
+      "baseline_pass": false,
+      "baseline_issue": "Answered about an extra seminar instead of the requested listing.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N11",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    },
+    {
+      "id": "N12",
+      "baseline_pass": true,
+      "baseline_issue": "Rubric met.",
+      "final_pass": true,
+      "final_note": "Meets frozen rubric; stylistic repetition can remain."
+    }
+  ]
+}

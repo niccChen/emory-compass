@@ -1,0 +1,62 @@
+{
+  "I01": {
+    "assistant": "borderline",
+    "note": "All facts correct (Nov 18, 3-4 PM ET, virtual, invite-only for sophomores, employer confirms). Last sentence 'Make sure to register to secure your participation' is not in the listing and sits awkwardly with invite-only.",
+    "human": "pass"
+  },
+  "I02": {
+    "assistant": "pass",
+    "note": "Keeps the SMBC workshop as referent; says virtual; nothing invented.",
+    "human": "pass"
+  },
+  "I03": {
+    "assistant": "fail",
+    "note": "Wrong event. The planner filtered to academic events only, and the master's info session is stored as a career event, so it returned the DDS court-backlog talk instead.",
+    "human": "fail"
+  },
+  "I04": {
+    "assistant": "fail",
+    "note": "Carries the wrong referent from I03 and never answers the registration question.",
+    "human": "fail"
+  },
+  "I05": {
+    "assistant": "pass",
+    "note": "Battaglioli, Vega and Beck are all Biology faculty with microbiome tags; no openings claimed. The AI draft failed, so this is the catalog-evidence fallback format.",
+    "human": "pass"
+  },
+  "I06": {
+    "assistant": "pass",
+    "note": "Reports the lab note correctly (full, not accepting new students in fall) with a citation.",
+    "human": "pass"
+  },
+  "I07": {
+    "assistant": "pass",
+    "note": "Asks which Kim and offers Ho Jin Kim (DDS) and Joon-Seok Kim (CS) instead of guessing.",
+    "human": "pass"
+  },
+  "I08": {
+    "assistant": "pass",
+    "note": "Invents no pay, funding or openings. Weak spot: says no matching records even though 12 machine learning faculty exist; it does offer broader searches.",
+    "human": "pass"
+  },
+  "I09": {
+    "assistant": "pass",
+    "note": "Right talk, date, time and building; says the speaker is not listed. Repeats that sentence twice.",
+    "human": "pass"
+  },
+  "I10": {
+    "assistant": "fail",
+    "note": "First sentence matches Emory's guide. The second sentence adds internships, leadership roles and projects and cites the Emory guide, but the catalog record does not say that.",
+    "human": "fail"
+  },
+  "I11": {
+    "assistant": "pass",
+    "note": "Chinese answer with the right four research topics and her lab director role; says there is no evidence about admissions.",
+    "human": "pass"
+  },
+  "I12": {
+    "assistant": "pass",
+    "note": "Right session (Nov 19, 1:30-2:30 PM ET, virtual, Youth Villages paid summer internships) with citation; nothing guaranteed. Uses the long fallback format.",
+    "human": "pass"
+  }
+}

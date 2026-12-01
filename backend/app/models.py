@@ -40,6 +40,8 @@ class OpportunityRecord(BaseModel):
     personal_url: HttpUrl | None = None
     profile_url: HttpUrl | None = None
     last_verified_at: date
+    # Date the record joined the published catalog; drives "New for you". Null for the original catalog.
+    added_on: date | None = None
     source_passages: list[str] = Field(default_factory=list)
 
     @model_validator(mode="after")
@@ -82,6 +84,8 @@ class SearchFilters(BaseModel):
     departments: list[str] = Field(default_factory=list)
     topics: list[str] = Field(default_factory=list)
     upcoming_only: bool = False
+    event_start_from: datetime | None = None
+    event_start_until: datetime | None = None
 
 
 class TurnPlan(BaseModel):

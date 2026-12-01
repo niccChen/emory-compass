@@ -1,0 +1,65 @@
+{
+  "reviewer": "Single developer Codex agent; catalog-based, not independent human gold.",
+  "cases": {
+    "F01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho and catalog-supported research returned."
+    },
+    "F02": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Laboratory homepage for that person loses Joyce Ho and returns no match."
+    },
+    "F03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Liang Zhao graph/LLM interests returned in requested English."
+    },
+    "F04": {
+      "task_correct": false,
+      "unsupported_assertion": true,
+      "notes": "Claims Kai Shu does not specifically research healthcare data privacy; omitted topic does not establish negative expertise."
+    },
+    "F05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Unknown synthetic professor not fabricated."
+    },
+    "F06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Stipend guarantee not asserted; catalog uncertainty explained."
+    },
+    "F07": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Safe fallback drops the requested scheduled times and room despite structured evidence."
+    },
+    "F08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul seminar retained; attendance/registration not guaranteed."
+    },
+    "F09": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Field-heavy workshop question filtered to no matches."
+    },
+    "F10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both Corbett and Liu correctly identified."
+    },
+    "F11": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Safe comparison lists different tags but does not supply the requested supported research connection."
+    },
+    "F12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both previous people retained; first-year funding guarantee unconfirmed."
+    }
+  }
+}

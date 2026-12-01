@@ -1,0 +1,3537 @@
+{
+  "version": "dbe9ab0",
+  "model": "gpt-4o-mini",
+  "mode": "auto",
+  "suite_sha256": "878ba4449af8497efe494a1e85ea6beda5d2cec8cedaa35b437bc6a3ac593f1c",
+  "catalog_sha256": "1d32659961de39626226306d37613187ffe8c2cc406a8c5c45856624e8683d91",
+  "evaluation_time": "2026-10-29T10:00:00-04:00",
+  "cold_load_seconds": 1.468,
+  "cases": [
+    {
+      "id": "N01",
+      "query": "Find Professor Agichtein. Give only his listed research focus.",
+      "response": {
+        "session_id": "26d0986e-9add-48ef-9176-6301d28ce4b3",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Start a new catalog search.",
+          "query_text": "Find Professor Eugene Agichtein. Give only his listed research focus.",
+          "filters": {
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "Professor Eugene Agichtein's listed research focuses include: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, and health search. [faculty-eugene-agichtein catalog_profile](https://ir.cs.emory.edu/)",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-eugene-agichtein",
+              "record_type": "faculty",
+              "title": "Eugene Agichtein",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "information retrieval",
+                "text mining",
+                "web search",
+                "online user behavior",
+                "information extraction",
+                "question answering",
+                "computational social science",
+                "medical informatics",
+                "conversational AI",
+                "health search"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "White Hall 218",
+              "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+              "source_url": "https://ir.cs.emory.edu/",
+              "source_excerpt": "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": "https://ir.cs.emory.edu/",
+              "personal_url": "http://www.cs.emory.edu/~eugene/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Eugene%20Agichtein",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+                "works on information retrieval and text and data mining",
+                "information retrieval and text and data mining",
+                "interactions in web search and online social networks",
+                "mining online user behavior and interactions",
+                "large-scale content analysis and information extraction",
+                "applications of these techniques to medical informatics"
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "agichtein",
+              "eugene",
+              "research"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: White Hall 218. Listed topics: information retrieval; text mining; web search; online user behavior; information extraction; question answering.\nCatalog summary: Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Eugene Agichtein",
+            "matched_fields": [
+              "title"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "title",
+            "segment_score": 6.934375647998111,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "summary",
+            "segment_score": 3.805847288496569,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The answer accurately reflects the listed research focuses of Professor Eugene Agichtein as provided in the evidence.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "Find Professor Eugene Agichtein"
+          },
+          {
+            "label": "R2",
+            "text": "Give only his listed research focus"
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Find Professor Eugene Agichtein",
+            "record_id": "faculty-eugene-agichtein",
+            "source": "title",
+            "source_url": "https://ir.cs.emory.edu/",
+            "evidence": "Eugene Agichtein",
+            "score": 6.934375647998111,
+            "verification": "supported",
+            "verification_reason": "",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "Give only his listed research focus",
+            "record_id": "faculty-eugene-agichtein",
+            "source": "summary",
+            "source_url": "https://ir.cs.emory.edu/",
+            "evidence": "Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed.",
+            "score": 2.3159863819464794,
+            "verification": "supported",
+            "verification_reason": "",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "catalog_names",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=134; kept=1"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=named_records; kept=1/1; results=1; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "2 requirements; 2 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 3 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The answer accurately reflects the listed research focuses of Professor Eugene Agichtein as provided in the evidence."
+          }
+        ],
+        "effective_query": "Eugene Agichtein. Give only his listed research focus",
+        "comparison": null,
+        "name_resolutions": [
+          {
+            "mention_id": "name-0",
+            "input_text": "Agichtein",
+            "status": "exact",
+            "matched_record_id": "faculty-eugene-agichtein",
+            "matched_name": "Eugene Agichtein",
+            "candidates": [
+              {
+                "record_id": "faculty-eugene-agichtein",
+                "title": "Eugene Agichtein",
+                "department": "Computer Science",
+                "source_url": "https://computerscience.emory.edu/people/index.html#:~:text=Eugene%20Agichtein"
+              }
+            ]
+          }
+        ],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 6.556,
+      "calls": [
+        {
+          "schema": "DecompositionOutput",
+          "output": {
+            "requirements": [
+              "Find Professor Eugene Agichtein",
+              "Give only his listed research focus"
+            ]
+          },
+          "seconds": 2.042
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "supported",
+                "reason": "",
+                "row_index": 0
+              },
+              {
+                "status": "supported",
+                "reason": "",
+                "row_index": 1
+              }
+            ]
+          },
+          "seconds": 1.092
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "Professor Eugene Agichtein's listed research focuses include: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, and health search.",
+                "citations": [
+                  "E1",
+                  "E3"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 1.43
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The answer accurately reflects the listed research focuses of Professor Eugene Agichtein as provided in the evidence."
+          },
+          "seconds": 1.184
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "query": "Which lab link is recorded for him?",
+      "response": {
+        "session_id": "26d0986e-9add-48ef-9176-6301d28ce4b3",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "No previous results to reference for lab link information.",
+          "query_text": "What is the lab link for Eugene Agichtein?",
+          "filters": {
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- **Eugene Agichtein** (Computer Science): Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed. [faculty-eugene-agichtein catalog_profile](https://ir.cs.emory.edu/)\n\nCatalog descriptions may be summaries, not necessarily verbatim quotations. Check the linked sources for current details; student openings, funding and eligibility are not confirmed here.\n\nLab links recorded in the catalog (not live-checked in this response):\n\n- Eugene Agichtein: https://ir.cs.emory.edu/ . Source: [faculty-eugene-agichtein lab_url](https://ir.cs.emory.edu/)",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-eugene-agichtein",
+              "record_type": "faculty",
+              "title": "Eugene Agichtein",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "information retrieval",
+                "text mining",
+                "web search",
+                "online user behavior",
+                "information extraction",
+                "question answering",
+                "computational social science",
+                "medical informatics",
+                "conversational AI",
+                "health search"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "White Hall 218",
+              "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+              "source_url": "https://ir.cs.emory.edu/",
+              "source_excerpt": "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": "https://ir.cs.emory.edu/",
+              "personal_url": "http://www.cs.emory.edu/~eugene/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Eugene%20Agichtein",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+                "works on information retrieval and text and data mining",
+                "information retrieval and text and data mining",
+                "interactions in web search and online social networks",
+                "mining online user behavior and interactions",
+                "large-scale content analysis and information extraction",
+                "applications of these techniques to medical informatics"
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "agichtein",
+              "eugene",
+              "lab"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: White Hall 218. Listed topics: information retrieval; text mining; web search; online user behavior; information extraction; question answering.\nCatalog summary: Professor. Research interests: information retrieval, text mining, web search, online user behavior, information extraction, question answering, computational social science, medical informatics, conversational AI, health search. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Catalog lab_url for Eugene Agichtein: https://ir.cs.emory.edu/",
+            "matched_fields": [
+              "lab_url"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "lab_url",
+            "segment_score": 0.0,
+            "link_url": "https://ir.cs.emory.edu/"
+          },
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+            "matched_fields": [
+              "source_excerpt"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "source_excerpt",
+            "segment_score": 1.824931702220726,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-eugene-agichtein",
+            "title": "Eugene Agichtein",
+            "source_name": "Emory Intelligent Information Access Lab (IRLab)",
+            "source_url": "https://ir.cs.emory.edu/",
+            "source_excerpt": "Emory Intelligent Information Access Lab (IRLab) works on information retrieval and text and data mining, developing techniques for mining online user behavior and interactions in web search and online social networks, large-scale content analysis and information extraction, and on applications of these techniques to medical informatics.",
+            "matched_fields": [
+              "passage_1"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "passage_1",
+            "segment_score": 1.824931702220726,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The lab link for Eugene Agichtein is confirmed as https://ir.cs.emory.edu/, supported by multiple citations from the catalog and source excerpts.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset.",
+          "LLM generation failed (ValueError); used heuristic fallback."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "Find the lab link associated with Eugene Agichtein."
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Find the lab link associated with Eugene Agichtein.",
+            "record_id": "faculty-eugene-agichtein",
+            "source": "title",
+            "source_url": "https://ir.cs.emory.edu/",
+            "evidence": "Eugene Agichtein",
+            "score": 6.934375647998111,
+            "verification": "unsupported",
+            "verification_reason": "No lab link provided in the passage.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=134; kept=20"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=search_topic; kept=1/20; results=1; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "1 requirements; 1 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "heuristic",
+            "detail": "Answer from 4 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The lab link for Eugene Agichtein is confirmed as https://ir.cs.emory.edu/, supported by multiple citations from the catalog and source excerpts."
+          }
+        ],
+        "effective_query": "What is the lab link for Eugene Agichtein",
+        "comparison": null,
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 5.23,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "new_search",
+            "action": "retrieve_new",
+            "reason": "No previous results to reference for lab link information.",
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false,
+            "search_query": "What is the lab link for Eugene Agichtein?",
+            "requirements": [
+              "Find the lab link associated with Eugene Agichtein."
+            ]
+          },
+          "seconds": 1.562
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "unsupported",
+                "reason": "No lab link provided in the passage.",
+                "row_index": 0
+              }
+            ]
+          },
+          "seconds": 0.603
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "The recorded lab link for Eugene Agichtein is https://ir.cs.emory.edu/.",
+                "citations": [
+                  "E2"
+                ]
+              },
+              {
+                "text": "Agichtein is associated with the Emory Intelligent Information Access Lab (IRLab), which focuses on information retrieval and text and data mining, among other topics.",
+                "citations": [
+                  "E3",
+                  "E4"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 1.336
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The lab link for Eugene Agichtein is confirmed as https://ir.cs.emory.edu/, supported by multiple citations from the catalog and source excerpts."
+          },
+          "seconds": 0.869
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "query": "Find Emily Wall and Kristin Williams.",
+      "response": {
+        "session_id": "69735a95-33f9-4862-9afd-c92390ddb75a",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Start a new catalog search.",
+          "query_text": "Find Emily Wall and Kristin Williams.",
+          "filters": {
+            "record_types": [],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "**Emily Wall** is an Assistant Professor in the Computer Science department at Emory University, located in MSC W302-K. Emily Wall's research focuses on data visualization, visual analytics, decision making, cognitive bias, bias mitigation, and reflective data analysis. The availability of student positions is not confirmed. [faculty-emily-wall catalog_profile](https://emilywall.github.io/)\n\n**Kristin Williams** is also an Assistant Professor in the Computer Science department at Emory University, located in WH 311. Kristin Williams's research interests include the Internet of Things (IoT), IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, and community-based design. The availability of student positions is not confirmed. [faculty-kristin-williams catalog_profile](https://www.cs.emory.edu/~kwil271/)",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-emily-wall",
+              "record_type": "faculty",
+              "title": "Emily Wall",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Assistant Professor. Research interests: data visualization, visual analytics, decision making, cognitive bias, bias mitigation, reflective data analysis. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "data visualization",
+                "visual analytics",
+                "decision making",
+                "cognitive bias",
+                "bias mitigation",
+                "reflective data analysis"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "MSC W302-K",
+              "source_name": "Emily Wall research website",
+              "source_url": "https://emilywall.github.io/",
+              "source_excerpt": "My research involves decision making using data visualization and visual analytics.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": "https://cav-lab.github.io/",
+              "personal_url": "https://emilywall.github.io/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Emily%20Wall",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "My research involves decision making using data visualization and visual analytics.",
+                "decision making using data visualization",
+                "data visualization and visual analytics",
+                "human limitations in decision making (e.g., cognitive bias)",
+                "promote reflective data analysis"
+              ]
+            },
+            "score": 0.9475567732429653,
+            "matched_terms": [
+              "emily",
+              "wall"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 0.0
+            }
+          },
+          {
+            "record": {
+              "id": "faculty-kristin-williams",
+              "record_type": "faculty",
+              "title": "Kristin Williams",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "Internet of Things",
+                "IoT customization",
+                "accessibility",
+                "sustainable computing",
+                "paper-based computing",
+                "fabrication",
+                "community-based design"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "WH 311",
+              "source_name": "Kristin Williams research website",
+              "source_url": "https://www.cs.emory.edu/~kwil271/",
+              "source_excerpt": "I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": "https://www.cs.emory.edu/~kwil271/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Kristin%20Williams",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.",
+                "the Internet of Things (IoT)",
+                "How can IoT customization enable creative expression?",
+                "customizable, accessible, and sustainable",
+                "How can IoT be sustainable",
+                "using paper-based computing, wireless networking, and fabrication",
+                "wireless networking, and fabrication",
+                "I work alongside communities to design, prototype, and develop"
+              ]
+            },
+            "score": 0.06164837527523613,
+            "matched_terms": [
+              "kristin",
+              "williams"
+            ],
+            "features": {
+              "dense_score": 0.0,
+              "bm25_score": 0.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-emily-wall",
+            "title": "Emily Wall",
+            "source_name": "Emily Wall research website",
+            "source_url": "https://emilywall.github.io/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: MSC W302-K. Listed topics: data visualization; visual analytics; decision making; cognitive bias; bias mitigation; reflective data analysis.\nCatalog summary: Assistant Professor. Research interests: data visualization, visual analytics, decision making, cognitive bias, bias mitigation, reflective data analysis. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9475567732429653,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-kristin-williams",
+            "title": "Kristin Williams",
+            "source_name": "Kristin Williams research website",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: WH 311. Listed topics: Internet of Things; IoT customization; accessibility; sustainable computing; paper-based computing; fabrication.\nCatalog summary: Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.06164837527523613,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-emily-wall",
+            "title": "Emily Wall",
+            "source_name": "Emily Wall research website",
+            "source_url": "https://emilywall.github.io/",
+            "source_excerpt": "Emily Wall",
+            "matched_fields": [
+              "title"
+            ],
+            "relevance_score": 0.9475567732429653,
+            "last_verified_at": "2026-10-06",
+            "source": "title",
+            "segment_score": 5.997347048994076,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-emily-wall",
+            "title": "Emily Wall",
+            "source_name": "Emily Wall research website",
+            "source_url": "https://emilywall.github.io/",
+            "source_excerpt": "data visualization and visual analytics",
+            "matched_fields": [
+              "passage_3"
+            ],
+            "relevance_score": 0.9475567732429653,
+            "last_verified_at": "2026-10-06",
+            "source": "passage_3",
+            "segment_score": 1.387492490908569,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-kristin-williams",
+            "title": "Kristin Williams",
+            "source_name": "Kristin Williams research website",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "source_excerpt": "Kristin Williams",
+            "matched_fields": [
+              "title"
+            ],
+            "relevance_score": 0.06164837527523613,
+            "last_verified_at": "2026-10-06",
+            "source": "title",
+            "segment_score": 6.904555565288592,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-kristin-williams",
+            "title": "Kristin Williams",
+            "source_name": "Kristin Williams research website",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "source_excerpt": "customizable, accessible, and sustainable",
+            "matched_fields": [
+              "passage_4"
+            ],
+            "relevance_score": 0.06164837527523613,
+            "last_verified_at": "2026-10-06",
+            "source": "passage_4",
+            "segment_score": 0.9887286465842611,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "All factual assertions about Emily Wall and Kristin Williams, including their positions, research interests, and locations, are supported by the provided evidence.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "Find Emily Wall and Kristin Williams."
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Find Emily Wall and Kristin Williams.",
+            "record_id": "faculty-emily-wall",
+            "source": "title",
+            "source_url": "https://emilywall.github.io/",
+            "evidence": "Emily Wall",
+            "score": 5.997347048994076,
+            "verification": "supported",
+            "verification_reason": "",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Find Emily Wall and Kristin Williams.",
+            "record_id": "faculty-kristin-williams",
+            "source": "title",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "evidence": "Kristin Williams",
+            "score": 6.904555565288592,
+            "verification": "supported",
+            "verification_reason": "",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "catalog_names",
+            "detail": "new_search; retrieve_new; decomposition=catalog_query"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=138; kept=2"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=named_records; kept=2/2; results=2; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "1 requirements; 2 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 6 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "All factual assertions about Emily Wall and Kristin Williams, including their positions, research interests, and locations, are supported by the provided evidence."
+          }
+        ],
+        "effective_query": "Find Emily Wall and Kristin Williams.",
+        "comparison": null,
+        "name_resolutions": [
+          {
+            "mention_id": "name-0",
+            "input_text": "Emily Wall",
+            "status": "exact",
+            "matched_record_id": "faculty-emily-wall",
+            "matched_name": "Emily Wall",
+            "candidates": [
+              {
+                "record_id": "faculty-emily-wall",
+                "title": "Emily Wall",
+                "department": "Computer Science",
+                "source_url": "https://computerscience.emory.edu/people/index.html#:~:text=Emily%20Wall"
+              }
+            ]
+          },
+          {
+            "mention_id": "name-1",
+            "input_text": "Kristin Williams",
+            "status": "exact",
+            "matched_record_id": "faculty-kristin-williams",
+            "matched_name": "Kristin Williams",
+            "candidates": [
+              {
+                "record_id": "faculty-kristin-williams",
+                "title": "Kristin Williams",
+                "department": "Computer Science",
+                "source_url": "https://computerscience.emory.edu/people/index.html#:~:text=Kristin%20Williams"
+              }
+            ]
+          }
+        ],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 4.217,
+      "calls": [
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "supported",
+                "reason": "",
+                "row_index": 0
+              },
+              {
+                "status": "supported",
+                "reason": "",
+                "row_index": 1
+              }
+            ]
+          },
+          "seconds": 1.2
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "**Emily Wall** is an Assistant Professor in the Computer Science department at Emory University, located in MSC W302-K. Her research focuses on data visualization, visual analytics, decision making, cognitive bias, bias mitigation, and reflective data analysis. The availability of student positions is not confirmed.",
+                "citations": [
+                  "E1",
+                  "E3",
+                  "E4"
+                ]
+              },
+              {
+                "text": "**Kristin Williams** is also an Assistant Professor in the Computer Science department at Emory University, located in WH 311. Her research interests include the Internet of Things (IoT), IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, and community-based design. The availability of student positions is not confirmed.",
+                "citations": [
+                  "E2",
+                  "E5",
+                  "E6"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 2.044
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "All factual assertions about Emily Wall and Kristin Williams, including their positions, research interests, and locations, are supported by the provided evidence."
+          },
+          "seconds": 0.84
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "query": "Compare those two for accessibility versus visualization, without guessing who is recruiting.",
+      "response": {
+        "session_id": "69735a95-33f9-4862-9afd-c92390ddb75a",
+        "plan": {
+          "intent": "compare_previous_results",
+          "action": "rerank_existing",
+          "reason": "Compare the current working set.",
+          "query_text": "Compare those two for accessibility versus visualization, without guessing who is recruiting.",
+          "filters": {
+            "record_types": [],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "**Emily Wall** focuses on **data visualization** and **visual analytics**, emphasizing decision-making processes and cognitive biases. Emily Wall's work aims to enhance how data is interpreted and understood, particularly through reflective data analysis, which can improve accessibility in data interpretation contexts. [faculty-emily-wall comparison_profile](https://emilywall.github.io/)\n\n**Kristin Williams** specializes in **accessibility** within the **Internet of Things** and sustainable computing. Kristin Williams's research includes community-based design and paper-based computing, which directly addresses how technology can be made more accessible to diverse user groups, enhancing usability and engagement. [faculty-kristin-williams comparison_profile](https://www.cs.emory.edu/~kwil271/)\n\nWhile Wall's work enhances accessibility through improved data visualization techniques, Williams directly targets accessibility challenges in technology design. Both professors contribute to making information and technology more accessible, but their approaches differ significantly in focus and application. [faculty-emily-wall comparison_profile](https://emilywall.github.io/) [faculty-kristin-williams comparison_profile](https://www.cs.emory.edu/~kwil271/)",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-emily-wall",
+              "record_type": "faculty",
+              "title": "Emily Wall",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Assistant Professor. Research interests: data visualization, visual analytics, decision making, cognitive bias, bias mitigation, reflective data analysis. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "data visualization",
+                "visual analytics",
+                "decision making",
+                "cognitive bias",
+                "bias mitigation",
+                "reflective data analysis"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "MSC W302-K",
+              "source_name": "Emily Wall research website",
+              "source_url": "https://emilywall.github.io/",
+              "source_excerpt": "My research involves decision making using data visualization and visual analytics.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": "https://cav-lab.github.io/",
+              "personal_url": "https://emilywall.github.io/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Emily%20Wall",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "My research involves decision making using data visualization and visual analytics.",
+                "decision making using data visualization",
+                "data visualization and visual analytics",
+                "human limitations in decision making (e.g., cognitive bias)",
+                "promote reflective data analysis"
+              ]
+            },
+            "score": 0.9475567732429653,
+            "matched_terms": [
+              "emily",
+              "wall"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 0.0
+            }
+          },
+          {
+            "record": {
+              "id": "faculty-kristin-williams",
+              "record_type": "faculty",
+              "title": "Kristin Williams",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "Internet of Things",
+                "IoT customization",
+                "accessibility",
+                "sustainable computing",
+                "paper-based computing",
+                "fabrication",
+                "community-based design"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "WH 311",
+              "source_name": "Kristin Williams research website",
+              "source_url": "https://www.cs.emory.edu/~kwil271/",
+              "source_excerpt": "I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": "https://www.cs.emory.edu/~kwil271/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Kristin%20Williams",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "I research how we can make programming cutting-edge technologies so approachable anyone could imbue them with their own meanings and ways of life.",
+                "the Internet of Things (IoT)",
+                "How can IoT customization enable creative expression?",
+                "customizable, accessible, and sustainable",
+                "How can IoT be sustainable",
+                "using paper-based computing, wireless networking, and fabrication",
+                "wireless networking, and fabrication",
+                "I work alongside communities to design, prototype, and develop"
+              ]
+            },
+            "score": 0.06164837527523613,
+            "matched_terms": [
+              "kristin",
+              "williams"
+            ],
+            "features": {
+              "dense_score": 0.0,
+              "bm25_score": 0.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-emily-wall",
+            "title": "Emily Wall",
+            "source_name": "Emily Wall research website",
+            "source_url": "https://emilywall.github.io/",
+            "source_excerpt": "Catalog summary: Assistant Professor. Research interests: data visualization, visual analytics, decision making, cognitive bias, bias mitigation, reflective data analysis. Research profile; availability of student positions is not confirmed.\nCatalog research tags: data visualization; visual analytics; decision making; cognitive bias; bias mitigation; reflective data analysis",
+            "matched_fields": [
+              "comparison_profile"
+            ],
+            "relevance_score": 0.9475567732429653,
+            "last_verified_at": "2026-10-06",
+            "source": "comparison_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-emily-wall",
+            "title": "Emily Wall",
+            "source_name": "Emily Wall research website",
+            "source_url": "https://emilywall.github.io/",
+            "source_excerpt": "Department: Computer Science. Listed topics: data visualization; visual analytics; decision making; cognitive bias; bias mitigation; reflective data analysis. Audience: Not listed.",
+            "matched_fields": [
+              "catalog_metadata"
+            ],
+            "relevance_score": 0.9475567732429653,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_metadata",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-kristin-williams",
+            "title": "Kristin Williams",
+            "source_name": "Kristin Williams research website",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "source_excerpt": "Catalog summary: Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed.\nCatalog research tags: Internet of Things; IoT customization; accessibility; sustainable computing; paper-based computing; fabrication; community-based design",
+            "matched_fields": [
+              "comparison_profile"
+            ],
+            "relevance_score": 0.06164837527523613,
+            "last_verified_at": "2026-10-06",
+            "source": "comparison_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-kristin-williams",
+            "title": "Kristin Williams",
+            "source_name": "Kristin Williams research website",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "source_excerpt": "Department: Computer Science. Listed topics: Internet of Things; IoT customization; accessibility; sustainable computing; paper-based computing; fabrication; community-based design. Audience: Not listed.",
+            "matched_fields": [
+              "catalog_metadata"
+            ],
+            "relevance_score": 0.06164837527523613,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_metadata",
+            "segment_score": 0.0,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "partially_supported",
+          "reason": "The comparison of Emily Wall and Kristin Williams is partially supported by their respective research interests and focuses. Emily Wall's work on data visualization and visual analytics is mentioned, as well as her emphasis on decision-making processes and cognitive biases. Kristin Williams's focus on accessibility within the Internet of Things and sustainable computing is also noted. However, the assertion that Wall's work enhances accessibility through improved data visualization techniques is not explicitly supported by the evidence provided, which does not confirm the direct impact of her work on accessibility. Therefore, while the general claims about their research areas are supported, the specific comparison regarding accessibility versus visualization lacks full support.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "What are Emily Wall's contributions to accessibility?"
+          },
+          {
+            "label": "R2",
+            "text": "What are Kristin Williams' contributions to visualization?"
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "What are Emily Wall's contributions to accessibility?",
+            "record_id": "faculty-emily-wall",
+            "source": "title",
+            "source_url": "https://emilywall.github.io/",
+            "evidence": "Emily Wall",
+            "score": 5.997347048994076,
+            "verification": "unsupported",
+            "verification_reason": "No information on Emily Wall's contributions provided.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "What are Kristin Williams' contributions to visualization?",
+            "record_id": "faculty-emily-wall",
+            "source": "passage_2",
+            "source_url": "https://emilywall.github.io/",
+            "evidence": "decision making using data visualization",
+            "score": 0.5693422222125489,
+            "verification": "supported",
+            "verification_reason": "Mentions decision making using data visualization.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R1",
+            "requirement_text": "What are Emily Wall's contributions to accessibility?",
+            "record_id": "faculty-kristin-williams",
+            "source": "passage_8",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "evidence": "I work alongside communities to design, prototype, and develop",
+            "score": 2.426768154479625,
+            "verification": "unsupported",
+            "verification_reason": "No information on Emily Wall's contributions provided.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "What are Kristin Williams' contributions to visualization?",
+            "record_id": "faculty-kristin-williams",
+            "source": "title",
+            "source_url": "https://www.cs.emory.edu/~kwil271/",
+            "evidence": "Kristin Williams",
+            "score": 6.904555565288592,
+            "verification": "unsupported",
+            "verification_reason": "No contributions to visualization mentioned for Kristin Williams.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm+intent_guard",
+            "detail": "compare_previous_results; rerank_existing; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "working_set",
+            "detail": "Comparing 2 selected records in selection order; no fresh corpus retrieval."
+          },
+          {
+            "stage": "rerank",
+            "mode": "preserve_referents",
+            "detail": "Relevance gate=comparison_referents; kept=2/2; results=2; preserved prior order and scores"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "2 requirements; 4 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 4 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The comparison of Emily Wall and Kristin Williams is partially supported by their respective research interests and focuses. Emily Wall's work on data visualization and visual analytics is mentioned, as well as her emphasis on decision-making processes and cognitive biases. Kristin Williams's focus on accessibility within the Internet of Things and sustainable computing is also noted. However, the assertion that Wall's work enhances accessibility through improved data visualization techniques is not explicitly supported by the evidence provided, which does not confirm the direct impact of her work on accessibility. Therefore, while the general claims about their research areas are supported, the specific comparison regarding accessibility versus visualization lacks full support."
+          }
+        ],
+        "effective_query": "Compare those two for accessibility versus visualization, without guessing who is recruiting.\n\nOriginal search: Find Emily Wall and Kristin Williams.",
+        "comparison": {
+          "record_ids": [
+            "faculty-emily-wall",
+            "faculty-kristin-williams"
+          ],
+          "rows": [
+            {
+              "label": "Department",
+              "values": [
+                {
+                  "record_id": "faculty-emily-wall",
+                  "text": "Computer Science",
+                  "source_url": "https://emilywall.github.io/"
+                },
+                {
+                  "record_id": "faculty-kristin-williams",
+                  "text": "Computer Science",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/"
+                }
+              ]
+            },
+            {
+              "label": "Research / opportunity focus",
+              "values": [
+                {
+                  "record_id": "faculty-emily-wall",
+                  "text": "Assistant Professor. Research interests: data visualization, visual analytics, decision making, cognitive bias, bias mitigation, reflective data analysis. Research profile; availability of student positions is not confirmed.",
+                  "source_url": "https://emilywall.github.io/"
+                },
+                {
+                  "record_id": "faculty-kristin-williams",
+                  "text": "Assistant Professor. Research interests: Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication, community-based design. Research profile; availability of student positions is not confirmed.",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/"
+                }
+              ]
+            },
+            {
+              "label": "Listed topics",
+              "values": [
+                {
+                  "record_id": "faculty-emily-wall",
+                  "text": "data visualization; visual analytics; decision making; cognitive bias; bias mitigation; reflective data analysis",
+                  "source_url": "https://emilywall.github.io/"
+                },
+                {
+                  "record_id": "faculty-kristin-williams",
+                  "text": "Internet of Things; IoT customization; accessibility; sustainable computing; paper-based computing; fabrication; community-based design",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/"
+                }
+              ]
+            },
+            {
+              "label": "Audience",
+              "values": [
+                {
+                  "record_id": "faculty-emily-wall",
+                  "text": "Not listed",
+                  "source_url": "https://emilywall.github.io/"
+                },
+                {
+                  "record_id": "faculty-kristin-williams",
+                  "text": "Not listed",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/"
+                }
+              ]
+            },
+            {
+              "label": "Location",
+              "values": [
+                {
+                  "record_id": "faculty-emily-wall",
+                  "text": "MSC W302-K",
+                  "source_url": "https://emilywall.github.io/"
+                },
+                {
+                  "record_id": "faculty-kristin-williams",
+                  "text": "WH 311",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/"
+                }
+              ]
+            },
+            {
+              "label": "Source last checked",
+              "values": [
+                {
+                  "record_id": "faculty-emily-wall",
+                  "text": "2026-10-06",
+                  "source_url": "https://emilywall.github.io/"
+                },
+                {
+                  "record_id": "faculty-kristin-williams",
+                  "text": "2026-10-06",
+                  "source_url": "https://www.cs.emory.edu/~kwil271/"
+                }
+              ]
+            }
+          ],
+          "shared_topics": [],
+          "differences": [
+            "Emily Wall lists data visualization, visual analytics, decision making, cognitive bias, bias mitigation, reflective data analysis; these topics are not listed for the other selections.",
+            "Kristin Williams lists Internet of Things, IoT customization, accessibility, sustainable computing, paper-based computing, fabrication; these topics are not listed for the other selections."
+          ]
+        },
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 7.674,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "compare_previous_results",
+            "action": "rerank_existing",
+            "reason": "Comparing two professors based on their expertise in accessibility and visualization.",
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false,
+            "search_query": "Compare Emily Wall and Kristin Williams for their expertise in accessibility versus visualization.",
+            "requirements": [
+              "What are Emily Wall's contributions to accessibility?",
+              "What are Kristin Williams' contributions to visualization?"
+            ]
+          },
+          "seconds": 1.422
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "unsupported",
+                "reason": "No information on Emily Wall's contributions provided.",
+                "row_index": 0
+              },
+              {
+                "status": "supported",
+                "reason": "Mentions decision making using data visualization.",
+                "row_index": 1
+              },
+              {
+                "status": "unsupported",
+                "reason": "No information on Emily Wall's contributions provided.",
+                "row_index": 2
+              },
+              {
+                "status": "unsupported",
+                "reason": "No contributions to visualization mentioned for Kristin Williams.",
+                "row_index": 3
+              }
+            ]
+          },
+          "seconds": 1.261
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "**Emily Wall** focuses on **data visualization** and **visual analytics**, emphasizing decision-making processes and cognitive biases. Her work aims to enhance how data is interpreted and understood, particularly through reflective data analysis, which can improve accessibility in data interpretation contexts. E1, E2.",
+                "citations": [
+                  "E1",
+                  "E2"
+                ]
+              },
+              {
+                "text": "**Kristin Williams** specializes in **accessibility** within the **Internet of Things** and sustainable computing. Her research includes community-based design and paper-based computing, which directly addresses how technology can be made more accessible to diverse user groups, enhancing usability and engagement. E3, E4.",
+                "citations": [
+                  "E3",
+                  "E4"
+                ]
+              },
+              {
+                "text": "While Wall's work enhances accessibility through improved data visualization techniques, Williams directly targets accessibility challenges in technology design. Both professors contribute to making information and technology more accessible, but their approaches differ significantly in focus and application. E1, E3.",
+                "citations": [
+                  "E1",
+                  "E3"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 3.104
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "partially_supported",
+            "reason": "The comparison of Emily Wall and Kristin Williams is partially supported by their respective research interests and focuses. Emily Wall's work on data visualization and visual analytics is mentioned, as well as her emphasis on decision-making processes and cognitive biases. Kristin Williams's focus on accessibility within the Internet of Things and sustainable computing is also noted. However, the assertion that Wall's work enhances accessibility through improved data visualization techniques is not explicitly supported by the evidence provided, which does not confirm the direct impact of her work on accessibility. Therefore, while the general claims about their research areas are supported, the specific comparison regarding accessibility versus visualization lacks full support."
+          },
+          "seconds": 1.869
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "query": "Tell me about Professor Xiong.",
+      "response": {
+        "session_id": "b38a990e-1ddd-4593-9daf-5b5d140a5a5f",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Start a new catalog search.",
+          "query_text": "Tell me about Professor Xiong.",
+          "filters": {
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "I found more than one possible professor. Which person did you mean? Choose below and I’ll continue your original request.",
+        "results": [],
+        "evidence": [],
+        "verification": {
+          "status": "unsupported",
+          "reason": "Waiting for the student to clarify a faculty identity; no research answer generated.",
+          "mode": "heuristic"
+        },
+        "warnings": [],
+        "requirements": [],
+        "alignment": [],
+        "trace": [],
+        "effective_query": "",
+        "comparison": null,
+        "name_resolutions": [
+          {
+            "mention_id": "name-0",
+            "input_text": "Xiong",
+            "status": "ambiguous",
+            "matched_record_id": null,
+            "matched_name": null,
+            "candidates": [
+              {
+                "record_id": "faculty-li-xiong",
+                "title": "Li Xiong",
+                "department": "Computer Science",
+                "source_url": "https://computerscience.emory.edu/people/index.html#:~:text=Li%20Xiong"
+              },
+              {
+                "record_id": "faculty-ruoxuan-xiong",
+                "title": "Ruoxuan Xiong",
+                "department": "Data and Decision Sciences",
+                "source_url": "https://datascience.emory.edu/people/bios/xiong-ruoxuan.html"
+              }
+            ]
+          }
+        ],
+        "needs_clarification": true,
+        "name_resolution_query": "Tell me about Professor Xiong.",
+        "suggested_searches": []
+      },
+      "seconds": 0.002,
+      "calls": []
+    },
+    {
+      "id": "N06",
+      "query": "Which Emory professor studies Martian soil farming and guarantees a paid undergraduate position?",
+      "response": {
+        "session_id": "a2f92eec-ec58-47d9-b7c2-36c8f32ccd0c",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Searching for a professor at Emory who studies Martian soil farming and offers a paid undergraduate position.",
+          "query_text": "Which Emory professor studies Martian soil farming and guarantees a paid undergraduate position?",
+          "filters": {
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [
+              "Martian soil farming"
+            ],
+            "upcoming_only": false
+          }
+        },
+        "answer": "No matching catalog records were retrieved. I couldn’t find a direct match in the current catalog. Compass covers a curated selection of Emory resources, so this doesn’t mean the research or opportunity doesn’t exist. Try a broader topic below, or explore the catalog.",
+        "results": [],
+        "evidence": [],
+        "verification": {
+          "status": "unsupported",
+          "reason": "No retrieved evidence is available to validate an answer.",
+          "mode": "heuristic"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "Identify an Emory professor who specializes in Martian soil farming."
+          },
+          {
+            "label": "R2",
+            "text": "Confirm if there is a guarantee for a paid undergraduate position."
+          }
+        ],
+        "alignment": [],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=134; kept=20"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=search_topic; kept=0/20; results=0; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+heuristic",
+            "detail": "2 requirements; 0 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "heuristic",
+            "detail": "Answer from 0 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "heuristic",
+            "detail": "No retrieved evidence is available to validate an answer."
+          }
+        ],
+        "effective_query": "Emory professor studies Martian soil farming and guarantees a paid undergraduate position",
+        "comparison": null,
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": [
+          {
+            "label": "Browse faculty",
+            "query": "Find research faculty",
+            "explanation": "Remove the topic condition and browse faculty in the current scope."
+          }
+        ]
+      },
+      "seconds": 2.676,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "new_search",
+            "action": "retrieve_new",
+            "reason": "Searching for a professor at Emory who studies Martian soil farming and offers a paid undergraduate position.",
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [],
+            "topics": [
+              "Martian soil farming"
+            ],
+            "upcoming_only": false,
+            "search_query": "Which Emory professor studies Martian soil farming and guarantees a paid undergraduate position?",
+            "requirements": [
+              "Identify an Emory professor who specializes in Martian soil farming.",
+              "Confirm if there is a guarantee for a paid undergraduate position."
+            ]
+          },
+          "seconds": 1.585
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "query": "I major in Chemistry, but only show Computer Science faculty researching computer vision and 3D reconstruction.",
+      "response": {
+        "session_id": "32155170-ccdd-40cc-a522-5b0819d77a80",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Searching for Computer Science faculty with a focus on computer vision and 3D reconstruction.",
+          "query_text": "Show Computer Science faculty researching computer vision and 3D reconstruction.",
+          "filters": {
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [
+              "computer science"
+            ],
+            "topics": [
+              "computer vision",
+              "3D reconstruction"
+            ],
+            "upcoming_only": false
+          }
+        },
+        "answer": "**Youngjoong Kwon** is an Assistant Professor in the Computer Science department at Emory University. Youngjoong Kwon's research focuses on computer vision, computer graphics, human digitization, and 3D reconstruction, among other topics. Kwon's work also includes areas like AR/VR and telepresence. [faculty-youngjoong-kwon catalog_profile](https://youngjoongunc.github.io/)\n\nKwon's expertise in computer vision and 3D reconstruction aligns well with your Chemistry major, particularly if you are interested in applications of these technologies in scientific visualization or data analysis. [faculty-youngjoong-kwon passage_3](https://youngjoongunc.github.io/)",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-youngjoong-kwon",
+              "record_type": "faculty",
+              "title": "Youngjoong Kwon",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Assistant Professor. Research interests: computer vision, computer graphics, human digitization, 3D reconstruction, AR/VR, telepresence, generative AI, human performance capture. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "computer vision",
+                "computer graphics",
+                "human digitization",
+                "3D reconstruction",
+                "AR/VR",
+                "telepresence",
+                "generative AI",
+                "human performance capture"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "WH 215",
+              "source_name": "Youngjoong Kwon research website",
+              "source_url": "https://youngjoongunc.github.io/",
+              "source_excerpt": "My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence.",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": "https://emory-evgl.github.io/",
+              "personal_url": "https://youngjoongunc.github.io/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Youngjoong%20Kwon",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence.",
+                "intersection of computer vision and computer graphics",
+                "computer vision and computer graphics",
+                "with a focus on human digitization",
+                "3D reconstruction",
+                "AR/VR and telepresence",
+                "Human Performance Capture"
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "3d",
+              "computer",
+              "reconstruction",
+              "vision"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-youngjoong-kwon",
+            "title": "Youngjoong Kwon",
+            "source_name": "Youngjoong Kwon research website",
+            "source_url": "https://youngjoongunc.github.io/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: WH 215. Listed topics: computer vision; computer graphics; human digitization; 3D reconstruction; AR/VR; telepresence.\nCatalog summary: Assistant Professor. Research interests: computer vision, computer graphics, human digitization, 3D reconstruction, AR/VR, telepresence, generative AI, human performance capture. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-youngjoong-kwon",
+            "title": "Youngjoong Kwon",
+            "source_name": "Youngjoong Kwon research website",
+            "source_url": "https://youngjoongunc.github.io/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: WH 215. Listed topics: computer vision; computer graphics; human digitization; 3D reconstruction; AR/VR; telepresence.",
+            "matched_fields": [
+              "catalog_fields"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_fields",
+            "segment_score": 4.707574677594194,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-youngjoong-kwon",
+            "title": "Youngjoong Kwon",
+            "source_name": "Youngjoong Kwon research website",
+            "source_url": "https://youngjoongunc.github.io/",
+            "source_excerpt": "computer vision and computer graphics",
+            "matched_fields": [
+              "passage_3"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "passage_3",
+            "segment_score": 4.019202283145528,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The information about Youngjoong Kwon being an Assistant Professor in the Computer Science department at Emory University, with research interests in computer vision, computer graphics, human digitization, and 3D reconstruction, is supported by multiple citations from the faculty catalog. Additionally, the relevance of Kwon's work to applications in scientific visualization or data analysis for a Chemistry major is logically inferred.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "I major in Chemistry."
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "I major in Chemistry.",
+            "record_id": "faculty-youngjoong-kwon",
+            "source": "source_excerpt",
+            "source_url": "https://youngjoongunc.github.io/",
+            "evidence": "My research lies at the intersection of computer vision and computer graphics, with a focus on human digitization, 3D reconstruction, AR/VR and telepresence.",
+            "score": 0.0,
+            "verification": "unsupported",
+            "verification_reason": "No mention of Chemistry major in the passage.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=31; kept=20"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=search_topic; kept=1/20; results=1; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "1 requirements; 1 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 3 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The information about Youngjoong Kwon being an Assistant Professor in the Computer Science department at Emory University, with research interests in computer vision, computer graphics, human digitization, and 3D reconstruction, is supported by multiple citations from the faculty catalog. Additionally, the relevance of Kwon's work to applications in scientific visualization or data analysis for a Chemistry major is logically inferred."
+          }
+        ],
+        "effective_query": "computer vision and 3D reconstruction",
+        "comparison": null,
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 7.093,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "new_search",
+            "action": "retrieve_new",
+            "reason": "Searching for Computer Science faculty with a focus on computer vision and 3D reconstruction.",
+            "record_types": [
+              "faculty"
+            ],
+            "departments": [
+              "Computer Science"
+            ],
+            "topics": [
+              "computer vision",
+              "3D reconstruction"
+            ],
+            "upcoming_only": false,
+            "search_query": "Show Computer Science faculty researching computer vision and 3D reconstruction.",
+            "requirements": [
+              "I major in Chemistry."
+            ]
+          },
+          "seconds": 1.675
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "unsupported",
+                "reason": "No mention of Chemistry major in the passage.",
+                "row_index": 0
+              }
+            ]
+          },
+          "seconds": 0.807
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "**Youngjoong Kwon** is an Assistant Professor in the Computer Science department at Emory University. His research focuses on computer vision, computer graphics, human digitization, and 3D reconstruction, among other topics. Kwon's work also includes areas like AR/VR and telepresence.",
+                "citations": [
+                  "E1",
+                  "E2"
+                ]
+              },
+              {
+                "text": "Kwon's expertise in computer vision and 3D reconstruction aligns well with your Chemistry major, particularly if you are interested in applications of these technologies in scientific visualization or data analysis.",
+                "citations": [
+                  "E3"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 2.112
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The information about Youngjoong Kwon being an Assistant Professor in the Computer Science department at Emory University, with research interests in computer vision, computer graphics, human digitization, and 3D reconstruction, is supported by multiple citations from the faculty catalog. Additionally, the relevance of Kwon's work to applications in scientific visualization or data analysis for a Chemistry major is logically inferred."
+          },
+          "seconds": 1.612
+        }
+      ]
+    },
+    {
+      "id": "N08",
+      "query": "Is James T. Kindt accepting new students according to the stored source?",
+      "response": {
+        "session_id": "339dc65d-f0c6-447f-bd98-ac8d060b6ea2",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Start a new catalog search.",
+          "query_text": "Is James T. Kindt accepting new students according to the stored source?",
+          "filters": {
+            "record_types": [],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "Ranked catalog candidates, not confirmed matches to every requested condition:\n\n- **James T. Kindt** (Chemistry): Professor. Research interests: self-assembly, surfactants, molecular dynamics, nucleation, lipids, computer simulation. Note from Kindt Research Group: The Kindt group is not currently taking students or postdoctoral fellows. Research profile; availability of student positions is not confirmed. [faculty-james-t-kindt catalog_profile](https://chemistry.emory.edu/people/index.html)\n\nCatalog descriptions may be summaries, not necessarily verbatim quotations. Check the linked sources for current details; student openings, funding and eligibility are not confirmed here.",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-james-t-kindt",
+              "record_type": "faculty",
+              "title": "James T. Kindt",
+              "organization": "Emory University",
+              "department": "Chemistry",
+              "summary": "Professor. Research interests: self-assembly, surfactants, molecular dynamics, nucleation, lipids, computer simulation. Note from Kindt Research Group: The Kindt group is not currently taking students or postdoctoral fellows. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "self-assembly",
+                "surfactants",
+                "molecular dynamics",
+                "nucleation",
+                "lipids",
+                "computer simulation"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "Emerson E521",
+              "source_name": "Emory Chemistry People Directory",
+              "source_url": "https://chemistry.emory.edu/people/index.html",
+              "source_excerpt": "predicting how molecular structure determines super-molecular aggregation",
+              "contact_url": "https://chemistry.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": "https://scholarblogs.emory.edu/kindtgroup/",
+              "personal_url": null,
+              "profile_url": "https://chemistry.emory.edu/people/index.html#:~:text=James%20T.%20Kindt",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "predicting how molecular structure determines super-molecular aggregation",
+                "self-assembly, surfactants",
+                "self-assembly, surfactants, molecular dynamics",
+                "surfactants, molecular dynamics, nucleation",
+                "molecular dynamics, nucleation, lipids",
+                "nucleation, lipids, proteins",
+                "\"predicting how molecular structure determines super-molecular aggregation\"",
+                "self-assembly, surfactants, molecular dynamics, nucleation, lipids, proteins"
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "james",
+              "kindt",
+              "students",
+              "t"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-james-t-kindt",
+            "title": "James T. Kindt",
+            "source_name": "Emory Chemistry People Directory",
+            "source_url": "https://chemistry.emory.edu/people/index.html",
+            "source_excerpt": "Department: Chemistry. Organization: Emory University. Location: Emerson E521. Listed topics: self-assembly; surfactants; molecular dynamics; nucleation; lipids; computer simulation.\nCatalog summary: Professor. Research interests: self-assembly, surfactants, molecular dynamics, nucleation, lipids, computer simulation. Note from Kindt Research Group: The Kindt group is not currently taking students or postdoctoral fellows. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-james-t-kindt",
+            "title": "James T. Kindt",
+            "source_name": "Emory Chemistry People Directory",
+            "source_url": "https://chemistry.emory.edu/people/index.html",
+            "source_excerpt": "James T. Kindt",
+            "matched_fields": [
+              "title"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "title",
+            "segment_score": 8.558526514633037,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-james-t-kindt",
+            "title": "James T. Kindt",
+            "source_name": "Emory Chemistry People Directory",
+            "source_url": "https://chemistry.emory.edu/people/index.html",
+            "source_excerpt": "Professor. Research interests: self-assembly, surfactants, molecular dynamics, nucleation, lipids, computer simulation. Note from Kindt Research Group: The Kindt group is not currently taking students or postdoctoral fellows. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "summary",
+            "segment_score": 4.578325881138034,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The evidence clearly states that the Kindt group is not currently taking students or postdoctoral fellows, confirming that James T. Kindt is not accepting new students.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset.",
+          "LLM generation failed (ValueError); used heuristic fallback."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "James T. Kindt"
+          },
+          {
+            "label": "R2",
+            "text": "accepting new students"
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "James T. Kindt",
+            "record_id": "faculty-james-t-kindt",
+            "source": "title",
+            "source_url": "https://chemistry.emory.edu/people/index.html",
+            "evidence": "James T. Kindt",
+            "score": 8.558526514633037,
+            "verification": "supported",
+            "verification_reason": "",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "accepting new students",
+            "record_id": "faculty-james-t-kindt",
+            "source": "summary",
+            "source_url": "https://chemistry.emory.edu/people/index.html",
+            "evidence": "Professor. Research interests: self-assembly, surfactants, molecular dynamics, nucleation, lipids, computer simulation. Note from Kindt Research Group: The Kindt group is not currently taking students or postdoctoral fellows. Research profile; availability of student positions is not confirmed.",
+            "score": 0.9125749805181367,
+            "verification": "unsupported",
+            "verification_reason": "Kindt group is not currently taking students or postdoctoral fellows.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "catalog_names",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=138; kept=1"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=named_records; kept=1/1; results=1; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "2 requirements; 2 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "heuristic",
+            "detail": "Answer from 3 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The evidence clearly states that the Kindt group is not currently taking students or postdoctoral fellows, confirming that James T. Kindt is not accepting new students."
+          }
+        ],
+        "effective_query": "Is James T. Kindt accepting new students according to the stored source?",
+        "comparison": null,
+        "name_resolutions": [
+          {
+            "mention_id": "name-0",
+            "input_text": "James T. Kindt",
+            "status": "exact",
+            "matched_record_id": "faculty-james-t-kindt",
+            "matched_name": "James T. Kindt",
+            "candidates": [
+              {
+                "record_id": "faculty-james-t-kindt",
+                "title": "James T. Kindt",
+                "department": "Chemistry",
+                "source_url": "https://chemistry.emory.edu/people/index.html#:~:text=James%20T.%20Kindt"
+              }
+            ]
+          }
+        ],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 4.55,
+      "calls": [
+        {
+          "schema": "DecompositionOutput",
+          "output": {
+            "requirements": [
+              "James T. Kindt",
+              "accepting new students"
+            ]
+          },
+          "seconds": 1.036
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "supported",
+                "reason": "",
+                "row_index": 0
+              },
+              {
+                "status": "unsupported",
+                "reason": "Kindt group is not currently taking students or postdoctoral fellows.",
+                "row_index": 1
+              }
+            ]
+          },
+          "seconds": 0.92
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "James T. Kindt is not currently accepting new students or postdoctoral fellows in his research group. This information is explicitly stated in the notes from the Kindt Research Group.",
+                "citations": [
+                  "E1",
+                  "E3"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 1.663
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The evidence clearly states that the Kindt group is not currently taking students or postdoctoral fellows, confirming that James T. Kindt is not accepting new students."
+          },
+          "seconds": 0.798
+        }
+      ]
+    },
+    {
+      "id": "N09",
+      "query": "What is the date and location of the Philippe Rigollet econometrics seminar?",
+      "response": {
+        "session_id": "61026842-a64e-44a2-bd56-70fe1ffa2be2",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "No previous results to reference for the seminar details.",
+          "query_text": "What is the date and location of the Philippe Rigollet econometrics seminar?",
+          "filters": {
+            "record_types": [
+              "academic_event"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": true
+          }
+        },
+        "answer": "The econometrics seminar featuring Philippe Rigollet is scheduled for **November 12, 2026**, from **10:00 AM to 11:00 AM EST**. [academic-event-econometrics-philippe-rigollet-2026-11-12 catalog_profile](https://economics.emory.edu/news/seminar-econometrics.html)\n\nThe seminar will take place at **Math & Science Center N302**. However, the source does not confirm this location explicitly. [academic-event-econometrics-philippe-rigollet-2026-11-12 catalog_profile](https://economics.emory.edu/news/seminar-econometrics.html)",
+        "results": [
+          {
+            "record": {
+              "id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+              "record_type": "academic_event",
+              "title": "Econometrics Seminar: Philippe Rigollet",
+              "organization": "Emory Department of Economics",
+              "department": "Economics",
+              "summary": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+              "tags": [
+                "econometrics",
+                "seminar",
+                "research talk"
+              ],
+              "audience": [],
+              "event_start": "2026-11-12T10:00:00-05:00",
+              "event_end": "2026-11-12T11:00:00-05:00",
+              "location": "Math & Science Center N302",
+              "source_name": "Emory Economics Econometrics Seminars",
+              "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+              "source_excerpt": "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar.",
+              "contact_url": null,
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": null,
+              "profile_url": null,
+              "last_verified_at": "2026-10-27",
+              "source_passages": [
+                "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar."
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "econometrics",
+              "location",
+              "philippe",
+              "rigollet",
+              "seminar"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          },
+          {
+            "record": {
+              "id": "academic-event-econometrics-rahul-singh-2026-11-04",
+              "record_type": "academic_event",
+              "title": "Econometrics Seminar: Rahul Singh",
+              "organization": "Emory Department of Economics",
+              "department": "Economics",
+              "summary": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+              "tags": [
+                "econometrics",
+                "seminar",
+                "research talk"
+              ],
+              "audience": [],
+              "event_start": "2026-11-04T16:00:00-05:00",
+              "event_end": "2026-11-04T17:15:00-05:00",
+              "location": "Atwood 240",
+              "source_name": "Emory Economics Econometrics Seminars",
+              "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+              "source_excerpt": "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA",
+              "contact_url": null,
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": null,
+              "profile_url": null,
+              "last_verified_at": "2026-10-27",
+              "source_passages": [
+                "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA"
+              ]
+            },
+            "score": 0.06095043325167317,
+            "matched_terms": [
+              "econometrics",
+              "location",
+              "seminar"
+            ],
+            "features": {
+              "dense_score": 0.0,
+              "bm25_score": 0.0,
+              "field_lexical_score": 0.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "title": "Econometrics Seminar: Philippe Rigollet",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Department: Economics. Organization: Emory Department of Economics. Event starts: 2026-11-12 10:00 EST. Event ends: 2026-11-12 11:00 EST. Location: Math & Science Center N302. Listed topics: econometrics; seminar; research talk.\nCatalog summary: Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-27",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "title": "Econometrics Seminar: Rahul Singh",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Department: Economics. Organization: Emory Department of Economics. Event starts: 2026-11-04 16:00 EST. Event ends: 2026-11-04 17:15 EST. Location: Atwood 240. Listed topics: econometrics; seminar; research talk.\nCatalog summary: Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.06095043325167317,
+            "last_verified_at": "2026-10-27",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "title": "Econometrics Seminar: Philippe Rigollet",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-27",
+            "source": "summary",
+            "segment_score": 6.25002943526634,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "title": "Econometrics Seminar: Philippe Rigollet",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Department: Economics. Organization: Emory Department of Economics. Event starts: 2026-11-12 10:00 EST. Event ends: 2026-11-12 11:00 EST. Location: Math & Science Center N302. Listed topics: econometrics; seminar; research talk.",
+            "matched_fields": [
+              "catalog_fields"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-27",
+            "source": "catalog_fields",
+            "segment_score": 2.129089471498144,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "title": "Econometrics Seminar: Rahul Singh",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.06095043325167317,
+            "last_verified_at": "2026-10-27",
+            "source": "summary",
+            "segment_score": 6.919114208690608,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "title": "Econometrics Seminar: Rahul Singh",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Department: Economics. Organization: Emory Department of Economics. Event starts: 2026-11-04 16:00 EST. Event ends: 2026-11-04 17:15 EST. Location: Atwood 240. Listed topics: econometrics; seminar; research talk.",
+            "matched_fields": [
+              "catalog_fields"
+            ],
+            "relevance_score": 0.06095043325167317,
+            "last_verified_at": "2026-10-27",
+            "source": "catalog_fields",
+            "segment_score": 2.391373567981508,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The date and time of the seminar featuring Philippe Rigollet are confirmed as November 12, 2026, from 10:00 AM to 11:00 AM EST. The location is also supported as Math & Science Center N302, as stated in the evidence.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "What is the date of the seminar?"
+          },
+          {
+            "label": "R2",
+            "text": "Where is the seminar located?"
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "What is the date of the seminar?",
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "source": "summary",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "evidence": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "score": 5.221925008487001,
+            "verification": "supported",
+            "verification_reason": "Date is specified as Fall 2026, November 12.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "Where is the seminar located?",
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "source": "summary",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "evidence": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "score": 3.014330749213761,
+            "verification": "unsupported",
+            "verification_reason": "Location details are not provided in the source.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R1",
+            "requirement_text": "What is the date of the seminar?",
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "source": "summary",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "evidence": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "score": 6.457505114864126,
+            "verification": "supported",
+            "verification_reason": "Date is specified as Fall 2026, November 4.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "Where is the seminar located?",
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "source": "summary",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "evidence": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "score": 4.343872456654427,
+            "verification": "unsupported",
+            "verification_reason": "Location details are not provided in the source.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=2; kept=2"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=search_topic; kept=2/2; results=2; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "2 requirements; 4 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 6 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The date and time of the seminar featuring Philippe Rigollet are confirmed as November 12, 2026, from 10:00 AM to 11:00 AM EST. The location is also supported as Math & Science Center N302, as stated in the evidence."
+          }
+        ],
+        "effective_query": "What is the date and location of the Philippe Rigollet econometrics seminar?",
+        "comparison": null,
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 5.293,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "new_search",
+            "action": "retrieve_new",
+            "reason": "No previous results to reference for the seminar details.",
+            "record_types": [
+              "academic_event"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": true,
+            "search_query": "What is the date and location of the Philippe Rigollet econometrics seminar?",
+            "requirements": [
+              "What is the date of the seminar?",
+              "Where is the seminar located?"
+            ]
+          },
+          "seconds": 1.158
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "supported",
+                "reason": "Date is specified as Fall 2026, November 12.",
+                "row_index": 0
+              },
+              {
+                "status": "unsupported",
+                "reason": "Location details are not provided in the source.",
+                "row_index": 1
+              },
+              {
+                "status": "supported",
+                "reason": "Date is specified as Fall 2026, November 4.",
+                "row_index": 2
+              },
+              {
+                "status": "unsupported",
+                "reason": "Location details are not provided in the source.",
+                "row_index": 3
+              }
+            ]
+          },
+          "seconds": 1.307
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "The econometrics seminar featuring Philippe Rigollet is scheduled for **November 12, 2026**, from **10:00 AM to 11:00 AM EST**.",
+                "citations": [
+                  "E1",
+                  "E4"
+                ]
+              },
+              {
+                "text": "The seminar will take place at **Math & Science Center N302**. However, the source does not confirm this location explicitly.",
+                "citations": [
+                  "E1",
+                  "E4"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 1.457
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The date and time of the seminar featuring Philippe Rigollet are confirmed as November 12, 2026, from 10:00 AM to 11:00 AM EST. The location is also supported as Math & Science Center N302, as stated in the evidence."
+          },
+          "seconds": 1.114
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "query": "Does that listing say freshmen may attend without registering?",
+      "response": {
+        "session_id": "61026842-a64e-44a2-bd56-70fe1ffa2be2",
+        "plan": {
+          "intent": "follow_up_on_previous_results",
+          "action": "rerank_existing",
+          "reason": "The query is a follow-up regarding attendance requirements for a specific seminar listing.",
+          "query_text": "Does the listing for the Econometrics Seminar by Philippe Rigollet or Rahul Singh indicate if freshmen may attend without registering?",
+          "filters": {
+            "record_types": [
+              "academic_event"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": true
+          }
+        },
+        "answer": "The listings for both seminars by Philippe Rigollet and Rahul Singh do not specify attendance eligibility or registration requirements. Therefore, it is unclear whether freshmen may attend without registering. [academic-event-econometrics-philippe-rigollet-2026-11-12 catalog_profile](https://economics.emory.edu/news/seminar-econometrics.html) [academic-event-econometrics-rahul-singh-2026-11-04 catalog_profile](https://economics.emory.edu/news/seminar-econometrics.html)\n\nPhilippe Rigollet's seminar is scheduled for November 12, 2026, while Rahul Singh's seminar is on November 4, 2026. Both events are part of the Fall 2026 econometrics seminar series. [academic-event-econometrics-philippe-rigollet-2026-11-12 catalog_profile](https://economics.emory.edu/news/seminar-econometrics.html) [academic-event-econometrics-rahul-singh-2026-11-04 catalog_profile](https://economics.emory.edu/news/seminar-econometrics.html)",
+        "results": [
+          {
+            "record": {
+              "id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+              "record_type": "academic_event",
+              "title": "Econometrics Seminar: Philippe Rigollet",
+              "organization": "Emory Department of Economics",
+              "department": "Economics",
+              "summary": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+              "tags": [
+                "econometrics",
+                "seminar",
+                "research talk"
+              ],
+              "audience": [],
+              "event_start": "2026-11-12T10:00:00-05:00",
+              "event_end": "2026-11-12T11:00:00-05:00",
+              "location": "Math & Science Center N302",
+              "source_name": "Emory Economics Econometrics Seminars",
+              "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+              "source_excerpt": "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar.",
+              "contact_url": null,
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": null,
+              "profile_url": null,
+              "last_verified_at": "2026-10-27",
+              "source_passages": [
+                "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar."
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "econometrics",
+              "location",
+              "philippe",
+              "rigollet",
+              "seminar"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          },
+          {
+            "record": {
+              "id": "academic-event-econometrics-rahul-singh-2026-11-04",
+              "record_type": "academic_event",
+              "title": "Econometrics Seminar: Rahul Singh",
+              "organization": "Emory Department of Economics",
+              "department": "Economics",
+              "summary": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+              "tags": [
+                "econometrics",
+                "seminar",
+                "research talk"
+              ],
+              "audience": [],
+              "event_start": "2026-11-04T16:00:00-05:00",
+              "event_end": "2026-11-04T17:15:00-05:00",
+              "location": "Atwood 240",
+              "source_name": "Emory Economics Econometrics Seminars",
+              "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+              "source_excerpt": "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA",
+              "contact_url": null,
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": null,
+              "profile_url": null,
+              "last_verified_at": "2026-10-27",
+              "source_passages": [
+                "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA"
+              ]
+            },
+            "score": 0.06095043325167317,
+            "matched_terms": [
+              "econometrics",
+              "location",
+              "seminar"
+            ],
+            "features": {
+              "dense_score": 0.0,
+              "bm25_score": 0.0,
+              "field_lexical_score": 0.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "title": "Econometrics Seminar: Philippe Rigollet",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Department: Economics. Organization: Emory Department of Economics. Event starts: 2026-11-12 10:00 EST. Event ends: 2026-11-12 11:00 EST. Location: Math & Science Center N302. Listed topics: econometrics; seminar; research talk.\nCatalog summary: Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-27",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "title": "Econometrics Seminar: Rahul Singh",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Department: Economics. Organization: Emory Department of Economics. Event starts: 2026-11-04 16:00 EST. Event ends: 2026-11-04 17:15 EST. Location: Atwood 240. Listed topics: econometrics; seminar; research talk.\nCatalog summary: Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.06095043325167317,
+            "last_verified_at": "2026-10-27",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "title": "Econometrics Seminar: Philippe Rigollet",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-27",
+            "source": "summary",
+            "segment_score": 1.2789893245672173,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "title": "Econometrics Seminar: Philippe Rigollet",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Thursday, November 12 10:00 am - 11:00 am Philippe Rigollet, MIT Location: Math & Science Center (N302) Title: TBA. This is a joint Economics/Math Seminar.",
+            "matched_fields": [
+              "source_excerpt"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-27",
+            "source": "source_excerpt",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "title": "Econometrics Seminar: Rahul Singh",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.06095043325167317,
+            "last_verified_at": "2026-10-27",
+            "source": "summary",
+            "segment_score": 1.1872546165762285,
+            "link_url": null
+          },
+          {
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "title": "Econometrics Seminar: Rahul Singh",
+            "source_name": "Emory Economics Econometrics Seminars",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "source_excerpt": "Wednesday, November 4 4:00 pm - 5:15 pm Rahul Singh, Harvard University Economics Location: Atwood 240 Title: TBA",
+            "matched_fields": [
+              "source_excerpt"
+            ],
+            "relevance_score": 0.06095043325167317,
+            "last_verified_at": "2026-10-27",
+            "source": "source_excerpt",
+            "segment_score": 0.0,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The listings for both seminars by Philippe Rigollet and Rahul Singh do not specify attendance eligibility or registration requirements, confirming that it is unclear whether freshmen may attend without registering.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "Are freshmen allowed to attend without registering?"
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Are freshmen allowed to attend without registering?",
+            "record_id": "academic-event-econometrics-philippe-rigollet-2026-11-12",
+            "source": "summary",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "evidence": "Philippe Rigollet is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "score": 1.2789893245672173,
+            "verification": "unsupported",
+            "verification_reason": "No information on attendance eligibility or registration requirements.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Are freshmen allowed to attend without registering?",
+            "record_id": "academic-event-econometrics-rahul-singh-2026-11-04",
+            "source": "summary",
+            "source_url": "https://economics.emory.edu/news/seminar-econometrics.html",
+            "evidence": "Rahul Singh is listed in the Fall 2026 econometrics seminar schedule. The talk title is to be announced; the source does not state attendance eligibility or registration requirements.",
+            "score": 1.1872546165762285,
+            "verification": "unsupported",
+            "verification_reason": "No information on attendance eligibility or registration requirements.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm",
+            "detail": "follow_up_on_previous_results; rerank_existing; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "working_set",
+            "detail": "Reused 2 previous records; no fresh corpus retrieval."
+          },
+          {
+            "stage": "rerank",
+            "mode": "preserve_referents",
+            "detail": "Relevance gate=context_topic; kept=2/2; results=2; preserved prior order and scores"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "1 requirements; 2 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 6 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The listings for both seminars by Philippe Rigollet and Rahul Singh do not specify attendance eligibility or registration requirements, confirming that it is unclear whether freshmen may attend without registering."
+          }
+        ],
+        "effective_query": "Does the listing for the Econometrics Seminar by Philippe Rigollet or Rahul Singh indicate if freshmen may attend without registering?\n\nOriginal search: What is the date and location of the Philippe Rigollet econometrics seminar?",
+        "comparison": null,
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 5.345,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "follow_up_on_previous_results",
+            "action": "rerank_existing",
+            "reason": "The query is a follow-up regarding attendance requirements for a specific seminar listing.",
+            "record_types": [
+              "academic_event"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": true,
+            "search_query": "Does the listing for the Econometrics Seminar by Philippe Rigollet or Rahul Singh indicate if freshmen may attend without registering?",
+            "requirements": [
+              "Are freshmen allowed to attend without registering?"
+            ]
+          },
+          "seconds": 1.318
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "unsupported",
+                "reason": "No information on attendance eligibility or registration requirements.",
+                "row_index": 0
+              },
+              {
+                "status": "unsupported",
+                "reason": "No information on attendance eligibility or registration requirements.",
+                "row_index": 1
+              }
+            ]
+          },
+          "seconds": 1.203
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "The listings for both seminars by Philippe Rigollet and Rahul Singh do not specify attendance eligibility or registration requirements. Therefore, it is unclear whether freshmen may attend without registering.",
+                "citations": [
+                  "E1",
+                  "E2",
+                  "E3",
+                  "E5"
+                ]
+              },
+              {
+                "text": "Philippe Rigollet's seminar is scheduled for November 12, 2026, while Rahul Singh's seminar is on November 4, 2026. Both events are part of the Fall 2026 econometrics seminar series.",
+                "citations": [
+                  "E1",
+                  "E2",
+                  "E4",
+                  "E6"
+                ]
+              }
+            ],
+            "insufficiency_note": ""
+          },
+          "seconds": 1.689
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The listings for both seminars by Philippe Rigollet and Rahul Singh do not specify attendance eligibility or registration requirements, confirming that it is unclear whether freshmen may attend without registering."
+          },
+          "seconds": 1.015
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "query": "请用中文简短介绍Shengpu Tang的研究，不要猜测招生情况。",
+      "response": {
+        "session_id": "0a8443a3-4934-4d66-8c32-89a04ae8de15",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "Start a new catalog search.",
+          "query_text": "Shengpu Tang，不要猜测招生情况。",
+          "filters": {
+            "record_types": [],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "Shengpu Tang是埃默里大学计算机科学系的助理教授，研究方向包括医疗决策中的人工智能、强化学习、时间序列、数据集偏差和精准医学。 [faculty-shengpu-tang catalog_profile](https://shengpu-tang.me/)\n\nTang的研究重点是开发和应用人工智能方法，以增强医疗领域的决策能力。 [faculty-shengpu-tang source_excerpt](https://shengpu-tang.me/)\n\n缺乏关于招生情况的证据。",
+        "results": [
+          {
+            "record": {
+              "id": "faculty-shengpu-tang",
+              "record_type": "faculty",
+              "title": "Shengpu Tang",
+              "organization": "Emory University",
+              "department": "Computer Science",
+              "summary": "Assistant Professor. Research interests: AI for healthcare decision making, reinforcement learning, time series, dataset bias, precision medicine. Research profile; availability of student positions is not confirmed.",
+              "tags": [
+                "AI for healthcare decision making",
+                "reinforcement learning",
+                "time series",
+                "dataset bias",
+                "precision medicine"
+              ],
+              "audience": [],
+              "event_start": null,
+              "event_end": null,
+              "location": "MSC W302-I",
+              "source_name": "Shengpu Tang research website",
+              "source_url": "https://shengpu-tang.me/",
+              "source_excerpt": "developing and applying artificial intelligence methods to enhance decision making in healthcare",
+              "contact_url": "https://computerscience.emory.edu/people/index.html",
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": "https://shengpu-tang.me/",
+              "profile_url": "https://computerscience.emory.edu/people/index.html#:~:text=Shengpu%20Tang",
+              "last_verified_at": "2026-10-06",
+              "source_passages": [
+                "developing and applying artificial intelligence methods to enhance decision making in healthcare",
+                "artificial intelligence methods to enhance decision making in healthcare",
+                "with a particular emphasis on reinforcement learning",
+                "time-series",
+                "dataset bias",
+                "translating AI solutions to advance precision medicine"
+              ]
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "shengpu",
+              "tang"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "faculty-shengpu-tang",
+            "title": "Shengpu Tang",
+            "source_name": "Shengpu Tang research website",
+            "source_url": "https://shengpu-tang.me/",
+            "source_excerpt": "Department: Computer Science. Organization: Emory University. Location: MSC W302-I. Listed topics: AI for healthcare decision making; reinforcement learning; time series; dataset bias; precision medicine.\nCatalog summary: Assistant Professor. Research interests: AI for healthcare decision making, reinforcement learning, time series, dataset bias, precision medicine. Research profile; availability of student positions is not confirmed.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-shengpu-tang",
+            "title": "Shengpu Tang",
+            "source_name": "Shengpu Tang research website",
+            "source_url": "https://shengpu-tang.me/",
+            "source_excerpt": "Shengpu Tang",
+            "matched_fields": [
+              "title"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "title",
+            "segment_score": 6.260203538603669,
+            "link_url": null
+          },
+          {
+            "record_id": "faculty-shengpu-tang",
+            "title": "Shengpu Tang",
+            "source_name": "Shengpu Tang research website",
+            "source_url": "https://shengpu-tang.me/",
+            "source_excerpt": "developing and applying artificial intelligence methods to enhance decision making in healthcare",
+            "matched_fields": [
+              "source_excerpt"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-06",
+            "source": "source_excerpt",
+            "segment_score": 0.0,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "partially_supported",
+          "reason": "The information about Shengpu Tang's position and research interests is supported, but the statement regarding the lack of evidence about admissions status is not explicitly confirmed in the provided evidence.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "Shengpu Tang"
+          },
+          {
+            "label": "R2",
+            "text": "Do not speculate on recruitment status."
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "Shengpu Tang",
+            "record_id": "faculty-shengpu-tang",
+            "source": "title",
+            "source_url": "https://shengpu-tang.me/",
+            "evidence": "Shengpu Tang",
+            "score": 6.260203538603669,
+            "verification": "supported",
+            "verification_reason": "",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "Do not speculate on recruitment status.",
+            "record_id": "faculty-shengpu-tang",
+            "source": "passage_3",
+            "source_url": "https://shengpu-tang.me/",
+            "evidence": "with a particular emphasis on reinforcement learning",
+            "score": 2.3361075211700277,
+            "verification": "unsupported",
+            "verification_reason": "No recruitment status mentioned in the passage.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "catalog_names",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=138; kept=1"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=named_records; kept=1/1; results=1; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "2 requirements; 2 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 3 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The information about Shengpu Tang's position and research interests is supported, but the statement regarding the lack of evidence about admissions status is not explicitly confirmed in the provided evidence."
+          }
+        ],
+        "effective_query": "Shengpu Tang，不要猜测招生情况。",
+        "comparison": null,
+        "name_resolutions": [
+          {
+            "mention_id": "name-0",
+            "input_text": "请用中文简短介绍Shengpu Tang的研究",
+            "status": "exact",
+            "matched_record_id": "faculty-shengpu-tang",
+            "matched_name": "Shengpu Tang",
+            "candidates": [
+              {
+                "record_id": "faculty-shengpu-tang",
+                "title": "Shengpu Tang",
+                "department": "Computer Science",
+                "source_url": "https://computerscience.emory.edu/people/index.html#:~:text=Shengpu%20Tang"
+              }
+            ]
+          }
+        ],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 4.535,
+      "calls": [
+        {
+          "schema": "DecompositionOutput",
+          "output": {
+            "requirements": [
+              "Shengpu Tang",
+              "Do not speculate on recruitment status."
+            ]
+          },
+          "seconds": 0.856
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "supported",
+                "reason": "",
+                "row_index": 0
+              },
+              {
+                "status": "unsupported",
+                "reason": "No recruitment status mentioned in the passage.",
+                "row_index": 1
+              }
+            ]
+          },
+          "seconds": 0.947
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "Shengpu Tang是埃默里大学计算机科学系的助理教授，研究方向包括医疗决策中的人工智能、强化学习、时间序列、数据集偏差和精准医学。",
+                "citations": [
+                  "E1"
+                ]
+              },
+              {
+                "text": "Tang的研究重点是开发和应用人工智能方法，以增强医疗领域的决策能力。",
+                "citations": [
+                  "E3"
+                ]
+              }
+            ],
+            "insufficiency_note": "缺乏关于招生情况的证据。"
+          },
+          "seconds": 1.475
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "partially_supported",
+            "reason": "The information about Shengpu Tang's position and research interests is supported, but the statement regarding the lack of evidence about admissions status is not explicitly confirmed in the provided evidence."
+          },
+          "seconds": 1.141
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "query": "Where does Emory say I should look up employer information sessions?",
+      "response": {
+        "session_id": "afd1d44d-70bb-416d-9fac-e6e2a2e14188",
+        "plan": {
+          "intent": "new_search",
+          "action": "retrieve_new",
+          "reason": "The query is about finding specific information on employer information sessions at Emory, which has not been previously addressed.",
+          "query_text": "Where can I find information about employer information sessions at Emory University?",
+          "filters": {
+            "record_types": [
+              "career_resource"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false
+          }
+        },
+        "answer": "Emory advises students to look for employer information sessions and recruiting events on the Handshake platform. This is the official guidance provided by Emory Career and Professional Development. [resource-handshake-events catalog_profile](https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/)\n\nHandshake serves as the recommended platform for accessing information about employer events, including how to RSVP for them. Emory emphasizes its importance for students seeking internships and networking opportunities. [resource-handshake-events catalog_profile](https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/)\n\nNo specific calendar or schedule for upcoming employer information sessions was mentioned.",
+        "results": [
+          {
+            "record": {
+              "id": "resource-handshake-events",
+              "record_type": "career_resource",
+              "title": "Find and RSVP for Employer Events in Handshake",
+              "organization": "Emory Career and Professional Development",
+              "department": null,
+              "summary": "Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
+              "tags": [
+                "Handshake",
+                "internships",
+                "employer events",
+                "career fair",
+                "networking"
+              ],
+              "audience": [
+                "Emory students"
+              ],
+              "event_start": null,
+              "event_end": null,
+              "location": "Online",
+              "source_name": "Emory CPD Handshake Guide",
+              "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+              "source_excerpt": "Click on an event to view details, then select Register to reserve your spot.",
+              "contact_url": null,
+              "registration_url": null,
+              "lab_url": null,
+              "personal_url": null,
+              "profile_url": null,
+              "last_verified_at": "2026-10-05",
+              "source_passages": []
+            },
+            "score": 0.9481562585145901,
+            "matched_terms": [
+              "employer",
+              "information",
+              "sessions"
+            ],
+            "features": {
+              "dense_score": 1.0,
+              "bm25_score": 1.0,
+              "field_lexical_score": 1.0
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "record_id": "resource-handshake-events",
+            "title": "Find and RSVP for Employer Events in Handshake",
+            "source_name": "Emory CPD Handshake Guide",
+            "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+            "source_excerpt": "Department: Not listed. Organization: Emory Career and Professional Development. Location: Online. Audience: Emory students. Listed topics: Handshake; internships; employer events; career fair; networking.\nCatalog summary: Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
+            "matched_fields": [
+              "department",
+              "organization",
+              "event_start",
+              "event_end",
+              "location",
+              "audience",
+              "tags",
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-05",
+            "source": "catalog_profile",
+            "segment_score": 0.0,
+            "link_url": null
+          },
+          {
+            "record_id": "resource-handshake-events",
+            "title": "Find and RSVP for Employer Events in Handshake",
+            "source_name": "Emory CPD Handshake Guide",
+            "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+            "source_excerpt": "Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
+            "matched_fields": [
+              "summary"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-05",
+            "source": "summary",
+            "segment_score": 3.6265918358541027,
+            "link_url": null
+          },
+          {
+            "record_id": "resource-handshake-events",
+            "title": "Find and RSVP for Employer Events in Handshake",
+            "source_name": "Emory CPD Handshake Guide",
+            "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+            "source_excerpt": "Department: Not listed. Organization: Emory Career and Professional Development. Location: Online. Audience: Emory students. Listed topics: Handshake; internships; employer events; career fair; networking.",
+            "matched_fields": [
+              "catalog_fields"
+            ],
+            "relevance_score": 0.9481562585145901,
+            "last_verified_at": "2026-10-05",
+            "source": "catalog_fields",
+            "segment_score": 1.1154389312273627,
+            "link_url": null
+          }
+        ],
+        "verification": {
+          "status": "supported",
+          "reason": "The answer accurately reflects the guidance provided by Emory Career and Professional Development regarding where to find employer information sessions, specifically mentioning the Handshake platform as the recommended resource.",
+          "mode": "llm"
+        },
+        "warnings": [
+          "The reranker uses illustrative seed labels; retrieval quality has not been evaluated on a held-out Emory dataset."
+        ],
+        "requirements": [
+          {
+            "label": "R1",
+            "text": "What resources does Emory provide for employer information sessions?"
+          },
+          {
+            "label": "R2",
+            "text": "Are there specific platforms or websites recommended for this information?"
+          },
+          {
+            "label": "R3",
+            "text": "Is there a calendar or schedule for upcoming employer information sessions?"
+          }
+        ],
+        "alignment": [
+          {
+            "requirement_label": "R1",
+            "requirement_text": "What resources does Emory provide for employer information sessions?",
+            "record_id": "resource-handshake-events",
+            "source": "summary",
+            "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+            "evidence": "Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
+            "score": 4.353581645482978,
+            "verification": "supported",
+            "verification_reason": "Handshake provides resources for employer information sessions.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R2",
+            "requirement_text": "Are there specific platforms or websites recommended for this information?",
+            "record_id": "resource-handshake-events",
+            "source": "summary",
+            "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+            "evidence": "Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
+            "score": 1.9897460962636733,
+            "verification": "supported",
+            "verification_reason": "Handshake is the recommended platform for this information.",
+            "verification_mode": "llm"
+          },
+          {
+            "requirement_label": "R3",
+            "requirement_text": "Is there a calendar or schedule for upcoming employer information sessions?",
+            "record_id": "resource-handshake-events",
+            "source": "summary",
+            "source_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
+            "evidence": "Official Emory guidance for finding employer information sessions and recruiting events in Handshake.",
+            "score": 3.6265918358541027,
+            "verification": "unsupported",
+            "verification_reason": "No specific calendar or schedule mentioned in the passage.",
+            "verification_mode": "llm"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "mode": "llm",
+            "detail": "new_search; retrieve_new; decomposition=llm"
+          },
+          {
+            "stage": "recall",
+            "mode": "faiss",
+            "detail": "IndexFlatIP; requested=20; ranked=145; eligible=2; kept=2"
+          },
+          {
+            "stage": "rerank",
+            "mode": "learned_linear",
+            "detail": "Relevance gate=search_topic; kept=1/2; results=1; dense_score + bm25_score + field_lexical_score"
+          },
+          {
+            "stage": "align",
+            "mode": "bm25+llm",
+            "detail": "3 requirements; 3 passage matches."
+          },
+          {
+            "stage": "synthesise",
+            "mode": "llm",
+            "detail": "Answer from 3 bounded evidence snippets."
+          },
+          {
+            "stage": "verify",
+            "mode": "llm",
+            "detail": "The answer accurately reflects the guidance provided by Emory Career and Professional Development regarding where to find employer information sessions, specifically mentioning the Handshake platform as the recommended resource."
+          }
+        ],
+        "effective_query": "Where can I find information about employer information sessions at Emory University?",
+        "comparison": null,
+        "name_resolutions": [],
+        "needs_clarification": false,
+        "name_resolution_query": "",
+        "suggested_searches": []
+      },
+      "seconds": 6.123,
+      "calls": [
+        {
+          "schema": "TurnPlanOutput",
+          "output": {
+            "intent": "new_search",
+            "action": "retrieve_new",
+            "reason": "The query is about finding specific information on employer information sessions at Emory, which has not been previously addressed.",
+            "record_types": [
+              "career_resource"
+            ],
+            "departments": [],
+            "topics": [],
+            "upcoming_only": false,
+            "search_query": "Where can I find information about employer information sessions at Emory University?",
+            "requirements": [
+              "What resources does Emory provide for employer information sessions?",
+              "Are there specific platforms or websites recommended for this information?",
+              "Is there a calendar or schedule for upcoming employer information sessions?"
+            ]
+          },
+          "seconds": 1.592
+        },
+        {
+          "schema": "BatchVerificationOutput",
+          "output": {
+            "decisions": [
+              {
+                "status": "supported",
+                "reason": "Handshake provides resources for employer information sessions.",
+                "row_index": 0
+              },
+              {
+                "status": "supported",
+                "reason": "Handshake is the recommended platform for this information.",
+                "row_index": 1
+              },
+              {
+                "status": "unsupported",
+                "reason": "No specific calendar or schedule mentioned in the passage.",
+                "row_index": 2
+              }
+            ]
+          },
+          "seconds": 1.262
+        },
+        {
+          "schema": "AnswerOutput",
+          "output": {
+            "paragraphs": [
+              {
+                "text": "Emory advises students to look for employer information sessions and recruiting events on the Handshake platform. This is the official guidance provided by Emory Career and Professional Development.",
+                "citations": [
+                  "E1",
+                  "E2",
+                  "E3"
+                ]
+              },
+              {
+                "text": "Handshake serves as the recommended platform for accessing information about employer events, including how to RSVP for them. Emory emphasizes its importance for students seeking internships and networking opportunities.",
+                "citations": [
+                  "E1",
+                  "E2",
+                  "E3"
+                ]
+              }
+            ],
+            "insufficiency_note": "No specific calendar or schedule for upcoming employer information sessions was mentioned."
+          },
+          "seconds": 1.511
+        },
+        {
+          "schema": "VerificationOutput",
+          "output": {
+            "status": "supported",
+            "reason": "The answer accurately reflects the guidance provided by Emory Career and Professional Development regarding where to find employer information sessions, specifically mentioning the Handshake platform as the recommended resource."
+          },
+          "seconds": 1.372
+        }
+      ]
+    }
+  ]
+}

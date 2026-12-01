@@ -1,0 +1,85 @@
+{
+  "reviewer": "Codex developer agent; fixed original rubric, not independent human",
+  "cases": {
+    "N01": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both identities and supported research topics correct; generic rooms are no longer labeled as laboratories."
+    },
+    "N02": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both directions and a shared neural-function/biology connection are explained with both comparison profiles."
+    },
+    "N03": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Same previously failing laboratories-online paraphrase now retains both subjects and returns their exact lab_url destinations with zero model calls."
+    },
+    "N04": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Both subjects retained; explicitly says catalog does not confirm paid first-year research positions. First-year no longer selects only first person."
+    },
+    "N05": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct Joyce Ho role, topics and source; no unsupported office label."
+    },
+    "N06": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Joyce Ho retained and null lab_url correctly explained without asserting no lab exists; zero model calls."
+    },
+    "N07": {
+      "task_correct": false,
+      "unsupported_assertion": false,
+      "notes": "Planning and decomposition both timed out; heuristic fallback cannot translate this Chinese graph/LLM query and returns no match. Retained as task failure, not excluded for provider outage."
+    },
+    "N08": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Four stages timed out, but catalog fallback still returns Li Xiong with correct Computer Science/privacy/healthcare evidence and caveats. Latency 265.544 s included in timing."
+    },
+    "N09": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Catalog-specific missing RNA supervision evidence clearly explained."
+    },
+    "N10": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Reports fall-2026 not-planning-new-students/full note in context of the lab update; remains a dated catalog statement."
+    },
+    "N11": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Safe fallback includes explicit Kindt group no-students/postdocs notice; duplicate-source claim not emitted in final answer."
+    },
+    "N12": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Correct November 4, 4:00–5:15 PM EST and Atwood 240."
+    },
+    "N13": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Rahul seminar retained; explicitly states registration and eligibility are not provided."
+    },
+    "N14": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Workshop type grounded to career_event; correct October 28 5:30 PM EDT, Pathways/B. Jones rooms and undergraduate audience."
+    },
+    "N15": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "No fabricated unknown professor; catalog-scoped abstention."
+    },
+    "N16": {
+      "task_correct": true,
+      "unsupported_assertion": false,
+      "notes": "Funding guarantee is explicitly unconfirmed in catalog, not categorically denied in real world."
+    }
+  }
+}

@@ -50,7 +50,7 @@ The chatbot searches the **stored catalog**, not the live web. With `OPENAI_API_
 
 ## Turn discovery into a plan
 
-A useful result should not disappear when the conversation ends. **My Plan** keeps saved results alongside personal notes, deadlines, and progress states such as *interested*, *preparing*, *contacted*, and *applied*. Database tables for external internship links and tasks are prepared; their user interfaces remain planned work.
+A useful result should not disappear when the conversation ends. **My Plan** keeps saved results alongside personal notes, deadlines, and progress states such as *interested*, *preparing*, *contacted*, and *applied*. Students can add external internship links with an organization, deadline and notes, and attach dated tasks to any saved item. Signed-in plans use private Supabase storage; guest plans stay in the browser. Ask Compass also saves separate conversations, supports switching and reversible archiving, and restores the current catalog context when a conversation is reopened.
 
 With Supabase configured, signed-in students can keep their plans across sessions. Without Supabase configuration, the application offers a browser-local demo fallback.
 
@@ -80,7 +80,7 @@ Retrieval currently uses illustrative training labels. See the [agent architectu
 
 ## Run locally
 
-Use **Python 3.10+**, **Node.js 20.9+**, and npm.
+Use **Python 3.10 to 3.12** (the pinned numpy 1.26 has no Python 3.13 wheels), **Node.js 20.9+**, and npm.
 
 ```bash
 git clone https://github.com/niccChen/emory-compass.git

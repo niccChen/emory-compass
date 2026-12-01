@@ -1,0 +1,33 @@
+# Guest conversation migration — 2026-10-28
+
+> Delivery note: this report is included with the session recovery, guest migration and saved-state fixes. Statements about uncommitted/unpushed work below describe the original acceptance checkpoint. The final validation is 371 backend passed (1 skipped, 1 historical xfailed), 38 frontend passed, TypeScript and production build passed. See [boundary acceptance](BOUNDARY_ACCEPTANCE_2026-10-28.md) for the latest behavior and verification limits.
+
+## Current state
+
+Implemented locally on base `001db84`; not committed or pushed. The user explicitly requested implementation after the earlier verification found that guest chats stayed separate. Automated checks and real guest-to-account browser acceptance with the same test account pass. The user signed in manually; no credential or account identifier was recorded. No second test account is available.
+
+## Behavior
+
+- Guest Ask and homepage chats persist immediately in browser history, including unsent draft, result cards and comparison selection. Homepage-to-Ask keeps the same conversation ID. The normal limit remains 60 recent turns, with explicit size bounds for local storage and cloud snapshots.
+- Sign-in captures the current guest snapshot before navigation. Successful sign-in imports saved cards/external opportunities/tasks through the existing plan importer, then resumes the active imported conversation in Ask. If plan import fails, My Space opens with its existing import error/retry flow. New account registration requiring email confirmation waits until actual sign-in.
+- Chat import durably claims each browser row for the signing-in account before any cloud write, assigns a stable cloud ID, preserves title/archived status/context/draft, and removes the exact local claimed row only after cloud acknowledgement and an owner recheck. Retries ignore an existing cloud record, preserving subsequent cloud edits/archives. Failed claims remain with the original account and are not adopted by another account.
+- The root banner reports chat-import progress, success or an explicit retry action. Owner changes discard stale UI notices. Previously authenticated initial page loads only retry already claimed rows; they do not silently collect unrelated unclaimed browser chats.
+- Guest legacy caches cannot resurrect migrated chats after sign-out. Only current-browser data is imported. Storage-disabled/quota failures show an error and preserve existing data; in-memory rescue requires keeping the page open. This does not promise recovery after a browser refresh when browser storage itself is unavailable.
+- Existing conversation table and RLS are reused. No schema migration or private configuration change is required. Saved-item import retains its existing plan semantics; the new login call checks the expected owner and keeps the browser plan if the account changes during import.
+
+## Verification
+
+- Full `make check` before the final login-plan hookup: backend **371 passed, 1 skipped, 1 historical xfailed**; frontend 33 passed; TypeScript and build passed. After the final hookup: frontend **35 passed**, TypeScript and production build passed. Backend source was unchanged by that final frontend-only edit.
+- Fourteen new migration-related storage cases use a Supabase test double: archive/draft/context/active preservation, retry ownership, lost acknowledgement, no overwrite of later cloud changes, owner changes, concurrent import, preserving unrelated guest work, initial-auth semantics, storage failure, homepage handoff identity, legacy-cache cleanup, draft-only chats, claimed-row protection, stale continuation receipts, and expected-owner plan-import guards (some cases combine checks).
+- Real browser, guest preparation: created `Find Anita Corbett — QA guest home 2026-10-28`, refreshed homepage and retained the response, opened Full workspace with one matching history entry, saved the public card, and archived that QA conversation. Created `Find Joyce Ho — QA guest ask 2026-10-28`, selected its card, saved it, entered `Continue after sign-in — QA draft 2026-10-28`, refreshed and retained draft/selection/response. Opened the actual login page using the header Sign in control.
+- Real same-account login: the browser automatically returned to Ask and displayed **3 browser conversations are now saved to your account** (the two new QA conversations plus the existing unclaimed browser conversation). Joyce Ho response, unsent QA draft and selected comparison card all survived. The card already displayed Saved before visiting My Space.
+- The homepage Corbett QA conversation remained archived. Full Ask reload retained the active Joyce QA conversation, draft and selection, with active history count unchanged at 7. The exact Joyce QA title appeared once in active history and exact Corbett homepage QA title once in archived history.
+- Sent the synthetic QA follow-up **Does that professor have a lab website listed here?**. It kept Joyce Ho as the subject and correctly explained that no lab website URL was in the catalog, without claiming no lab exists. Another full reload retained both turns. The test replaced the synthetic unsent draft; the original QA draft was restored afterward for review.
+- My Space showed one Corbett card and one Joyce Ho card, with six total saved opportunities. Existing catalog saves were deduplicated; the prior QA external opportunity remained visible. Only synthetic QA chat/draft content was edited during acceptance. No existing account record was manually deleted or edited.
+- No live second-account or physical-device claim is made. Account-switch/failure/legacy-cleanup cases remain test-double checks. No new overall agent-accuracy percentage is inferred.
+
+## Evidence and remaining boundaries
+
+Ignored `evaluation/runs/guest-chat-migration-2026-10-28/` contains a source manifest, boolean result checklist and a screenshot of the empty login page and a visually checked cropped account-chat proof. The latter shows only the synthetic QA conversation, account-conversation label and retained QA draft; it excludes the account header and private history titles. Source hashes match before and after real account acceptance. No email, UID, password, token or private conversation snapshot was written. Earlier session/saved-status evidence belongs to its historical source version.
+
+Implementation and the available same-account acceptance are complete locally. The signed-in Ask page remains open with the two-turn synthetic QA conversation and restored QA draft. No commit, push or deployment was performed for this batch. A later second-account/physical-device test remains optional when available; do not repeatedly request the unavailable account.

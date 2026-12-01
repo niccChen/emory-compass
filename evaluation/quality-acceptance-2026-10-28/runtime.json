@@ -1,0 +1,8 @@
+{
+  "openai": "1.59.7",
+  "langchain-openai": "0.2.14",
+  "httpx": "0.28.1",
+  "pydantic": "2.10.5",
+  "fastapi": "0.115.6",
+  "python": "3.12.10"
+}

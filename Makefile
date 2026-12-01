@@ -14,6 +14,7 @@ test:
 	PYTHONPATH=backend .venv/bin/pytest -q tests
 
 check: test
+	cd frontend && npm test
 	cd frontend && npm run typecheck
 	cd frontend && npm run build
 
