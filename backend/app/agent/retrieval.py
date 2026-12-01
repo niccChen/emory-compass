@@ -86,6 +86,14 @@ def filter_records(records: list[OpportunityRecord], filters: SearchFilters,
             canonical_department(value) == canonical_department(record.department or "") for value in filters.departments
         ):
             continue
+        if filters.event_start_from is not None or filters.event_start_until is not None:
+            when = record.event_start
+            if record.record_type not in {"academic_event", "career_event"} or when is None:
+                continue
+            if filters.event_start_from is not None and when < filters.event_start_from:
+                continue
+            if filters.event_start_until is not None and when >= filters.event_start_until:
+                continue
         if filters.upcoming_only and record.record_type in {"academic_event", "career_event"}:
             when = record.event_start
             if when is None or when.astimezone(timezone.utc) <= now.astimezone(timezone.utc):

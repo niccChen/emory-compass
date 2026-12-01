@@ -6,6 +6,7 @@ import uuid
 from datetime import datetime
 from threading import RLock
 
+from app.agent.event_dates import ground_event_month
 from app.agent.answering import grounded_answer, lab_links
 from app.agent.eligibility import add_eligibility
 from app.agent.comparison import build_comparison, comparison_answer, comparison_evidence
@@ -241,6 +242,7 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
         plan_mode += "+subject_guard"
         fact_follow_up = True
     plan = ground_department_filters(request.query, plan)
+    plan = ground_event_month(request.query, plan, now)
     semantic_query = search_query_for_plan(plan.query_text.strip() or request.query, plan)
     reference = None
     context_results = active_previous
@@ -418,6 +420,13 @@ def run_search(request: SearchRequest, catalog: CatalogRepository, runtime: Agen
                                  chinese=wants_chinese_prose(request.query))
     else:
         answer = grounded_answer(request.query, plan, [], [])
+        if plan.filters.event_start_from is not None:
+            from app.agent.evidence import wants_chinese_prose
+            month = plan.filters.event_start_from
+            answer = (f"当前目录在{month.year}年{month.month}月没有找到符合条件的活动。这不代表相关活动不存在；请查阅官方来源，或尝试其他月份。"
+                      if wants_chinese_prose(request.query) else
+                      f"No matching catalog records were retrieved for {month.strftime('%B %Y')}. "
+                      "This does not mean no events exist; check official sources or try another month.")
         if getattr(llm, '_connection_failed', False):
             from app.agent.evidence import wants_chinese_prose
             answer = ("语义搜索服务暂时无法连接，当前无法完成检索。请稍后重试；这不表示目录中没有匹配内容。"

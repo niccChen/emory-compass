@@ -84,6 +84,8 @@ class SearchFilters(BaseModel):
     departments: list[str] = Field(default_factory=list)
     topics: list[str] = Field(default_factory=list)
     upcoming_only: bool = False
+    event_start_from: datetime | None = None
+    event_start_until: datetime | None = None
 
 
 class TurnPlan(BaseModel):
