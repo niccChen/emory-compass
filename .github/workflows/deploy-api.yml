@@ -1,0 +1,55 @@
+name: Deploy API
+
+# Uploads the backend and Dockerfile to the Hugging Face Space, which then
+# rebuilds and restarts the API container. Needs two repository settings:
+#   secret   HF_TOKEN  (a Hugging Face access token with write permission)
+#   variable HF_SPACE  (the Space id, for example your-team/emory-compass-api)
+# Without them the job is skipped, so forks and CI keep working.
+# See docs/DEPLOYMENT.md.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - backend/**
+      - Dockerfile
+      - .dockerignore
+      - deploy/huggingface/**
+      - .github/workflows/deploy-api.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-api
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_SPACE: ${{ vars.HF_SPACE }}
+    steps:
+      - name: Skip when the Space is not configured
+        if: env.HF_TOKEN == '' || env.HF_SPACE == ''
+        run: echo "::notice::HF_TOKEN or HF_SPACE is not set; skipping the API deploy. See docs/DEPLOYMENT.md."
+      - uses: actions/checkout@v4
+        if: env.HF_TOKEN != '' && env.HF_SPACE != ''
+      - uses: actions/setup-python@v5
+        if: env.HF_TOKEN != '' && env.HF_SPACE != ''
+        with:
+          python-version: "3.12"
+      - name: Upload backend to the Space
+        if: env.HF_TOKEN != '' && env.HF_SPACE != ''
+        run: |
+          pip install "huggingface_hub[cli]==0.27.1"
+          staging="${{ runner.temp }}/space"
+          mkdir -p "$staging"
+          cp Dockerfile .dockerignore "$staging/"
+          cp deploy/huggingface/README.md "$staging/README.md"
+          rsync -a --exclude '__pycache__' --exclude 'data/index' --exclude 'data/models' backend "$staging/"
+          huggingface-cli upload "$HF_SPACE" "$staging" . --repo-type=space \
+            --commit-message "Deploy ${GITHUB_SHA::7} from GitHub" --delete "backend/**"
