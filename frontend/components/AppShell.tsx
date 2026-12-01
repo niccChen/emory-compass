@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 import Link from "next/link";
 import { ArrowUpRight, Compass, MessageCircle, Route, Search } from "lucide-react";
 import type { ReactNode } from "react";

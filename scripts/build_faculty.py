@@ -1,3 +1,7 @@
+# THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+# A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+# - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 """Build backend/data/<dept>_faculty.json from a department directory plus hand-curated research data.
 
 Usage:

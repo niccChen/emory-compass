@@ -1,3 +1,7 @@
+# THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+# A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+# - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 """Resolve faculty identities against the catalog, never against model guesses.
 
 Automatic corrections require a close full-name match and an unambiguous margin.

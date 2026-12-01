@@ -1,3 +1,7 @@
+# THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+# A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+# - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 """Build the shared FAISS index and fit the three-feature reranker."""
 import argparse
 import json

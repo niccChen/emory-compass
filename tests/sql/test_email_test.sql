@@ -1,3 +1,7 @@
+-- THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+-- A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+-- - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 -- Database tests for the "Send me a test email" limits (20261117000000_test_emails.sql).
 -- Run with tests/sql/run_sql_tests.sh against a disposable database.
 

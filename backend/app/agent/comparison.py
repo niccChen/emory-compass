@@ -1,3 +1,7 @@
+# THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+# A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+# - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 """Deterministic, source-linked comparisons of catalog fields."""
 
 from app.models import ComparisonRow, ComparisonValue, EvidenceSnippet, RankedRecord, RecordComparison

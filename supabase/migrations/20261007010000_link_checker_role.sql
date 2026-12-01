@@ -1,3 +1,7 @@
+-- THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+-- A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+-- - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 -- Dedicated link checker: no catalog or user-data access and no human-review writes.
 do $$ begin
   if not exists (select 1 from pg_roles where rolname = 'compass_link_checker') then

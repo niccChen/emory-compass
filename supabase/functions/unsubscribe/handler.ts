@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 import { CATEGORY_LABELS, isScope, verifyUnsubscribe, type UnsubscribeScope } from "../send-email-reminders/unsubscribe.ts";
 
 export type UnsubscribeDeps = {

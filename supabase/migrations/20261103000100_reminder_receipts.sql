@@ -1,3 +1,7 @@
+-- THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+-- A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+-- - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 -- Records only that a student dismissed a specific reminder occurrence.
 create table public.reminder_receipts (
   user_id uuid not null references auth.users(id) on delete cascade,

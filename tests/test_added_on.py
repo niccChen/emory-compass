@@ -1,3 +1,7 @@
+# THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+# A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+# - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 """added_on marks when a record joined the catalog; it drives "New for you" alerts only."""
 from datetime import date
 

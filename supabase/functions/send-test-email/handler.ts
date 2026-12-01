@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 import { escapeHtml, mySpaceUrl } from "../send-email-reminders/email.ts";
 import { unsubscribeHeaders, unsubscribeLabel, unsubscribeLine, type UnsubscribeLink } from "../send-email-reminders/unsubscribe.ts";
 

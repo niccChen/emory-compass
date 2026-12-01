@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 import { supabase } from "@/lib/supabase";
 import { clearGuestConversationCache, MAX_CONVERSATION_TURNS } from "@/lib/compass-conversation";
 import type { Conversation } from "@/lib/compass-conversation";

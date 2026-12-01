@@ -1,3 +1,7 @@
+# THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+# A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+# - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 """Verify private plan/history RLS with disposable rows inside a rolled-back transaction.
 
 Run: PYTHONPATH=backend .venv/bin/python scripts/check_supabase_isolation.py
