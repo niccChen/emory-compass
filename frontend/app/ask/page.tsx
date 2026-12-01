@@ -9,6 +9,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUp, ArrowUpRight, BookOpen, CalendarDays, Check, Compass, GitCompareArrows, GraduationCap, LoaderCircle, Plus, Search, ShieldCheck, SlidersHorizontal, Sparkles, X } from "lucide-react";
 import { searchWithRecovery, restoreSearch } from "@/lib/api";
+import { submitOnEnter } from "@/lib/submit-on-enter";
 import { supabase } from "@/lib/supabase";
 import { ConversationConflictError, archiveHistory, listHistory, readHistory, writeHistory, writeGuestHistory, canRestoreGuestLegacy, importGuestHistory, CAPTURE_GUEST_CHAT, type HistoryEntry } from "@/lib/conversation-history";
 import type { RankedRecord, SearchAction, SearchResponse } from "@/lib/types";
@@ -395,7 +396,7 @@ export default function AskPage() {
       {error && <div className="error-box" role="alert">{error}<p>Your draft and previous results have been kept. Try sending again.</p></div>}
       <form onSubmit={submit}>
         <div className="composer-label"><label htmlFor="compass-question">{action === "refine" ? "What would make these results a better fit?" : turns.length ? "Where would you like to go next?" : "What are you curious about?"}</label>{action === "refine" && <button type="button" onClick={() => setAction("auto")}><X size={13} />Cancel refine</button>}</div>
-        <div className="workspace-input"><Search size={20} /><textarea id="compass-question" disabled={switching} ref={input} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={action === "refine" ? "For example: focus on natural language processing" : turns.length ? "Ask a follow-up, compare by a specific topic, or start a new search…" : "Search for professors, topics, events, or career resources…"} rows={2} maxLength={4000} /><button type="submit" disabled={loading || !ready || !query.trim()} aria-label={action === "refine" ? "Refine results" : "Send question"}>{loading ? <LoaderCircle size={21} className="spin" /> : <ArrowUp size={21} />}</button></div>
+        <div className="workspace-input"><Search size={20} /><textarea id="compass-question" onKeyDown={submitOnEnter} disabled={switching} ref={input} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={action === "refine" ? "For example: focus on natural language processing" : turns.length ? "Ask a follow-up, compare by a specific topic, or start a new search…" : "Search for professors, topics, events, or career resources…"} rows={2} maxLength={4000} /><button type="submit" disabled={loading || !ready || !query.trim()} aria-label={action === "refine" ? "Refine results" : "Send question"}>{loading ? <LoaderCircle size={21} className="spin" /> : <ArrowUp size={21} />}</button></div>
         <div className="composer-note"><span><ShieldCheck size={13} /> Answers grounded in catalog sources</span><span>{turns.length ? "Your conversation stays here as you explore." : "Try a name, an interest, or a question."}</span></div>
       </form>
     </div>
