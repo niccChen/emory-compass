@@ -1,0 +1,45 @@
+name: API image
+
+# Builds the API container exactly as the deployment does and checks that it
+# starts and answers /api/health. Nothing is pushed anywhere.
+
+on:
+  push:
+    paths:
+      - backend/**
+      - Dockerfile
+      - .dockerignore
+      - .github/workflows/docker.yml
+  pull_request:
+    paths:
+      - backend/**
+      - Dockerfile
+      - .dockerignore
+      - .github/workflows/docker.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t emory-compass-api .
+      - name: Start container and check health
+        run: |
+          docker run -d --name api -p 7860:7860 -e COMPASS_LLM_MODE=off emory-compass-api
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:7860/api/health; then echo; exit 0; fi
+            sleep 3
+          done
+          docker logs api
+          exit 1
+      - name: Run one search
+        run: |
+          curl -fsS -X POST http://127.0.0.1:7860/api/search \
+            -H 'content-type: application/json' \
+            -d '{"query": "natural language processing professors"}' | head -c 600

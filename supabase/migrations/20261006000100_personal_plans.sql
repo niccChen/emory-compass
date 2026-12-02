@@ -1,3 +1,7 @@
+-- THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+-- A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+-- - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 -- Signed-in students' profiles and plans. Every row belongs to one auth user and is private to them.
 
 create type public.plan_status as enum ('interested', 'preparing', 'contacted', 'applied', 'attended', 'completed');

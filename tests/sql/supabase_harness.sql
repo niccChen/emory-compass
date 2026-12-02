@@ -1,3 +1,7 @@
+-- THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+-- A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+-- - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 -- Minimal stand-ins for Supabase roles and the auth schema, for local SQL tests only.
 do $$ begin if not exists (select 1 from pg_roles where rolname='anon') then create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls; end if; end $$;
 create schema auth;

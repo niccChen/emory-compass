@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 // Signed unsubscribe links. A link names one student and one email category ("all" turns
 // every Compass email off). The signature is an HMAC of both with UNSUBSCRIBE_SECRET, so a
 // link cannot be edited to unsubscribe someone else, and nobody has to sign in to use it.

@@ -1,3 +1,7 @@
+-- THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+-- A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+-- - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+
 -- Also block email *changes* to non-Emory addresses. Supabase stages a requested change in
 -- auth.users.email_change (and emails the new address) before updating email, so the check must
 -- run on email_change too; otherwise the request succeeds and a confirmation goes out first.

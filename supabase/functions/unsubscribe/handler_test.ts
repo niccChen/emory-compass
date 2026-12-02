@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 import assert from "node:assert/strict";
 import { handleUnsubscribe, type UnsubscribeDeps } from "./handler.ts";
 import { signUnsubscribe, unsubscribeHeaders, unsubscribeLink, verifyUnsubscribe } from "../send-email-reminders/unsubscribe.ts";

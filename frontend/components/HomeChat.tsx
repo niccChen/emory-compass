@@ -1,3 +1,9 @@
+/*
+ * THIS CODE IS OUR OWN WORK, IT WAS WRITTEN WITHOUT CONSULTING
+ * A TUTOR OR CODE WRITTEN BY OTHER STUDENTS OUTSIDE OF OUR TEAM.
+ * - Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li
+ */
+
 "use client";
 
 import Image from "next/image";
@@ -5,6 +11,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUp, ArrowUpRight, CheckCheck, GitCompareArrows, LoaderCircle, RotateCcw } from "lucide-react";
 import { searchWithRecovery, restoreSearch } from "@/lib/api";
+import { submitOnEnter } from "@/lib/submit-on-enter";
 import type { SearchResponse } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { CompassAnswer } from "@/components/CompassAnswer";
@@ -210,7 +217,7 @@ export function HomeChat() {
       </div>
       <form onSubmit={submit} className="home-chat-form">
         <label className="sr-only" htmlFor="home-question">Your question for Compass</label>
-        <div className="home-chat-input"><textarea id="home-question" ref={input} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={turns.length ? "Ask a follow-up question..." : "I'm interested in research on..."} rows={2} maxLength={4000} /><button type="submit" disabled={loading || !query.trim()} aria-label="Send question">{loading ? <LoaderCircle size={19} className="spin" /> : <ArrowUp size={21} />}</button></div>
+        <div className="home-chat-input"><textarea id="home-question" onKeyDown={submitOnEnter} ref={input} value={query} onChange={(event) => setQuery(event.target.value)} placeholder={turns.length ? "Ask a follow-up question..." : "I'm interested in research on..."} rows={2} maxLength={4000} /><button type="submit" disabled={loading || !query.trim()} aria-label="Send question">{loading ? <LoaderCircle size={19} className="spin" /> : <ArrowUp size={21} />}</button></div>
         <div className="chat-input-note"><span><CheckCheck size={13} /> Answers with source evidence</span><Link href="/ask" onClick={event => { if (!handoff()) event.preventDefault(); }}>Full workspace <ArrowUpRight size={12} /></Link></div>
       </form>
     </section>

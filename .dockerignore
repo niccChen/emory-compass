@@ -1,0 +1,12 @@
+# Keep the API image to what the backend needs. The index and reranker are
+# rebuilt inside the image, so stale local copies must not be sent.
+*
+!Dockerfile
+!backend/
+backend/data/index/
+backend/data/models/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.env
+**/.env.*
