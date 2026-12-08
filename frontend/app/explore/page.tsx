@@ -9,6 +9,7 @@
 import { useEffect, useDeferredValue, useState } from "react";
 import { Search } from "lucide-react";
 import { getCatalog } from "@/lib/api";
+import { matchesCatalogQuery } from "@/lib/catalog-search";
 import type { OpportunityRecord, RecordType } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
 
@@ -34,8 +35,7 @@ export default function ExplorePage() {
 
   const filtered = records.filter((record) => {
     const matchesTab = tab === "all" || record.record_type === tab;
-    const haystack = [record.title, record.department, record.summary, ...record.tags].join(" ").toLowerCase();
-    return matchesTab && (!deferredQuery || haystack.includes(deferredQuery));
+    return matchesTab && matchesCatalogQuery(record, deferredQuery);
   });
 
   return (
