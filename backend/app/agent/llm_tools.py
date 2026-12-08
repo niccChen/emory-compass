@@ -23,6 +23,16 @@ from app.settings import Settings
 from app.services.lifecycle import get_current_time
 
 
+_MISSING_SOURCE_LINK = re.compile(
+    r"(?:^|[.!?;。！？；]\s*)(?:(?:however|note)[:,]?\s+)?"
+    r"(?:(?:there (?:are|is) )?no (?:direct |clickable )?source (?:links?|urls?)"
+    r"(?: (?:are |were |is |was )?(?:provided|available|included|listed))?"
+    r"|(?:the )?source (?:links?|urls?) (?:are|were|is|was) (?:unavailable|missing|not provided)"
+    r"|(?:未提供|没有提供|没有|缺少)(?:任何)?(?:来源|出处|原文)(?:链接|网址))"
+    r"\s*(?=[.!?;。！？；]|$)", re.IGNORECASE,
+)
+
+
 class DecompositionOutput(BaseModel):
     requirements: list[str] = Field(description="Separate conditions explicitly stated by the user.")
 
@@ -203,6 +213,8 @@ class LLMTools:
             "than 45 words each. Put the evidence handles (E1, E2, ...) supporting EACH paragraph in its citations "
             "array. Do not write URLs, Markdown links, citation markers or evidence IDs inside paragraph text: "
             "even when the user asks for a link, select its evidence handle and let the application render the URL. "
+            "Cited paragraphs will display their source links. Describe only specific missing information, "
+            "such as a missing lab website or deadline, in the limitations note. "
             "When reporting an event time, include the time zone shown in the evidence, such as EST or EDT. "
             "Use bold names or bullets when helpful. "
             "For comparisons explain similarities and differences with evidence for both people. "
@@ -282,6 +294,10 @@ class LLMTools:
         if chinese and not all(re.search(r"[\u3400-\u9fff]", p.text) for p in output.paragraphs):
             raise ValueError("Generated prose did not preserve the student's Chinese language.")
         prose = " ".join(p.text for p in output.paragraphs)
+        # Every retained paragraph already has a trusted citation. Reject blanket
+        # link disclaimers, while allowing limitations about specific destinations.
+        if _MISSING_SOURCE_LINK.search(prose) or _MISSING_SOURCE_LINK.search(note):
+            raise ValueError("Generated disclaimer contradicts the rendered source links.")
         timezones = set(re.findall(r"Event starts: [^.]+\b(E[SD]T)\b", " ".join(s.source_excerpt for s in snippets)))
         if timezones and re.search(r"\b\d{1,2}:\d{2}\b", prose) and not (
                 any(zone in prose for zone in timezones) or re.search(r"Eastern|美东|东部时间", prose, re.I)):
