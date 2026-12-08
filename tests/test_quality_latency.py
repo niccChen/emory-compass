@@ -44,14 +44,18 @@ def test_answer_renders_exact_source_links_from_trusted_handles(config, monkeypa
     evidence = answer_evidence(gather_evidence("Jinho Choi", [RankedRecord(record=record,score=1)]))
     llm, calls = stub_tool(config, monkeypatch, [{"paragraphs":[
         {"text":"Jinho Choi studies conversational AI.", "citations":["E1","E1"]}
-    ], "insufficiency_note":"Student openings are not confirmed."}])
+    ], "insufficiency_note":"No lab website is listed."}])
     answer = llm.answer("Find Jinho Choi", classify_turn("Find Jinho Choi",False), evidence, [])
+    assert "No lab website is listed." in answer
     assert answer.count(f"[{evidence[0].citation}]({evidence[0].source_url})") == 1
     assert enforce_source_checks(answer,evidence,VerificationResult(status="supported",reason="test")).status == "supported"
     assert calls[0][1]["evidence"][0]["id"] == "E1"
 
 
 @pytest.mark.parametrize("text,refs,note", [
+    ("A catalog claim",["E1"],"No source links were provided."),
+    ("A catalog claim. Source URLs are unavailable.",["E1"],""),
+    ("目录中的信息。",["E1"],"未提供来源链接。"),
     ("Invented professor",["E999"],""), ("Uncited claim",[],""),
     ("See https://example.com/invented",["E1"],""),
     ("See [here](https://example.com)",["E1"],""),
