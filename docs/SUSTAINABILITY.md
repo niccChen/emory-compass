@@ -25,8 +25,8 @@ small ones.
   (cold start excluded), model calls dropped from **30 to 19** and total time from **72.8 s to 36.4 s**, with the
   same results returned. One turn ("Give me their lab websites") went from 4 calls to none. Details and caveats:
   [AGENT_QUALITY_LATENCY_2026-10-27.md](AGENT_QUALITY_LATENCY_2026-10-27.md).
-- **A small model by default.** The default is `gpt-4o-mini` (`backend/app/settings.py`), a small model that is
-  enough for planning, grounded answers and evidence review.
+- **A small model by default.** Compass uses `gpt-6-luna` (`backend/app/settings.py`) for planning, grounded answers
+  and evidence review.
 - **A no-LLM mode.** `COMPASS_LLM_MODE=off` runs the whole app on local retrieval, the reranker and heuristic
   answer stages, with no external model calls. `auto` falls back to this path when OpenAI is unavailable.
 - **Embeddings once, not per request.** Catalog embeddings and the FAISS index are built once (`make assets`, or

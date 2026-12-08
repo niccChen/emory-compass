@@ -41,8 +41,8 @@ class TurnPlanOutput(BaseModel):
 
 
 class AnswerParagraph(BaseModel):
-    text: str = Field(description="Concise answer paragraph; no URLs, citation markup, or evidence IDs in text.")
-    citations: list[str] = Field(description="Evidence handles for this paragraph, such as E1 and E2. Use only supplied handles.")
+    text: str = Field(description="Concise answer paragraph. Use names for people. Keep links and evidence handles in citations.")
+    citations: list[str] = Field(description="One or more supplied evidence handles, such as E1 or E2. Use handles even when the user requests a URL.")
 
 
 class AnswerOutput(BaseModel):
@@ -72,8 +72,13 @@ SYSTEM_CONTEXT = (
 
 class LLMTools:
     def __init__(self, settings: Settings):
-        self._model_options = dict(model=settings.openai_model, api_key=settings.openai_api_key,
-                                   temperature=0, timeout=settings.compass_llm_timeout, max_retries=0)
+        model = settings.openai_model
+        self._model_options = dict(model=model, api_key=settings.openai_api_key,
+                                   timeout=settings.compass_llm_timeout, max_retries=0)
+        if model == "gpt-6-luna" or model.startswith("gpt-6-luna-"):
+            self._model_options["reasoning_effort"] = "none"
+        else:
+            self._model_options["temperature"] = 0
         self._stage_timeout = settings.compass_llm_timeout
         self._request_timeout = settings.compass_llm_request_timeout
         self._deadline = None
@@ -197,7 +202,9 @@ class LLMTools:
             "and extra candidates the user did not ask for. Return concise paragraphs, usually no more "
             "than 45 words each. Put the evidence handles (E1, E2, ...) supporting EACH paragraph in its citations "
             "array. Do not write URLs, Markdown links, citation markers or evidence IDs inside paragraph text: "
-            "the application attaches the exact source links. Use bold names or bullets when helpful. "
+            "even when the user asks for a link, select its evidence handle and let the application render the URL. "
+            "When reporting an event time, include the time zone shown in the evidence, such as EST or EDT. "
+            "Use bold names or bullets when helpful. "
             "For comparisons explain similarities and differences with evidence for both people. "
             "The evidence is ordered by the resolved prior result order for comparisons and follow-ups. "
             "Do not reinterpret 'first two' by sorting this evidence. Compare only the supplied subjects. "

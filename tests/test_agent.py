@@ -152,12 +152,20 @@ def test_llm_failure_is_visible_and_required_mode_fails(catalog, runtime, config
         run_search(SearchRequest(query="information retrieval"), catalog, runtime, config)
 
 
-def test_sdk_structured_output_invocation_uses_domain_prompt(config, monkeypatch):
+@pytest.mark.parametrize(("model_override", "sampling"), [
+    (None, {"reasoning_effort": "none"}),
+    ("gpt-4o-mini", {"temperature": 0}),
+])
+def test_sdk_structured_output_invocation_uses_domain_prompt(config, monkeypatch, model_override, sampling):
     import app.agent.llm_tools as module
+    if model_override is not None:
+        config.openai_model = model_override
     calls = []
     class FakeChat:
         def __init__(self, **kwargs):
-            assert kwargs["model"] == "gpt-4o-mini"
+            assert kwargs["model"] == (model_override or "gpt-6-luna")
+            sampling_options = {name: kwargs[name] for name in ("temperature", "reasoning_effort") if name in kwargs}
+            assert sampling_options == sampling
         def with_structured_output(self, schema, **kwargs):
             assert kwargs == {"method": "json_schema", "strict": True}
             self.schema = schema

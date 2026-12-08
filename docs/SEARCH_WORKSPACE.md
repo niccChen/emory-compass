@@ -6,11 +6,11 @@ In the repository root `.env`:
 
 ```dotenv
 OPENAI_API_KEY=your_private_key
-OPENAI_MODEL=gpt-4o-mini
+OPENAI_MODEL=gpt-6-luna
 COMPASS_LLM_MODE=auto
 ```
 
-Keep the key in this ignored backend file, never in `frontend/.env.local` or a `NEXT_PUBLIC_` variable. The existing model remains configurable; a different model must support strict structured outputs.
+Keep the key in this ignored backend file, never in `frontend/.env.local` or a `NEXT_PUBLIC_` variable. The default is GPT-6 Luna with `reasoning_effort=none`. Set `OPENAI_MODEL` to override the default with a model that supports strict structured outputs.
 
 ```bash
 make check-openai
@@ -68,4 +68,4 @@ Maintenance/release work also remains: maintain current events (four reviewed fu
 
 ## Model wait budget
 
-`COMPASS_LLM_TIMEOUT` bounds one model stage (default 30 seconds); `COMPASS_LLM_REQUEST_TIMEOUT` shares a wall-clock budget across model stages in one question (default 45 seconds, starting at the first remote stage). SDK retries are disabled. The smaller remaining budget cancels async model I/O and closes its transport. Later stages use catalog fallbacks in auto mode, while required mode returns an error. Local asset loading, retrieval, transport cleanup and response rendering are outside the model wait guarantee. Existing model and private environment files are preserved.
+`COMPASS_LLM_TIMEOUT` bounds one model stage (default 30 seconds); `COMPASS_LLM_REQUEST_TIMEOUT` shares a wall-clock budget across model stages in one question (default 45 seconds, starting at the first remote stage). SDK retries are disabled. The smaller remaining budget cancels async model I/O and closes its transport. Later stages use catalog fallbacks in auto mode, while required mode returns an error. Local asset loading, retrieval, transport cleanup and response rendering are outside the model wait guarantee.

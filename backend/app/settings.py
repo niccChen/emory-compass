@@ -12,7 +12,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     openai_api_key: str = ""
-    openai_model: str = "gpt-4o-mini"
+    openai_model: str = "gpt-6-luna"
     # Supabase Postgres is the default catalog; set COMPASS_CATALOG_SOURCE=json to use the bundled file offline.
     compass_catalog_source: Literal["json", "postgres"] = "postgres"
     compass_catalog_path: str = "backend/data/seed_catalog.json"

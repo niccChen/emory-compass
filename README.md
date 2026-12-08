@@ -48,7 +48,7 @@ A follow-up can refine or compare the current working set instead of starting ag
 
 The Ask workspace keeps the conversation visible and offers **Compare selected**, **Find similar**, and **Refine results** actions. Select 2–4 result cards for a source-linked comparison, or select one to find related professors. See [workspace and OpenAI setup](docs/SEARCH_WORKSPACE.md).
 
-The chatbot searches the **stored catalog**, not the live web. With `OPENAI_API_KEY` configured, LLM stages handle planning, synthesis, and semantic evidence review. Without a key, the default auto mode visibly falls back to heuristic stages. Both paths retain the shared FAISS index and learned reranker.
+The chatbot searches the **stored catalog**, not the live web. With `OPENAI_API_KEY` configured, GPT-6 Luna handles planning, synthesis, and semantic evidence review. Without a key, the default auto mode visibly falls back to heuristic stages. Both paths retain the shared FAISS index and learned reranker.
 
 ## Turn discovery into a plan: My Space
 

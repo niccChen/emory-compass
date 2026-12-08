@@ -44,6 +44,7 @@ Setup takes about 30 minutes the first time. One person with admin rights on the
    |---|---|---|
    | `FRONTEND_ORIGIN` | Variable | Your Vercel URL from step 2, for example `https://emory-compass.vercel.app` (no trailing slash). Set a placeholder for now and update it after step 2. |
    | `COMPASS_LLM_MODE` | Variable | `auto` (uses OpenAI when a key is set, otherwise the built-in heuristic stages) |
+   | `OPENAI_MODEL` | Variable | Optional override. The backend defaults to `gpt-6-luna`. |
    | `OPENAI_API_KEY` | Secret | Optional. Turns on the LLM planning, answer and evidence-review stages. |
 
    Saving a variable restarts the Space.
