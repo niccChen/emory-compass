@@ -15,7 +15,7 @@ import { submitOnEnter } from "@/lib/submit-on-enter";
 import type { SearchResponse } from "@/lib/types";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { CompassAnswer } from "@/components/CompassAnswer";
-import { getWorkingResults, saveConversation, saveConversationHandoff, MAX_CONVERSATION_TURNS } from "@/lib/compass-conversation";
+import { getWorkingResults, saveConversation, saveConversationHandoff, MAX_CONVERSATION_TURNS, type Conversation } from "@/lib/compass-conversation";
 import { CAPTURE_GUEST_CHAT, ConversationConflictError, readGuestHistory, writeGuestHistory, writeHistory } from "@/lib/conversation-history";
 import { supabase } from "@/lib/supabase";
 import { NameResolutionPanel } from "@/components/NameResolutionPanel";
@@ -32,6 +32,11 @@ function CitedAnswer({ response }: { response: SearchResponse }) {
   return <div className="home-chat-answer"><CompassAnswer response={response} /></div>;
 }
 
+function hasUnsavedChanges(snapshot: Conversation, savedFingerprint: string): boolean {
+  return Boolean(snapshot.turns.length || snapshot.draft.trim() || savedFingerprint)
+    && JSON.stringify(snapshot) !== savedFingerprint;
+}
+
 export function HomeChat() {
   const [query, setQuery] = useState("");
   const [sessionId, setSessionId] = useState("");
@@ -44,10 +49,16 @@ export function HomeChat() {
   const ownerRef = useRef<string | null | undefined>(undefined);
   const historyId = useRef("");
   const [saveStatus, setSaveStatus] = useState<"saved" | "saving" | "error" | "conflict">("saved");
+  const [renderedFingerprint, setRenderedFingerprint] = useState("");
   const savedFingerprint = useRef("");
   const saveQueue = useRef<Promise<unknown>>(Promise.resolve());
   const liveSnapshot = useRef({ sessionId, turns, draft: query, selectedIds: [] as string[], results: getWorkingResults(turns) });
   liveSnapshot.current = { sessionId, turns, draft: query, selectedIds: [], results: getWorkingResults(turns) };
+  function markSaved(fingerprint: string) {
+    savedFingerprint.current = fingerprint;
+    setRenderedFingerprint(fingerprint);
+    setSaveStatus("saved");
+  }
   function captureGuest() {
     const snapshot = liveSnapshot.current;
     if (ownerRef.current !== null || (!snapshot.turns.length && !snapshot.draft.trim() && !savedFingerprint.current)) return;
@@ -55,8 +66,7 @@ export function HomeChat() {
     saveConversation(snapshot);
     writeGuestHistory(historyId.current, snapshot);
     sessionStorage.setItem("compass.home.guest.active", historyId.current);
-    savedFingerprint.current = JSON.stringify(snapshot);
-    setSaveStatus("saved");
+    markSaved(JSON.stringify(snapshot));
   }
   useEffect(() => {
     let previous: string | null | undefined;
@@ -64,7 +74,7 @@ export function HomeChat() {
       if (previous === user) return;
       if (previous === null && user) { try { captureGuest(); } catch { /* Retained browser/rescue copy can be retried. */ } }
       ownerEpoch.current++;
-      if (previous !== undefined) { setTurns([]); setSessionId(""); setQuery(""); setError(""); setLoading(false); historyId.current = ""; savedFingerprint.current = ""; setSaveStatus("saved"); }
+      if (previous !== undefined) { setTurns([]); setSessionId(""); setQuery(""); setError(""); setLoading(false); historyId.current = ""; markSaved(""); }
       ownerRef.current = user;
       if (!user) {
         try {
@@ -99,7 +109,7 @@ export function HomeChat() {
     try {
       await operation;
       if (epoch === ownerEpoch.current && id === historyId.current) {
-        savedFingerprint.current = fingerprint; setSaveStatus("saved");
+        markSaved(fingerprint);
       }
     } catch (reason) {
       if (epoch === ownerEpoch.current) setSaveStatus(reason instanceof ConversationConflictError ? "conflict" : "error");
@@ -114,13 +124,17 @@ export function HomeChat() {
     const timer = setTimeout(() => { void persistHome(); }, 600);
     return () => clearTimeout(timer);
   }, [owner, sessionId, turns, query]);
-  const homeDirty = Boolean(turns.length || query.trim() || savedFingerprint.current) && JSON.stringify(liveSnapshot.current) !== savedFingerprint.current;
+  const homeDirty = hasUnsavedChanges(liveSnapshot.current, renderedFingerprint);
   useEffect(() => {
     if (!homeDirty && !loading) return;
-    const leaving = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    const shouldBlock = () => loading || hasUnsavedChanges(liveSnapshot.current, savedFingerprint.current);
+    const leaving = (event: BeforeUnloadEvent) => {
+      if (!shouldBlock()) return;
+      event.preventDefault(); event.returnValue = "";
+    };
     const navigate = (event: MouseEvent) => {
       const link = (event.target as Element)?.closest?.("a");
-      if (!link || link.target === "_blank" || link.origin !== location.origin || link.pathname === location.pathname) return;
+      if (!link || link.target === "_blank" || link.origin !== location.origin || link.pathname === location.pathname || !shouldBlock()) return;
       event.preventDefault(); event.stopPropagation();
       setError("Your latest changes are not saved yet. Save or keep a copy before leaving this page.");
       if (saveStatus !== "conflict") void persistHome();
@@ -185,7 +199,7 @@ export function HomeChat() {
       <header className="home-chat-header">
         <div className="guide-avatar"><Image src="/dooley-chibi-black.png" alt="" width={1254} height={1254} sizes="125px" /></div>
         <div><h2>Meet your Compass.</h2><p>Your academic &amp; career guide</p></div>
-        {turns.length > 0 && <button className="chat-reset" disabled={loading || homeDirty || saveStatus === "saving"} aria-label="Start a new conversation" title="New conversation" onClick={() => { historyId.current = crypto.randomUUID(); savedFingerprint.current = ""; setSaveStatus("saved"); sessionStorage.removeItem("compass.home.guest.active"); setTurns([]); setSessionId(""); setError(""); }}><RotateCcw size={17} /></button>}
+        {turns.length > 0 && <button className="chat-reset" disabled={loading || homeDirty || saveStatus === "saving"} aria-label="Start a new conversation" title="New conversation" onClick={() => { historyId.current = crypto.randomUUID(); markSaved(""); sessionStorage.removeItem("compass.home.guest.active"); setTurns([]); setSessionId(""); setError(""); }}><RotateCcw size={17} /></button>}
       </header>
       <div className="home-chat-body">
         <div className="chat-intro"><span className="chat-label">COMPASS</span><h3>Where would you<br />like to go next?</h3><p>Tell me what you&apos;re curious about. I&apos;ll help you find faculty, events, and career resources, with sources you can check.</p></div>
