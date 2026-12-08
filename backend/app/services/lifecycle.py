@@ -22,7 +22,6 @@ def get_lifecycle_status(record: OpportunityRecord, now: datetime | None = None)
     if now.utcoffset() is None:
         raise ValueError("now must include a timezone offset.")
     if record.record_type in {"academic_event", "career_event"}:
-        # Event dates are validated by OpportunityRecord before reaching this service.
         if record.event_end is None:
             raise ValueError("Events require event_end.")
         return "expired" if now.astimezone(timezone.utc) >= record.event_end.astimezone(timezone.utc) else "active"
