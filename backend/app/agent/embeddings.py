@@ -27,8 +27,9 @@ class SentenceEncoder:
             self.model = SentenceTransformer(model_name)
 
     def encode(self, texts: list[str]) -> np.ndarray:
+        # Keep peak memory bounded when a Docker build embeds the whole catalog.
         return np.asarray(self.model.encode(
-            texts, normalize_embeddings=True, batch_size=128, show_progress_bar=False,
+            texts, normalize_embeddings=True, batch_size=8, show_progress_bar=False,
         ), dtype=np.float32)
 
 
