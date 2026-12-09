@@ -4,12 +4,12 @@ One person talks, one person drives the laptop. Everything is live on the deploy
 
 ## Before we start
 
-- Use the deployed site (see `docs/DEPLOYMENT.md`). Ten minutes before, open the API's `/api/health` once: a free Space that slept takes 1–2 minutes to wake.
+- Use the deployed site, <https://emorycompass.com>. Ten minutes before, open <https://lucylqccc-emory-compass-api.hf.space/api/health> once: a free Space that slept takes 1–2 minutes to wake.
 - Backup: the laptop set up as in `docs/STUDENT_TESTING.md` (git pull, `make assets`, `make api`, `make frontend`) on `http://localhost:3000`.
 - Chrome Incognito window open on the live site, zoom at 125% so the room can read it.
 - Signed in to a team account with nothing saved yet, so My Space starts empty. Email settings need an account.
 - Rehearse both questions below once that morning. Answers come from the live AI, so check they still cite the events listed here.
-- Slides open in another window on the screenshot slides for Past events and Unsubscribe, and one closing slide with the site URL, the GitHub repository and the docs (User guide, Deployment, Sustainability).
+- Slides open in another window on the screenshot slides for Past events and Unsubscribe, and one closing slide with the site URL (**emorycompass.com**), the GitHub repository (github.com/niccChen/emory-compass) and the docs (User guide, Deployment, Sustainability).
 
 ## Script
 

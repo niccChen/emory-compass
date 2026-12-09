@@ -6,6 +6,10 @@
 
 **Navigate Emory’s academic and career opportunities—with a chatbot that keeps the sources in view.**
 
+### [▶ Try it live at emorycompass.com](https://emorycompass.com)
+
+No installation needed: open the link on a laptop or phone. Sign in with an `@emory.edu` address to save a plan and get reminders.
+
 ![Next.js](https://img.shields.io/badge/Next.js-interface-10294f?style=flat-square&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-547b6a?style=flat-square&logo=fastapi&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-semantic_search-a08c4c?style=flat-square)
@@ -161,7 +165,9 @@ All modes need prepared search assets. Missing or mismatched artifacts produce a
 
 ## Deploy
 
-The website deploys to Vercel and the API to a free Hugging Face Docker Space; both redeploy automatically when `main` changes. The [`Dockerfile`](Dockerfile) builds a self-contained API image with the catalog, embedding model and search index inside. Follow the [Deployment guide](docs/DEPLOYMENT.md) for the one-time setup, the optional `emorycompass.com` domain, and demo-day tips.
+**Live:** website at <https://emorycompass.com>, API at <https://lucylqccc-emory-compass-api.hf.space> ([health check](https://lucylqccc-emory-compass-api.hf.space/api/health), [interactive API docs](https://lucylqccc-emory-compass-api.hf.space/docs)).
+
+The website deploys to Vercel and the API to a free Hugging Face Docker Space. The [`Dockerfile`](Dockerfile) builds a self-contained API image with the catalog, embedding model and search index inside. Follow the [Deployment guide](docs/DEPLOYMENT.md) for the one-time setup, the optional `emorycompass.com` domain, and demo-day tips.
 
 ## Develop and verify
 
