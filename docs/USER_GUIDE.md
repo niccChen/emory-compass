@@ -7,12 +7,6 @@ next. This information is usually spread over faculty pages, lab sites, departme
 Handshake, so it is hard to know where to start. Compass puts a checked set of these opportunities in one place.
 You can browse them, ask questions in plain English, and save the ones you care about with deadlines and tasks.
 
-Compass is built for Emory undergraduates, especially first- and second-year students. This guide assumes you
-have never used it.
-
-> Compass is a student project, not an official Emory service. Always check important details, such as
-> deadlines and who can attend, on the original page.
-
 **Contents:** [1. Getting started](#1-getting-started) · [2. Explore](#2-explore-browse-the-catalog) ·
 [3. Ask Compass](#3-ask-compass) · [4. My Space](#4-my-space) · [5. Your profile and reminders](#5-your-profile-and-reminders) ·
 [6. Common questions](#6-common-questions) · [7. Privacy](#7-privacy) · [Try it yourself](#try-it-yourself)
