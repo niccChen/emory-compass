@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 748 348" font-family="Charter, Georgia, 'Times New Roman', serif">
+  <rect x="-14" y="-14" width="748" height="348" rx="12" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5563"/>
+    </marker>
+    <style>
+      .io{fill:#f6f8fa;stroke:#9aa5b1;stroke-width:1}
+      .st{fill:#eef3fa;stroke:#0c2340;stroke-width:1.3}
+      .ex{fill:#fbf7ec;stroke:#c9a227;stroke-width:1;stroke-dasharray:4 3}
+      .t{font-weight:700;fill:#0c2340;font-size:12.5px}
+      .n{fill:#8a6d0b;font-size:10px;font-weight:700}
+      .s{fill:#4a5563;font-size:10px}
+      .l{stroke:#4a5563;stroke-width:1.3;fill:none;marker-end:url(#b)}
+      .d{stroke:#c9a227;stroke-width:1;fill:none;stroke-dasharray:4 3;marker-end:url(#b)}
+    </style>
+  </defs>
+
+  <!-- offline assets -->
+  <rect class="ex" x="270" y="2" width="380" height="42" rx="6"/>
+  <text class="t" x="460" y="20" text-anchor="middle">Built offline: make assets</text>
+  <text class="s" x="460" y="35" text-anchor="middle">catalog → embeddings → FAISS index + trained reranker</text>
+  <path class="d" d="M375,44 L375,66"/>
+  <path class="d" d="M545,44 L545,66"/>
+
+  <!-- row 1 -->
+  <rect class="io" x="8" y="68" width="112" height="62" rx="6"/>
+  <text class="t" x="64" y="90" text-anchor="middle">Question</text>
+  <text class="s" x="64" y="106" text-anchor="middle">+ session working</text>
+  <text class="s" x="64" y="119" text-anchor="middle">set (1-hour TTL)</text>
+
+  <rect class="st" x="140" y="68" width="140" height="62" rx="6"/>
+  <text class="n" x="150" y="83">1</text>
+  <text class="t" x="210" y="86" text-anchor="middle">Plan</text>
+  <text class="s" x="210" y="102" text-anchor="middle">intent: search, follow-up,</text>
+  <text class="s" x="210" y="115" text-anchor="middle">compare, filter, similar</text>
+  <text class="s" x="210" y="125" text-anchor="middle">+ requirements</text>
+
+  <rect class="st" x="305" y="68" width="140" height="62" rx="6"/>
+  <text class="n" x="315" y="83">2</text>
+  <text class="t" x="375" y="86" text-anchor="middle">Recall</text>
+  <text class="s" x="375" y="102" text-anchor="middle">FAISS IndexFlatIP, 768-d</text>
+  <text class="s" x="375" y="115" text-anchor="middle">filters, keep max(4k, 12)</text>
+
+  <rect class="st" x="475" y="68" width="140" height="62" rx="6"/>
+  <text class="n" x="485" y="83">3</text>
+  <text class="t" x="545" y="86" text-anchor="middle">Rerank</text>
+  <text class="s" x="545" y="102" text-anchor="middle">dense + BM25 + field score</text>
+  <text class="s" x="545" y="115" text-anchor="middle">→ logistic regression → top k</text>
+
+  <!-- row 2 -->
+  <rect class="st" x="475" y="168" width="140" height="62" rx="6"/>
+  <text class="n" x="485" y="183">4</text>
+  <text class="t" x="545" y="186" text-anchor="middle">Align</text>
+  <text class="s" x="545" y="202" text-anchor="middle">BM25 over source passages:</text>
+  <text class="s" x="545" y="215" text-anchor="middle">best passage per requirement</text>
+
+  <rect class="st" x="305" y="168" width="140" height="62" rx="6"/>
+  <text class="n" x="315" y="183">5</text>
+  <text class="t" x="375" y="186" text-anchor="middle">Synthesise</text>
+  <text class="s" x="375" y="202" text-anchor="middle">≤ 8 snippets of 800 chars;</text>
+  <text class="s" x="375" y="215" text-anchor="middle">cites evidence handles only</text>
+
+  <rect class="st" x="140" y="168" width="140" height="62" rx="6"/>
+  <text class="n" x="150" y="183">6</text>
+  <text class="t" x="210" y="186" text-anchor="middle">Verify</text>
+  <text class="s" x="210" y="202" text-anchor="middle">answer vs. snippets;</text>
+  <text class="s" x="210" y="215" text-anchor="middle">citation and URL checks</text>
+
+  <rect class="io" x="8" y="168" width="112" height="62" rx="6"/>
+  <text class="t" x="64" y="190" text-anchor="middle">Response</text>
+  <text class="s" x="64" y="206" text-anchor="middle">answer, citations,</text>
+  <text class="s" x="64" y="219" text-anchor="middle">records, stage trace</text>
+
+  <!-- flow -->
+  <path class="l" d="M120,99 L138,99"/>
+  <path class="l" d="M280,99 L303,99"/>
+  <path class="l" d="M445,99 L473,99"/>
+  <path class="l" d="M615,99 C650,99 650,199 617,199"/>
+  <path class="l" d="M475,199 L447,199"/>
+  <path class="l" d="M305,199 L282,199"/>
+  <path class="l" d="M140,199 L122,199"/>
+
+  <!-- LLM band -->
+  <rect class="ex" x="130" y="260" width="500" height="56" rx="6"/>
+  <text class="t" x="377" y="281" text-anchor="middle">OpenAI gpt-6-luna, strict JSON-schema output (COMPASS_LLM_MODE=auto)</text>
+  <text class="s" x="377" y="297" text-anchor="middle">stages 1, 4, 5, 6; each falls back to a heuristic if the model is off, fails or times out</text>
+  <text class="s" x="377" y="308" text-anchor="middle">(30 s per stage, 45 s per question)</text>
+  <path class="d" d="M210,262 L210,232"/>
+  <path class="d" d="M375,262 L375,232"/>
+  <path class="d" d="M545,262 L545,232"/>
+  <path class="d" d="M150,262 C120,240 120,150 150,132"/>
+</svg>

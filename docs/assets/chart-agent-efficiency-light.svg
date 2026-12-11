@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="880" height="384" rx="10" fill="#ffffff"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#191919">Fewer model calls, half the wait</text>
+<text x="24" y="56" font-size="12.5" fill="#666666">Same 7-turn session before and after the Oct 27 agent changes. Identical results in both runs; cold start excluded.</text>
+<rect x="650" y="24" width="12" height="12" rx="2" fill="#b4bcc6"/><text x="668" y="34" font-size="12" fill="#666666">Before</text>
+<rect x="730" y="24" width="12" height="12" rx="2" fill="#257de0"/><text x="748" y="34" font-size="12" fill="#666666">After</text>
+<text x="174.0" y="80" font-size="13" font-weight="600" fill="#191919">Model calls per turn<tspan font-weight="400" fill="#666666">  ·  30 → 19 total</tspan></text>
+<line x1="174.0" y1="92" x2="174.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="174.0" y="346" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="273.0" y1="92" x2="273.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="273.0" y="346" font-size="11" text-anchor="middle" fill="#666666">2</text>
+<line x1="372.0" y1="92" x2="372.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="372.0" y="346" font-size="11" text-anchor="middle" fill="#666666">4</text>
+<line x1="471.0" y1="92" x2="471.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="471.0" y="346" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<line x1="174.0" y1="92" x2="174.0" y2="330" stroke="#c4c9cf" stroke-width="1"/>
+<g><title>Q1 ML advising: before 5, after 4</title>
+<path d="M174.0,97 H417.5 Q421.5,97 421.5,101 V104 Q421.5,108 417.5,108 H174.0 Z" fill="#b4bcc6"/>
+<path d="M174.0,110 H368.0 Q372.0,110 372.0,114 V117 Q372.0,121 368.0,121 H174.0 Z" fill="#257de0"/>
+<text x="377.0" y="119.5" font-size="11" fill="#191919">4</text>
+</g>
+<g><title>Q2 CS + ML: before 5, after 4</title>
+<path d="M174.0,131 H417.5 Q421.5,131 421.5,135 V138 Q421.5,142 417.5,142 H174.0 Z" fill="#b4bcc6"/>
+<path d="M174.0,144 H368.0 Q372.0,144 372.0,148 V151 Q372.0,155 368.0,155 H174.0 Z" fill="#257de0"/>
+<text x="377.0" y="153.5" font-size="11" fill="#191919">4</text>
+</g>
+<g><title>Q3 Find two names: before 4, after 3</title>
+<path d="M174.0,165 H368.0 Q372.0,165 372.0,169 V172 Q372.0,176 368.0,176 H174.0 Z" fill="#b4bcc6"/>
+<path d="M174.0,178 H318.5 Q322.5,178 322.5,182 V185 Q322.5,189 318.5,189 H174.0 Z" fill="#257de0"/>
+<text x="327.5" y="187.5" font-size="11" fill="#191919">3</text>
+</g>
+<g><title>Q4 Compare them: before 5, after 3</title>
+<path d="M174.0,199 H417.5 Q421.5,199 421.5,203 V206 Q421.5,210 417.5,210 H174.0 Z" fill="#b4bcc6"/>
+<path d="M174.0,212 H318.5 Q322.5,212 322.5,216 V219 Q322.5,223 318.5,223 H174.0 Z" fill="#257de0"/>
+<text x="327.5" y="221.5" font-size="11" fill="#191919">3</text>
+</g>
+<g><title>Q5 Their lab sites: before 4, after 0</title>
+<path d="M174.0,233 H368.0 Q372.0,233 372.0,237 V240 Q372.0,244 368.0,244 H174.0 Z" fill="#b4bcc6"/>
+
+<text x="179.0" y="255.5" font-size="11" fill="#191919">0</text>
+</g>
+<g><title>Q6 Recruiting, funding: before 5, after 4</title>
+<path d="M174.0,267 H417.5 Q421.5,267 421.5,271 V274 Q421.5,278 417.5,278 H174.0 Z" fill="#b4bcc6"/>
+<path d="M174.0,280 H368.0 Q372.0,280 372.0,284 V287 Q372.0,291 368.0,291 H174.0 Z" fill="#257de0"/>
+<text x="377.0" y="289.5" font-size="11" fill="#191919">4</text>
+</g>
+<g><title>Q7 Cell wall: before 2, after 1</title>
+<path d="M174.0,301 H269.0 Q273.0,301 273.0,305 V308 Q273.0,312 269.0,312 H174.0 Z" fill="#b4bcc6"/>
+<path d="M174.0,314 H219.5 Q223.5,314 223.5,318 V321 Q223.5,325 219.5,325 H174.0 Z" fill="#257de0"/>
+<text x="228.5" y="323.5" font-size="11" fill="#191919">1</text>
+</g>
+<text x="547.0" y="80" font-size="13" font-weight="600" fill="#191919">Seconds per turn<tspan font-weight="400" fill="#666666">  ·  72.8 s → 36.4 s total</tspan></text>
+<line x1="547.0" y1="92" x2="547.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="547.0" y="346" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="646.0" y1="92" x2="646.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="646.0" y="346" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<line x1="745.0" y1="92" x2="745.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="745.0" y="346" font-size="11" text-anchor="middle" fill="#666666">12</text>
+<line x1="844.0" y1="92" x2="844.0" y2="330" stroke="#e6e8eb" stroke-width="1"/>
+<text x="844.0" y="346" font-size="11" text-anchor="middle" fill="#666666">18</text>
+<line x1="547.0" y1="92" x2="547.0" y2="330" stroke="#c4c9cf" stroke-width="1"/>
+<g><title>Q1 ML advising: before 15.8, after 9.9</title>
+<path d="M547.0,97 H802.908 Q806.908,97 806.908,101 V104 Q806.908,108 802.908,108 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,110 H705.6899999999999 Q709.6899999999999,110 709.6899999999999,114 V117 Q709.6899999999999,121 705.6899999999999,121 H547.0 Z" fill="#257de0"/>
+<text x="714.7" y="119.5" font-size="11" fill="#191919">9.9</text>
+</g>
+<g><title>Q2 CS + ML: before 11.8, after 8.0</title>
+<path d="M547.0,131 H738.2445 Q742.2445,131 742.2445,135 V138 Q742.2445,142 738.2445,142 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,144 H675.0165 Q679.0165,144 679.0165,148 V151 Q679.0165,155 675.0165,155 H547.0 Z" fill="#257de0"/>
+<text x="684.0" y="153.5" font-size="11" fill="#191919">8.0</text>
+</g>
+<g><title>Q3 Find two names: before 6.7, after 4.7</title>
+<path d="M547.0,165 H654.0285 Q658.0285,165 658.0285,169 V172 Q658.0285,176 654.0285,176 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,178 H620.385 Q624.385,178 624.385,182 V185 Q624.385,189 620.385,189 H547.0 Z" fill="#257de0"/>
+<text x="629.4" y="187.5" font-size="11" fill="#191919">4.7</text>
+</g>
+<g><title>Q4 Compare them: before 16.6, after 5.0</title>
+<path d="M547.0,199 H817.56 Q821.56,199 821.56,203 V206 Q821.56,210 817.56,210 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,212 H625.5165 Q629.5165,212 629.5165,216 V219 Q629.5165,223 625.5165,223 H547.0 Z" fill="#257de0"/>
+<text x="634.5" y="221.5" font-size="11" fill="#191919">5.0</text>
+</g>
+<g><title>Q5 Their lab sites: before 11.0, after 0.0</title>
+<path d="M547.0,233 H724.1205 Q728.1205,233 728.1205,237 V240 Q728.1205,244 724.1205,244 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,246 H547.0 Q547.1155,246 547.1155,246.1155 V256.8845 Q547.1155,257 547.0,257 H547.0 Z" fill="#257de0"/>
+<text x="552.1" y="255.5" font-size="11" fill="#191919">0.0</text>
+</g>
+<g><title>Q6 Recruiting, funding: before 7.2, after 6.0</title>
+<path d="M547.0,267 H661.1565 Q665.1565,267 665.1565,271 V274 Q665.1565,278 661.1565,278 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,280 H642.429 Q646.429,280 646.429,284 V287 Q646.429,291 642.429,291 H547.0 Z" fill="#257de0"/>
+<text x="651.4" y="289.5" font-size="11" fill="#191919">6.0</text>
+</g>
+<g><title>Q7 Cell wall: before 3.7, after 2.8</title>
+<path d="M547.0,301 H604.182 Q608.182,301 608.182,305 V308 Q608.182,312 604.182,312 H547.0 Z" fill="#b4bcc6"/>
+<path d="M547.0,314 H589.299 Q593.299,314 593.299,318 V321 Q593.299,325 589.299,325 H547.0 Z" fill="#257de0"/>
+<text x="598.3" y="323.5" font-size="11" fill="#191919">2.8</text>
+</g>
+<text x="24" y="113" font-size="12" fill="#191919">Q1 ML advising</text>
+<text x="24" y="147" font-size="12" fill="#191919">Q2 CS + ML</text>
+<text x="24" y="181" font-size="12" fill="#191919">Q3 Find two names</text>
+<text x="24" y="215" font-size="12" fill="#191919">Q4 Compare them</text>
+<text x="24" y="249" font-size="12" fill="#191919">Q5 Their lab sites</text>
+<text x="24" y="283" font-size="12" fill="#191919">Q6 Recruiting, funding</text>
+<text x="24" y="317" font-size="12" fill="#191919">Q7 Cell wall</text>
+<text x="24" y="372" font-size="11" fill="#666666">Source: docs/AGENT_QUALITY_LATENCY_2026-10-27.md · real model, index and OpenAI API · one representative run (three runs: 34.8–40.8 s)</text>
+</svg>
