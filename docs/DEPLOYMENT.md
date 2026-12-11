@@ -1,5 +1,9 @@
 # Deployment Guide
 
+**Current production:** website <https://emorycompass.com> (Vercel; `www.emorycompass.com` and
+`emory-compass.vercel.app` redirect there), API <https://lucylqccc-emory-compass-api.hf.space> (Hugging Face Space
+`lucylqccc/emory-compass-api`).
+
 Emory Compass runs as two services plus the Supabase project the team already uses:
 
 | Piece | Host | Free tier | Deploys from |

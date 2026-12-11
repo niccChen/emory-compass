@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="880" height="350" rx="10" fill="#0d1117"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#efefef">Usability test: every task completed by all 10 testers</text>
+<text x="24" y="56" font-size="12.5" fill="#9c9c9c">Sprint 10, round 1. 10 AI-simulated testers (not real students). The two help cases led to fixes, re-tested in round 2.</text>
+<rect x="580" y="24" width="12" height="12" rx="2" fill="#338ced"/><text x="598" y="34" font-size="12" fill="#9c9c9c">Done unaided</text>
+<rect x="700" y="24" width="12" height="12" rx="2" fill="#e76624"/><text x="718" y="34" font-size="12" fill="#9c9c9c">Needed a hint</text>
+<text x="694" y="76" font-size="11.5" font-weight="600" fill="#9c9c9c">Median time (round 1 → 2)</text>
+<line x1="224.0" y1="84" x2="224.0" y2="276" stroke="#262b31"/>
+<text x="224.0" y="292" font-size="11" text-anchor="middle" fill="#9c9c9c">0</text>
+<line x1="439.0" y1="84" x2="439.0" y2="276" stroke="#262b31"/>
+<text x="439.0" y="292" font-size="11" text-anchor="middle" fill="#9c9c9c">5</text>
+<line x1="654.0" y1="84" x2="654.0" y2="276" stroke="#262b31"/>
+<text x="654.0" y="292" font-size="11" text-anchor="middle" fill="#9c9c9c">10</text>
+<text x="439.0" y="308" font-size="11" text-anchor="middle" fill="#9c9c9c">testers</text>
+<g><title>T1 Create an account: 10 unaided, 0 needed a hint, median 100 s</title>
+<path d="M224,91.0 H650.0 Q654.0,91.0 654.0,95.0 V105.0 Q654.0,109.0 650.0,109.0 H224 Z" fill="#338ced"/>
+<text x="648.0" y="104.0" font-size="11" text-anchor="end" fill="#ffffff">10</text>
+<text x="24" y="104.0" font-size="12" fill="#efefef">T1 Create an account</text>
+<text x="694" y="104.0" font-size="12" fill="#efefef">100 s</text>
+</g>
+<g><title>T2 Find and save an event: 10 unaided, 0 needed a hint, median 39 s</title>
+<path d="M224,123.0 H650.0 Q654.0,123.0 654.0,127.0 V137.0 Q654.0,141.0 650.0,141.0 H224 Z" fill="#338ced"/>
+<text x="648.0" y="136.0" font-size="11" text-anchor="end" fill="#ffffff">10</text>
+<text x="24" y="136.0" font-size="12" fill="#efefef">T2 Find and save an event</text>
+<text x="694" y="136.0" font-size="12" fill="#efefef">39 s</text>
+</g>
+<g><title>T3 Add a next step: 10 unaided, 0 needed a hint, median 45 s</title>
+<path d="M224,155.0 H650.0 Q654.0,155.0 654.0,159.0 V169.0 Q654.0,173.0 650.0,173.0 H224 Z" fill="#338ced"/>
+<text x="648.0" y="168.0" font-size="11" text-anchor="end" fill="#ffffff">10</text>
+<text x="24" y="168.0" font-size="12" fill="#efefef">T3 Add a next step</text>
+<text x="694" y="168.0" font-size="12" fill="#efefef">45 s</text>
+</g>
+<g><title>T4 Remind me 5 days before: 8 unaided, 2 needed a hint, median 79 s → 51 s</title>
+<rect x="224" y="187.0" width="343.0" height="18" fill="#338ced"/>
+<path d="M569.0,187.0 H650.0 Q654.0,187.0 654.0,191.0 V201.0 Q654.0,205.0 650.0,205.0 H569.0 Z" fill="#e76624"/>
+<text x="562.0" y="200.0" font-size="11" text-anchor="end" fill="#ffffff">8</text>
+<text x="660" y="200.0" font-size="11" fill="#efefef">+2</text>
+<text x="24" y="200.0" font-size="12" fill="#efefef">T4 Remind me 5 days before</text>
+<text x="694" y="200.0" font-size="12" fill="#efefef">79 s → 51 s</text>
+</g>
+<g><title>T5 Turn off one email: 9 unaided, 1 needed a hint, median 22 s → 18 s</title>
+<rect x="224" y="219.0" width="386.0" height="18" fill="#338ced"/>
+<path d="M612.0,219.0 H650.0 Q654.0,219.0 654.0,223.0 V233.0 Q654.0,237.0 650.0,237.0 H612.0 Z" fill="#e76624"/>
+<text x="605.0" y="232.0" font-size="11" text-anchor="end" fill="#ffffff">9</text>
+<text x="660" y="232.0" font-size="11" fill="#efefef">+1</text>
+<text x="24" y="232.0" font-size="12" fill="#efefef">T5 Turn off one email</text>
+<text x="694" y="232.0" font-size="12" fill="#efefef">22 s → 18 s</text>
+</g>
+<g><title>T6 Ask about an event: 10 unaided, 0 needed a hint, median 39 s</title>
+<path d="M224,251.0 H650.0 Q654.0,251.0 654.0,255.0 V265.0 Q654.0,269.0 650.0,269.0 H224 Z" fill="#338ced"/>
+<text x="648.0" y="264.0" font-size="11" text-anchor="end" fill="#ffffff">10</text>
+<text x="24" y="264.0" font-size="12" fill="#efefef">T6 Ask about an event</text>
+<text x="694" y="264.0" font-size="12" fill="#efefef">39 s</text>
+</g>
+<text x="24" y="338" font-size="11" fill="#9c9c9c">Source: docs/AI_TESTING.md. Average ease of setting up reminders rose from 3.9 to 4.1 out of 5 after the fixes.</text>
+</svg>
