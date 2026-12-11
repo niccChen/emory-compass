@@ -46,7 +46,7 @@ small ones.
 
 Technical sustainability means the next team can understand, run, change and trust the system.
 
-- **Tests and CI.** 443 backend tests (`tests/`) and 74 frontend tests (`frontend/tests/`) cover retrieval,
+- **Tests and CI.** 449 backend tests (`tests/`) and 78 frontend tests (`frontend/tests/`) cover retrieval,
   evidence checks, conversation state, planner logic, reminders, eligibility and catalog-source rules. GitHub
   Actions runs them on every push, plus a typecheck and production build. The **API image** workflow builds the
   deployable container and runs a search against it.
