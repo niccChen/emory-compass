@@ -1,145 +1,213 @@
 # Emory Compass User Guide
 
-Emory Compass helps Emory students find faculty to work with, academic and career events, and internship
-resources, then keep track of what to do next. Every result links to the official Emory page it came from.
+*Team Plan D: Nicole Chen, Alice Li, Peter Chen, David Li, Lucy Li · CS 370, Emory University, Fall 2026*
 
-**Open it at <https://emorycompass.com>.** Nothing to install: it works in any modern browser on a laptop or a
-phone.
+Emory Compass helps Emory students find research, events and career resources, and keep track of what to do
+next. This information is usually spread over faculty pages, lab sites, department sites, the career center and
+Handshake, so it is hard to know where to start. Compass puts a checked set of these opportunities in one place.
+You can browse them, ask questions in plain English, and save the ones you care about with deadlines and tasks.
 
-This guide takes about five minutes to read. It covers the three pages in the top navigation:
-**Explore**, **Ask Compass**, and **My Space**, and ends with answers to common questions.
+Compass is built for Emory undergraduates, especially first- and second-year students. This guide assumes you
+have never used it.
 
-> Emory Compass is an independent student project, not an official Emory University service. Before you
-> apply, register or email someone, open the original source to confirm eligibility, deadlines and details.
+> Compass is a student project, not an official Emory service. Always check important details, such as
+> deadlines and who can attend, on the original page.
 
-## Do I need an account?
+**Contents:** [1. Getting started](#1-getting-started) · [2. Explore](#2-explore-browse-the-catalog) ·
+[3. Ask Compass](#3-ask-compass) · [4. My Space](#4-my-space) · [5. Your profile and reminders](#5-your-profile-and-reminders) ·
+[6. Common questions](#6-common-questions) · [7. Privacy](#7-privacy) · [Try it yourself](#try-it-yourself)
 
-No. You can use everything without signing in; your saved items, tasks and conversations then stay in this
-browser only.
+## 1. Getting started
 
-Sign in when you want your plan on any device and email reminders:
+Go to **<https://emorycompass.com>**. It works in any browser on a laptop or a phone, and there is nothing to
+install. The menu at the top has three pages: **Explore**, **Ask Compass** and **My Space**.
 
-1. Click **Sign in** (top right) and choose **Create account**.
-2. Use your **@emory.edu** email. Other addresses are not accepted.
-3. Fill in your name, undergraduate major (or *Undecided*) and expected graduation year, choose which emails
-   you want, and click the link in the confirmation email.
+**You don't need an account.** Explore, Ask Compass and My Space all work without one. Anything you save stays in
+the browser you are using.
 
-Anything you saved as a guest in this browser can be brought into your account after you sign in.
+**Create an account** if you want your plan on any device and reminders by email:
 
-## Explore: browse the catalog
+1. Click **Sign in** (top right), then **Create account**.
+2. Enter your **@emory.edu** email and a password. Other email addresses are not accepted.
+3. Open the confirmation email in your Emory inbox and click the link.
+4. Come back and sign in. Next time, just click **Sign in**, enter your email and password, and click
+   **Sign in to My Space**.
 
-Use Explore when you want to look around.
+When you sign in, the conversations and saved items from this browser move into your account. Click **Sign out**
+(top right) when you are done, especially on a shared computer.
 
-![Explore page with the search box, type filters and catalog cards.](assets/guide-explore.png)
+## 2. Explore: browse the catalog
 
-- **Search** by topic, name or keyword, for example *NLP*, *consulting* or *Handshake*.
-- **Filter** with the chips: *All*, *Research*, *Academic events*, *Career events*, *Internship resources*.
-- Each card shows where the information came from and when it was last checked. **Needs re-verification**
-  means the source is due for another check, so confirm it on the original page.
-- Event cards show **Who can attend** when the source lists an audience, plus **Invite-only** or
-  **Registration required** when they apply. Past events are hidden.
-- Open **Source evidence** to read the exact passage from the official page.
-- Click **Save to My Space** to keep a card for later.
+Click **Explore** to look through everything Compass knows about. The catalog is small on purpose, and every
+record links back to the official page it came from. It has four kinds of records: faculty research profiles,
+academic events, career events (for example from Career and Professional Development) and internship resources.
+Events that have already happened are hidden.
 
-## Ask Compass: ask in your own words
+![The Explore page: a search box, category filters and record cards.](assets/guide-explore.png)
 
-Use Ask Compass when you know what you want but not where to find it.
+**To narrow the list,** type in the search box (try *NLP*, *consulting* or *Handshake*) or click a category:
+All, Research, Academic events, Career events, Internship resources.
 
-![Ask Compass answering a question about NLP professors, with source links and result cards to compare.](assets/guide-ask.png)
+**Each card shows:**
 
-1. Type a question and press **Enter** (use **Shift+Enter** for a new line). Try:
+- **Type and status.** For example *Research* or *Career event*, marked **Active** or **Needs re-verification**.
+  *Needs re-verification* means the team last checked it more than 45 days ago, so confirm it on the source page.
+- **Last verified:** the date the team last checked the record.
+- **Details:** department or office and a short description. Events also show the date, place and, when the
+  source says, **Who can attend**. Some show **Invite-only** or **Registration required**.
+- **Source evidence:** click it to read the exact text from the official page.
+- **Links:** Official source (or Official profile, Personal website, Lab website), and sometimes Registration
+  details.
+- **Save to My Space:** keeps the record in your plan. The button changes to **Saved**.
+
+## 3. Ask Compass
+
+Use **Ask Compass** when you know what you are looking for but not where to find it. You type in plain English,
+and Compass finds matching records in the catalog and writes a short answer.
+
+![Ask Compass answering a question about NLP professors, with the sources it used.](assets/guide-ask.png)
+
+1. Type a question and press **Enter** (**Shift+Enter** starts a new line). For example:
    - *Find Computer Science professors working on natural language processing.*
-   - *Career events about consulting in January.*
+   - *Career events about consulting.*
    - *Professors in Biology who study neuroscience.*
-2. Compass answers from the same catalog as Explore and links every claim to its source. It does not search the
-   live web, so "no match" means the catalog has nothing on it yet, not that the opportunity does not exist.
-3. Keep going with a follow-up, such as *only the ones who work on AI in healthcare*.
-4. Work with the result cards:
-   - **Select to compare** two to four cards, then **Compare selected** for a side-by-side view of what they have
-     in common and what sets them apart.
-   - Select one card and choose **Find similar** to see related people or opportunities.
-   - **Refine results** to narrow the current list without starting over.
-5. Each conversation is saved. Use **New conversation** to start fresh and **Conversation history** to reopen,
-   **Archive** or **Restore** earlier ones.
+2. Read the answer. The records it used are listed under **Sources**. Click **Check the supporting evidence** to
+   see the text each claim comes from.
+3. Keep going with a follow-up in the box at the bottom, such as *only the ones who work on AI in healthcare*.
 
-## My Space: turn ideas into a plan
+**Work with the results** under *A few possibilities to explore*:
 
-My Space keeps everything you are working toward. It has four tabs.
+- **Compare:** tick 2 to 4 cards and click **Compare selected**. You get a short comparison, a **Side by side**
+  table (department, focus, topics, audience, location, last checked) and what the options have in common and
+  what sets them apart.
+- **Find similar:** tick one card and click **Find similar**.
+- **Refine results:** narrow the current list without starting over.
 
-![My Space overview with counts of saved opportunities and tasks, next steps and upcoming deadlines.](assets/guide-my-space.png)
+![Comparing two professors: a short summary and a side-by-side table.](assets/guide-compare.png)
 
-**Overview.** Counts of saved opportunities and tasks, what is due in the next 7 days, and your next deadlines
-*On the horizon*. Reminder banners appear here; use **Mark as read** for one or **Dismiss all**. Panels for
-**New for you** (new catalog items matching your major or interests) and **Event updates** (a saved event changed
-time or place; click **Got it** once you've seen it) show up when there is something to report.
+Compass only answers from the catalog. It does not search the web. If the catalog doesn't say something, Compass
+tells you instead of guessing. For example, it will not claim a professor has open student positions.
 
-**Saved opportunities.** Everything you saved from Explore or Ask Compass. For each item you can:
+Your conversations are saved. Click **New conversation** to start fresh, and **Conversation history** to reopen,
+archive or restore an earlier one.
 
-- set a status: *Interested*, *Preparing*, *Contacted*, *Applied*, *Attended* or *Completed*;
-- add a personal deadline and notes;
-- **Add task** for concrete next steps with their own due dates.
+## 4. My Space
 
-Use **Add opportunity** to save something that is not in the catalog, such as an internship posting, with its
-link, organization, deadline and notes. Search, filter by type or status, and sort by deadline or title.
+My Space is your plan: the opportunities you saved, your deadlines and your next steps. It has four tabs on the
+left.
 
-**My tasks.** All your tasks in one list, ordered by deadline. Check them off as you go.
+![My Space overview: counts of saved items and tasks, your next steps and upcoming deadlines.](assets/guide-my-space.png)
 
-**My profile.** Your name, major or program, graduation year, and optional research or career interests. Here
-you also choose how Compass reminds you:
+- **Overview:** how many opportunities you saved, tasks to do, items due in the next 7 days and tasks completed.
+  Below that, **Your next steps** (open tasks) and **On the horizon** (your next deadlines, including overdue
+  ones). Reminders and updates also appear here.
+- **My tasks:** all your tasks in one list, soonest first.
+- **Saved opportunities:** everything you saved, with search, filters and sorting. Saved events move to
+  **Past events** after they end.
+- **My profile:** your details and reminder settings (section 5).
 
-- **In-site reminders**, **Email reminders**, or both (or **No reminders**), and how far ahead: 30, 14, 7, 3 or
-  1 days before a deadline, or another time you choose.
-- **Message center:** for each kind of message (deadline reminders, overdue alerts, a daily summary, new matches,
-  event changes), choose whether it appears in My Space, arrives by email, or both.
-- **Send me a test email** to check that Compass emails reach your inbox.
+**To plan an opportunity,** open **Saved opportunities** and click **Manage plan** on it:
 
-Every email has an unsubscribe link at the bottom. It works without signing in and lets you stop one kind of
-email or all of them.
+1. Set a **Status** (Interested, Preparing, Contacted, Applied, Attended or Completed), a **Personal deadline** and
+   **Notes**, then click **Save changes**.
+2. Under **Next steps**, type a task (for example *Register for the info session*), pick a **Task due date** and
+   click **Add task**.
+3. Tick a task when it's done. To drop the opportunity, click **Remove from my plan**.
 
-## Tips
+Found something that isn't in the catalog, like an internship posting? Click **Add opportunity** to add it
+yourself, with a link, organization, deadline and notes.
 
-- Start broad, then narrow with a follow-up instead of rewriting your question.
-- Save as you go; it is easier to compare options in My Space later.
-- Add tasks with dates, such as *email Prof. X*, *update resume* or *submit application*, so reminders can help.
-- If something looks wrong or out of date, trust the official source and let the team know.
+## 5. Your profile and reminders
 
-## Common questions
+Open **My Space → My profile**. Fill in **Your name**, **Graduation year** and **Undergraduate major**. Two fields
+are optional:
 
-**My first search takes a long time or fails.**
-The server sleeps after a long quiet period and needs a minute or two to wake up. Wait a moment and try again.
-Ask Compass answers usually take 10–30 seconds because Compass reviews the evidence before it replies.
+- **Research interests:** topics separated by commas, up to 12, for example *natural language processing, public
+  health*.
+- **Career interests:** for example *software engineering, medicine*.
+
+Your interests and major don't change search results. Compass uses them only to tell you about new records that
+match (**New for you**).
+
+Then choose how Compass reminds you. Click **Save profile** when you're done; the bar at the bottom shows whether
+your changes are saved.
+
+![Reminder settings: reminder methods, timing and the message center.](assets/guide-reminders.png)
+
+- **Reminder preferences:** **In-site reminders** (shown in My Space), **Email reminders** (to your Emory email,
+  needs an account) or **No reminders**.
+- **When should we remind you?** Any of 1 month, 2 weeks, 1 week, 3 days or 1 day before, or **Another time**.
+  These apply to every deadline in My Space.
+- **Message center:** turn each kind of message on or off, separately for **Show in My Space** and
+  **Send by email**:
+  - **Deadline reminders:** at the times you picked.
+  - **Overdue alerts:** a deadline passed and the item isn't finished.
+  - **Daily summary:** one morning email with everything due in the next 7 days.
+  - **New for you:** new professors, events or resources that match your major or interests.
+  - **Event changes:** a saved event changed time or place, or was removed.
+- **Send me a test email** checks that Compass emails reach your inbox.
+
+Emails come from **reminders@emorycompass.com**. Every email has an unsubscribe link at the bottom. It works
+without signing in and lets you stop one kind of email or all of them. To turn emails back on, switch them on
+again in the Message center.
+
+## 6. Common questions
+
+**The first search is slow, or it fails.**
+The server goes to sleep when nobody has used it for a while and takes a minute or two to wake up. Wait a moment
+and try again. A normal Ask Compass answer takes 10 to 30 seconds, because Compass checks the answer against the
+sources before showing it.
 
 **I didn't get the confirmation email.**
-Check your Emory spam or quarantine folder, wait a few minutes, and make sure you signed up with an `@emory.edu`
-address.
-
-**What does "Needs re-verification" mean?**
-The team last checked that record against its official page more than 45 days ago. The information may still be
-correct, but open **Source evidence** or the original link and confirm it before you act on it.
+Check your spam or quarantine folder and wait a few minutes. Make sure you signed up with your @emory.edu address.
 
 **Compass can't find a professor, event or program I know exists.**
-The catalog is a curated selection, not every Emory page. "No match" means Compass doesn't have it yet. Search the
-department's site directly, and tell the team so it can be added.
+The catalog is a hand-checked selection, not every Emory page. "No match" means Compass doesn't have it yet, not
+that it doesn't exist. Look on the department's own site.
 
-**An event I saved disappeared from Explore.**
-Past events are hidden from Explore and Ask Compass. If you saved it, it stays in My Space.
+**An event disappeared from Explore.**
+Past events are hidden. If you saved it, you'll still find it under **Past events** in Saved opportunities.
 
-**I saved things before signing in. Are they lost?**
-No. Guest items stay in this browser, and Compass offers to bring them into your account after you sign in. On a
-different browser or device, guest items won't appear.
+**I saved things before I made an account. Are they gone?**
+No. They move into your account the first time you sign in on that browser. Items saved in a different browser
+or on another device won't come with them.
 
 **How do I stop the emails?**
-Click the unsubscribe link at the bottom of any Compass email, or change your choices under **My profile →
-Message center**.
+Click the unsubscribe link at the bottom of any Compass email, or turn email off in **My profile**.
 
-**Something on a card is wrong.**
-Trust the official source, and let the team know so the record can be corrected.
+**Something on a card looks wrong.**
+Trust the official page, and let the team know so we can fix the record.
 
-## Privacy
+## 7. Privacy
 
-- Signed-in data (plans, tasks, conversations, settings) is stored in the project's Supabase database. Row-level
-  security lets only you read or change your own records.
-- Guest data stays in your browser's local storage and is not sent to the database.
-- Questions you ask are sent to the Compass API to search the catalog. When the team has enabled OpenAI, your
-  question and the matching catalog passages are also sent to OpenAI to write the answer.
-- Compass never applies, registers or sends messages on your behalf.
+- Without an account, your saved items, tasks and conversations stay in your browser and are not sent to our
+  database.
+- With an account, your plan, tasks, conversations and settings are stored in the project's database. Only you
+  can read or change your own records.
+- Questions you type in Ask Compass are sent to the Compass server to search the catalog. Your question and the
+  matching catalog text are also sent to OpenAI to write the answer.
+- Compass never applies, registers or sends messages for you.
+
+## Try it yourself
+
+These ten steps take about 15 minutes and cover every main feature.
+
+1. Go to <https://emorycompass.com>. Without signing in, click **Explore** and note how many records are listed.
+2. Click the **Career events** tab and search for *finance*. On one card, open **Source evidence**, then click the
+   official source link.
+3. Find one record marked **Active** and one marked **Needs re-verification**. Compare their **Last verified**
+   dates.
+4. Click **Save to My Space** on an event and check that the button changes to **Saved**.
+5. Open **Ask Compass** and ask: *Find Computer Science professors working on natural language processing.* Click
+   **Check the supporting evidence**.
+6. Tick two professor cards and click **Compare selected**. Read the **Side by side** table.
+7. Ask whether one of those professors has open student positions. Compass should say the catalog doesn't confirm
+   it, instead of guessing.
+8. Click **Sign in → Create account** and register with your Emory email. After you confirm and sign in, check
+   that your conversation and saved event are in your account.
+9. In **My Space → Saved opportunities**, click **Manage plan**. Set the status to **Preparing**, add a personal
+   deadline, and add a task with a due date. Find it on the **Overview** under **Your next steps** and
+   **On the horizon**, then tick it as done.
+10. In **My profile**, fill in your name, graduation year and major. Choose **Email reminders** and **1 week
+    before**, click **Send me a test email**, then **Save profile**. In the email, click the unsubscribe link, then
+    turn that reminder back on in **My profile**.
