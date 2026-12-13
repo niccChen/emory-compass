@@ -8,9 +8,9 @@
     "url": "https://computerscience.emory.edu/people/index.html",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 45,
-    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "check_scope": "AI-assisted review of the directory and cited passages. Human validation pending.",
     "notes": "Complete list of 31 core CS faculty with research areas, bios and personal or lab links. The research-faculty page (research/research-faculty.html) lists only a subset. A profile does not establish current recruiting availability.",
     "also_relevant_to": [],
     "affiliation_basis": "CS official departmental page",
@@ -64,7 +64,7 @@
       {
         "faculty_id": "faculty-paul-townend",
         "use": "keyword",
-        "count": 1
+        "count": 3
       },
       {
         "faculty_id": "faculty-steven-la-fleur",
@@ -467,9 +467,9 @@
     "url": "https://datascience.emory.edu/people/index.html",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 45,
-    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "check_scope": "AI-assisted review of the directory and cited passages. Human validation pending.",
     "notes": "26 core faculty (affiliated, visiting and postdoc excluded), each linked to a DDS bio page. Choi is recorded under CS and Arbilly under Biology. Follow individual profiles for research details; a profile does not establish current recruiting availability.",
     "also_relevant_to": [],
     "affiliation_basis": "DDS official departmental page",
@@ -722,9 +722,9 @@
     "url": "https://nbb.emory.edu/people/index.html",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 45,
-    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "check_scope": "AI-assisted review of the directory and cited passages. Human validation pending.",
     "notes": "Faculty with primary NBB appointments (9 active; retired faculty and staff excluded). Each name links to an official bio page with research and courses. Affiliated faculty are on NBB-04 to NBB-07.",
     "also_relevant_to": [],
     "affiliation_basis": "NBB official departmental page",
@@ -1020,11 +1020,6 @@
     "used_by": [
       {
         "faculty_id": "faculty-anita-devineni",
-        "use": "status_note",
-        "count": 1
-      },
-      {
-        "faculty_id": "faculty-anita-devineni",
         "use": "student_note",
         "count": 2
       }
@@ -1153,9 +1148,9 @@
     "url": "https://biology.emory.edu/people/index.html",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 45,
-    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "check_scope": "AI-assisted review of the directory and cited passages. Human validation pending.",
     "notes": "40 faculty, each linked to an official bio page with research areas and descriptions. Bromberg is recorded under CS; the visiting professor is excluded. A profile does not establish current recruiting availability.",
     "also_relevant_to": [
       "NBB"
@@ -1173,9 +1168,9 @@
     "url": "https://chemistry.emory.edu/people/index.html",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 45,
-    "check_scope": "Source page and classification rechecked via web retrieval; not confirmation of vacancies",
+    "check_scope": "AI-assisted review of the directory and cited passages. Human validation pending.",
     "notes": "32 faculty tagged Faculty (emeritus, staff and associated faculty excluded). Each modal gives a tagline, official keywords and a group website. Some group sites state lab status (e.g. Kindt not taking students; Liebeskind lab closed). A profile does not establish current recruiting availability.",
     "also_relevant_to": [],
     "affiliation_basis": "Chemistry official departmental page",
@@ -1526,10 +1521,10 @@
     "url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-05",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 7,
-    "check_scope": "Existing catalog source registered; retains previous review date",
-    "notes": "Registry traceability only; not a new source verification in this change.",
+    "check_scope": "AI-assisted source review with human validation of the public guide",
+    "notes": "Emory guidance on finding employer events in Handshake and registering to attend.",
     "also_relevant_to": [],
     "affiliation_basis": "Official Emory page",
     "affiliation_evidence_url": "https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/",
@@ -1544,10 +1539,10 @@
     "url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
     "status": "ok",
     "check_method": "registry_review",
-    "last_checked": "2026-10-05",
+    "last_checked": "2026-12-13",
     "recheck_interval_days": 7,
-    "check_scope": "Existing catalog source registered; retains previous review date",
-    "notes": "Registry traceability only; not a new source verification in this change.",
+    "check_scope": "AI-assisted source review with human validation of the public guide",
+    "notes": "Emory guidance on education and experience sections and how to list skills.",
     "also_relevant_to": [],
     "affiliation_basis": "Official Emory page",
     "affiliation_evidence_url": "https://cpd.emory.edu/resources/what-to-include-in-your-resume/",
@@ -1653,7 +1648,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alejandro-sanchez-becerra",
@@ -1682,7 +1677,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-frank-mcdonald",
@@ -1701,7 +1696,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dave-civitello",
@@ -1713,19 +1708,18 @@
   {
     "id": "WEB-045143532f",
     "layer": "evidence_page",
-    "kind": "rejected_link",
+    "kind": "personal_site",
     "url": "https://www.elizabethmpenn.com/",
-    "status": "unreachable",
-    "note": "TLS certificate error; also fails in a browser.",
+    "status": "ok",
     "entry_source_ids": [
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-maggie-penn",
-        "use": "rejected_link",
+        "use": "personal_link",
         "count": 1
       }
     ]
@@ -1740,7 +1734,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-michael-c-heaven",
@@ -1759,12 +1753,12 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-paul-townend",
         "use": "keyword",
-        "count": 4
+        "count": 2
       },
       {
         "faculty_id": "faculty-paul-townend",
@@ -1788,7 +1782,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-pablo-montagnes",
@@ -1822,7 +1816,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-ilya-nemenman",
@@ -1856,7 +1850,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jacopo-di-iorio",
@@ -1885,7 +1879,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-lauren-klein",
@@ -1904,7 +1898,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kevin-mcalister",
@@ -1933,7 +1927,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-liang-zhao",
@@ -1962,7 +1956,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-lili-wang",
@@ -1981,7 +1975,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-john-w-patty",
@@ -2000,7 +1994,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-abhishek-ananth",
@@ -2029,7 +2023,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-zhiyun-gong",
@@ -2058,7 +2052,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-miguel-reyes",
@@ -2087,7 +2081,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yolanda-rankin",
@@ -2111,7 +2105,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-carl-yang",
@@ -2150,7 +2144,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-john-w-patty",
@@ -2184,7 +2178,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-clifford-carrubba",
@@ -2223,7 +2217,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-bruce-levin",
@@ -2242,7 +2236,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-simon-blakey",
@@ -2261,7 +2255,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-megan-cole",
@@ -2295,7 +2289,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-eric-battaglioli",
@@ -2314,7 +2308,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-arri-eisen",
@@ -2343,7 +2337,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-weihua-an",
@@ -2377,7 +2371,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-laura-ackerman-biegasiewicz",
@@ -2401,7 +2395,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-nosayba-el-sayed",
@@ -2425,7 +2419,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-emily-wall",
@@ -2459,7 +2453,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-sam-sober",
@@ -2478,7 +2472,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-megan-massa",
@@ -2502,7 +2496,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kate-o-toole",
@@ -2531,7 +2525,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-temiloluwa-prioleau",
@@ -2550,7 +2544,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-sandeep-soni",
@@ -2579,7 +2573,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-y-hin-ling",
@@ -2608,7 +2602,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-eugenia-rho",
@@ -2642,7 +2636,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-katia-koelle",
@@ -2671,7 +2665,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-deboleena-roy",
@@ -2705,7 +2699,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-katia-koelle",
@@ -2724,7 +2718,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-nicole-gerardo",
@@ -2743,7 +2737,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-megan-massa",
@@ -2772,7 +2766,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-josephine-bou-dagher",
@@ -2796,7 +2790,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dishita-turakhia",
@@ -2825,7 +2819,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-andreas-zufle",
@@ -2854,7 +2848,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-simon-blakey",
@@ -2873,7 +2867,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-skye-comstra",
@@ -2897,7 +2891,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-lauren-klein",
@@ -2931,7 +2925,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-patrick-cafferty",
@@ -2956,7 +2950,7 @@
       "NBB-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-deboleena-roy",
@@ -2975,7 +2969,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-michal-arbilly",
@@ -3004,7 +2998,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kevin-quinn",
@@ -3038,7 +3032,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-laura-ackerman-biegasiewicz",
@@ -3057,7 +3051,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_browser",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-james-t-kindt",
@@ -3086,7 +3080,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-wei-jin",
@@ -3120,7 +3114,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-huw-m-l-davies",
@@ -3144,7 +3138,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dennis-c-liotta",
@@ -3163,7 +3157,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-keith-easterling",
@@ -3197,7 +3191,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-steven-l-hernault",
@@ -3226,7 +3220,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-michal-arbilly",
@@ -3246,7 +3240,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-huw-m-l-davies",
@@ -3265,7 +3259,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-letian-dou",
@@ -3289,7 +3283,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-christine-m-dunham",
@@ -3301,18 +3295,19 @@
   {
     "id": "WEB-42ade29722",
     "layer": "evidence_page",
-    "kind": "personal_site",
+    "kind": "rejected_link",
     "url": "https://davidahirshberg.bitbucket.io/",
-    "status": "ok",
+    "status": "retired",
+    "note": "HTTP 410 on 2026-12-13. Use the official Emory faculty profile.",
     "entry_source_ids": [
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-david-hirshberg",
-        "use": "personal_link",
+        "use": "rejected_link",
         "count": 1
       }
     ]
@@ -3327,7 +3322,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-bruce-levin",
@@ -3356,7 +3351,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-fang-liu",
@@ -3380,7 +3375,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jaap-de-roode",
@@ -3409,7 +3404,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-david-g-lynn",
@@ -3428,7 +3423,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-daniela-buccella",
@@ -3447,7 +3442,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alexander-tolbert",
@@ -3466,7 +3461,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-lauren-klein",
@@ -3485,7 +3480,7 @@
       "CS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-michelangelo-grigni",
@@ -3504,7 +3499,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-robert-liu",
@@ -3523,7 +3518,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jitendra-thakur",
@@ -3552,7 +3547,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-david-gorkin",
@@ -3571,7 +3566,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dave-civitello",
@@ -3600,7 +3595,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dieter-jaeger",
@@ -3629,7 +3624,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-bill-wuest",
@@ -3658,7 +3653,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jo-guldi",
@@ -3687,7 +3682,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-leah-anderson-roesch",
@@ -3716,7 +3711,7 @@
       "CS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jinho-choi",
@@ -3735,7 +3730,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kyle-f-biegasiewicz",
@@ -3754,7 +3749,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-allison-stashko",
@@ -3783,7 +3778,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kai-shu",
@@ -3802,7 +3797,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-bob-wyttenbach",
@@ -3832,7 +3827,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alexander-tolbert",
@@ -3851,7 +3846,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yao-wang",
@@ -3870,7 +3865,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-li-xiong",
@@ -3899,7 +3894,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kristin-williams",
@@ -3928,7 +3923,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-rustom-antia",
@@ -3957,7 +3952,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alexander-escobar",
@@ -3981,7 +3976,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-raphael-f-ribeiro",
@@ -4000,7 +3995,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-leila-rieder",
@@ -4019,7 +4014,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-abbey-julian",
@@ -4048,7 +4043,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-peter-sentz",
@@ -4072,7 +4067,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-arri-eisen",
@@ -4091,7 +4086,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yao-wang",
@@ -4116,7 +4111,7 @@
       "CS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-davide-fossati",
@@ -4135,7 +4130,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-abhishek-ananth",
@@ -4154,7 +4149,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yana-bromberg",
@@ -4188,7 +4183,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jaap-de-roode",
@@ -4207,7 +4202,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-letian-dou",
@@ -4226,7 +4221,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-monika-raj",
@@ -4245,7 +4240,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-pablo-montagnes",
@@ -4264,7 +4259,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alex-grizzell",
@@ -4298,7 +4293,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alexa-iannitelli",
@@ -4327,7 +4322,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-matthew-ellis",
@@ -4351,7 +4346,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-matthew-ellis",
@@ -4370,7 +4365,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-hiroshi-shiozaki",
@@ -4399,7 +4394,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-khalid-salaita",
@@ -4418,7 +4413,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-eric-battaglioli",
@@ -4442,7 +4437,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-daniela-buccella",
@@ -4466,7 +4461,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jinho-choi",
@@ -4495,7 +4490,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-gordon-berman",
@@ -4524,7 +4519,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kai-shu",
@@ -4558,7 +4553,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-joyce-ho",
@@ -4577,7 +4572,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-vaidy-sunderam",
@@ -4606,7 +4601,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-hun-chung",
@@ -4625,7 +4620,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-maggie-penn",
@@ -4659,7 +4654,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-chris-beck",
@@ -4693,7 +4688,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yolanda-rankin",
@@ -4717,7 +4712,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-hun-chung",
@@ -4746,7 +4741,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-weihua-an",
@@ -4765,7 +4760,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-temiloluwa-prioleau",
@@ -4794,7 +4789,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-sam-sober",
@@ -4823,7 +4818,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-katherine-m-davis",
@@ -4852,7 +4847,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-leila-rieder",
@@ -4881,7 +4876,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kyle-f-biegasiewicz",
@@ -4905,7 +4900,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-steven-l-hernault",
@@ -4924,7 +4919,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jitendra-thakur",
@@ -4943,7 +4938,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-nicole-gerardo",
@@ -4972,7 +4967,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-david-gorkin",
@@ -5001,7 +4996,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-adam-glynn",
@@ -5035,7 +5030,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-malavika-murugan",
@@ -5064,7 +5059,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-joon-seok-kim",
@@ -5093,7 +5088,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-gillian-hue",
@@ -5122,7 +5117,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-anita-devineni",
@@ -5151,12 +5146,12 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-eugene-agichtein",
         "use": "keyword",
-        "count": 2
+        "count": 1
       },
       {
         "faculty_id": "faculty-eugene-agichtein",
@@ -5175,7 +5170,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-robert-liu",
@@ -5204,7 +5199,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-adam-glynn",
@@ -5223,7 +5218,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-francesco-evangelista",
@@ -5257,7 +5252,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-christine-m-dunham",
@@ -5276,7 +5271,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-michal-arbilly",
@@ -5295,7 +5290,7 @@
       "NBB-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-andrea-roeser-slawiak",
@@ -5324,7 +5319,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-michael-c-heaven",
@@ -5341,19 +5336,23 @@
   {
     "id": "WEB-aa0a9a28e7",
     "layer": "evidence_page",
-    "kind": "rejected_link",
+    "kind": "lab_site",
     "url": "https://nemenmanlab.org/",
-    "status": "unreachable",
-    "note": "Linked from the Biology bio; connection refused.",
+    "status": "ok",
     "entry_source_ids": [
       "BIO-01"
     ],
-    "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "check_method": "quote_script",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-ilya-nemenman",
-        "use": "rejected_link",
+        "use": "lab_link",
+        "count": 1
+      },
+      {
+        "faculty_id": "faculty-ilya-nemenman",
+        "use": "status_note",
         "count": 1
       }
     ]
@@ -5368,7 +5367,7 @@
       "CS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-youngjoong-kwon",
@@ -5387,7 +5386,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-jo-guldi",
@@ -5406,7 +5405,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-roger-deal",
@@ -5440,7 +5439,7 @@
       "CS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-temiloluwa-prioleau",
@@ -5459,7 +5458,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-craig-hadley",
@@ -5493,7 +5492,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-josephine-bou-dagher",
@@ -5517,7 +5516,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-shengpu-tang",
@@ -5551,7 +5550,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yolanda-rankin",
@@ -5570,7 +5569,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alejandro-sanchez-becerra",
@@ -5589,7 +5588,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_browser",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-lanny-liebeskind",
@@ -5608,7 +5607,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dennis-c-liotta",
@@ -5627,7 +5626,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-khalid-salaita",
@@ -5646,7 +5645,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-martha-barker",
@@ -5685,7 +5684,7 @@
       "CS-01"
     ],
     "check_method": "quote_browser",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-ali-emami",
@@ -5719,7 +5718,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-monika-raj",
@@ -5743,7 +5742,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-lili-wang",
@@ -5767,7 +5766,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-nic-vega",
@@ -5786,7 +5785,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-vincent-conticello",
@@ -5815,7 +5814,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-y-hin-ling",
@@ -5834,7 +5833,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-edward-nam",
@@ -5863,7 +5862,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-anita-corbett",
@@ -5892,7 +5891,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-nic-vega",
@@ -5921,7 +5920,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-skye-comstra",
@@ -5945,7 +5944,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-david-hirshberg",
@@ -5974,7 +5973,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-kevin-mcalister",
@@ -5993,7 +5992,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-alexander-tolbert",
@@ -6027,7 +6026,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-ho-jin-kim",
@@ -6052,7 +6051,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-rustom-antia",
@@ -6071,7 +6070,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-nosayba-el-sayed",
@@ -6095,7 +6094,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-david-g-lynn",
@@ -6114,7 +6113,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-sandeep-soni",
@@ -6133,7 +6132,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-iain-shepherd",
@@ -6162,7 +6161,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-dieter-jaeger",
@@ -6181,7 +6180,7 @@
       "CS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-joon-seok-kim",
@@ -6200,7 +6199,7 @@
       "CHEM-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-fang-liu",
@@ -6219,7 +6218,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-allison-wasson-nee-cuttner",
@@ -6248,7 +6247,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-mingji-dai",
@@ -6270,19 +6269,18 @@
   {
     "id": "WEB-edaaa552da",
     "layer": "evidence_page",
-    "kind": "rejected_link",
-    "url": "http://www.ruoxuanxiong.com/",
-    "status": "not_found",
-    "note": "Personal site linked from the DDS bio returns 404.",
+    "kind": "personal_site",
+    "url": "https://www.ruoxuanxiong.com/",
+    "status": "ok",
     "entry_source_ids": [
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-ruoxuan-xiong",
-        "use": "rejected_link",
+        "use": "personal_link",
         "count": 1
       }
     ]
@@ -6297,7 +6295,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-eladio-abreu",
@@ -6326,7 +6324,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-iain-shepherd",
@@ -6345,7 +6343,7 @@
       "BIO-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-levi-morran",
@@ -6374,7 +6372,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-allison-wasson-nee-cuttner",
@@ -6393,7 +6391,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-youngjoong-kwon",
@@ -6422,7 +6420,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-joyce-ho",
@@ -6456,7 +6454,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-anita-corbett",
@@ -6475,7 +6473,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-feng-zhai",
@@ -6504,7 +6502,7 @@
       "DDS-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-allison-stashko",
@@ -6523,7 +6521,7 @@
       "CHEM-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-raphael-f-ribeiro",
@@ -6548,7 +6546,7 @@
       "BIO-01"
     ],
     "check_method": "link_checked",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-levi-morran",
@@ -6567,7 +6565,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-eugene-agichtein",
@@ -6586,7 +6584,7 @@
       "CS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-yana-bromberg",
@@ -6605,7 +6603,7 @@
       "DDS-01"
     ],
     "check_method": "quote_script",
-    "last_checked": "2026-10-06",
+    "last_checked": "2026-12-13",
     "used_by": [
       {
         "faculty_id": "faculty-ruoxuan-xiong",

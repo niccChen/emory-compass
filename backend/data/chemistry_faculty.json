@@ -61,13 +61,13 @@
       "\"helping students develop a passion for chemistry\"",
       "laboratory methods, curriculum design, mentoring, structural biochemistry"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-antonio-brathwaite",
     "name": "Antonio Brathwaite",
     "department": "Chemistry",
-    "title": "Director of Undergraduate Research, Teaching Professor",
+    "title": "Director of Undergraduate Research, Nat C. Roberston Teaching Professor of Science and Society",
     "rank": "Teaching Professor",
     "appointment_type": "teaching",
     "admin_roles": [
@@ -127,7 +127,7 @@
       "\"committed to student engagement and success\"",
       "advising, spectroscopy, mentoring, undergraduate research"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-bill-wuest",
@@ -199,7 +199,7 @@
       "\"slaying superbugs one antibiotic at a time\"",
       "total synthesis, chemical biology, antibiotic development"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-christine-m-dunham",
@@ -268,7 +268,7 @@
       "\"deciphering mechanistic insights of novel pathways that promote antibiotic tolerance\"",
       "macromolecular complex structure/function"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-daniela-buccella",
@@ -338,7 +338,7 @@
       "\"shining new light on metals and reactive species in biology\"",
       "bioinorganic chemistry, chemical biology, molecular imaging"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-david-g-lynn",
@@ -413,7 +413,7 @@
       "\"design and construction of dynamic chemical networks\"",
       "systems chemistry, synthetic biology, biophysical chemistry"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-dennis-c-liotta",
@@ -488,13 +488,13 @@
       "\"discovering new drugs to address unmet medical needs\"",
       "HIV/AIDS, medicinal, synthetic organic, catalysis, drug discovery"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-doug-mulford",
     "name": "Doug Mulford",
     "department": "Chemistry",
-    "title": "Nat C. Roberston Teaching Professor of Science and Society",
+    "title": "Teaching Professor",
     "rank": "Teaching Professor",
     "appointment_type": "teaching",
     "admin_roles": [],
@@ -551,7 +551,7 @@
       "\"teaching with a pyrotechnic flair\"",
       "curriculum design, pedagogical innovation, demos, outreach"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-fang-liu",
@@ -626,7 +626,7 @@
       "\"small molecules, big data\"",
       "quantum chemistry, solvent effects, machine learning, excited states"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-feng-zhai",
@@ -708,7 +708,7 @@
       "\"passion into reaction mechanisms\"",
       "organometallic chemistry, catalysis, sustainability, mechanism, synthesis, reaction intermediates"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-francesco-evangelista",
@@ -777,7 +777,7 @@
       "\"we simulate the quantum world\"",
       "electronic structure theory, strongly correlated electrons, excited states"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-frank-mcdonald",
@@ -840,7 +840,7 @@
       "\"novel transformations enable unique strategies for chemical synthesis”",
       "chemical synthesis, catalysis, natural products, medicinal chemistry"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-huw-m-l-davies",
@@ -909,7 +909,7 @@
       "\"we aim to make organic molecules faster, cleaner, cheaper\"",
       "C-H functionalization, asymmetric catalysis, drug discovery"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-james-t-kindt",
@@ -990,7 +990,7 @@
       "\"predicting how molecular structure determines super-molecular aggregation\"",
       "self-assembly, surfactants, molecular dynamics, nucleation, lipids, proteins"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-julia-smith",
@@ -1047,7 +1047,7 @@
       "\"Macromolecules in the lab: initiating learning, propagating scientists\"",
       "polymer chemistry, laboratory methods, curriculum design"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-katherine-m-davis",
@@ -1117,7 +1117,7 @@
       "\"making metalloenzyme movies\"",
       "metalloenzyme dynamics, biophysical methods, structural biology, x-ray spectroscopy"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-khalid-salaita",
@@ -1204,7 +1204,7 @@
       "\"where materials chemistry and nanotechnology meet biology\"",
       "nanoscience, chemical biology, materials, imaging, biophysical"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-kyle-f-biegasiewicz",
@@ -1268,7 +1268,7 @@
       "\"turning enzymes into biocatalysts\"",
       "biocatalysis, chemoenzymatic reaction discovery, chemical biology"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-lanny-liebeskind",
@@ -1336,7 +1336,7 @@
       "\"we make tools for molecular manipulation used in drug design\"",
       "molecular synthetic science, catalysis"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-laura-ackerman-biegasiewicz",
@@ -1406,7 +1406,7 @@
       "\"sustainable solutions through high-throughput discovery\"",
       "reaction discovery technology, sustainable catalysis, high-throughput experimentation, synergistic catalysis"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-letian-dou",
@@ -1483,7 +1483,7 @@
       "\"designing materials for a sustainable future\"",
       "materials chemistry, energy and sustainability, optoelectronics, photonics"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-lili-wang",
@@ -1565,7 +1565,7 @@
       "\"light into quantum and energy\"",
       "functional materials, photophysics, ultrafast spectroscopy, renewable energy, quantum information science"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-matthew-weinschenk",
@@ -1619,7 +1619,7 @@
       "\"the Bob Dylan of chemistry\"",
       "Chemistry Unbound, organic chemistry"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-michael-c-heaven",
@@ -1694,7 +1694,7 @@
       "\"what are these electrons doing?\"",
       "chemical bonding, transient intermediates, electronic structure"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-mingji-dai",
@@ -1771,7 +1771,7 @@
       "\"making synthesis beautiful and useful\"",
       "total synthesis, synthetic methodology, drug discovery, catalysis, chemical biology"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-monika-raj",
@@ -1853,7 +1853,7 @@
       "“Organic Chemistry Tools for Understanding Biology”",
       "peptide mimics, cyclic peptides, protein-protein interactions, bioconjugation, tagging posttranslational modifications"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-raphael-f-ribeiro",
@@ -1933,7 +1933,7 @@
     "directory_passages": [
       "\"solving matter mysteries\""
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-richard-himes",
@@ -1997,7 +1997,7 @@
       "\"my favorite things: synthesizing molecules and new chemists\"",
       "problem solving, enthusiasm for learning, undergrad research training, drug development, science entrepreneurship"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-simon-blakey",
@@ -2080,7 +2080,7 @@
       "\"inventing reactions and revolutionizing synthetic strategy\"",
       "organic synthesis, catalysis, organometallic, reaction development"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-tracy-mcgill",
@@ -2145,7 +2145,7 @@
       "“designing chemistry education for the modern world”",
       "chemistry education, curriculum development, pedagogical change, mentoring"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-vincent-conticello",
@@ -2220,7 +2220,7 @@
       "\"bettering nature's macromolecular machines\"",
       "self-assembly, peptides, proteins, nanomaterials, Cryo-EM"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-yao-wang",
@@ -2295,6 +2295,6 @@
       "\"in quantum we trust\"",
       "quantum materials, nonequilibrium dynamics, advanced and pump-probe spectroscopies, quantum simulations and computing, quantum many-body algorithms"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   }
 ]

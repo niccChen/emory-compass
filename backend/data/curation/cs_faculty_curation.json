@@ -1,6 +1,6 @@
 {
   "_about": "Hand-curated research data for Emory CS core faculty. Every keyword, statement and note carries a verbatim evidence quote from its source page; scripts/build_cs_faculty.py checks each quote against the live page. Source keys: 'dir' = CS faculty directory, 'college' = Emory College new-faculty page, other keys are defined per person in 'sources'. Pages marked in 'rendered_sources' need JavaScript and are verified manually.",
-  "verified_on": "2026-10-06",
+  "verified_on": "2026-12-13",
   "research_area_vocabulary": [
     "Data Mining & Machine Learning",
     "Natural Language Processing",
@@ -31,7 +31,6 @@
         ["online user behavior", "mining online user behavior and interactions", "lab"],
         ["information extraction", "large-scale content analysis and information extraction", "lab"],
         ["question answering", "question answering", "home"],
-        ["computational social science", "computational social science", "home"],
         ["medical informatics", "applications of these techniques to medical informatics", "lab"],
         ["conversational AI", "Emerson - A Conversational AI", "projects"],
         ["health search", "User Intent Understating and Modeling for Health Oriented Search", "projects"]
@@ -289,7 +288,7 @@
         ["human behavior sensing", "Human Behavior Sensing", "research"],
         ["human-AI interaction", "Human-AI Interaction", "research"],
         ["diabetes", "Topics include diabetes and related cardiometabolic conditions", "lab"],
-        ["continuous glucose monitoring", "Open continuous glucose datasets", "lab"],
+        ["continuous glucose monitoring", "Public continuous glucose monitoring datasets", "lab"],
         ["mobile health", "Integrating mobile health data", "lab"],
         ["personal health data question answering", "question-answering about personal health data with agentic models", "lab"]
       ]
@@ -380,11 +379,11 @@
       "lab_name": "Distributed Systems and Services group",
       "personal_url": "https://paultownend.com/",
       "research_areas": ["Theory & Systems"],
-      "statement": ["develop intelligent resource management mechanisms for massive-scale distributed systems", "home"],
+      "statement": ["measuring, modeling, and mitigating the impact of Cloud Computing systems and Data Centers", "home"],
       "keywords": [
-        ["distributed systems", "massive-scale distributed systems", "home"],
-        ["resource management", "intelligent resource management mechanisms", "home"],
-        ["energy and carbon footprint", "energy and carbon footprint", "home"],
+        ["distributed systems", "massive-scale distributed systems", "dir"],
+        ["resource management", "intelligent resource management mechanisms", "dir"],
+        ["energy and carbon footprint", "energy, water, and carbon footprint", "home"],
         ["data centers", "efficient data centers", "home"],
         ["cloud computing", "Cloud Computing", "dir"]
       ]

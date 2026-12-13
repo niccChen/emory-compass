@@ -1,6 +1,6 @@
 {
   "_about": "Hand-curated research data for Emory Data & Decision Sciences core faculty. Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department dds checks each against the live page. 'bio' = the person's DDS bio page (added automatically), 'dir' = DDS faculty list, 'labs' = DDS research labs page. Research areas follow the DDS directory's groups (social science, methods, humanities, natural science).",
-  "verified_on": "2026-10-06",
+  "verified_on": "2026-12-13",
   "research_area_vocabulary": [
     "Social Science Applications",
     "Statistical & Computational Methods",
@@ -137,7 +137,8 @@
       "secondary_appointments": [["Professor | Data & Decision Sciences and Anthropology", "bio"]]
     },
     "David Hirshberg": {
-      "personal_url": "https://davidahirshberg.bitbucket.io/",
+      "personal_url": null,
+      "dead_links": [{"url": "https://davidahirshberg.bitbucket.io/", "status": "retired", "note": "HTTP 410 on 2026-12-13. Use the official Emory faculty profile."}],
       "research_areas": ["Statistical & Computational Methods"],
       "statement": ["His research focuses on methods for estimating causal effects from observational studies and experiments.", "bio"],
       "keywords": [
@@ -215,7 +216,7 @@
       "secondary_appointments": [["Professor | Data & Decision Sciences & Political Science", "bio"]]
     },
     "Maggie Penn": {
-      "dead_links": [{"url": "https://www.elizabethmpenn.com/", "status": "unreachable", "note": "TLS certificate error; also fails in a browser."}],
+      "personal_url": "https://www.elizabethmpenn.com/",
       "research_areas": ["Social Science Applications"],
       "statement": ["Maggie Penn is a formal political theorist whose work focuses on social choice theory and political institutions.", "bio"],
       "keywords": [
@@ -313,7 +314,7 @@
       ]
     },
     "Ruoxuan Xiong": {
-      "dead_links": [{"url": "http://www.ruoxuanxiong.com/", "status": "not_found", "note": "Personal site linked from the DDS bio returns 404."}],
+      "personal_url": "https://www.ruoxuanxiong.com/",
       "research_areas": ["Statistical & Computational Methods"],
       "statement": ["Ruoxuan's research interests lie at the intersection of econometrics and operations management, focusing on causal inference, experimental design and factor modeling, with applications in finance and healthcare.", "bio"],
       "keywords": [

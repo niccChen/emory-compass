@@ -85,9 +85,26 @@ make check   # backend tests, frontend typecheck and build
 - Students can save external Handshake or internship links to their own plan.
 - A missing or stale source is surfaced instead of being presented as verified fact.
 
-Catalog lifecycle uses `America/New_York`. Events are active until their timezone-aware `event_end`, then expired. Faculty and `career_resource` records (including long-term programs) are active through 45 calendar days after `last_verified_at`, then stale. Only a human source review should update that date. Status is computed on each request, never stored in seed data or the search index.
+Catalog lifecycle uses `America/New_York`. Events are active until their timezone-aware `event_end`, then expired. Faculty and `career_resource` records (including long-term programs) are active through 45 calendar days after `last_verified_at`, then stale. The API computes status on each request. A link check never advances the date. The standard process calls for human source review. The December 13 faculty refresh used the [AI-assisted review described below](#ai-assisted-source-review-and-human-validation).
 
 `GET /api/catalog` returns `lifecycle_status` and hides expired events by default; `?include_expired=true` includes them for inspection. `GET /api/health` reports total, visible, stale and expired counts. Search and follow-ups also filter expired records, and search result cards receive the same lifecycle field. Explore keeps stale records visible with “Needs re-verification” and the original verification date. My Plan's personal progress statuses are separate from catalog lifecycle.
+
+### AI-Assisted Source Review and Human Validation
+
+The December 13, 2026 refresh retained all catalog IDs and the 45-day rule. The [source registry](SOURCE_REGISTRY.csv) records the method for each of the five faculty directories and two career guides.
+
+| Records | Previous recorded check | December 13 source review | Human validation |
+|---|---|---|---|
+| 134 faculty profiles | October 6, 2026 | AI-assisted comparison of directory entries, titles, research evidence and links | Pending |
+| [Handshake events](https://cpd.emory.edu/resources/how-to-find-and-rsvp-for-employer-information-sessions-and-events/) and [resume guidance](https://cpd.emory.edu/resources/what-to-include-in-your-resume/) | October 5, 2026 | Both excerpts matched the public CPD guides | Confirmed |
+
+For this faculty refresh, `last_verified_at` records the source comparison date. The comparison matched 965 of 972 original passages after normalizing punctuation and spacing. It included browser-rendered pages. After editing the affected records, all 971 retained or added passages matched their cited pages. These checks do not establish whether a lab accepts students.
+
+- Updated evidence for [Paul Townend](https://paultownend.com/) and [Temiloluwa Prioleau](https://ah-lab.t-prioleau.com/). Removed an unsupported tag for [Eugene Agichtein](http://www.cs.emory.edu/~eugene/) and an outdated fall availability note for [Anita Devineni](https://devinenilab.org/join-us).
+- Updated two titles in the [Chemistry directory](https://chemistry.emory.edu/people/index.html) and kept [David Hirshberg's department profile](https://datascience.emory.edu/people/bios/hirshberg-david.html) after his personal site returned HTTP 410.
+- Restored working links for [Ilya Nemenman](https://nemenmanlab.org/), [Maggie Penn](https://www.elizabethmpenn.com/) and [Ruoxuan Xiong](https://www.ruoxuanxiong.com/). Added the sabbatical note from the Nemenman Lab.
+
+Separately, five event excerpts were aligned with their source pages. The [Met listing](https://cpd.emory.edu/events/2027/01/06/intern-at-the-met-the-metropolitan-museum-of-art-3/) spans January 6–31, 2027. The session lasts 45 minutes. Event visibility follows the listing's end time.
 
 ## Data and Database
 

@@ -1,6 +1,6 @@
 {
   "_about": "Hand-curated research data for faculty with primary appointments in Emory Chemistry (cards tagged Faculty; emeritus, staff and associated faculty excluded). Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department chemistry checks each against the live page. 'dir' = the Chemistry people page, whose modals give each person's tagline and official keyword line; group websites add specifics. Research areas follow the department's division tags. scholarblogs.emory.edu pages block scripts, so quotes from them are listed in rendered_sources and were checked in a browser.",
-  "verified_on": "2026-10-06",
+  "verified_on": "2026-12-13",
   "research_area_vocabulary": [
     "Organic Chemistry",
     "Biomolecular Chemistry",

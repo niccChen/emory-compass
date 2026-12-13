@@ -65,7 +65,7 @@
       "Graduate Research Fellow, National Science Foundation (2021-2024)",
       "Women in Natural Sciences Fellow, Emory University (2019-2024)"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-ali-emami",
@@ -163,7 +163,7 @@
     "directory_passages": [
       "Ali Emami completed his Ph.D. in Computer Science at McGill University (2021). Prior to joining the faculty at Emory in 2025, Dr. Emami held a position at Brock University in Canada. Dr. Emami's research focuses on natural language processing, specifically exploring advanced reasoning capabilities in large language models and innovative benchmarking methods. His work has been published in leading journals and conferences, including ACL, EMNLP, and NAACL. His recent honors include the 2024 Faculty of Mathematics and Sciences Excellence in Teaching Award at Brock University, the EMNLP 2024 Social Impact Paper Award, and the COLING 2025 Best Dataset Paper Award. His research has been supported by grants from the Natural Sciences and Engineering Research Council and the New Frontiers in Research Fund."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-andreas-zufle",
@@ -257,7 +257,7 @@
       "Databases, Data Mining, Simulation, Efficient Algorithms, Spatial Computing",
       "PhD in Computer Science, Ludwig Maximilian University of Munich, 2013"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-carl-yang",
@@ -351,7 +351,7 @@
       "Graph Data Mining, Applied Machine Learning, Structured Information Systems",
       "Biomedical Informatics, Knowledge Bases, Social Networks, Recommender Systems"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-davide-fossati",
@@ -442,7 +442,7 @@
       "Enhanced Learning and Instructional Technologies at Emory (ELITE)",
       "Technology Enhanced Learning, Computer Science Education, Educational Technology, Intelligent Tutoring Systems, Educational Data Mining, Educational Assessment, Natural Language Processing."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-dishita-turakhia",
@@ -527,7 +527,7 @@
       "MIT Edwin S. Webster Graduate Fellowship, 2018",
       "Grace Hopper scholar , 2018"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-dorian-arnold",
@@ -614,7 +614,7 @@
     "directory_passages": [
       "Operating and Distributed Systems, High-Performance computing, Systems Software, Resilience/Fault-tolerance, HPC Tools"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-emily-wall",
@@ -694,7 +694,7 @@
     "directory_passages": [
       "Information visualization, visual analytics, decision making, human-computer interaction."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-eugene-agichtein",
@@ -762,12 +762,6 @@
         "check": "verified"
       },
       {
-        "keyword": "computational social science",
-        "text": "computational social science",
-        "source_url": "http://www.cs.emory.edu/~eugene/",
-        "check": "verified"
-      },
-      {
         "keyword": "medical informatics",
         "text": "applications of these techniques to medical informatics",
         "source_url": "https://ir.cs.emory.edu/",
@@ -806,7 +800,7 @@
       "Program Co-Chair: CIKM 2022, WSDM 2021, WWW 2017, WSDM 2017",
       "Amazon Scholar (2019-present)"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-eugenia-rho",
@@ -879,7 +873,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-jinho-choi",
@@ -964,7 +958,7 @@
       "Machine learning",
       "Natural language processing, machine learning, text mining, medical informatics"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-joon-seok-kim",
@@ -1057,7 +1051,7 @@
     "directory_passages": [
       "My research focuses on Data Science, with an emphasis on AI and Simulation to study and solve complex problems related to urban environments, human mobility & dynamics, social networks, and public health."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-joyce-ho",
@@ -1156,7 +1150,7 @@
       "Healthcare Informatics",
       "Data mining, machine learning, healthcare informatics, dimensionality reduction, interpretable models, electronic health records, computational phenotyping, tensor factorization."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-kai-shu",
@@ -1282,7 +1276,7 @@
       "Cisco Faculty Research Awards, 2022, 2023",
       "ASU Dean's Dissertation Award, 2020"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-ken-mandelberg",
@@ -1335,7 +1329,7 @@
       "Operating Systems, Networking, Graphics",
       "Director Math & Comp Sci Computing Facility"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-kristin-williams",
@@ -1415,7 +1409,7 @@
     "directory_passages": [
       "Kristin's research studies, designs, and creates approachable ways to program cutting-edge technologies so that anyone could imbue them with their own meanings and ways of life. She is currently focusing on creating a lightweight Internet of Things appropriate for the home. Today’s families use household objects to organize and manage daily life in idiosyncratic ways that resist generalization and differ from family to family. If the Internet of Things (IoT) is to fit with these idiosyncratic arrangements, it will need to be customizable, lightweight, and substantially cheaper (perhaps even <$0.10). To enable this kind of IoT, Kristin uses emerging techniques in backscatter communication to create a battery-free and wireless user interface that incorporates existing possessions into an IoT ecosystem through interactive stickers. Instead of replacing everyday objects in favor of internet-enabled equivalents (e.g., a smart bulb for a lightbulb), Kristin's work allows existing possessions to be upcycled with IoT : like giving an old, favorite teddy bear a friendly, voice interface. As a human computer interaction (HCI) researcher, she enables an Upcycled IoT by both studying how households use everyday objects and building lightweight, customizable technology to integrate with these possessions."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-li-xiong",
@@ -1507,7 +1501,7 @@
       "M.S. (1999) Johns Hopkins University (Computer Science)",
       "B.S. (1997) University of Science and Technology of China (Computer Science)"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-liang-zhao",
@@ -1606,7 +1600,7 @@
       "Jeffress Trust Award, 2019",
       "Outstanding Doctoral Student, Virginia Tech, 2017"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-martha-barker",
@@ -1660,7 +1654,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-michelangelo-grigni",
@@ -1742,7 +1736,7 @@
       "Theory of computation: approximate subgraph optimization problems (such as metric traveling salesman), graph decomposition algorithms (spanners and separators), metric approximation, bioinformatic algorithms.",
       "Local Putnam/VTRMC organizer, ACM member"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-nosayba-el-sayed",
@@ -1815,7 +1809,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-paul-townend",
@@ -1839,7 +1833,7 @@
     ],
     "directory_research_areas": "Cloud Computing, Distributed Systems, Data Centers, Energy- and Carbon- Efficient Resource Management.",
     "research_statement": {
-      "text": "develop intelligent resource management mechanisms for massive-scale distributed systems",
+      "text": "measuring, modeling, and mitigating the impact of Cloud Computing systems and Data Centers",
       "source_url": "https://paultownend.com/",
       "check": "verified"
     },
@@ -1847,18 +1841,18 @@
       {
         "keyword": "distributed systems",
         "text": "massive-scale distributed systems",
-        "source_url": "https://paultownend.com/",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
         "check": "verified"
       },
       {
         "keyword": "resource management",
         "text": "intelligent resource management mechanisms",
-        "source_url": "https://paultownend.com/",
+        "source_url": "https://computerscience.emory.edu/people/index.html",
         "check": "verified"
       },
       {
         "keyword": "energy and carbon footprint",
-        "text": "energy and carbon footprint",
+        "text": "energy, water, and carbon footprint",
         "source_url": "https://paultownend.com/",
         "check": "verified"
       },
@@ -1883,7 +1877,7 @@
     "directory_passages": [
       "Paul Townend completed his PhD in Computer Science at the University of Leeds, UK (2006). Prior to joining Emory in 2026, Dr. Townend held positions as CTO of a start-up in the data center sector in the UK and as an Associate Professor at Umeå University in Sweden. Paul's research aims to develop intelligent resource management mechanisms and simulations for massive-scale distributed systems, especially through the lens of energy, carbon, and water footprint and its impact on society. His work has been published in journals including Future Generation Computer Systems and IEEE Computer and he has received over $8 million in research grants including from the UK EPSRC, Horizon Europe, and WASP Sweden."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-shengpu-tang",
@@ -1959,7 +1953,7 @@
       "My research focuses on developing and applying artificial intelligence methods to enhance decision making in healthcare, with a particular emphasis on reinforcement learning. Inspired by specific real-world use cases, my work identifies technical challenges and proposes novel solutions that are broadly relevant to fundamental AI/ML research .",
       "machine learning, reinforcement learning, healthcare informatics, precision medicine, electronic health records"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-steven-la-fleur",
@@ -1999,7 +1993,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-subhasish-das",
@@ -2065,7 +2059,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-temiloluwa-prioleau",
@@ -2134,7 +2128,7 @@
       },
       {
         "keyword": "continuous glucose monitoring",
-        "text": "Open continuous glucose datasets",
+        "text": "Public continuous glucose monitoring datasets",
         "source_url": "https://ah-lab.t-prioleau.com/",
         "check": "verified"
       },
@@ -2159,7 +2153,7 @@
     "directory_passages": [
       "My research is in digital and computational health, mobile/wearable technology, and data science/machine learning, with a focus on developing human-centered computing solutions that enable personalized health."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-vaidy-sunderam",
@@ -2232,7 +2226,7 @@
       "Collaborative Computing Methodologies and Tools",
       "Software Infrastructures for Networked Data Management and Computation"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-wei-jin",
@@ -2339,7 +2333,7 @@
       "B.E. (2019), Zhejiang University",
       "CS 570 (1) - Data Mining MW 4:00PM - 5:15PM"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-yana-bromberg",
@@ -2467,7 +2461,7 @@
       "Guest Associate Editor, PLoS Computational Biology 2013-Present",
       "Chair (and VarI-COSI representative since 2014), VarI-SIG 2011-2019"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-yolanda-rankin",
@@ -2551,7 +2545,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-youngjoong-kwon",
@@ -2639,6 +2633,6 @@
       "Computer Vision",
       "Computer Graphics"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   }
 ]

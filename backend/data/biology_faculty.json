@@ -64,7 +64,7 @@
       "The focus of my teaching is student engagement. The form this takes has changed throughout the years and although I still ask my students to think about questions I ask in class, I am moving more and more into using the technological tools we educators have at our disposal. I am currently developing a course in the flipped style of teaching that has students accessing lectures online and outside of class. In class, we work through case studies and other forms of thinking exercises that ask students to use their critical thinking skills.",
       "I am also very interested in the field of visual awareness and am developing tools that I plan to use to teach students about the neural structures that underlie our visual experience. The hope is that students can actually be involved in some primary research while they are learning about neurobiology."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-anita-corbett",
@@ -162,7 +162,7 @@
       "As a complement to genetic approaches, we use biochemistry, cell biology, systems methods (RNA-Seq, proteomics, etc), and structural biology.",
       "Research in our laboratory primarily focuses on determining the function of evolutionarily-conserved RNA binding proteins. These RNA binding proteins play critical roles at many steps in gene expression. Interestingly, mutations in genes that encode ubiquitously expressed RNA binding proteins often lead to tissue-specific diseases."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-anita-devineni",
@@ -260,19 +260,13 @@
         "check": "verified"
       }
     ],
-    "status_notes": [
-      {
-        "text": "Update (Sept 2026): We are currently full and are not planning to accept new students in the fall semester.",
-        "source_url": "https://devinenilab.org/join-us",
-        "check": "verified"
-      }
-    ],
+    "status_notes": [],
     "courses": [],
     "dead_links": [],
     "directory_passages": [
       "Our lab studies how neural circuits transform sensory cues from the world into flexible behavioral responses. The taste system is an ideal model to address this question: we use our sense of taste to decide what to eat, and our responses to food are profoundly modulated by internal signals such as hunger, experience, and reward. Our lab investigates taste processing in the fruit fly Drosophila because it offers genetic tools to study neural circuits at single-cell resolution, enabling us to achieve a mechanistic understanding of circuit function. We combine a broad range of approaches, from molecular studies to optogenetics, functional imaging, connectomics, behavior, and computational modeling. Specific questions we are investigating include: 1) How do flies integrate taste, hunger, and experience to guide their behavior? 2) How does the brain encode taste stimuli and transform sensory responses into motor signals? 3) How do internal states reconfigure taste processing in the brain? 4) How are taste and reward signals integrated during normal feeding and chronic overeating?"
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-arri-eisen",
@@ -363,7 +357,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-bruce-levin",
@@ -447,7 +441,7 @@
       "Among the latter are studies of the ecology and epidemiology of pathogenic bacteria and viruses, antimicrobial chemotherapy and the evolution of resistance, the pharmacodynamics and pharmacokinetics of antibiotics and the within-host population and evolutionary dynamics of bacterial infections and their treatment with antibiotics.",
       "We do theoretical and empirical studies of the population biology and evolution of bacteria and their accessory genetic elements and the population dynamics, evolution, and control of infectious disease."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-chris-beck",
@@ -532,7 +526,7 @@
       "I am interested in scientific studies of laboratory teaching. In particular, I am working on how aspects of course-based undergraduate research experiences (CUREs) influence student outcomes. We are investigating the importance of student autonomy in framing research questions on student self-efficacy and science identity, and whether these relations vary among students, institutions, and course levels. To this end, in collaboration with Dr. Nicole Gerardo at Emory and Dr. Larry Blumer at Morehouse College, we have developed a national-level CURE exploring the microbiome of the bean beetle Callosobruchus maculatus .",
       "In addition to discipline-based education research, students in my lab conduct evolutionary ecology and microbiome research with the bean beetle. Much of the research focuses on the effect of diet type on life history traits, as well as ways in which diet might influence the microbiome of the beetles."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-dave-civitello",
@@ -614,7 +608,7 @@
       "Why do epidemics grow large in some places but not others? Our research strives to explain and predict the enormous variation in disease outbreaks we see in the natural world. We examine how environmental and physiological factors drive two key processes that influence disease outbreaks, parasite transmission to new hosts and parasite reproduction within hosts. These traits are highly dynamic, and depend on characteristics of abiotic environment, community ecological context, and traits of the hosts themselves. Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments. To achieve this, we combine field surveys, experiments, and mathematical modeling to improve predictions and control of disease outbreaks with a general focus on aquatic systems that are also relevant for conservation and human health.",
       "Why do epidemics grow large in some places but not others? Our current research aims to build new theory for disease outbreaks that can explain parasite transmission and reproduction in heterogeneous populations and dynamic environments. We combine field surveys, experiments, and mathematical modeling to improve predictions and control of disease outbreaks that are relevant for biodiversity conservation and human health."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-david-gorkin",
@@ -693,7 +687,7 @@
       "To answer these questions, we use a variety of tools including epigenomics, genome-editing, single-cell genomics, and computational biology, with a focus on mouse developmental and human cell culture models.",
       "How does a single genetic blueprint give rise to the trillions of highly specialized cells that make up a human being? To carry out this amazing feat, cells have a vast array of proteins that layer epigenetic information on top of the genetic blueprint -- collectively referred to as the \"epigenetic machinery\". My research uses genomic approaches to understand how this epigenetic machinery works, and what happens when it malfunctions."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-dieter-jaeger",
@@ -762,7 +756,7 @@
     "directory_passages": [
       "We study detailed realistic single-cell models in conjunction with slice and in vivo electrophysiology to examine computational properties of cerebellar and basal ganglia networks."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-edward-nam",
@@ -838,7 +832,7 @@
       "I am deeply curious about working with each individual to experience mastery in my courses. We will engage actively and through various forms of group learning to develop proficiency in critical thinking and analytical skills. It is one of my goals for first-year lecture students to practice describing and interpreting real data and to actively connect and apply course content. Overall, I strive for each student to leave the course more confident in their knowledge and abilities.",
       "My scientific training is in the field of DNA damage and DNA replication stress responses. We focused on Ataxia Telangiectasia Mutated and Rad3-related kinase (ATR) in mammalian cells, yeast, and most recently the regenerating flatworm S. mediterranea. I have also published in the areas of cAMP signaling in the social amoeba D. discoideum and hormone signaling in the plant model organism A. thaliana. Currently, I am working on curriculum design and pedagogical studies."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-eladio-abreu",
@@ -909,7 +903,7 @@
       "As a scientist, I try to incorporate my own research into lectures to expose my students to real-world applications of their course material. Prior to joining the Biology Department faculty, I held a position at Emory University as Fellowships in Research and Science Training (FIRST) postdoctoral fellow. During my postdoc, I split time between research at the Winship Cancer Center and teaching at the Atlanta University Center (AUC).",
       "My primary research focus is protein localization and trafficking. My graduate work focused on the trafficking of telomerase components in cancer cells. Here at Emory, I have worked with Paula Vertino to understand the consequences of epigenetic silencing on primary ciliogenesis. I am currently shifting my research interests toward pedagogy. More specifically, I’m interested in the application of active learning in science education."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-eric-battaglioli",
@@ -982,7 +976,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-gordon-berman",
@@ -1066,7 +1060,7 @@
       "These studies include building new computational tools for measuring behavioral structures across many time scales, analyzing the biomechanical basis of rapid control in insects, revealing social context and temporal patterning in rodent vocalizations, and using data from optogenetic and targeted genetic introgression screens to probe the neurological control of behavioral commands and the evolution of behavior in fruit flies.",
       "Our lab attempts to reveal new insights into animal behavior through developing novel theoretical and computational techniques. We have a particular emphasis on data-driven approaches, pursuing quantitative understanding into entire repertoires of behaviors and aiming to make connections to the genetics, neurobiology, and evolutionary histories that underlie them."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-hiroshi-shiozaki",
@@ -1150,7 +1144,7 @@
       "To address these questions, we integrate comparative connectomics, in vivo neurophysiology, cell-type-specific genetic manipulation, developmental genetics, single-cell genomics, quantitative behavior, and computational modeling. By combining these approaches, we aim to establish mechanistic links from genetic change to neural circuit assembly, neural computation, and ultimately behavior.",
       "We study how neural circuits evolve to generate behavioral diversity across species. By combining comparative connectomics, neurophysiology, genetics, and quantitative behavior across Drosophila species, we investigate how evolutionary changes in neural circuit development, connectivity, and computation give rise to new behaviors."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-iain-shepherd",
@@ -1213,7 +1207,7 @@
     "directory_passages": [
       "My lab studies the genetic basis of the development of the enteric nervous system (ENS) - the nervous system of the intestine. We use genetic, cell biological, and embryological experimental techniques in our studies. These studies are clinically important. Hirschsprung's disease is a pediatric ENS condition that affects 1 in 5000 live births, the cause of which is only partly understood."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-ilya-nemenman",
@@ -1230,8 +1224,8 @@
     "directory_url": "https://biology.emory.edu/people/index.html",
     "entry_source_id": "BIO-01",
     "profile_url": "https://biology.emory.edu/people/bios/faculty/nemenman-ilya.html",
-    "lab_name": null,
-    "lab_url": null,
+    "lab_name": "Nemenman Lab",
+    "lab_url": "https://nemenmanlab.org/",
     "personal_url": null,
     "scholar_url": "https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3DenjXdH4AAAAJ%26hl%3Den&data=05%7C01%7Crlightf%40emory.edu%7C337b941ea4234210c44d08da3f1d6ab1%7Ce004fb9cb0a4424fbcd0322606d5df38%7C0%7C0%7C637891692816045061%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=rv%2Fmwid2Clol7aWa%2ByJjErlSv%2B2bT5ExpA%2Bg3%2Br8Gus%3D&reserved=0",
     "research_areas": [
@@ -1292,20 +1286,20 @@
       }
     ],
     "student_notes": [],
-    "status_notes": [],
-    "courses": [],
-    "dead_links": [
+    "status_notes": [
       {
-        "url": "https://nemenmanlab.org/",
-        "status": "unreachable",
-        "note": "Linked from the Biology bio; connection refused."
+        "text": "Ilya is on sabbatical in 2026–2027",
+        "source_url": "https://nemenmanlab.org/",
+        "check": "verified"
       }
     ],
+    "courses": [],
+    "dead_links": [],
     "directory_passages": [
       "My group is applying methods of theoretical physics and information theory to understand how biological systems, such as molecular circuits, entire cellular networks, single neurons, whole brains, and entire populations learn from their surrounding environment and respond to it (we call such phenomena biological information processing, learning, adaptation, memory, or evolution depending on the context). Put simply, often problems solved by such different biological systems are, essentially, the same, while the solution mechanisms are context-dependent. Focusing on the problems, instead of the solutions, reveals general principles underlying biological organization and allows transfer of knowledge across different biological domains. Dr. Nemenman is a past chair of the Division of Biological Physics of the American Physics Society.",
       "My group is applying methods of theoretical physics and information theory to understand how biological systems, such as molecular circuits, entire cellular networks, single neurons, whole brains, and entire populations learn from their surrounding environment and respond to it."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-jaap-de-roode",
@@ -1395,7 +1389,7 @@
       "This allows us to investigate how local environmental conditions (in this case host plants) can select for lower or higher virulence. We use a combination of experiments, field work, theoretical models and molecular biology. Apart from carrying out research, we also organize scientific outreach to the community.",
       "We study the evolution of parasites and their hosts. One of our main questions is how environmental conditions can select for more or less harmful parasites."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-jitendra-thakur",
@@ -1473,7 +1467,7 @@
       "Emerging evidence suggests that chromatin-associated RNA is indeed involved in chromatin organization. To understand how lncRNAs modify chromatin structure, we are investigating chromatin-RNA interactions using the latest chromatin profiling techniques combined with cytological visualization.",
       "We are interested in following two specific research areas under the broad umbrella of the Epigenetics & Chromatin field: Genetics and epigenetics of centromeres and Role of RNA in chromatin organization."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-josephine-bou-dagher",
@@ -1544,7 +1538,7 @@
       "I am committed to creating an inclusive and engaging learning environment where every student feels valued and empowered. I utilize online simulations, games, virtual labs, educational videos, and animations to facilitate interactive learning both inside and outside the classroom. These eLearning platforms not only capture students' interest but also enrich the learning experience, offering diverse ways to tackle complex, inquiry-based topics. Additionally, integrating arts and music into science lessons helps me build rapport with students and fosters critical skills such as teamwork, leadership, and communication in an enjoyable manner.",
       "With every class I teach, I learn something new. Every student I meet has something new to teach me too. Teaching is an evolving and reflective journey that requires continuous adaptation to meet students’ needs. It involves setting the stage for learning outcomes, facilitating active and student-centered learning, tracking progress through various formative and summative assessments, and closing the learning loop with constructive feedback. Ultimately, teaching is about asking the right questions, engaging students, nurturing their ideas, and inspiring them to become change-makers in the world."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-kate-o-toole",
@@ -1619,7 +1613,7 @@
     "directory_passages": [
       "The biological world is amazing and learning about it should be interesting, and fun, and accessible to everyone. As an undergraduate biology lecturer, I strive to establish a student-centered learning environment in order to reach people with different learning preferences and different kinds of minds. To serve this goal I am constantly developing creative lessons using case studies based on current research and inquiry driven activities to guide students through their discovery of new content. Assessments are designed to engage students in critical thinking and foster the written and verbal scientific communication skills that are essential in a successful citizen scientist. My own research training has focused on understanding the role of transmembrane proteins in cellular functions, in particular, how ion channels mediate neurotransmission in normal and disease states of the adult nervous system. But my ultimate passion has always been science education. After completing my Ph.D., I pursued a nontraditional postdoctoral fellowship at Tufts University in Boston, MA that allowed me to develop my skills as a researcher, a mentor, and an educator. Science doesn’t just happen in the classroom or in the laboratory. I want my students to be able to transfer the knowledge and skills that are learned to the rest of their daily lives and future careers. My strong research background facilitates my teaching style which uses authentic inquiry to focus on skills along with an understanding of biological processes."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-katia-koelle",
@@ -1699,7 +1693,7 @@
       "Understanding the impact of control measures of the epidemiological and evolutionary dynamics of viral infectious diseases. Our group has contributed to understanding the potential effects of disease control for both dengue virus and influenza virus, with a focus on how vector reduction, immunization, and novel therapeutic control efforts will impact disease burden.",
       "We study the ecological, evolutionary, and within-host dynamics of RNA viruses. Our focus is on viruses affecting humans, particularly influenza and dengue viruses."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-leila-rieder",
@@ -1774,7 +1768,7 @@
       "The nucleus is a crowded environment, yet a healthy cell accomplishes stunningly efficient gene regulation, in part due to elegant genome organization. One strategy the cell employs to orchestrate gene regulation is the formation of specialized domains within the nucleus, which concentrate genes and regulatory proteins to facilitate otherwise rare interactions. Using a combination of classical genetics, biochemistry, microscopy, and modern genomics, we investigate nuclear domain formation and function using the important genetic model system Drosophila melanogaster.",
       "Our research focuses on major questions, including: What are key signals that organize domains? When are domains initiated during development and how are they maintained? How did domains evolve and how are they flexible? While nuclear domains represent one level of genome organization, the efficient formation of these domains is critical for widespread gene regulation, development, and organism survival."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-levi-morran",
@@ -1851,7 +1845,7 @@
       "We study sex and coevolution. We want to know why sex is so common in nature and how interactions between species alter the course of evolution.",
       "Our current research explores both coevolutionary dynamics and mating system evolution as factors that influence and potentially dictate the role of adaptive evolution in populations. Coevolution accounts for a significant proportion of the evolutionary change that occurs in nature, while mating systems govern the distribution of genetic variation within and between lineages and populations. Therefore, both factors are fundamentally important to biology and our understanding of evolutionary change in nature."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-malavika-murugan",
@@ -1929,7 +1923,7 @@
       "Social behavior is arguably one of the most essential sets of behaviors of all mammals (including humans). In our lab we are interested in understanding how the brain represents social sensory information and how this information is transformed to enable appropriate social interactions.",
       "By incorporating a wide range of techniques- cellular resolution imaging, electrophysiology, optogenetics, advanced analytical methods, and novel rodent behavioral paradigms - we aim to provide a comprehensive and mechanistic understanding of neural circuits underlying social behaviors."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-matthew-ellis",
@@ -1990,7 +1984,7 @@
     "courses": [],
     "dead_links": [],
     "directory_passages": [],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-megan-cole",
@@ -2058,7 +2052,7 @@
     "directory_passages": [
       "Dr. Cole is the Director of Undergraduate Laboratories in Biology. I am interested in how exposure of introductory students to real research experiences affects their attitudes towards science and critical thinking skills. My own scientific career was shaped by several early college experiences in the excitement, uncertainty, and challenges of doing real research. I believe students need to experience actually taking part in scientific studies early on in their college education, when they are still navigating key career decisions, in order to balance their perceptions of science they develop through knowledge acquisition alone. At Emory, I work to develop modules for the intro bio laboratory courses that will allow students to experience doing research in cutting-edge fields across biology. I am also interested in integrating scientific learning across disciplines as current science often involves bridging disparate research areas or techniques. As such, I aim to bring in connecting components of other STEM fields into the intro bioresearch labs when possible. In order to prepare students for the interdisciplinary and collaborative nature of research and medicine now practiced I am also interested in using the intro bio labs as a venue to foster the practice and use of collaboration and communication skills. I am also passionate about the learning and practice of pedagogical skills in young educators. Although these skills are often not formally taught along scientific career paths, I believe that teaching and communication skills are vital components of scientific training. I am thus excited to work with Emory graduate students, postdocs and undergrads on their pedagogical development while instructors or teaching assistants for the intro bio labs."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-michal-arbilly",
@@ -2134,7 +2128,7 @@
     "directory_passages": [
       "I am interested in the evolution of behavior and cognition, and especially in the evolution of learning and decision-making processes in social animals. Living in a group exerts a wide range of selective pressures that shape cognitive abilities. The focus of my research is how sociality promotes the evolution of complex cognitive abilities, and how it may limit them. I study these questions using computer models – a powerful tool for looking into the complexities of cognitive processes, social dynamics, and the interaction between them. I teach courses on related topics using evolution of behavior as means to develop critical scientific thinking and to acquire skills in mathematical modeling."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-miguel-reyes",
@@ -2204,7 +2198,7 @@
       "My research focuses on how host polyphenism impacts the ability to establish and maintain symbiotic bacteria and respond to environmental stressors. The model system I utilize in my research, the pea aphid (Acyrthosiphon pisum), exhibits environmental-induced polyphenism as a response to stress, and provides a unique opportunity to study physiological tradeoffs between symbiont maintenance and reproductive ability.",
       "Apart from research, I am passionate about teaching, and I enjoy teaching distinct types of courses including Foundations of Biology, Ecology, Evolution and Physiology. My aim is to provide lectures that are interactive, engaging, and where students can acquire the skills and knowledge for a career in the sciences."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-nic-vega",
@@ -2286,7 +2280,7 @@
       "We are interested in the ecology of the microbes and microbial communities that live with eukaryotic hosts. In our lab, we use a combination of experiments and modeling to study microbial population ecology and to examine the inherent heterogeneity in these systems. We use the nematode worm C. elegans as a tractable model system to study problems in host-associated microbial community assembly and dynamics; the rapid life cycle and ease of use of this organism allows us to conduct highly powered studies of variation within isogenic host populations.",
       "In particular, we are interested in the factors determining stability and resilience of microbial communities in the host, including the contributions of phage to population dynamics in microbiotal communities; the role of the microbiome in determining physiology and behaviour of the host; evolution of antibiotic resistance in host-associated microbial consortia; and heterogeneity in antibiotic response within microbial populations."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-nicole-gerardo",
@@ -2371,7 +2365,7 @@
       "Our focal systems currently include the interaction between aphids, beneficial bacteria and a range of aphid pathogens, including bacteria and fungi. We also work with several true bugs systems with diverse associations with beneficial symbionts, and with fungus-growing ants and their associated fungal pathogens.",
       "Our lab is interested in how host and microbial traits shape the evolution of both beneficial and harmful associations. We are particularly interested in how host immune responses differ upon introduction of beneficial versus harmful microbes, and how the presence of protective microbes alters host investment in immunity. We utilize insect microbe associations amenable to experimental manipulation."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-patrick-cafferty",
@@ -2433,7 +2427,7 @@
       "My interest in biology began during my childhood when growing up in a rural community, I avidly bird-watched and examined creatures in the inter-tidal zones of the Atlantic Ocean.; As I learned more about biology, I became fascinated by the broad scope of the study of life from the molecular interactions within cells to the complex behavioral patterns exhibited by members of a community.; During my graduate and post-doctoral training, I had the privilege to investigate the biochemistry of proteins underlying Alzheimer’s Disease pathology, the cellular mechanisms responsible for proper wiring of the nervous system, and the evolution of myelin, an insulating material required for fast communication in vertebrate neurons.; These experiences helped solidify my love of biology and, as a lecturer of biology, I am excited to share my passion with students taking introductory biology and human physiology courses.",
       "My specific interest in human physiology originates from my athletics background.; Since my youth, I have competed in a variety of events including cycling races and triathlons.; Over the years, I have worked with excellent coaches who provided assistance, encouragement, and helped to plan my training.; I approach classroom teaching with the qualities of these coaches in mind and I aim to guide my students through problems using active learning methods.; The ultimate goal for my classes is to make learning biology interesting, engaging, and fun."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-robert-liu",
@@ -2509,7 +2503,7 @@
       "Our experimental approaches include electrophysiology in awake mice, hormonal manipulations, immunohistochemistry, and behavioral analysis. We also employ computational methods to analyze the information-processing capabilities of neurons.",
       "Winship Distinguished Research Professor (2014-2017) We study how neurons in the brain are activated by communication sounds. We are particularly interested in the changes that occur when individuals learn the behavioral significance of these sounds."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-roger-deal",
@@ -2600,7 +2594,7 @@
       "In a practical sense, our research program is relevant to understanding diseases, such as cancer, that result from the misregulation of genes and defects in the maintenance of cell identity. In addition, we hope to gain a deeper understanding of how plants build their bodies, which may ultimately help to guide crop plant engineering to improve important attributes. Excellent research and training opportunities are available in the lab for undergraduates, graduate students, and postdoctoral researchers. Please contact me by phone or email if you are interested in joining our endeavor to understand the fascinating realm of epigenetics and multicellular development.",
       "Our research is driven by a desire to understand the fundamental mechanisms of chromatin-based gene regulation. We strive to elucidate how these mechanisms are used to shape the gene expression profiles of individual cell types during cell differentiation and organ formation."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-rustom-antia",
@@ -2676,7 +2670,7 @@
       "The work of my group involves the use of mathematical models and computer simulations. We like nothing better than to validate models by confronting them with experimental data --- we try to make testable predictions, and in collaboration with experimentalists conduct the relevant experiments. We work in close collaboration with experimental immunologists, in particular the group of Dr. Rafi Ahmed at Emory.",
       "I am interested in developing a quantitative understanding of the dynamics of pathogens and immune responses."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-sam-sober",
@@ -2755,7 +2749,7 @@
       "This work combines physiological recordings from neurons and muscles, behavioral manipulations, and computational approaches to describe the interplay between sensory feedback, motor production, and neural plasticity.",
       "Work in my lab uses the songbird vocal control system to investigate how the brain controls vocal behavior and learns from experience."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-skye-comstra",
@@ -2830,7 +2824,7 @@
     "directory_passages": [
       "I believe a basic education in biology and science literacy is critical for all students, regardless of their undergraduate concentration. I see my primary role as guiding students to contextualize and critically analyze information. I aim to provide them with skills that will serve them beyond the classroom and will allow them to use available resources to teach themselves new concepts, to evaluate claims, and to scientifically approach problems. In pursuit of this objective, my specific goals are that students develop skills in data interpretation and critical analysis, are empowered with a sense of ownership and autonomy, and consider science within a historical and contemporary social context."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-steven-l-hernault",
@@ -2909,7 +2903,7 @@
       "SPE-16 is a ubiquitin E3 ligase that is orthologous to Mind Bomb in vertebrates. Like Mind Bomb in other animals, SPE-16 negatively regulates Notch signaling during C. elegans somatic development. Mind Bomb, like SPE-16, is expressed during mouse spermatogenesis, but how it participates in this process is currently unknown in any species. We are currently determining how SPE-16 functions during C. elegans spermatogenesis by a combination of genetic, molecular and biochemical techniques.",
       "We study highly conserved and presumably ancient mechanisms that operate in the germ line to protect and maintain the integrity of the genome across generations. We have identified several of these mechanisms and study them using the nematode C. elegans as a model system."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   },
   {
     "id": "faculty-y-hin-ling",
@@ -2984,6 +2978,6 @@
       "Cells actively regulate gene expression to support cellular processes and respond to changing physiological conditions and environmental cues. These regulatory decisions unfold in seconds to minutes, driven by the coordinated action of transcription machinery on chromatin. My lab combines yeast genetics with single-molecule imaging to dissect the live-cell dynamics of the complete transcriptional landscape, including RNA polymerases I, II, and III, transcription regulators, chromatin, and RNA. By tracking their interactions and spatial organization in real time, we aim to uncover the kinetic rules and molecular logic that shape transcription and RNA processing. Our goal is to define the fundamental principles of rapid and accurate gene expression control, and to reveal how these processes are perturbed in disease, with broad implications for developmental programs and stress responses.",
       "We explore how cells regulate gene expression with speed and precision across space and time. Our work is driven by a central question: how do individual biomolecules find one another, interact, and coordinate complex tasks inside a living cell? By combining genetics, cell biology, and biophysics, we study life at its most fundamental level, one molecule at a time."
     ],
-    "last_verified_at": "2026-10-06"
+    "last_verified_at": "2026-12-13"
   }
 ]

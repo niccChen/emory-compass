@@ -1,6 +1,6 @@
 {
   "_about": "Hand-curated research data for faculty with primary appointments in Emory NBB (retired faculty excluded). Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department nbb checks each against the live page. Source keys: 'bio' = the person's official NBB biography page (added automatically), 'dir' = NBB faculty list, other keys are defined per person in 'sources'.",
-  "verified_on": "2026-10-06",
+  "verified_on": "2026-12-13",
   "research_area_vocabulary": [
     "Behavioral Neuroscience",
     "Cellular & Molecular Neuroscience",

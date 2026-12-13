@@ -46,7 +46,7 @@ All, Research, Academic events, Career events, Internship resources.
 
 - **Type and status.** For example *Research* or *Career event*, marked **Active** or **Needs re-verification**.
   *Needs re-verification* means the team last checked it more than 45 days ago, so confirm it on the source page.
-- **Last verified:** the date the team last checked the record.
+- **Last verified:** the date of the latest source check. The [review notes](IMPLEMENTATION_NOTES.md#ai-assisted-source-review-and-human-validation) explain how the checks were performed.
 - **Details:** department or office and a short description. Events also show the date, place and, when the
   source says, **Who can attend**. Some show **Invite-only** or **Registration required**.
 - **Source evidence:** click it to read the exact text from the official page.
@@ -156,8 +156,7 @@ sources before showing it.
 Check your spam or quarantine folder and wait a few minutes. Make sure you signed up with your @emory.edu address.
 
 **Compass can't find a professor, event or program I know exists.**
-The catalog is a hand-checked selection, not every Emory page. "No match" means Compass doesn't have it yet, not
-that it doesn't exist. Look on the department's own site.
+The catalog covers a selection of Emory pages. If you see "No match," check the department's own site.
 
 **An event disappeared from Explore.**
 Past events are hidden. If you saved it, you'll still find it under **Past events** in Saved opportunities.
@@ -189,8 +188,8 @@ These ten steps take about 15 minutes and cover every main feature.
 1. Go to <https://emorycompass.com>. Without signing in, click **Explore** and note how many records are listed.
 2. Click the **Career events** tab and search for *finance*. On one card, open **Source evidence**, then click the
    official source link.
-3. Find one record marked **Active** and one marked **Needs re-verification**. Compare their **Last verified**
-   dates.
+3. Compare the **Last verified** dates on two research or internship resource cards. A card shows
+   **Needs re-verification** only when its last source check was more than 45 days ago.
 4. Click **Save to My Space** on an event and check that the button changes to **Saved**.
 5. Open **Ask Compass** and ask: *Find Computer Science professors working on natural language processing.* Click
    **Check the supporting evidence**.

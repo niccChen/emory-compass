@@ -1,6 +1,6 @@
 {
   "_about": "Hand-curated research data for faculty listed on the Emory Biology faculty page. Every keyword, statement and note carries a verbatim evidence quote; scripts/build_faculty.py --department biology checks each against the live page. Source keys: 'bio' = the person's official Biology bio page (added automatically), 'dir' = Biology faculty list, 'collegeYY' = Emory College new-faculty pages; other keys are defined per person. Research areas use the department's official areas plus Science Education and Biophysics. Lab links on scholarblogs.emory.edu block scripts, so they were checked in a browser and are not used as evidence sources.",
-  "verified_on": "2026-10-06",
+  "verified_on": "2026-12-13",
   "research_area_vocabulary": [
     "Genetics, Cell, and Developmental Biology",
     "Population Biology, Ecology, and Evolution",
@@ -225,7 +225,7 @@
         ["We periodically have openings for new undergraduates.", "join"],
         ["Undergraduate research in our lab is intense and immersive", "join"]
       ],
-      "status_notes": [["Update (Sept 2026): We are currently full and are not planning to accept new students in the fall semester.", "join"]]
+      "status_notes": []
     },
     "Arri Eisen": {
       "sources": {"ethics": "https://ethics.emory.edu/our-people/faculty/core/eisen-arri.html"},
@@ -415,7 +415,10 @@
       ]
     },
     "Ilya Nemenman": {
-      "dead_links": [{"url": "https://nemenmanlab.org/", "status": "unreachable", "note": "Linked from the Biology bio; connection refused."}],
+      "lab_name": "Nemenman Lab",
+      "lab_url": "https://nemenmanlab.org/",
+      "sources": {"lab": "https://nemenmanlab.org/"},
+      "status_notes": [["Ilya is on sabbatical in 2026–2027", "lab"]],
       "research_areas": ["Biophysics", "Computational Biology", "Neuroscience", "Population Biology, Ecology, and Evolution"],
       "statement": ["My group is applying methods of theoretical physics and information theory to understand how biological systems", "bio"],
       "keywords": [
